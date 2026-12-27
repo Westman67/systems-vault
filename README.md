@@ -6,8 +6,8 @@
 <p align="center">
   <img alt="lectures" src="https://img.shields.io/badge/lectures-339-6366f1?style=for-the-badge">
   <img alt="systems" src="https://img.shields.io/badge/systems-9-0ea5e9?style=for-the-badge">
-  <img alt="notes" src="https://img.shields.io/badge/study%20notes-1,342-14b8a6?style=for-the-badge">
-  <img alt="figures" src="https://img.shields.io/badge/figures-4,023-f59e0b?style=for-the-badge">
+  <img alt="notes" src="https://img.shields.io/badge/study%20notes-1,346-14b8a6?style=for-the-badge">
+  <img alt="figures" src="https://img.shields.io/badge/figures-4,586-f59e0b?style=for-the-badge">
   <img alt="Obsidian" src="https://img.shields.io/badge/made%20with-Obsidian-7c3aed?style=for-the-badge&logo=obsidian&logoColor=white">
 </p>
 
@@ -100,7 +100,7 @@ This Git repository contains the Markdown knowledge base, production metadata, l
 
 Some production manifests retain **machine-local source paths** for provenance and local rebuilds. They are not required to read the notes and will not resolve on another computer. They are acceptable only while this repository remains private and limited to trusted collaborators.
 
-A curated subset of figures (863 of about 4,023 WebP images) is tracked in Git so key diagrams and mnemonics render on a clone. The remaining image libraries stay outside Git because they are large and may have separate usage restrictions, so some embedded figures will not display; the GitHub-readable `.browse/` copy shows a "figure not included" placeholder in their place. Do not add the full media library to ordinary Git history without a deliberate decision; use a separately permissioned archive or a Git LFS migration if complete portable media becomes necessary.
+A curated subset of figures (4,498 of about 4,586 WebP images) is tracked in Git so key diagrams and mnemonics render on a clone. The remaining image libraries stay outside Git because they are large and may have separate usage restrictions, so some embedded figures will not display. The GitHub-readable `.browse/` copy shows a "figure not included" placeholder in their place.
 
 ## 🤝 Collaboration
 

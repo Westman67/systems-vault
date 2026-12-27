@@ -19,12 +19,12 @@ catecholamine excess.
 The pharmacologic opposites of the α₁ agonists in [Sympathomimetics](../Drugs/Sympathomimetics.markdown); act on
 [α receptors](Adrenergic%20Receptor%20Pharmacology.markdown).
 
-*(figure not included in the shared copy: Nonselective alpha.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Nonselective%20alpha.webp" alt="Nonselective alpha">
 *Phenoxybenzamine and phentolamine compressed to indication and adverse-effect essentials.*
 
 ## Cardio Pictures supplement
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20alpha%20receptor%20antagonists.webp" width="900" alt="Overview of alpha receptor antagonists">
 *Supplemental agent, indication and adverse-effect table for alpha-receptor antagonists.*
 
 ## Appears in

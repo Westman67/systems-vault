@@ -33,7 +33,7 @@ It is the **extracellular** current that the [Electrocardiogram](Electrocardiogr
 Gap-junction density and composition set the **junctional resistance (R<sub>AB</sub>)**, one of the
 three determinants of [Conduction Velocity](Conduction%20Velocity.markdown).
 
-*(figure not included in the shared copy: muscle-cardiac-structure.webp)*
+<img src="../../../../Cardiovascular/Other/Media/muscle-cardiac-structure.webp" alt="muscle-cardiac-structure">
 *Cardiac muscle ultrastructure — intercalated discs and gap junctions.*
 
 ## Appears in

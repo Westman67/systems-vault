@@ -11,7 +11,7 @@
 >
 > Separates **`M`-phase microtubule binders** (`Vinca` block assembly vs. `Taxanes` block disassembly), **`Topoisomerase I vs. II` poisons** (`S/G2`), and **free-radical DNA-damaging antibiotics** (`Anthracyclines` vs. `G2`-phase `Bleomycin`) (`H25`).
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Heme-Onc/Other/Media/Cell-Cycle-Inhibitor-Locations.webp" width="740" alt="Cell-Cycle-Inhibitor-Locations">
 
 | Class & Agents | Exact mechanism & phase | Clinical uses | Signature toxicity & rescue / clinical trap |
 |---|---|---|---|

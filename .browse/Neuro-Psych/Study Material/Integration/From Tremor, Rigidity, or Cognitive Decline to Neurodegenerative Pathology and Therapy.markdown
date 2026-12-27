@@ -37,7 +37,7 @@ flowchart LR
     class DEL,AD,DLB,FTD,NPH,PD,HD out
 ```
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Neuro-Psych/Other/Media/Basal-Ganglia-Pathway.webp" width="740" alt="Basal-Ganglia-Pathway">
 
 ## 2. Circuit logic, proteinopathies & pharmacologic safety traps
 

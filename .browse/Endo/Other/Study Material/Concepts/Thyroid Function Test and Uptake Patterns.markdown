@@ -15,7 +15,7 @@
 - **Secondary disease moves TSH, T4, and T3 together, all down in secondary hypothyroidism and all up in secondary hyperthyroidism**
 - **Uptake is high and diffuse in Graves, focal in toxic nodules, and low in thyroiditis, iodine deficiency, and exogenous hormone**
 
-*(figure not included in the shared copy: 800)*
+<img src="../../../../../Endo/Other/Media/Concept%20Diagrams/Thyroid%20Lab%20and%20Uptake%20Decision%20Tree.excalidraw.svg" width="800" alt="Thyroid Lab and Uptake Decision Tree.excalidraw">
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 

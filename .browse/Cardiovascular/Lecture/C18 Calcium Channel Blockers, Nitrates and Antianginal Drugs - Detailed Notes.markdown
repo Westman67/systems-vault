@@ -48,7 +48,7 @@
 
 **Balance** = no ischemia; **O₂ demand > O₂ supply** = **ischemia**.
 
-*(figure not included in the shared copy: pharm-mvo2-demand-supply-agents.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-mvo2-demand-supply-agents.webp" alt="pharm-mvo2-demand-supply-agents">
 *Anginal pain framework — agents that reduce O₂ demand (heart rate, contractility, preload,
 afterload) vs. agents that increase O₂ supply (coronary/regional blood flow, plus statins and
 antithrombotics). Goodman & Gilman, 14th ed., p. 208.*
@@ -67,7 +67,7 @@ resolves with rest or nitroglycerin.
 | **Variant (vasospastic) angina** (↓MVO₂ supply) | Nitrates, CCB — completely abolished in 70% of patients, 20% show a marked reduction |
 | **Unstable angina** | Nitrates, β-blockers, CCB, aspirin (NSAID), clopidogrel (ADP antagonist), heparin (anticoagulant), bypass surgery, angioplasty |
 
-*(figure not included in the shared copy: pharm-angina-types-and-treatment.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-angina-types-and-treatment.webp" alt="pharm-angina-types-and-treatment">
 *Types and treatment of angina pectoris.*
 
 > [!NOTE]
@@ -100,7 +100,7 @@ resolves with rest or nitroglycerin.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Vasospastic%20angina.webp" width="900" alt="Vasospastic angina">
 *Supplemental Cardio Pictures — Mechanism and presentation of vasospastic angina.*
 
 ## [Calcium Channel Blockers](../Study%20Material/Drugs/Calcium%20Channel%20Blockers.markdown)
@@ -108,7 +108,7 @@ resolves with rest or nitroglycerin.
 **Chemical structures of the three prototypical classes** — verapamil (phenylalkylamine),
 nifedipine (dihydropyridine), diltiazem (benzothiazepine):
 
-*(figure not included in the shared copy: pharm-ccb-chemical-structures.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-ccb-chemical-structures.webp" alt="pharm-ccb-chemical-structures">
 *Chemical structures of prototypical calcium channel blocking drugs. Katzung, 9th ed., p. 194.*
 
 **Naming and tissue distribution:** every "-dipine" drug (amlodipine, nifedipine, nicardipine,
@@ -128,13 +128,13 @@ real clinical use is **not angina** but **cerebral vasospasm following subarachn
 **Pharmacokinetics** (selected drugs) — onset of action and half-life vary widely across the class,
 from nicardipine's 20-minute oral onset to amlodipine's 30–50-hour half-life:
 
-*(figure not included in the shared copy: pharm-ccb-pharmacokinetics-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-ccb-pharmacokinetics-table.webp" alt="pharm-ccb-pharmacokinetics-table">
 *Pharmacokinetics of some calcium channel blocking drugs — oral bioavailability, onset, plasma
 half-life, and disposition.*
 
 **Vascular selectivity, indications, dosage and toxicity:**
 
-*(figure not included in the shared copy: pharm-ccb-vascular-selectivity-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-ccb-vascular-selectivity-table.webp" alt="pharm-ccb-vascular-selectivity-table">
 *Vascular selectivity and clinical properties of some calcium channel blocking drugs — indications
 range from angina/hypertension to Raynaud's phenomenon, migraine, and subarachnoid hemorrhage
 (nimodipine). Katzung, 9th ed., p. 195.*
@@ -147,7 +147,7 @@ range from angina/hypertension to Raynaud's phenomenon, migraine, and subarachno
 > (HR × BP ÷ 100, a bedside index of myocardial O₂ demand) as control — i.e., higher doses delayed
 > the onset of the demand level that provokes ischemia.
 >
-> *(figure not included in the shared copy: pharm-diltiazem-double-product-graph.webp)*
+> <img src="../../../Cardiovascular/Other/Media/pharm-diltiazem-double-product-graph.webp" alt="pharm-diltiazem-double-product-graph">
 > *Dose-dependent effects of diltiazem on the "double product" in 20 patients with angina of
 > effort. Katzung, 15th ed., p. 213.*
 
@@ -167,10 +167,10 @@ reflex — see the comparison table below.)
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Calcium%20channel%20blockers.webp" width="900" alt="Calcium channel blockers">
 *Supplemental Cardio Pictures — Supplemental calcium-channel-blocker class summary.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pharmacologic%20effects%20of%20calcium%20channel%20blockers.webp" width="900" alt="Pharmacologic effects of calcium channel blockers">
 *Supplemental Cardio Pictures — Cardiac and vascular effects of calcium-channel blockers.*
 
 ## [Organic Nitrates](../Study%20Material/Drugs/Organic%20Nitrates.markdown)
@@ -264,7 +264,7 @@ often aspirin)** for acute attacks.
 > non-ischemic tissue** — the coronary steal phenomenon. **Propranolol** (a β-blocker) does not
 > dilate either vessel type but lowers demand instead.
 >
-> *(figure not included in the shared copy: pharm-coronary-steal-schematic.webp)*
+> <img src="../../../Cardiovascular/Other/Media/pharm-coronary-steal-schematic.webp" alt="pharm-coronary-steal-schematic">
 > *Effects of propranolol, nitroglycerin, and dipyridamole on the myocardial vasculature — two
 > adjacent vessels connected by a collateral channel; large (conductive) vessels and small
 > (resistance) vessels respond differently to each agent.*
@@ -277,13 +277,13 @@ and steal that this mechanism builds on.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Nitrates.webp" width="900" alt="Nitrates">
 *Supplemental Cardio Pictures — Supplemental organic-nitrate mechanism and use summary.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Physiologic%20effects%20of%20Beta%20blockers%20and%20Nitrates.webp" width="900" alt="Physiologic effects of Beta blockers and Nitrates">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Physiologic effects of Beta blockers and Nitrates.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Mechanism%20of%20action-%20nitrates%20and%20phosphodiesterase-5%20inhibitors.webp" width="900" alt="Mechanism of action- nitrates and phosphodiesterase-5 inhibitors">
 *Supplemental Cardio Pictures — Mechanistic basis of the nitrate–PDE-5 inhibitor interaction.*
 
 ## [Beta Blockers](../Study%20Material/Drugs/Beta%20Blockers.markdown) (antianginal use)
@@ -334,7 +334,7 @@ of what else the drug also blocks.
 > and **reduced normalized ischemic time**, i.e. reduced ECG evidence of ischemia burden across the
 > monitoring period.
 >
-> *(figure not included in the shared copy: pharm-metoprolol-hr-ischemia-graph.webp)*
+> <img src="../../../Cardiovascular/Other/Media/pharm-metoprolol-hr-ischemia-graph.webp" alt="pharm-metoprolol-hr-ischemia-graph">
 > *Effect of metoprolol on heart rate and ECG evidence of myocardial ischemia — heart rate (top)
 > and normalized ischemic time (bottom), placebo vs. metoprolol.*
 >
@@ -354,7 +354,7 @@ of what else the drug also blocks.
 > rationale for **starting a beta blocker in-hospital** for a STEMI patient rather than only
 > prescribing one at discharge.
 >
-> *(figure not included in the shared copy: pharm-beta-blocker-mortality-timolol.webp)*
+> <img src="../../../Cardiovascular/Other/Media/pharm-beta-blocker-mortality-timolol.webp" alt="pharm-beta-blocker-mortality-timolol">
 > *Effects of beta-blocker therapy on life-table cumulated rates of mortality from all causes over
 > six years among 1,884 patients surviving myocardial infarctions — placebo vs. timolol.
 > NEJM 1985;313:1055.*
@@ -363,7 +363,7 @@ of what else the drug also blocks.
 activity, local anesthetic action, lipid solubility, half-life, bioavailability) — the lecturer
 flagged **atenolol, metoprolol, nadolol, and propranolol** specifically:
 
-*(figure not included in the shared copy: pharm-beta-blocker-properties-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-beta-blocker-properties-table.webp" alt="pharm-beta-blocker-properties-table">
 *Properties of several beta-receptor-blocking drugs.*
 
 > [!IMPORTANT]
@@ -418,7 +418,7 @@ concentration **reduces cardiac contraction and work**.
 > via the sodium-calcium exchanger, so less Ca²⁺ enters. Same downstream result (↓contraction, ↓O₂
 > consumption), different mechanism.
 
-*(figure not included in the shared copy: pharm-ranolazine-late-ina-mechanism.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-ranolazine-late-ina-mechanism.webp" alt="pharm-ranolazine-late-ina-mechanism">
 *Peak, early, and late I<sub>Na</sub> during the ventricular action potential, and the sodium
 channel's conductive/inactive/closed states. Inhibition of late I<sub>Na</sub> by ranolazine could
 reduce I<sub>Na</sub>-dependent calcium overload and its detrimental effects on myocardial ATP
@@ -429,7 +429,7 @@ hydrolysis and cardiac function.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Ranolazine.webp" width="900" alt="Ranolazine">
 *Supplemental Cardio Pictures — Supplemental ranolazine summary.*
 
 ## Synthesis: comparing the drug classes
@@ -475,10 +475,10 @@ wall tension.*
 pharmacologic rationale for combining a nitrate with a β-blocker or a rate-slowing CCB rather than
 using either alone.*
 
-*(figure not included in the shared copy: pharm-antianginal-mvo2-determinants-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-antianginal-mvo2-determinants-table.webp" alt="pharm-antianginal-mvo2-determinants-table">
 *Anti-anginal drug effects on determinants of myocardial oxygen consumption and supply.*
 
-*(figure not included in the shared copy: pharm-nitrates-combo-effects-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-nitrates-combo-effects-table.webp" alt="pharm-nitrates-combo-effects-table">
 *Effects of nitrates alone and with beta-blockers or calcium channel blockers in angina pectoris.
 Katzung, 14th ed., p. 197.*
 
@@ -490,7 +490,7 @@ those arterioles is not likely to help, and can even be harmful if it diverts fl
 non-ischemic beds** — coronary steal (see above). Effective therapy instead **lowers metabolic
 demand or augments collateral flow**; nitrates may act by both mechanisms.
 
-*(figure not included in the shared copy: pharm-mvo2-supply-collateral-diagram.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-mvo2-supply-collateral-diagram.webp" alt="pharm-mvo2-supply-collateral-diagram">
 *Relationship of ischemic and non-ischemic portions of the coronary circulation — conductance
 vessels, resistance vessels, and capillary beds in diseased vs. non-diseased coronary territory.*
 
@@ -549,7 +549,7 @@ cardiovascular risk reduction always in the background):
    long-acting nitrate if β-blocker relief is inadequate after titration.
 4. **Add ranolazine** if relief remains inadequate.
 
-*(figure not included in the shared copy: pharm-stable-ischemic-heart-disease-algorithm.webp)*
+<img src="../../../Cardiovascular/Other/Media/pharm-stable-ischemic-heart-disease-algorithm.webp" alt="pharm-stable-ischemic-heart-disease-algorithm">
 *Treatment of stable ischemic heart disease — stepwise addition from sublingual nitroglycerin
 through β-blocker, CCB/long-acting nitrate, to ranolazine.*
 
@@ -558,10 +558,10 @@ through β-blocker, CCB/long-acting nitrate, to ranolazine.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Antianginal%20therapy.webp" width="900" alt="Antianginal therapy">
 *Supplemental Cardio Pictures — Supplemental antianginal hemodynamic comparison.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pharmacologic%20management%20of%20chronic%20stable%20angina.webp" width="900" alt="Pharmacologic management of chronic stable angina">
 *Supplemental Cardio Pictures — Medication strategy for chronic stable angina.*
 
 ## First Aid cross-reference

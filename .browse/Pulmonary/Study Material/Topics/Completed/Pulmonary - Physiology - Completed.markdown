@@ -100,7 +100,7 @@ True restriction requires low TLC. Intrinsic ILD usually lowers DLCO; extrapulmo
 
 ARDS combines permeability edema, surfactant dysfunction, collapse, low compliance, and shunt-like hypoxemia. Type 2 failure instead reflects inadequate $\dot V_A=f(V_T-V_D)$; distinguish pump effort from controller drive before choosing NIV or a guaranteed backup rate.
 
-*(figure not included in the shared copy: 24 - P32 Pulmonary Hypertension Hemodynamic and Grouping Flow.webp)*
+<img src="../../../../../Pulmonary/Study%20Material/All%20Diagrams/24%20-%20P32%20Pulmonary%20Hypertension%20Hemodynamic%20and%20Grouping%20Flow.webp" alt="24 - P32 Pulmonary Hypertension Hemodynamic and Grouping Flow">
 
 ## Developmental and cystic-fibrosis physiology
 

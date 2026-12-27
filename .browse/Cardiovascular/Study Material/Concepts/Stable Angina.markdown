@@ -15,11 +15,11 @@
 
 Distinct from the ruptured-plaque syndromes of [Acute Coronary Syndrome](Acute%20Coronary%20Syndrome.markdown).
 
-*(figure not included in the shared copy: Nitroglycerin.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Nitroglycerin.webp" alt="Nitroglycerin">
 *Nitroglycerin — NO/cGMP-mediated relief of angina*
 
 
-*(figure not included in the shared copy: Classic features of stable anginal chest pain.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Classic%20features%20of%20stable%20anginal%20chest%20pain.webp" alt="Classic features of stable anginal chest pain">
 *Classic anginal quality — substernal, pressure-like, exertional, 2–10 min, relieved by rest/nitroglycerin.*
 ## In Clinical Cardiology (C17)
 
@@ -42,7 +42,7 @@ heart has to work less."*
 Also: **oxygen if hypoxic**, **treat anemia** — both raise the O₂ *supply* side of the same
 demand/supply mismatch.
 
-*(figure not included in the shared copy: Pharmacologic management of chronic stable angina.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Pharmacologic%20management%20of%20chronic%20stable%20angina.webp" alt="Pharmacologic management of chronic stable angina">
 *Stepwise sequencing — beta blocker (or non-DHP CCB) first-line, DHP CCB added for persistent symptoms, nitrates for acute/persistent relief, ranolazine as an alternate for refractory angina.*
 
 > [!IMPORTANT]
@@ -59,7 +59,7 @@ determinants of myocardial O₂ consumption), see
 C18 and its concept notes:
 [Calcium Channel Blockers](../Drugs/Calcium%20Channel%20Blockers.markdown) · [Organic Nitrates](../Drugs/Organic%20Nitrates.markdown) · [Beta Blockers](../Drugs/Beta%20Blockers.markdown) · [Ranolazine](../Drugs/Ranolazine.markdown).
 
-*(figure not included in the shared copy: Evaluation & management of suspected stable angina in patients with intermediate or high likelihood of obstructive coronary artery disease (CAD) based on age & sex.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Evaluation%20%26%20management%20of%20suspected%20stable%20angina%20in%20patients%20with%20intermediate%20or%20high%20likelihood%20of%20obstructive%20coronary%20artery%20disease%20%28CAD%29%20based%20on%20age%20%26%20sex.webp" alt="Evaluation & management of suspected stable angina in patients with intermediate or high likelihood of obstructive coronary artery disease (CAD) based on age & sex">
 *Workup pathway — stress imaging/CT angiography, then medical therapy ± invasive angiography depending on risk features.*
 
 ## In Cardiovascular Pharmacology (C18)
@@ -80,10 +80,10 @@ Nitrates work by **two distinct mechanisms** depending on the type: venous-side 
 reduction in effort-induced angina, vs. direct coronary vasodilation in vasospastic angina. See
 C18-1 - Calcium Channel Blockers, Nitrates and Antianginal Drugs for the full pharmacology.
 
-*(figure not included in the shared copy: Catheter laboratory evaluation of chest pain with angiography showing nonobstructive coronary artery disease.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Catheter%20laboratory%20evaluation%20of%20chest%20pain%20with%20angiography%20showing%20nonobstructive%20coronary%20artery%20disease.webp" alt="Catheter laboratory evaluation of chest pain with angiography showing nonobstructive coronary artery disease">
 *Working up angina with normal-appearing epicardial arteries — acetylcholine provocation distinguishes vasospastic (Prinzmetal) angina from microvascular dysfunction.*
 
-*(figure not included in the shared copy: Vasospastic angina.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Vasospastic%20angina.webp" alt="Vasospastic angina">
 *Vasospastic (Prinzmetal) angina — young patients, minimal risk factors besides smoking, rest/nocturnal pain, transient ST elevation, angiographically normal arteries.*
 
 ## Retrieval prompts

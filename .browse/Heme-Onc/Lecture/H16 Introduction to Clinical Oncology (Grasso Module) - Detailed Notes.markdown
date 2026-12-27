@@ -103,3 +103,14 @@
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown) · [Principles of Neoplasia and Inherited Cancer Syndromes](../Study%20Material/Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown)
 - Related: [H13 Principles of Neoplasia I](H13%20Principles%20of%20Neoplasia%20I%20-%20Detailed%20Notes.markdown) · [H17 Principles of Neoplasia II](H17%20Principles%20of%20Neoplasia%20II%20-%20Detailed%20Notes.markdown) · [H18 Clinical Oncology Cases and Q&A](H18%20Clinical%20Oncology%20Cases%20and%20Q%26A%20-%20Detailed%20Notes.markdown) · [H19 Introduction to Radiation Oncology](H19%20Introduction%20to%20Radiation%20Oncology%20-%20Detailed%20Notes.markdown) · [H25 Cancer Chemotherapy and Pharmacology of Malignancy](H25%20Cancer%20Chemotherapy%20and%20Pharmacology%20of%20Malignancy%20-%20Detailed%20Notes.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Heme-Onc/Other/Media/H16/16%20Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine%20-%20p39.webp" width="720" alt="16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine - p39">
+> *16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine.pdf, PDF p. 39*
+>
+> <img src="../../../Heme-Onc/Other/Media/H16/16%20Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine%20-%20p262.webp" width="720" alt="16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine - p262">
+> *16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine.pdf, PDF p. 262*

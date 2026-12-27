@@ -15,7 +15,7 @@ The 17-ethinyl group gives good oral bioavailability, and these progestins stron
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R20/19%20Nortestosterone%20Progestin%20Structures%20-%20Diagram.webp" width="560" alt="19 Nortestosterone Progestin Structures - Diagram">
 
 *Lecture Slides Photos, R20 · 19-nortestosterone progestins, RLS p. 23*
 

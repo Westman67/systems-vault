@@ -46,7 +46,7 @@ risk of ventricular fibrillation.
 
 ### Clinical correlation — reentrant vs automatic tachyarrhythmias (C11)
 
-*(figure not included in the shared copy: Mechanisms of tachyarrhythmia.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanisms%20of%20tachyarrhythmia.webp" alt="Mechanisms of tachyarrhythmia">
 *How this mechanism maps to the named arrhythmias: microreentry (AVNRT, most VT) and macroreentry (AVRT, atrial flutter) are reentrant; MAT, atrial fibrillation and some VT arise from increased automaticity instead; torsades de pointes is triggered activity — a third mechanism distinct from both. See [Supraventricular Rhythms and Arrhythmias](Supraventricular%20Rhythms%20and%20Arrhythmias.markdown) and [Ventricular Arrhythmias](Ventricular%20Arrhythmias.markdown) for the EKG appearance of each.*
 
 ## Cardio Pictures visual atlas
@@ -56,13 +56,13 @@ risk of ventricular fibrillation.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20reentry%20mechanism.webp" width="900" alt="Cardiac reentry mechanism">
 *Course-aligned supplemental visual — Cardiac reentry mechanism.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pathophysiology%20of%20typical%20atrioventricular%20nodal%20reentrant%20tachycardia%20%28AVNRT%29.webp" width="900" alt="Pathophysiology of typical atrioventricular nodal reentrant tachycardia (AVNRT)">
 *Course-aligned supplemental visual — Pathophysiology of typical atrioventricular nodal reentrant tachycardia (AVNRT).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/WPW%20Acessory%20PAthway.webp" width="900" alt="WPW Acessory PAthway">
 *Course-aligned supplemental visual — WPW Acessory PAthway.*
 
 

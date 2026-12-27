@@ -65,3 +65,17 @@ Dr. Halperin emphasizes that all adult medicine blends cure (strep pharyngitis, 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown) · [Principles of Neoplasia and Inherited Cancer Syndromes](../Study%20Material/Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown)
 - Related: [H16 Introduction to Clinical Oncology](H16%20Introduction%20to%20Clinical%20Oncology%20%28Grasso%20Module%29%20-%20Detailed%20Notes.markdown) · [H19 Introduction to Radiation Oncology](H19%20Introduction%20to%20Radiation%20Oncology%20-%20Detailed%20Notes.markdown) · [H20 Leukemias and Lymphomas](H20%20Leukemias%20and%20Lymphomas%20-%20Detailed%20Notes.markdown) · [H25 Cancer Chemotherapy and Pharmacology of Malignancy](H25%20Cancer%20Chemotherapy%20and%20Pharmacology%20of%20Malignancy%20-%20Detailed%20Notes.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20p27.webp" width="720" alt="18 Oncology_examples_for_medical_students_2026 - p27">
+> *18 Oncology_examples_for_medical_students_2026.pdf, PDF p. 27*
+>
+> <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20p26.webp" width="720" alt="18 Oncology_examples_for_medical_students_2026 - p26">
+> *18 Oncology_examples_for_medical_students_2026.pdf, PDF p. 26*
+>
+> <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20p29.webp" width="720" alt="18 Oncology_examples_for_medical_students_2026 - p29">
+> *18 Oncology_examples_for_medical_students_2026.pdf, PDF p. 29*

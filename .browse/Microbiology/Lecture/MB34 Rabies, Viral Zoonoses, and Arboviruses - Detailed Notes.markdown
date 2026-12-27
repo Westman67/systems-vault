@@ -144,6 +144,19 @@ Arboviruses are maintained by **biological transfer** via hematophagous arthropo
 - **Dengue cross-reactivity:** ADE means prior dengue or dengue vaccination worsens Zika and vice versa (a primary dengue after Zika can resemble DHF/DSS, rarely with Guillain-Barré).
 - **Diagnosis/control:** RT-PCR and antibodies; prenatal ultrasound for microcephaly; no treatment for microcephaly; pregnant women avoid endemic travel; no vaccine (cross-reactivity slows development); mosquito bite avoidance and Wolbachia.
 
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Rabies CNS pattern:** after retrograde axonal transport via nicotinic ACh receptors, rabies infects CNS neurons including Ammon horn of the hippocampus, producing painful pharyngeal spasms (hydrophobia) and autonomic hypersalivation. *(FA Cases Micro p.118)*
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **RIP Always** (Killed/inactivated vaccines): Rabies, Influenza (inactivated), Polio (Salk), Hepatitis A. *(FA Cases Micro p.127)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

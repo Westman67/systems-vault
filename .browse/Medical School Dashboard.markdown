@@ -14,15 +14,15 @@
 
 | System | Lectures | Source-ready | Blocking | Concepts | Drugs | Integration | Comprehensive guide |
 |---|---:|---:|---:|---:|---:|---|---|
-| [Cardiovascular](Cardiovascular/Cardiovascular%20Hub.markdown) | 45 | 45 | 0 | 250 | 26 | 17 notes | [validated](Cardiovascular/Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown) |
-| [Pulmonary](Pulmonary/Pulmonary%20Hub.markdown) | 39 | 39 | 0 | 72 | 40 | 14 notes | [validated](Pulmonary/Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown) |
-| [Renal](Renal/Renal%20Hub.markdown) | 41 | 41 | 0 | 31 | 24 | 11 notes | [validated](Renal/Study%20Material/Study%20Guide/Renal%20-%20Comprehensive%20Study%20Guide.markdown) |
-| [Repro](Repro/Repro%20Hub.markdown) | 36 | 36 | 0 | 62 | 56 | 6 notes | [validated](Repro/Study%20Material/Study%20Guide/Repro%20-%20Comprehensive%20Study%20Guide.markdown) |
-| [Endo](Endo/Endo%20Hub.markdown) | 47 | 47 | 0 | 64 | 19 | 7 notes | [validated](Endo/Study%20Material/Study%20Guide/Endo%20-%20Comprehensive%20Study%20Guide.markdown) |
-| [Heme-Onc](Heme-Onc/Heme-Onc%20Hub.markdown) | 26 | 26 | 0 | 0 | 5 | 6 notes | [validated](Heme-Onc/Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown) |
-| [Neuro-Psych](Neuro-Psych/Neuro-Psych%20Hub.markdown) | 43 | 43 | 0 | 0 | 7 | 8 notes | [validated](Neuro-Psych/Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown) |
-| [Immunology](Immunology/Immunology%20Hub.markdown) | 24 | 24 | 0 | 0 | 4 | 6 notes | [validated](Immunology/Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown) |
-| [Microbiology](Microbiology/Microbiology%20Hub.markdown) | 38 | 38 | 0 | 0 | 6 | 8 notes | [validated](Microbiology/Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Cardiovascular](Cardiovascular/Cardiovascular%20Hub.markdown) | 45 | 45 | 0 | 250 | 26 | 17 notes | [not recorded](Cardiovascular/Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Pulmonary](Pulmonary/Pulmonary%20Hub.markdown) | 39 | 39 | 0 | 72 | 40 | 14 notes | [out of date](Pulmonary/Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Renal](Renal/Renal%20Hub.markdown) | 41 | 41 | 0 | 31 | 24 | 11 notes | [out of date](Renal/Study%20Material/Study%20Guide/Renal%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Repro](Repro/Repro%20Hub.markdown) | 36 | 36 | 0 | 62 | 56 | 6 notes | [out of date](Repro/Study%20Material/Study%20Guide/Repro%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Endo](Endo/Endo%20Hub.markdown) | 47 | 47 | 0 | 64 | 19 | 7 notes | [out of date](Endo/Study%20Material/Study%20Guide/Endo%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Heme-Onc](Heme-Onc/Heme-Onc%20Hub.markdown) | 26 | 26 | 0 | 0 | 5 | 6 notes | [not recorded](Heme-Onc/Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Neuro-Psych](Neuro-Psych/Neuro-Psych%20Hub.markdown) | 43 | 43 | 0 | 0 | 7 | 8 notes | [not recorded](Neuro-Psych/Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Immunology](Immunology/Immunology%20Hub.markdown) | 24 | 24 | 0 | 0 | 4 | 6 notes | [not recorded](Immunology/Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown) |
+| [Microbiology](Microbiology/Microbiology%20Hub.markdown) | 38 | 38 | 0 | 0 | 6 | 8 notes | [not recorded](Microbiology/Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown) |
 
 > [!NOTE]
 > **📘 Count conventions**

@@ -27,7 +27,7 @@ while the **elastic recoil** of the aorta and large elastic arteries holds the p
 > In [aortic regurgitation](Aortic%20Regurgitation.markdown) there is **no true isovolumic relaxation** — no vertical
 > line on the loop — because blood re-enters from the aorta the moment the ventricle relaxes.
 
-*(figure not included in the shared copy: The Cardiac Cycle.webp)*
+<img src="../../../../Cardiovascular/Other/Media/The%20Cardiac%20Cycle.webp" alt="The Cardiac Cycle">
 *The integrated cardiac cycle — pressures, volumes, valves and sounds, including the isovolumic phases.*
 
 ## Appears in

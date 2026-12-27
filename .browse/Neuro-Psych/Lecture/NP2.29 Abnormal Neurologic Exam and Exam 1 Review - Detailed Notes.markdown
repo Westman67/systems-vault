@@ -41,7 +41,7 @@ The neurologic exam proceeds sequentially across eight domains: mental status, c
 
 *(Physiologic end-gaze nystagmus of a few beats at extreme lateral gaze is normal; HINTS outperforms early MRI for acute posterior circulation stroke.)*
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Brainstem-blood-supply.webp" width="740" alt="Brainstem-blood-supply">
 
 *Medial (PCA, basilar perforators, anterior spinal artery) vs. lateral (AICA, PICA) brainstem vascular territories underlying central HINTS and crossed cranial nerve findings.*
 

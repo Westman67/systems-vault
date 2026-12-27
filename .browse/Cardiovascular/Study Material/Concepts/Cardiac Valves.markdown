@@ -28,7 +28,7 @@ Failure to open = **[stenosis](Valve%20Stenosis.markdown)**; failure to close = 
 
 **First Aid:** p. 288
 
-*(figure not included in the shared copy: Cardiac Auscultation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20Auscultation.webp" alt="Cardiac Auscultation">
 *Auscultation areas and murmur timing, mapped to the valves that produce them.*
 
 ## Cardio Pictures visual atlas
@@ -38,10 +38,10 @@ Failure to open = **[stenosis](Valve%20Stenosis.markdown)**; failure to close = 
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Etiology%20of%20valvular%20heart%20conditions%20.webp" width="900" alt="Etiology of valvular heart conditions ">
 *Course-aligned supplemental visual — Etiology of valvular heart conditions.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20prosthetic%20heart%20valve%20replacement%20options.webp" width="900" alt="Overview of prosthetic heart valve replacement options">
 *Supplemental reference — Overview of prosthetic heart valve replacement options.*
 
 
@@ -53,7 +53,7 @@ Failure to open = **[stenosis](Valve%20Stenosis.markdown)**; failure to close = 
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Preferred%20prosthetic%20valve%20type%20by%20position%20and%20patient%20age.webp" width="900" alt="Preferred prosthetic valve type by position and patient age">
 *Supplemental Cardio Picture: Preferred prosthetic valve type by position and patient age.*
 
 <!-- cardio-pictures-2026-08-12:end -->

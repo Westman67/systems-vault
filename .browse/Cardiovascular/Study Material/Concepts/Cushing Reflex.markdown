@@ -26,7 +26,7 @@ Depends on the [Cerebral Circulation](Cerebral%20Circulation.markdown) (CPP = MA
 >
 > Detailed mechanism flagged in the notes as **not required** for the CV exams.
 
-*(figure not included in the shared copy: bp-vasovagal-cushing.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-vasovagal-cushing.webp" alt="bp-vasovagal-cushing">
 *The Cushing reflex/triad (↑BP, bradycardia, irregular breathing) with rising ICP.*
 
 ## Appears in

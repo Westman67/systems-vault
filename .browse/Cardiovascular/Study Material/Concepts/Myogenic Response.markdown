@@ -91,7 +91,7 @@ from the raised hydrostatic load, limiting filtration and [oedema](Edema.markdow
 
 **First Aid:** p. **300** (*autoregulation*) — no direct entry for the myogenic response as such.
 
-*(figure not included in the shared copy: micro-arteriolar-tone.webp)*
+<img src="../../../../Cardiovascular/Other/Media/micro-arteriolar-tone.webp" alt="micro-arteriolar-tone">
 *Arteriolar tone as a balance of influences, including the myogenic (pressure-induced) response.*
 
 ## Appears in

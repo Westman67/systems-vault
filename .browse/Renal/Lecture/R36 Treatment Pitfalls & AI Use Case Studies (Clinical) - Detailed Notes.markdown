@@ -185,6 +185,23 @@
 | Virus | cytomegalovirus | broader group/common label | Comparator | AIN infectious differential | RLS p. 30; Lecture Slides p. 24 |
 | Virus | Epstein–Barr virus | broader group/common label | Comparator | AIN infectious differential | RLS p. 30; Lecture Slides p. 24 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R36/R36%20Treatment%20Pitfalls%20%26%20AI%20Use%20Case%20Studies%20%28Clinical%29%20RLS%20-%20p23.webp" width="720" alt="R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS - p23">
+> *R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS.pdf, PDF p. 23*
+>
+> <img src="../../../Renal/Other/Media/R36/R36%20Treatment%20Pitfalls%20%26%20AI%20Use%20Case%20Studies%20%28Clinical%29%20RLS%20-%20p36.webp" width="720" alt="R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS - p36">
+> *R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS.pdf, PDF p. 36*
+>
+> <img src="../../../Renal/Other/Media/R36/R36%20Treatment%20Pitfalls%20%26%20AI%20Use%20Case%20Studies%20%28Clinical%29%20RLS%20-%20p3.webp" width="720" alt="R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS - p3">
+> *R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS.pdf, PDF p. 3*
+>
+> <img src="../../../Renal/Other/Media/R36/R36%20Treatment%20Pitfalls%20%26%20AI%20Use%20Case%20Studies%20%28Clinical%29%20RLS%20-%20p31.webp" width="720" alt="R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS - p31">
+> *R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS.pdf, PDF p. 31*
+
 ## Emphasized Exam Content
 - Loop-diuretic adverse effects in case 5 are a lecturer-labelled high-yield question · distinguish the full possible profile from the more common overdiuresis profile. (Transcript pp. 10–12)
 - For the test, **lithium use** is the main association with nephrogenic DI in case 9 · loss of access to drinking water explains when it becomes apparent. (Transcript p. 29 · Lecture Slides p. 28)

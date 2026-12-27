@@ -18,7 +18,7 @@ allowing synchronous depolarisation and synchronous contraction.
 The electrical half of this story is developed in the cardiac electrophysiology module — see
 [Gap Junctions and Connexins](Gap%20Junctions%20and%20Connexins.markdown).
 
-*(figure not included in the shared copy: muscle-cardiac-structure.webp)*
+<img src="../../../../Cardiovascular/Other/Media/muscle-cardiac-structure.webp" alt="muscle-cardiac-structure">
 *Cardiac muscle ultrastructure — intercalated discs carrying desmosomes and gap junctions.*
 
 ## Appears in

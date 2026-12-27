@@ -62,7 +62,7 @@ while **ascites** gets both — because portal hypertension is confined to the s
 **First Aid:** p. **301** — *"↓ plasma proteins (↓π<sub>c</sub>; eg, nephrotic syndrome, **liver failure**, protein
 malnutrition)."*
 
-*(figure not included in the shared copy: lymph-ascites-portal-htn.webp)*
+<img src="../../../../Cardiovascular/Other/Media/lymph-ascites-portal-htn.webp" alt="lymph-ascites-portal-htn">
 *Liver cirrhosis → portal hypertension + hypoproteinemia → ascites and peripheral edema.*
 
 ## Appears in

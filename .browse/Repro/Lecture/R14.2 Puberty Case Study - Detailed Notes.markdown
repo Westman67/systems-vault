@@ -32,7 +32,7 @@
 - The axis starts in the hypothalamus, whose GnRH stimulates the anterior pituitary to release LH and FSH, which act on the testes or ovaries to make testosterone, estradiol, and progesterone
     - The lecturer says HPG applies to patients with testes or ovaries, whereas HPO means the hypothalamic-pituitary-ovarian axis and the lecturer sometimes says it out of habit
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.2/HPG%20Axis%20-%20Diagram.webp" width="420" alt="HPG Axis - Diagram">
 
 *Lecture Slides Photos, R14.2 · The HPG axis, RLS p. 3*
 
@@ -49,7 +49,7 @@
     - A child who has not yet reached the expected growth spurt may be fine, whereas persistently poor height after substantial puberty is more concerning
 - The sequences overlap in life but test questions present them in order
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.2/Timing%20of%20Pubertal%20Events%20Girls%20and%20Boys%20-%20Diagram.webp" width="560" alt="Timing of Pubertal Events Girls and Boys - Diagram">
 
 *Lecture Slides Photos, R14.2 · Timing of pubertal events in girls and boys, RLS p. 4*
 
@@ -68,7 +68,7 @@
 - Stages 4 and 5 both have coarse, dark, adult hair
     - **Stage 5 extends onto the thighs and stage 4 stays in the pubic V, and the mnemonic is that five goes to the thighs**
 
-*(figure not included in the shared copy: 300)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.2/SMR%20Male%20Genital%20Stages%20with%20Testicular%20Volume%20-%20Diagram.webp" width="300" alt="SMR Male Genital Stages with Testicular Volume - Diagram">
 
 *Lecture Slides Photos, R14.2 · Male genital stages with testicular volume, RLS p. 10*
 
@@ -89,7 +89,7 @@
     - No pubic hair, small testes, and no breast development all mean stage 1
 - For a child assigned female the SMR 1 finding is no pubic hair and no breast development
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.2/Breast%20SMR%20Stages%20Line%20Drawings%20-%20Diagram.webp" width="420" alt="Breast SMR Stages Line Drawings - Diagram">
 
 *Lecture Slides Photos, R14.2 · Breast stage line drawings, RLS p. 15*
 
@@ -111,7 +111,7 @@
     - Stage 5 is the adult breast
 - At SMR 3 pubic hair is similar in people with a vulva, relatively sparse and coarse and confined to the pubic region
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.2/Breast%20SMR%20Stages%20Photos%20-%20Clinical%20Photo.webp" width="420" alt="Breast SMR Stages Photos - Clinical Photo">
 
 *Lecture Slides Photos, R14.2 · Breast stage photographs in frontal and lateral views, RLS p. 15*
 
@@ -170,7 +170,7 @@ flowchart TD
 
 *Course study map of pulsatile GnRH versus a GnRH agonist*
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R14.2/Gonadotropin-releasing%20hormone%20analogs%20table%20-%20Diagram.webp" width="700" alt="Gonadotropin-releasing hormone analogs table - Diagram">
 
 *3rd Party, R14.2 · First Aid Table · Gonadotropin-releasing hormone analogs, adds nafarelin and histrelin and uses such as fibroids and endometriosis beyond R14.2*
 

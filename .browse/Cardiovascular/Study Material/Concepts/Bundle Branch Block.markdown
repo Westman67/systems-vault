@@ -40,13 +40,13 @@ pathway. This produces both the widened QRS and each block's signature V1 morpho
 
 Extends the [Cardiac Conduction System](Cardiac%20Conduction%20System.markdown) below the His bundle.
 
-*(figure not included in the shared copy: ekg-rbbb.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ekg-rbbb.webp" alt="ekg-rbbb">
 *Right bundle-branch block (V1 morphology).*
 
-*(figure not included in the shared copy: ekg-lbbb.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ekg-lbbb.webp" alt="ekg-lbbb">
 *Left bundle-branch block (V1 morphology).*
 
-*(figure not included in the shared copy: Right vs left bundle branch block EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Right%20vs%20left%20bundle%20branch%20block%20EKG.webp" alt="Right vs left bundle branch block EKG">
 *RBBB vs LBBB side by side — RBBB's RSR′ "rabbit ears" in V1 with a slurred S in V6; LBBB's deep broad S in V1 with a broad, often-notched R in V6.*
 
 ## Cardio Pictures visual atlas
@@ -56,16 +56,16 @@ Extends the [Cardiac Conduction System](Cardiac%20Conduction%20System.markdown) 
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/LBBB%20vs%20RBBB%20EKG%20comp.webp" width="900" alt="LBBB vs RBBB EKG comp">
 *Supplemental reference — LBBB vs RBBB.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Left%20Bundle%20Branch%20Block%20EKG%20vs.%20Normal%20EKG.webp" width="900" alt="Left Bundle Branch Block EKG vs. Normal EKG">
 *Supplemental LBBB-versus-normal width comparison. The illustrated QRS is markedly prolonged; diagnose LBBB from QRS widening plus the V1/V6 morphology taught above, not duration alone.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/RBBB%20vs%20Normal%20EKG.webp" width="900" alt="RBBB vs Normal EKG">
 *Supplemental RBBB-versus-normal comparison — prolonged QRS with the terminal R′ in V1; confirm the diagnosis across the full lead pattern taught above.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Right%20vs%20left%20bundle%20branch%20block%20EKG.webp" width="900" alt="Right vs left bundle branch block EKG">
 *Supplemental reference table comparing LBBB and RBBB morphology, mechanism, and associated settings; use the professor-derived morphology above first.*
 
 
@@ -79,6 +79,6 @@ Extend this note as later lectures reference the same idea.*
 
 ## Supplemental EKG description cards
 
-*(figure not included in the shared copy: 650)*
-*(figure not included in the shared copy: 650)*
+<img src="../../../../Cardiovascular/Other/Media/Left%20bundle%20branch%20block%20EKG%20description.webp" width="650" alt="Left bundle branch block EKG description">
+<img src="../../../../Cardiovascular/Other/Media/Right%20bundle%20branch%20block%20EKG%20description.webp" width="650" alt="Right bundle branch block EKG description">
 *Optional text descriptions of LBBB and RBBB morphology; derive the blocked side from the C20 V1/V6 activation sequence.*

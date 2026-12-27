@@ -27,28 +27,28 @@
 > **QT-prolonging drugs** (psychotropics, some antibiotics like **ciprofloxacin**) are relatively
 > contraindicated without checking a baseline EKG first.
 
-*(figure not included in the shared copy: ekg-waves-intervals.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ekg-waves-intervals.webp" alt="ekg-waves-intervals">
 *The waves, segments and intervals — including the ST segment and T wave.*
 
-*(figure not included in the shared copy: ECG effects of common electrolyte abnormalities.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20effects%20of%20common%20electrolyte%20abnormalities.webp" alt="ECG effects of common electrolyte abnormalities">
 *Electrolyte-driven ST/T and interval changes — hyperkalemia's peaked T waves, hypokalemia's ST depression/U waves, and the magnesium/calcium interval effects.*
 
-*(figure not included in the shared copy: EKG Depression.webp)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20Depression.webp" alt="EKG Depression">
 *Where the ST segment comes from (the AP plateau) and how deviation is actually measured — the J point and J-60 point, referenced to the PR-segment baseline.*
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Types%20of%20ST%20segment%20depression%20EKG.webp" width="900" alt="Types of ST segment depression EKG">
 *Supplemental tracing schematic of ST-segment depression patterns.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Abnormalities%20of%20the%20ST%20segment.webp" width="900" alt="Abnormalities of the ST segment">
 *Course-aligned supplemental visual — Abnormalities of the ST segment.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/T%20Wave%20variations%20EKG.webp" width="900" alt="T Wave variations EKG">
 *Course-aligned supplemental visual — T Wave variations.*
 
 
@@ -60,7 +60,7 @@
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ST-segment%20variation.webp" width="900" alt="ST-segment variation">
 *Supplemental Cardio Picture: ST-segment variation.*
 
 <!-- cardio-pictures-2026-08-12:end -->

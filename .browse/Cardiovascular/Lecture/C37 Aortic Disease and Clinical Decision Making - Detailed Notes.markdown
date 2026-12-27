@@ -42,7 +42,7 @@ An intimal tear lets pressurized blood enter the media and create a false lumen.
 the tear may propagate antegrade or retrograde. The lecturer's clinical picture is abrupt, severe,
 stabbing chest or back pain whose location can migrate as the dissection extends.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-06.webp" width="1400" alt="clinical-c37-slide-06">
 *Professor diagram: an intimal tear creates a false lumen with antegrade and retrograde propagation.*
 
 > [!NOTE]
@@ -50,7 +50,7 @@ stabbing chest or back pain whose location can migrate as the dissection extends
 >
 > The professor RLS above remains first-line. The following visual is a supplemental retrieval aid.
 >
-> *(figure not included in the shared copy: 900)*
+> <img src="../../../Cardiovascular/Other/Media/Aortic%20dissection.webp" width="900" alt="Aortic dissection">
 > *Supplemental Stanford/DeBakey and CT-flap comparison.*
 
 The RLS gives the following epidemiology and prognosis:
@@ -79,11 +79,11 @@ The course teaches both DeBakey and Stanford schemes but explicitly prioritizes 
 | **Type A** | Involves the ascending aorta/aortic root | Coronary involvement, pericardial effusion/bleeding or tamponade, and acute AR | **Emergency surgical repair** |
 | **Type B** | Begins distal to the left subclavian/descending aorta | Branch-vessel involvement, expansion, or persistent pain | Usually medical anti-impulse treatment; **TEVAR** for complicated disease |
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-07.webp" width="1400" alt="clinical-c37-slide-07">
 *Professor classification slide: Stanford A/B aligned with DeBakey anatomy.*
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-08.webp" width="1400" alt="clinical-c37-slide-08">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-09.webp" width="1400" alt="clinical-c37-slide-09">
 *TEE and CTA examples of a dissection flap. CTA is the usual diagnostic study; the lecturer reserves TEE mainly for patients in whom iodinated contrast is a major renal concern.*
 
 ### Acute treatment: beta block before vasodilation
@@ -98,7 +98,7 @@ may accelerate propagation.
 4. Treat uncomplicated Type B medically; consider TEVAR when branch involvement, refractory pain,
    or another complication requires intervention.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-10.webp" width="1400" alt="clinical-c37-slide-10">
 *Professor management slide: Type A surgery, Type B anti-impulse therapy/selected TEVAR, and aortic-size thresholds.*
 
 > [!NOTE]
@@ -106,7 +106,7 @@ may accelerate propagation.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Aortic%20dissection%20copy.webp" width="900" alt="Aortic dissection copy">
 *Supplemental Cardio Picture — Aortic dissection copy.*
 
 ### Chronic aneurysm surveillance and repair thresholds
@@ -123,17 +123,17 @@ At-risk patients receive serial TTE, CTA, or MRA. Beta blockers and possibly an 
 are presented as strategies that may slow progressive aortic-matrix deterioration in Marfan or
 bicuspid aortopathy.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-11.webp" width="1400" alt="clinical-c37-slide-11">
 *Professor prevention/surveillance algorithm for Marfan syndrome and bicuspid aortic valve.*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
-> *(figure not included in the shared copy: 900)*
+> <img src="../../../Cardiovascular/Other/Media/Aortic%20aneurysm.webp" width="900" alt="Aortic aneurysm">
 > *Supplemental thoracic-versus-abdominal aneurysm comparison; use the C37 professor thresholds above.*
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-12.webp" width="1400" alt="clinical-c37-slide-12">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-13.webp" width="1400" alt="clinical-c37-slide-13">
 *Open aortic reconstruction and the transcatheter Type B approach. The lecture highlights the broader move from open surgery toward percutaneous treatment.*
 
 ## Syncope — history before technology
@@ -147,11 +147,11 @@ cardiac arrhythmia, structural cardiopulmonary, and noncardiovascular. A careful
 many of them; older age or a presentation without a benign prodrome should increase concern for an
 arrhythmic or structural cause.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-14.webp" width="1400" alt="clinical-c37-slide-14">
 *Professor syncope framework: vasovagal is most common, but cardiac and structural causes must remain visible.*
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Syncope%20All%20Flowchart.webp" width="900" alt="Syncope All Flowchart">
+<img src="../../../Cardiovascular/Other/Media/Syncope%20Cardiac%20Flowchart.webp" width="900" alt="Syncope Cardiac Flowchart">
 *Supplemental broad and cardiac-focused syncope organizers. The history-first professor framework above remains first-line.*
 
 ## Clinical decision making — 16 worked cases
@@ -162,8 +162,8 @@ An 85-year-old man with HTN, HLD, PAD and CKD presents after two weeks of chest 
 ST depressions and a markedly positive high-sensitivity troponin. The lecturer classifies this as
 **NSTEMI**, not STEMI (no localizing ST elevation) and not unstable angina (troponin is positive).
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-17.webp" width="1400" alt="clinical-c37-slide-17">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-18.webp" width="1400" alt="clinical-c37-slide-18">
 *Case 1 ECG/coronary-imaging sequence: NSTEMI followed by early invasive definition of severe disease.*
 
 Initial management in the source includes aspirin, a P2Y12 inhibitor, anticoagulation, and selected
@@ -181,7 +181,7 @@ The RHC shows RA 15, PA 54/31 (mean 40), PCWP 37, PA saturation 38%, Fick CO 2.7
 contractility is inadequate, and escalate to [mechanical circulatory support](../Study%20Material/Concepts/Cardiogenic%20Shock.markdown)
 when perfusion remains poor.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-22.webp" width="1400" alt="clinical-c37-slide-22">
 *Case 1 coronary, peripheral-vascular, echo and invasive-hemodynamic data.*
 
 Severe abdominal pain after catheterization appropriately triggers CTA for dissection; it is
@@ -190,9 +190,9 @@ low-output end-organ ischemia. IABP is escalated to Impella 5.5, improving perfu
 attempts PCI because operative risk is extreme, then proceeds to CABG after incomplete circumflex
 revascularization. If recovery from support fails, LVAD becomes a possible destination option.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-24.webp" width="1400" alt="clinical-c37-slide-24">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-25.webp" width="1400" alt="clinical-c37-slide-25">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-28.webp" width="1400" alt="clinical-c37-slide-28">
 *Mechanical-support escalation, attempted PCI and the eventual post-CABG pathway in a very-high-risk patient.*
 
 ### Case 2 — peripartum cardiomyopathy
@@ -201,8 +201,8 @@ Two weeks postpartum, a 22-year-old has dyspnea, orthopnea, PND, JVD, edema and 
 has excluded PE. The test of choice is **TTE**, which shows a nondilated LV with EF 25%. The lecturer
 uses the nondilated ventricle to suggest a more acute and potentially reversible process.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-29.webp" width="1400" alt="clinical-c37-slide-29">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-31.webp" width="1400" alt="clinical-c37-slide-31">
 *Peripartum presentation and the supplied discharge/ICD decision points.*
 
 - Acute stabilization: “LMNOP” as supplied, then reassess symptoms and volume.
@@ -220,9 +220,9 @@ uses the nondilated ventricle to suggest a more acute and potentially reversible
 | **4** | Atrial flutter/AF with heart failure | Treat congestion and HF physiology; control rate, prevent stroke, and consider early TEE-guided cardioversion or ablation. |
 | **5** | Inferior STEMI requiring a small/long RCA stent | Prefer **DES** when DAPT adherence is feasible: less restenosis, with the slide emphasizing the need for dual antiplatelet therapy. |
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-33.webp" width="1400" alt="clinical-c37-slide-33">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-34.webp" width="1400" alt="clinical-c37-slide-34">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-35.webp" width="1400" alt="clinical-c37-slide-35">
 *Cases 4–5: atrial tachyarrhythmia decisions and the DES-versus-BMS tradeoff.*
 
 ### Cases 6–9 — complete the management framework
@@ -234,10 +234,10 @@ uses the nondilated ventricle to suggest a more acute and potentially reversible
 | **8: AF, CHA2DS2-VASc 4** | Anticoagulate. Offer a rhythm-control trial (cardioversion/ablation), then emphasize rate control if AF persists. | Separate stroke prevention from symptom/rhythm strategy. |
 | **9: BP 142/94** | Lifestyle plus treatment toward **<130/80**; the transcript notes that values >140/90 often justify starting two medications. | Controlling another vascular risk factor provides multiple downstream benefits. |
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-36.webp" width="1400" alt="clinical-c37-slide-36">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-37.webp" width="1400" alt="clinical-c37-slide-37">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-38.webp" width="1400" alt="clinical-c37-slide-38">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-39.webp" width="1400" alt="clinical-c37-slide-39">
 *Cases 6–9: HFrEF medication gaps, stable-angina escalation, AF stroke prevention and hypertension goals.*
 
 ### Case 10 — obstructive hypertrophic cardiomyopathy
@@ -249,7 +249,7 @@ In a symptomatic patient with an LVOT gradient of 70 mm Hg:
 3. avoid dehydration, high-dose diuresis and exercise that aggravates obstruction;
 4. if medical treatment fails, consider septal reduction (surgical myectomy or alcohol ablation).
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-40.webp" width="1400" alt="clinical-c37-slide-40">
 *Case 10: the supplied stepwise approach to obstructive HCM.*
 
 ### Cases 11–12 — heart block, pacing and ATTR amyloidosis
@@ -259,8 +259,8 @@ for reversible causes, including hyperkalemia, ischemia and AV-nodal-blocking dr
 use transcutaneous pacing as a bridge and then transvenous pacing; persistent disease requires a
 permanent pacemaker.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-41.webp" width="1400" alt="clinical-c37-slide-41">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-42.webp" width="1400" alt="clinical-c37-slide-42">
 *Complete heart block and the source's reversible-cause/pacing sequence.*
 
 Case 12 links syncope/high-grade block to an infiltrative phenotype: a 67-year-old man has prior
@@ -268,8 +268,8 @@ hypertension but now lower BP off medication, bilateral carpal tunnel syndrome, 
 bradycardia, crackles, cool extremities and elevated BNP. After atropine and dopamine fail, a
 temporary transvenous pacer restores rate while the cause is evaluated.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-44.webp" width="1400" alt="clinical-c37-slide-44">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-47.webp" width="1400" alt="clinical-c37-slide-47">
 *Case 12: unstable high-grade/complete block and a thickened ventricular phenotype on echo.*
 
 The [ATTR amyloidosis](../Study%20Material/Concepts/Cardiac%20Amyloidosis.markdown) pathway supplied by the lecture is:
@@ -282,8 +282,8 @@ The [ATTR amyloidosis](../Study%20Material/Concepts/Cardiac%20Amyloidosis.markdo
 5. treat congestion with diuresis and provide a permanent pacemaker for persistent block;
 6. consider TTR stabilizers **tafamidis** or **acoramidis**, or the silencer **vutrisiran**, as listed.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-49.webp" width="1400" alt="clinical-c37-slide-49">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-50.webp" width="1400" alt="clinical-c37-slide-50">
 *PYP-based ATTR evaluation, disease-modifying drug categories and permanent pacing.*
 
 ### Case 13 — rapid AF, low pressure and LAA thrombus
@@ -296,8 +296,8 @@ Anticoagulate. For rate control with low EF/low BP, the lecturer favors **digoxi
 little blood-pressure effect and discusses amiodarone as another option; non-DHP calcium-channel
 blockers and beta blockers may worsen pressure and non-DHP agents are problematic in reduced EF.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-51.webp" width="1400" alt="clinical-c37-slide-51">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-52.webp" width="1400" alt="clinical-c37-slide-52">
 *Case 13: rapid AF and the TEE-visible left-atrial-appendage thrombus that changes the cardioversion plan.*
 
 ### Case 14 — HFrEF with advanced CKD and hyperkalemia
@@ -308,8 +308,8 @@ or creatinine >2.5 in men/>2 in women, and avoids SGLT2 inhibitor if eGFR is <20
 include renal-dose/level-monitored digoxin, ivabradine when sinus HR remains >70, vericiguat, and
 isosorbide dinitrate/hydralazine.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-53.webp" width="1400" alt="clinical-c37-slide-53">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-54.webp" width="1400" alt="clinical-c37-slide-54">
 *Case 14: the lecturer's HFrEF drug-selection exercise under severe renal and potassium constraints.*
 
 ### Case 15 — flutter ablation and marked first-degree AV block
@@ -318,7 +318,7 @@ Typical flutter is ablated in the right atrial cavotricuspid isthmus. After succ
 termination, the tracing shows an extremely long PR interval (about 500 ms in the transcript's
 count), which may impair atrial contribution to filling and cause symptoms.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-55.webp" width="1400" alt="clinical-c37-slide-55">
 *Before/after flutter ablation: sinus rhythm is restored, but the post-procedure PR interval is markedly prolonged.*
 
 > [!WARNING]
@@ -340,8 +340,8 @@ risk. The course endpoint is **advanced-therapy evaluation**, not another minor 
   transplant, received an LVAD as bridge-to-transplant, and underwent transplant two years later.
 - The lecturer's planning rule is a **one-hour, one-day and one-week plan** for advanced HF.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-57.webp" width="1400" alt="clinical-c37-slide-57">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-58.webp" width="1400" alt="clinical-c37-slide-58">
 *Case 16: advanced-HF referral criteria and the LVAD-to-transplant sequence.*
 
 ## Post-lecture CXR — identify the technology
@@ -356,8 +356,8 @@ The device challenge contains **seven** artificial/technological findings:
 6. mitral-valve ring; and
 7. subcutaneous ICD.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-59.webp" width="1400" alt="clinical-c37-slide-59">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-63.webp" width="1400" alt="clinical-c37-slide-63">
 *Unlabeled challenge followed by the professor's seven-item answer key.*
 
 ## Lecturer high-yield retrieval list
@@ -378,8 +378,8 @@ The device challenge contains **seven** artificial/technological findings:
 - **Advanced HF:** recurrent admissions, low BP, poor quality of life and very low VO2 should trigger
   VAD/transplant evaluation.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-65.webp" width="1400" alt="clinical-c37-slide-65">
+<img src="../../../Cardiovascular/Other/Media/clinical-c37-slide-66.webp" width="1400" alt="clinical-c37-slide-66">
 *The RLS's two-page case teaching-point summary.*
 
 ## Source boundaries and discrepancies

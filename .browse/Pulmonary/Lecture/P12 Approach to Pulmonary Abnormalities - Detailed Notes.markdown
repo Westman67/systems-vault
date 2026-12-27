@@ -112,10 +112,10 @@ At the bedside, use the complete inspection, palpation, percussion, and ausculta
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P12%20-%20Approach%20to%20Pulmonary%20Abnormalities/P038_Lung_Physical_Exam_Digital_Clubbing.webp" width="1000" alt="P038_Lung_Physical_Exam_Digital_Clubbing">
 *Clear clinical photograph of digital clubbing, an emphasized general-appearance finding.*
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P12%20-%20Approach%20to%20Pulmonary%20Abnormalities/P102_Barrel_Chest.webp" width="1000" alt="P102_Barrel_Chest">
 *Focused normal-versus-barrel-chest comparison showing increased anteroposterior diameter in COPD.*
 
 ## Organisms Mentioned

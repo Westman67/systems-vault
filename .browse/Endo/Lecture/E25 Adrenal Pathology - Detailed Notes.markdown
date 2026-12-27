@@ -50,7 +50,7 @@
     - All adrenocortical steroid hormones are made from cholesterol
     - Chromaffin cells of the medulla are named for cytoplasmic granules that darken with chromium salts
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Gland%20Anatomy%20-%20Diagram.webp" width="560" alt="Adrenal Gland Anatomy - Diagram">
 
 *Lecture Slides Photos, E25 · Adrenal gland anatomy with the three cortical zones and medulla, RLS p. 4*
 
@@ -78,7 +78,7 @@
     - Low renal perfusion, low filtered sodium, and sympathetic activation drive the juxtaglomerular apparatus to make renin
     - Aldosterone causes sodium retention, potassium wasting, and metabolic alkalosis through the mineralocorticoid receptor
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Hormone%20Regulation%20Axes%20-%20Diagram.webp" width="700" alt="Adrenal Hormone Regulation Axes - Diagram">
 
 *Lecture Slides Photos, E25 · Sympathetic, HPA, and renin–angiotensin–aldosterone regulation of the adrenal, RLS p. 6*
 
@@ -90,7 +90,7 @@
     - Catecholamines are cleared by MAO and COMT to metabolites such as homovanillic acid
     - Androgens act through the androgen receptor for pubic and axillary hair and libido, and cortisol acts through the glucocorticoid receptor for protein catabolism, insulin resistance, immune response, hypertension, increased appetite, and memory
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Steroidogenesis%20Pathway%20-%20Diagram.webp" width="560" alt="Adrenal Steroidogenesis Pathway - Diagram">
 
 *Lecture Slides Photos, E25 · Adrenal steroid synthesis pathway with enzymes and products, RLS p. 6*
 
@@ -218,7 +218,7 @@
     - Other findings are weight gain, moon face, central truncal obesity, a dorsal fat pad ("buffalo hump"), acne, hyperpigmentation (acanthosis nigricans), polycythemia, oligomenorrhea or amenorrhea, infertility, virilization, depression, sleep disturbance, and memory loss
     - The diagram adds hirsutism, thinning scalp hair, plethora, immunosuppression, and skin ulcers
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Cushing%20Syndrome%20Clinical%20Features%20-%20Diagram.webp" width="560" alt="Cushing Syndrome Clinical Features - Diagram">
 
 *Lecture Slides Photos, E25 · Clinical features of Cushing syndrome, RLS p. 17*
 
@@ -261,7 +261,7 @@
     - **Cushing disease and 21-hydroxylase deficiency both give bilateral hyperplasia from high ACTH even though cortisol is opposite, high in Cushing disease from primary ACTH excess and low in 21-hydroxylase deficiency from compensatory ACTH rise**
     - A block in 21-hydroxylase also lowers aldosterone and mineralocorticoid, so salt wasting and potassium rise can occur
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/CAH%20Steroid%20Synthesis%20Pathway%20-%20Diagram.webp" width="560" alt="CAH Steroid Synthesis Pathway - Diagram">
 
 *Lecture Slides Photos, E25 · Steroid synthesis pathway and consequences of CAH blocks, RLS p. 19*
 
@@ -271,7 +271,7 @@
     - There is also corticotroph hyperplasia in the anterior pituitary because both pituitary and adrenal lose cortisol feedback
     - The CT in 21-hydroxylase deficiency shows marked adrenal enlargement with areas of fat-containing tissue resembling myelolipoma (benign adipose and hematopoietic tissue)
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Congenital%20Adrenal%20Hyperplasia%20-%20CT.webp" width="460" alt="Congenital Adrenal Hyperplasia - CT">
 
 *Lecture Slides Photos, E25 · Marked adrenal enlargement in 21-hydroxylase deficiency, RLS p. 20*
 
@@ -285,7 +285,7 @@
     - Men have no major consequences
     - Hirsutism is excess terminal hair in an androgen-dependent distribution
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Hirsutism%20-%20Clinical%20Photo.webp" width="380" alt="Hirsutism - Clinical Photo">
 
 *Lecture Slides Photos, E25 · Hirsutism in androgen excess, RLS p. 21*
 
@@ -372,7 +372,7 @@
 | **Salt wasting** | May occur from aldosterone deficiency | Generally absent |
 | **Cortisol deficiency** | Present | Present |
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Addison%20Disease%20Hand%20Hyperpigmentation%20-%20Clinical%20Photo.webp" width="420" alt="Addison Disease Hand Hyperpigmentation - Clinical Photo">
 
 *Lecture Slides Photos, E25 · Hand hyperpigmentation in Addison disease, RLS p. 27*
 
@@ -392,11 +392,11 @@
 | **Metastatic carcinoma** | Enlarged glands with distorted architecture |
 | **Secondary hypoadrenalism** | Small flat glands with little lipid, atrophic cortex with loss of cytoplasmic lipid in the fasciculata and reticularis, **preserved medulla** |
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Waterhouse-Friderichsen%20Syndrome%20Adrenal%20-%20Histology.webp" width="400" alt="Waterhouse-Friderichsen Syndrome Adrenal - Histology">
 
 *Lecture Slides Photos, E25 · Extensive hemorrhage and thrombosis in Waterhouse-Friderichsen syndrome, RLS p. 28*
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Caseating%20Granuloma%20of%20Adrenal%20-%20Gross.webp" width="380" alt="Caseating Granuloma of Adrenal - Gross">
 
 *Lecture Slides Photos, E25 · Yellow caseating granulomatous material replacing adrenal architecture, RLS p. 28*
 
@@ -507,7 +507,7 @@
     - Micronodules can be pigmented with lipofuscin, and in PPNAD the nodules are pigmented and may be surrounded by atrophic cortex
     - The cortex between the nodules is often atrophic on the slide, and the lecturer described surrounding tissue as hyperplastic in contrast to functioning adenomas
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Hyperplasia%20Histology%20Patterns%20Labeled%20-%20Diagram.webp" width="700" alt="Adrenal Hyperplasia Histology Patterns Labeled - Diagram">
 
 *Lecture Slides Photos, E25 · Diffuse, macronodular, and pigmented micronodular hyperplasia histology, RLS p. 39*
 
@@ -625,7 +625,7 @@
     - Up to 70% of patients are asymptomatic and the finding is incidental
     - Symptoms are mass effect with back or abdominal pain, and adrenal insufficiency when most of both adrenals are replaced
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Metastases%20Primary%20Sites%20-%20Diagram.webp" width="560" alt="Adrenal Metastases Primary Sites - Diagram">
 
 *Lecture Slides Photos, E25 · Primary tumor sites that metastasize to the adrenal, RLS p. 49*
 
@@ -754,7 +754,7 @@
     - **Favorable features are INSS stages 1, 2, and 4S, age under 18 months, Schwannian or ganglionic differentiation, abundant lymphoid infiltrates, neck, thorax, or pelvic location, hyperdiploid DNA, and no telomerase expression**
     - **Unfavorable features are INSS stages 3 and 4, increasing age, MYCN amplification (10 or more copies per cell), ALK amplification, chromosome 1p36.3 or 11q23 deletion, and near-diploid DNA**
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/INSS%20Neuroblastoma%20Staging%20-%20Diagram.webp" width="460" alt="INSS Neuroblastoma Staging - Diagram">
 
 *Lecture Slides Photos, E25 · International Neuroblastoma Staging System stages 1 to 4S, RLS p. 62*
 
@@ -1163,6 +1163,13 @@
 - [E24 Physiology of the Adrenal Glands](E24%20Physiology%20of%20the%20Adrenal%20Glands%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Hyperaldosteronism ECG hypokalemia pattern:** potassium depletion produces prominent U waves, flattened T waves, and ST-segment depression, increasing the risk of torsades de pointes and other arrhythmias. *(FA Cases Endo p.33)*
 
 ## Mnemonics
 

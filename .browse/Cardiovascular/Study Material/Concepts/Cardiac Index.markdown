@@ -62,7 +62,7 @@ Even after correcting for body size, *"there is a considerable range of 'normal'
 
 **First Aid:** no direct Cardiovascular entry — follow the lecture.
 
-*(figure not included in the shared copy: Cardiac Output.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20Output.webp" alt="Cardiac Output">
 *Determinants of cardiac output — cardiac index is CO normalized to body surface area.*
 
 ## Appears in

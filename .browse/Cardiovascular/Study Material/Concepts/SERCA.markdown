@@ -20,7 +20,7 @@ rest.
 **In vascular smooth muscle** SERCA performs the same reuptake role and is **stimulated by cAMP or
 cGMP**, one of the routes to [relaxation](Smooth%20Muscle%20Relaxation.markdown).
 
-*(figure not included in the shared copy: muscle-ca-handling-proteins.webp)*
+<img src="../../../../Cardiovascular/Other/Media/muscle-ca-handling-proteins.webp" alt="muscle-ca-handling-proteins">
 *The key Ca²⁺-handling proteins, including SERCA.*
 
 ## Appears in

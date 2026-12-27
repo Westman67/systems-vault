@@ -124,7 +124,7 @@
     - Thyroid hormone also enhances GH and IGF-1 secretion to support bone growth and maturation
     - Puberty gives the growth spurt of about 3 inches in 6 months, earlier in females, and males get about two extra years of growth, which helps explain their greater average height
     - After puberty and sex steroids fall, GH is a little lower than prepubertal but still high
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E8%20-%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin/GH%20Secretion%20Across%20the%20Lifespan%20-%20Diagram.webp" width="420" alt="GH Secretion Across the Lifespan - Diagram">
 
 *Lecture Slides Photos, E8 · GH secretion from birth through senescence, RLS p. 7*
 
@@ -175,11 +175,11 @@
     - The indirect anabolic effects through liver IGF-1 shift the body toward less fat and more muscle
 - GH acts directly on most tissues by decreasing glucose use and on adipose tissue by releasing fatty acids, and indirectly through liver IGF-1 on cartilage, bone, muscle, and other organs
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E8%20-%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin/Target%20Tissue%20Responses%20to%20GH%20-%20Diagram.webp" width="520" alt="Target Tissue Responses to GH - Diagram">
 
 *Lecture Slides Photos, E8 · Target tissue responses to GH in bone, linear growth, adipose tissue, and muscle, RLS p. 9*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E8%20-%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin/GH%20Receptor%20JAK%20STAT%20Signaling%20-%20Diagram.webp" width="420" alt="GH Receptor JAK STAT Signaling - Diagram">
 
 *Lecture Slides Photos, E8 · GH receptor JAK2, STAT, and ERK signaling to IGF-1 transcription, RLS p. 10*
 
@@ -276,11 +276,11 @@ $$H_{boy} = \frac{H_{father} + H_{mother} + 5}{2} \qquad H_{girl} = \frac{H_{fat
 
 *Lecture Slides Photos, E8 · GH and IGF-1 effects in adipose tissue, liver, and muscle in fed versus fasted states, RLS p. 16*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E8%20-%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin/GH%20Insulin%20and%20IGF-1%20Interactions%20-%20Diagram.webp" width="420" alt="GH Insulin and IGF-1 Interactions - Diagram">
 
 *Lecture Slides Photos, E8 · GH, IGF-1, and insulin with protein intake, carbohydrate intake, and fasting, RLS p. 18*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E8%20-%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin/Physiological%20Actions%20of%20IGF-1%20-%20Diagram.webp" width="420" alt="Physiological Actions of IGF-1 - Diagram">
 
 *Lecture Slides Photos, E8 · Other physiological actions of IGF-1 across organ systems, RLS p. 17*
 
@@ -410,7 +410,7 @@ flowchart TD
 
 *Lecture Slides Photos, E8 · Estrogen, progesterone, and prolactin steps in breast development, RLS p. 25*
 
-*(figure not included in the shared copy: 360)*
+<img src="../../../Endo/Other/Media/E8%20-%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin/Mammary%20Alveolus%20Cell%20Types%20-%20Diagram.webp" width="360" alt="Mammary Alveolus Cell Types - Diagram">
 
 *Lecture Slides Photos, E8 · Alveolus with secretory epithelial and myoepithelial cells, RLS p. 24*
 

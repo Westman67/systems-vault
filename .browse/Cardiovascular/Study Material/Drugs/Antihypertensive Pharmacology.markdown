@@ -15,7 +15,7 @@ C25–C26 organize first-tier therapy around **thiazide-type diuretics, RAAS inh
 calcium-channel blockade**. Diuretics require prediction of potassium and sodium changes; ACE
 inhibitors/ARBs require potassium, renal-function, pregnancy, and renal-artery-stenosis screening.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/cvpharm-c25-26-slide-15.webp" width="1400" alt="cvpharm-c25-26-slide-15">
 *The professor's first-tier class framework.*
 
 ## In Clinical Cardiology
@@ -31,25 +31,25 @@ threshold differences rather than treating every printed cutoff as timeless.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Site%20of%20action%20for%20various%20diuretics.webp" width="900" alt="Site of action for various diuretics">
 *Site of action for various diuretics.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiovascular%20agents%20and%20molecular%20targets.webp" width="900" alt="Cardiovascular agents and molecular targets">
 *Overview of cardiovascular drug targets in vascular smooth muscle and endothelium.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hydralazine.webp" width="900" alt="Hydralazine">
 *Hydralazine mechanism, clinical uses, and adverse effects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertension%20treatment.webp" width="900" alt="Hypertension treatment">
 *Antihypertensive selection organized by major comorbidity and special population.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertensive%20emergency.webp" width="900" alt="Hypertensive emergency">
 *Hypertensive-emergency agents highlighted by mechanism and adverse effects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/First-line%20antihypertensive%20medications.webp" width="900" alt="First-line antihypertensive medications">
 *Course-aligned supplemental visual — First-line antihypertensive medications.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Second-line%20antihypertensive%20medications%20.webp" width="900" alt="Second-line antihypertensive medications ">
 *Course-aligned supplemental visual — Second-line antihypertensive medications.*
 
 ## Retrieval prompts

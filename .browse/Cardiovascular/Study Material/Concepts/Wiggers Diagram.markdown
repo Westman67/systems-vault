@@ -33,7 +33,7 @@ given for [Aortic Stenosis](Aortic%20Stenosis.markdown), [Mitral Stenosis](Mitra
 
 **First Aid:** p. 292
 
-*(figure not included in the shared copy: Cardiac Pressure Curve-Normal.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20Pressure%20Curve-Normal.webp" alt="Cardiac Pressure Curve-Normal">
 *The normal aligned pressure tracing*
 
 ## Cardio Pictures visual atlas
@@ -43,7 +43,7 @@ given for [Aortic Stenosis](Aortic%20Stenosis.markdown), [Mitral Stenosis](Mitra
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Complete%20Wiggers.webp" width="900" alt="Complete Wiggers">
 *Complete Wiggers diagram integrating pressures, volume, ECG, heart sounds, and jugular venous pulse.*
 
 ## Appears in

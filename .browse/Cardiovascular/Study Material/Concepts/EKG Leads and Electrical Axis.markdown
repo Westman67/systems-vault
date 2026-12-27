@@ -18,13 +18,13 @@ view it transversely.
 The lead geometry is what lets an EKG localize [infarcts](Myocardial%20Ischemia%20and%20Infarction.markdown) and
 [hypertrophy](Chamber%20Enlargement%20and%20Hypertrophy%20on%20EKG.markdown).
 
-*(figure not included in the shared copy: ekg-electrical-axis.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ekg-electrical-axis.webp" alt="ekg-electrical-axis">
 *The hexaxial reference and the normal-axis quadrant; left and right axis deviation.*
 
-*(figure not included in the shared copy: ECG leads & corresponding cardiac anatomy.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20leads%20%26%20corresponding%20cardiac%20anatomy.webp" alt="ECG leads & corresponding cardiac anatomy">
 *Which lead views which cardiac territory — the anatomic basis for lead placement (limb leads aVR/aVL/aVF/I and precordial V1–V6).*
 
-*(figure not included in the shared copy: Electrical axis can be determined by how QRS deflections (positive or negative) in lead I overlap with QRS deflections in leads II or aVF EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Electrical%20axis%20can%20be%20determined%20by%20how%20QRS%20deflections%20%28positive%20or%20negative%29%20in%20lead%20I%20overlap%20with%20QRS%20deflections%20in%20leads%20II%20or%20aVF%20EKG.webp" alt="Electrical axis can be determined by how QRS deflections (positive or negative) in lead I overlap with QRS deflections in leads II or aVF EKG">
 *Worked axis determination — reading the QRS deflection in leads I and II/aVF to place the axis in its quadrant (normal, left, right, or extreme deviation).*
 
 ### Precordial transition zone
@@ -36,7 +36,7 @@ axis, QRS morphology, ST/T changes, and the clinical setting.
 
 | Normal transition | Supplemental right-shift example |
 |---|---|
-| *(figure not included in the shared copy: 440)* | *(figure not included in the shared copy: 440)* |
+| <img src="../../../../Cardiovascular/Other/Media/QRS%20Normal%20Transition%20Zone.webp" width="440" alt="QRS Normal Transition Zone"> | <img src="../../../../Cardiovascular/Other/Media/QRS%20Right%20Shift%20Transition%20zone.webp" width="440" alt="QRS Right Shift Transition zone"> |
 
 *[SUPPLEMENTAL] Cardio Pictures orientation pair; it reinforces the professor-derived R-wave
 progression teaching but does not independently establish a diagnosis.*
@@ -48,10 +48,10 @@ progression teaching but does not independently establish a diagnosis.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20localization%20of%20STEMI.webp" width="900" alt="ECG localization of STEMI">
 *STEMI localization by lead pattern and coronary territory.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Deviation%20of%20the%20cardiac%20axis.webp" width="900" alt="Deviation of the cardiac axis">
 *Course-aligned supplemental visual — Deviation of the cardiac axis.*
 
 ## Appears in

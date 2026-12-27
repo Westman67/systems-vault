@@ -107,3 +107,17 @@ In the **Morris water maze**, wild-type mice rapidly learn a submerged platform'
 - [NP2.11 — Parkinson and Neurodegenerative Pharmacology](NP2.11%20Parkinson%20and%20Neurodegenerative%20Pharmacology%20-%20Detailed%20Notes.markdown)
 - [Neurodegenerative Disorders, Dementias, and Movement Disorders](../Study%20Material/Conditions/Comparator/Neurodegenerative%20Disorders%2C%20Dementias%2C%20and%20Movement%20Disorders.markdown)
 - [Neurodegenerative, Headache, and Sleep Pharmacotherapy](../Study%20Material/Drugs/Neurodegenerative%2C%20Headache%2C%20and%20Sleep%20Pharmacotherapy.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Neuro-Psych/Other/Media/NP2.8/LBB8%20Plasticity%20Learning%20and%20Memory%20%20-%20p32.webp" width="720" alt="LBB8 Plasticity Learning and Memory  - p32">
+> *LBB8 Plasticity Learning and Memory .pdf, PDF p. 32*
+>
+> <img src="../../../Neuro-Psych/Other/Media/NP2.8/LBB8%20Plasticity%20Learning%20and%20Memory%20%20-%20p28.webp" width="720" alt="LBB8 Plasticity Learning and Memory  - p28">
+> *LBB8 Plasticity Learning and Memory .pdf, PDF p. 28*
+>
+> <img src="../../../Neuro-Psych/Other/Media/NP2.8/LBB8%20Plasticity%20Learning%20and%20Memory%20%20-%20p20.webp" width="720" alt="LBB8 Plasticity Learning and Memory  - p20">
+> *LBB8 Plasticity Learning and Memory .pdf, PDF p. 20*

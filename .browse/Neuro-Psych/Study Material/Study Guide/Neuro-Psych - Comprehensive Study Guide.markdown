@@ -138,11 +138,11 @@ flowchart LR
 
 The cerebral aqueduct separates dorsal tectum (superior/inferior colliculi) from tegmentum, with CST running ventrally (crus → basis pontis → pyramids). Note that the **spinal trigeminal nucleus (CN V)** descends to upper C-spine (causing ipsilateral facial pain/temp loss in medullary or high cervical lesions), and **CN XII** lesions deviate the tongue ipsilaterally ("licks the wound").
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/BC-Rule-of-4.webp" width="330" alt="BC-Rule-of-4"> | <img src="../../../../Neuro-Psych/Other/Media/Ventral-CN.webp" width="330" alt="Ventral-CN"> |
 |---|---|
 | *Rule of 4s framework: CN levels, medial "M" vs. lateral "S" structures, and arterial supply.* | *Ventral brainstem view showing cranial nerve root exits across midbrain, pons, and medulla.* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Anatomy-of-the-midbrain.webp" width="330" alt="Anatomy-of-the-midbrain"> | <img src="../../../../Neuro-Psych/Other/Media/Brainstem-blood-supply.webp" width="330" alt="Brainstem-blood-supply"> |
 |---|---|
 | *Midbrain cross-sections at superior colliculus (CN III, red nucleus) and inferior colliculus (CN IV, SCP).* | *Brainstem vascular supply: PCA (midbrain), basilar vs. AICA (pons), and ASA vs. PICA (medulla).* |
 
@@ -200,7 +200,7 @@ Retinal inversion maps the right visual field to left V1, and superior field thr
 
 Processing ascends from primary cortices through unimodal association areas (**agnosia/apraxia**) to heteromodal PTO, prefrontal (maturing to **~32 yr**), and limbic cortices, wired by association (U-fibers), commissural (callosum; complete callosotomy → intermanual conflict and left-hand anomia), and projection fibers. Pediatric hemispherectomy **<3–4 yr** permits language transfer, whereas **lateral inhibition** is age-independent. **SMA** initiates internal bimanual movement (resection → transient akinesia/mutism); **premotor** plans externally cued movement; **insula** houses primary gustatory cortex (MCA stroke blunts taste); **uncus/entorhinal** houses olfaction; bilateral **fusiform** loss causes **prosopagnosia**. Bilateral **amygdala** loss (**Patient S.M.**) eliminates external fear while sparing **CO₂ suffocation panic**; wider temporal injury produces **Klüver-Bucy**. Frontal disinhibition unlocks **frontal release signs** (glabellar/Myerson, grasp, snout, palmomental).
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Neuro-Psych/Other/Media/Coronal-brain.webp" width="680" alt="Coronal-brain">
 *Coronal brain anatomy showing caudate, putamen, globus pallidus, internal capsule, corpus callosum, insula, amygdala, uncus, and ventricles.*
 
 ### Aphasias, Apraxias, Agnosias & Neglect
@@ -434,12 +434,12 @@ flowchart LR
 
 Before diagnosing Major NCD, obtain an informant history, **MoCA (≥25–26/30)**, TSH, B12, folate, RPR/HIV, UDS, and MRI to exclude **DEMENTIA** (Drugs/anticholinergics, Emotions/pseudodementia, Metabolic, Eyes/ears, NPH, Tumor, Infection, Anemia/B12) and **VITAMINS** mimics (including nonconvulsive SE). Separate **apathy** (48–92%, "not caring") from **depression** (emotional suffering). True dementia patients conceal deficits and fail both free recall and recognition; depressive pseudodementia presents rapidly with `"I don't know"` answers, intact recognition, and antidepressant response; delirium fluctuates diurnally ("sundowning") with impaired attention.
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Neuro-Psych/Other/Media/Delirium-causes.webp" width="680" alt="Delirium-causes">
 *Systemic, toxic-metabolic, infectious, medication-related, and intracranial precipitants of acute delirium.*
 
 In three-layered hippocampal allocortex, the **trisynaptic circuit** runs entorhinal → **(1) perforant path** → dentate gyrus → **(2) mossy fibers** → CA3 → **(3) Schaffer collaterals** → CA1 → subiculum. High-frequency tetanus expels **NMDA Mg²⁺** to admit Ca²⁺ → **CaMKII** (proved in Morris water maze mutants) → **GluR1 AMPA insertion** + retrograde **NO** (early LTP) → **CREB** transcription/protein synthesis routed to tagged spines expanding **PSD-95** (late LTP). Low-frequency **1 Hz** stimulation activates **phosphatases** to internalize AMPA (**LTD**). Soluble **Aβ oligomers** impair LTP decades before neuron loss, masked for **15–20 years** by **cognitive reserve** and **nucleus basalis of Meynert cholinergic sprouting** until transsynaptic **tau seeding** collapses hippocampal encoding.
 
-| <img src="../../../../Neuro-Psych/Other/Media/Alzheimers.webp" width="330" alt="Alzheimers"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Alzheimers.webp" width="330" alt="Alzheimers"> | <img src="../../../../Neuro-Psych/Other/Media/Alzheimers-patho.webp" width="330" alt="Alzheimers-patho"> |
 |---|---|
 | *Alzheimer pathophysiology linking extracellular Aβ plaques, intracellular tau tangles, and basal forebrain ↓ACh.* | *Coronal MTL/hippocampal atrophy, ex vacuo ventriculomegaly, and microtubule tau destabilization.* |
 
@@ -475,7 +475,7 @@ In three-layered hippocampal allocortex, the **trisynaptic circuit** runs entorh
 
 **Striatum** = caudate + putamen; **lentiform** = putamen + globus pallidus; **SNpc** supplies dopamine while **SNr** parallels GPi GABAergic output. Extrapyramidal spinal tracts include tectospinal, reticulospinal, vestibulospinal, and rubrospinal (likely inactive in adult humans). High-frequency **DBS paradoxically inactivates** target nodes: **STN/GPi DBS** treats PD motor fluctuations (+2 h good ON time), **VIM DBS / FUS** interrupts the cerebellar **DRTT** for essential tremor alone, and **CM/Pf or GPi DBS** treats refractory Tourette tics.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Basal-Ganglia-Pathway.webp" width="330" alt="Basal-Ganglia-Pathway"> | <img src="../../../../Neuro-Psych/Other/Media/Parkinsons-BG.webp" width="330" alt="Parkinsons-BG"> |
 |---|---|
 | *Normal direct (D1, GO) vs. indirect (D2, STOP) basal ganglia circuitry and nigrostriatal dopamine modulation.* | *Hypokinetic PD circuit: SNpc loss underdrives D1 and overdrives D2 → STN → GPi thalamic braking.* |
 
@@ -483,7 +483,7 @@ In three-layered hippocampal allocortex, the **trisynaptic circuit** runs entorh
 
 PD is a prion-like **α-synucleinopathy** (Lewy bodies appear in fetal nigral grafts in 10–14 yr; **MPTP** → **MAO-B → MPP+ → DAT → complex I**). Per **Braak staging**, pathology ascends from olfactory bulb/brainstem (**anosmia, constipation, RBD**) to SNpc (bradykinesia + pill-rolling resting tremor stopping with action + lead-pipe rigidity + late postural instability) and neocortex (bradyphrenia, PDD ~30%, visual hallucinations). Multi-system care pairs SSRI/SNRI for mood (~40%), **melatonin** (1st-line) or clonazepam for RBD, PEG 3350 for constipation, **droxidopa**/fludrocortisone/midodrine for orthostasis (all risk **supine HTN**), **rivastigmine** for PDD, and **quetiapine/clozapine/pimavanserin** for PD psychosis.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Parkinsons.webp" width="330" alt="Parkinsons"> | <img src="../../../../Neuro-Psych/Other/Media/Parkinsons-Drugs-MoA.webp" width="330" alt="Parkinsons-Drugs-MoA"> |
 |---|---|
 | *Parkinson clinical overview: SNpc depigmentation, TRAP signs, gait, hypomimia, and dysautonomia.* | *Peripheral vs. central PD drug sites: carbidopa (DDC), entacapone (COMT), and direct striatal agonists.* |
 
@@ -497,7 +497,7 @@ PD is a prion-like **α-synucleinopathy** (Lewy bodies appear in fetal nigral gr
 | Huntington Disease (HD) | AD **chr 4 CAG**, early indirect-pathway loss → caudate atrophy, chorea + dementia + HIGH SUICIDE RISK | **VMAT2 inhibitors** (tetrabenazine/deutetrabenazine/valbenazine — suicidality warning!) or standard D2 blockers; melatonin/mirtazapine insomnia; NO ChEIs |
 | Essential Tremor / Wilson / Atypical PD | **ET:** 6–12 Hz action improves w/ EtOH → propranolol/primidone · Wilson (`ATP7B`): ↓ceruloplasmin, Kayser-Fleischer → penicillamine/trientine + zinc | **Atypical PD (poor L-DOPA):** PSP (vertical gaze/falls), MSA (autonomic failure), CBD (alien limb); STN stroke = contralateral hemiballismus |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Huntingtons.webp" width="330" alt="Huntingtons"> | <img src="../../../../Neuro-Psych/Other/Media/Huntingtons-BG.webp" width="330" alt="Huntingtons-BG"> |
 |---|---|
 | *Huntington summary: chr 4 CAG repeat, anticipation, caudate atrophy, chorea, and psychiatric burden.* | *Hyperkinetic HD loop: indirect-pathway striatal loss disinhibits VA/VL thalamus into chorea.* |
 
@@ -546,11 +546,11 @@ Obtain **simultaneous EEG, MRI, and NGS genetics** at presentation (onset <5 yr 
 |---|---|
 | *ILAE seizure onset classification separating focal aware/impaired from generalized syndromes.* | *Core ASM targets across GABA-A, SV2A, Na⁺ channels, and T-type/α2δ Ca²⁺ channels.* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/ASM-Pos.webp" width="330" alt="ASM-Pos"> | <img src="../../../../Neuro-Psych/Other/Media/ASM-Neg.webp" width="330" alt="ASM-Neg"> |
 |---|---|
 | *Excitatory synaptic ASM targets: Na⁺, α2δ Ca²⁺, SV2A vesicles, and AMPA/NMDA receptors.* | *Inhibitory synaptic ASM targets: GABA-A modulators, vigabatrin (GABA-T), and tiagabine (GAT-1).* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Cytochrome-P450-II.webp" width="330" alt="Cytochrome-P450-II"> | <img src="../../../../Neuro-Psych/Other/Media/Benzos.webp" width="330" alt="Benzos"> |
 |---|---|
 | *CYP450 induction ("PCP": phenobarbital, carbamazepine, phenytoin) vs. valproate inhibition.* | *Benzodiazepine half-life and clinical profile across lorazepam, midazolam, diazepam, and clonazepam.* |
 
@@ -601,13 +601,13 @@ flowchart LR
 
 Hearing spans **20–20,000 Hz** (peak ~4 kHz; **120 dB** damages hair cells; **130 dB** pain). Oval-window pressure travels scala vestibuli → helicotrema → scala tympani → round window, shearing stereocilia (~0.3 nm threshold) against the tectorial membrane so **tip links** directly gate apical K⁺ influx (cochlear kinocilium disappears postnatally) → basal Ca²⁺ → glutamate onto CN VIII + passive K⁺ exit into 0 mV perilymph (no hair-cell Na⁺/K⁺-ATPase). **OHCs** (3 rows, SOC efferents) provide oxygen-dependent active amplification. Frequencies **<4 kHz** use **phase locking + volley principle** (overcoming the ~500 Hz refractory cap), whereas **>4 kHz** uses **tonotopic place coding**; vertical localization uses learned pinna filtering. Hair cells do not regenerate (cochlear implants bypass destroyed hair cells). **Conductive loss** = Weber to **affected** ear, **BC > AC**; **SNHL** = Weber to **intact** ear, **AC > BC**; bilateral projections above cochlear nuclei prevent unilateral central deafness.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Inner-ear-cochlea.webp" width="330" alt="Inner-ear-cochlea"> | <img src="../../../../Neuro-Psych/Other/Media/Hair-cell-transduction.webp" width="330" alt="Hair-cell-transduction"> |
 |---|---|
 | *Cochlear cross-section separating perilymphatic scalae from +85 mV high-K⁺ endolymphatic scala media.* | *Tip-link mechanotransduction: deflection toward tallest stereocilium opens apical channels for K⁺ influx.* |
 
 ### Vestibular Reflexes & Clinical Vertigo Triage
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../Neuro-Psych/Other/Media/Vertigo.webp" width="330" alt="Vertigo"> |
+| <img src="../../../../Neuro-Psych/Other/Media/Sensory-region-of-membranous-labryinth.webp" width="330" alt="Sensory-region-of-membranous-labryinth"> | <img src="../../../../Neuro-Psych/Other/Media/Vertigo.webp" width="330" alt="Vertigo"> |
 |---|---|
 | *Membranous labyrinth sensory epithelia: utricular/saccular maculae and three semicircular canal cristae.* | *Clinical vertigo triage separating central stroke signs from BPPV, Ménière disease, and vestibular neuritis.* |
 
@@ -641,11 +641,11 @@ Semicircular canals pair **H–H**, **LAC+RPC**, and **RAC+LPC** (constant veloc
 
 Normal adult sleep (~7–7.5 h) supports memory consolidation, DNA repair, and **glymphatic Aβ clearance**. Each **~90-min cycle** runs N1 (theta) → N2 (**12–14 Hz sleep spindles + K-complexes**, longest stage, bruxism) → N3 (**0.5–2 Hz delta SWS**, early night, **night terrors w/ amnesia**, sleepwalking) → REM (**sawtooth theta**, late night, **muscle atonia**, vivid dreams/nightmares). **VLPO (GABA/galanin)** inhibits wake nuclei (TMN HA, raphe 5-HT, LC NE, LDT/PPT ACh), stabilized by lateral hypothalamic **orexin** (waking only). In REM, 5-HT/NE fall silent while LDT/PPT ACh excites **sub-LD glutamate** → lateral reticulospinal **glycine/GABA** inhibits spinal LMNs for atonia.
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../Neuro-Psych/Other/Media/Sleep-stages.webp" width="330" alt="Sleep-stages"> |
+| <img src="../../../../Neuro-Psych/Other/Media/Sleep.webp" width="330" alt="Sleep"> | <img src="../../../../Neuro-Psych/Other/Media/Sleep-stages.webp" width="330" alt="Sleep-stages"> |
 |---|---|
 | *Circadian light entrainment (ipRGC melanopsin → RHT → SCN) and nocturnal pineal melatonin pathway.* | *EEG wave progression across awake beta/alpha, N1 theta, N2 spindles/K-complexes, N3 delta, and REM.* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/K-complex-and-sleep-spindles.webp" width="330" alt="K-complex-and-sleep-spindles"> | <img src="../../../../Neuro-Psych/Other/Media/Sleep-cycle-changes.webp" width="330" alt="Sleep-cycle-changes"> |
 |---|---|
 | *Stage N2 EEG markers: high-amplitude biphasic K-complex followed by 12–14 Hz sleep spindle.* | *Hypnogram changes in aging (↓N3, ↓REM) vs. depression (↓N3, ↓REM latency, ↑REM, early awakening).* |
 
@@ -681,15 +681,15 @@ Without cortical inhibition (maturing ~age 3), sacral S2–S4 reflexes void at 5
 
 Pain spans transduction (absent in brain parenchyma), transmission (fast **A-δ** + slow **C** → lateral STT + spinoreticular; CN V face), limbic perception (insula/ACC/amygdala), and descending modulation (PAG endorphins, LC NE, RVM 5-HT, GABA). **Visceral pain** refers via **T1–T5** (cardiac → jaw/arm) and **C3–C5** (phrenic → shoulder); **neuropathic pain** (**allodynia, hyperalgesia, CRPS**) responds to **gabapentin/pregabalin, duloxetine/venlafaxine, amitriptyline**. **Occipital neuralgia** (C2–C3 piercing trapezius/semispinalis after whiplash) responds to diagnostic/therapeutic **occipital nerve block** (or ONS). In **trigeminal neuralgia** (medial→lateral **CN II → ICA → CN III**; V1/V2 in cavernous sinus, **V3 foramen ovale** outside), **SCA** compression at the pontine REZ responds ~90% to **carbamazepine** → **Jannetta MVD** (felt pledget, ONLY nerve-sparing surgery) vs. repeatable **percutaneous foramen ovale C-fiber ablation** (preferred in **MS bilateral TN**) or Gamma Knife.
 
-| <img src="../../../../Neuro-Psych/Other/Media/Primary-Headaches.webp" width="330" alt="Primary-Headaches"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Primary-Headaches.webp" width="330" alt="Primary-Headaches"> | <img src="../../../../Neuro-Psych/Other/Media/Secondary-Headaches.webp" width="330" alt="Secondary-Headaches"> |
 |---|---|
 | *Primary headache comparison across tension-type, migraine, and cluster headaches.* | *Secondary headache emergencies: IIH, bacterial meningitis, giant cell arteritis, and SAH.* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Migraines.webp" width="330" alt="Migraines"> | <img src="../../../../Neuro-Psych/Other/Media/Cluster-headaches.webp" width="330" alt="Cluster-headaches"> |
 |---|---|
 | *Migraine POUND criteria, scintillating scotoma aura, CGRP inflammation, and triptan therapy.* | *Cluster headache V1 pain, ipsilateral Horner/autonomics, pacing, 100% O₂, and sumatriptan.* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Trigeminal-Neuralgia.webp" width="330" alt="Trigeminal-Neuralgia"> | <img src="../../../../Neuro-Psych/Other/Media/Carbonic-Anhydride.webp" width="330" alt="Carbonic-Anhydride"> |
 |---|---|
 | *Trigeminal neuralgia V2/V3 lightning triggers and carbamazepine sodium-channel blockade.* | *Acetazolamide carbonic anhydrase inhibition reducing CSF production in IIH.* |
 
@@ -721,11 +721,11 @@ Pain spans transduction (absent in brain parenchyma), transmission (fast **A-δ*
 
 On **GABA-A**, **benzodiazepines** increase Cl⁻ **opening frequency** (flumazenil-reversible), while **barbiturates** increase **opening duration** (no antidote); picrotoxin and strychnine (glycine) are convulsants. Gi-coupled GPCRs (`D2, μ, α₂, M2/M4, 5-HT1A`) open **GIRK** K⁺ channels (slow IPSP), whereas **NE/β/cAMP/PKA** closes **I_AHP** channels to **decrease spike-frequency adaptation** during memory encoding. Stroke Na⁺ loss reverses astrocytic **EAAT2** into excitotoxic glutamate release. Reticular columns (raphe, magnocellular, parvocellular) house the **pre-Bötzinger** respiratory center, **raphe magnus** pain gate, **PPRF**, and bilateral limbic peri-CN VII (**emotional smiling**).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/GABA-A-Receptor-Modulators.webp" width="330" alt="GABA-A-Receptor-Modulators"> | <img src="../../../../Neuro-Psych/Other/Media/Drug-MoA-at-synapses.webp" width="330" alt="Drug-MoA-at-synapses"> |
 |---|---|
 | *GABA-A receptor allosteric sites contrasting benzodiazepines (↑frequency) and barbiturates (↑duration).* | *Excitatory glutamatergic vs. inhibitory GABAergic synaptic drug targets.* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Dopaminergic-pathways.webp" width="330" alt="Dopaminergic-pathways"> | <img src="../../../../Neuro-Psych/Other/Media/Opioid-Receptor-Physiology.webp" width="330" alt="Opioid-Receptor-Physiology"> |
 |---|---|
 | *Four major dopaminergic projections governing movement, reward, psychosis, and prolactin.* | *Opioid Gi-coupled signaling (↓cAMP, ↓presynaptic Ca²⁺, ↑K⁺) across full, partial, and antagonist ligands.* |
 
@@ -773,7 +773,7 @@ Biopsychosocial formulation integrates the **4 P's** (predisposing, precipitatin
 - **ASD, Behavioral & Genetic ID:** **ASD** (4:1 M:F, **NO vaccine link**, 3/3 A + ≥2/4 B) → early ABA (**risperidone/aripiprazole** for irritability). **IED** (normal baseline between outbursts) vs. **DMDD** (chronic baseline irritability); **ODD** (defiance without violating rights) vs. **Conduct Disorder** (<18 yr aggression/theft); **Tourette** (≥2 motor + ≥1 vocal >1 yr <18 yr → habit reversal, α₂ agonists, D2/VMAT2). Genetic/metabolic ID: **Down** (#1 genetic, duodenal atresia), **Fragile X** (#1 inherited, **macroorchidism**, long face), **FAS** (#1 preventable), **Prader-Willi** (paternal chr 15, hyperphagia) vs. **Angelman** (maternal, laughter/ataxia), **Rett** (`MECP2`, hand-wringing/microcephaly), **Lesch-Nyhan** (`HGPRT`, self-biting), **22q11.2** (schizophrenia), **Landau-Kleffner** (epileptic aphasia).
 - **ADHD:** Hyperactivity fades while **inattention persists**; smaller caudate/striatum/GP. Exclude **sleep apnea**, absence seizures, sensory loss, and thyroid disease; pair **IDEA (IEP)** / **ADA (504)** plans with **stimulants** (methylphenidate, amphetamines — watch appetite/insomnia/HR) or **α₂ agonists (clonidine/guanfacine)** / **atomoxetine**.
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Neuro-Psych/Other/Media/Stimulant-MoA.webp" width="680" alt="Stimulant-MoA">
 *Presynaptic stimulant mechanisms comparing VMAT2-displacing amphetamines (left) with DAT/NET reuptake blockers (right).*
 
 ### Personality Disorders (`≥2 CAPRI, ≥18 yr`) & Ego Defenses
@@ -811,11 +811,11 @@ Under the **Three E's** trauma framework, acute post-trauma **oxytocin, dopamine
 
 ### Antidepressant & Mood-Stabilizer Pharmacology
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Antidepressant-MoA.webp" width="330" alt="Antidepressant-MoA"> | <img src="../../../../Neuro-Psych/Other/Media/SSRIs.webp" width="330" alt="SSRIs"> |
 |---|---|
 | *Antidepressant synaptic targets across SSRIs, SNRIs, TCAs, bupropion, mirtazapine, trazodone, and MAOIs.* | *SSRI indications, adverse effects (sexual, SIADH, QT, withdrawal), paroxetine cautions, and mania switch.* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/5-HT-2A.webp" width="330" alt="5-HT-2A"> | <img src="../../../../Neuro-Psych/Other/Media/Serotonin-Syndrome.webp" width="330" alt="Serotonin-Syndrome"> |
 |---|---|
 | *Serotonergic pharmacology: SERT blockade, MAOIs, 5-HT2A modulation, and VMAT2 reversal.* | *Serotonin syndrome clinical triad: altered mental status, autonomic storm, and hyperreflexia/ankle clonus.* |
 
@@ -851,7 +851,7 @@ Under the **Three E's** trauma framework, acute post-trauma **oxytocin, dopamine
 
 Positive symptoms reflect **mesolimbic DA hyperactivity** (~80% response), whereas negative symptoms (**avolition, alogia, anhedonia, flat affect, asociality**) and cognitive deficits reflect **mesocortical DA hypoactivity**; **PCP** models schizophrenia via NMDA NAM. Track serially via **PANSS (30–210)**; **high family expressed emotion** and **longer untreated psychosis** drive worse outcomes (female onset 22–25 yr better than male 18–24 yr). Remember immediate IM tranquilization vs. **weeks** for true antipsychotic effect, and **never combine IM olanzapine + IM lorazepam (<1 h)**.
 
-| <img src="../../../../Neuro-Psych/Other/Media/Schizophrenia-Spectrum.webp" width="330" alt="Schizophrenia-Spectrum"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Schizophrenia-Spectrum.webp" width="330" alt="Schizophrenia-Spectrum"> | <img src="../../../../Neuro-Psych/Other/Media/Antipsychotics-Pathways.webp" width="330" alt="Antipsychotics-Pathways"> |
 |---|---|
 | *DSM-5-TR schizophrenia spectrum duration cutoffs from Brief Psychotic to Schizophreniform to Schizophrenia.* | *Typical (D2) vs. atypical (5-HT2A + D2) effects across the four central dopaminergic pathways.* |
 
@@ -864,11 +864,11 @@ Positive symptoms reflect **mesolimbic DA hyperactivity** (~80% response), where
 | Aripiprazole / Ziprasidone / Lurasidone | Partial D2 (**aripiprazole**); weight-neutral | **Aripiprazole:** akathisia · Ziprasidone: QTc · Lurasidone: bipolar depression |
 | Xanomeline + Trospium (2024) | Central **M1/M4 agonist** + BBB-impermeable quaternary antimuscarinic | **Zero EPS/TD/prolactin/weight**; improves cognition; **CI urinary/gastric retention & narrow-angle glaucoma** |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Extrapyridymal-Effects.webp" width="330" alt="Extrapyridymal-Effects"> | <img src="../../../../Neuro-Psych/Other/Media/NMS.webp" width="330" alt="NMS"> |
 |---|---|
 | *EPS progression across acute dystonia (1–5 d), parkinsonism (5–30 d), akathisia (5–60 d), and tardive dyskinesia.* | *NMS emergency profile: lead-pipe rigidity, hyperthermia, autonomic instability, and ↑↑CK/myoglobinuria.* |
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../Neuro-Psych/Other/Media/SS-vs-NMS-symptoms-venn.webp" width="330" alt="SS-vs-NMS-symptoms-venn"> |
+| <img src="../../../../Neuro-Psych/Other/Media/SS-vs-NMS-drugs.webp" width="330" alt="SS-vs-NMS-drugs"> | <img src="../../../../Neuro-Psych/Other/Media/SS-vs-NMS-symptoms-venn.webp" width="330" alt="SS-vs-NMS-symptoms-venn"> |
 |---|---|
 | *Drug classes separating Serotonin Syndrome (SSRIs/MAOIs/linezolid/tramadol/meperidine) from NMS (D2 blockers).* | *Venn discriminator: hyperreflexia/clonus/↑BS (SS) vs. lead-pipe/hyporeflexia/↑↑CK (NMS).* |
 
@@ -911,7 +911,7 @@ flowchart LR
 |---|---|
 | *Alcohol withdrawal stages: tremor (6–36 h), seizures (6–48 h), hallucinosis (12–48 h), and fatal DTs (48–96 h / Day 5).* | *Acute thiamine-responsive Wernicke triad vs. chronic Korsakoff mammillary atrophy and confabulation.* |
 
-| <img src="../../../../Neuro-Psych/Other/Media/Opoid-Withdrawal.webp" width="330" alt="Opoid-Withdrawal"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Neuro-Psych/Other/Media/Opoid-Withdrawal.webp" width="330" alt="Opoid-Withdrawal"> | <img src="../../../../Neuro-Psych/Other/Media/Common-Withdrawal-symptoms.webp" width="330" alt="Common-Withdrawal-symptoms"> |
 |---|---|
 | *Opioid withdrawal physical autonomic peak (~72 h: mydriasis, piloerection, GI cramps) vs. months of craving.* | *Cross-class withdrawal comparison across lethal EtOH/BZD, opioid, stimulant, nicotine, and cannabis abstinence.* |
 
@@ -922,7 +922,7 @@ flowchart LR
 | Cocaine / Meth / MDMA | Diaphoretic sympathomimetic (**crack/ice RR 5**); cocaine blocks cardiac Na⁺ → wide VT & coronary MI; meth reverses DAT/NET/VMAT; MDMA 5-HT/rhabdo | **Cocaine:** EKG + O₂ + diazepam + hypertonic NaHCO₃ (avoid unopposed β-blockers); monitor suicidal crash |
 | PCP / LSD / Cannabis / K-2 / Anticholinergic | **PCP:** NMDA NAM, nystagmus, analgesia, violence · LSD: 5-HT2A · THC: adolescent IQ drop, ***TK1* psychosis, CHS hot showers · K-2: 100× CB1 · Anticholinergic:** dry flushed skin, ↓BS, urinary retention | Quiet room + benzos (**avoid antipsychotics in LSD**); capsaicin/haloperidol for CHS; fomepizole for methanol/ethylene glycol; physostigmine (**NEVER in TCA QRS >100 ms → NaHCO₃**) |
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Neuro-Psych/Other/Media/Amphetamines-MoA.webp" width="680" alt="Amphetamines-MoA">
 *Presynaptic stimulant contrast: amphetamines reverse DAT/NET/SERT and VMAT, whereas cocaine inhibits reuptake and blocks Na⁺ channels.*
 
 - **Maintenance & cessation drugs:** **Disulfiram** (ALDH, AUD), **Naltrexone** (μ blocker, OUD + AUD + obesity; 7–10 d opioid-free, check LFTs), **Acamprosate** (NMDA, **safest in cirrhosis**, renal), **Varenicline** (`α4β2` partial agonist — #1 smoking drug; counseling boosts quit rate 3% → up to 90%; smoking lowers **clozapine**). Retrograde endocannabinoids (**AEA, 2-AG** → CB1 Gi) underpin **dronabinol/nabilone**.
@@ -950,7 +950,7 @@ FND stems from **R TPJ** (top-down agency) and **insula** (bottom-up interocepti
 
 ### Suicide, Violence & New York Mental Health Statutes
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Neuro-Psych/Other/Media/Protective-suicide-factors.webp" width="680" alt="Protective-suicide-factors">
 *Internal and external protective factors weighed against acute and chronic suicide risk during SAFE-T and C-SRSS evaluation.*
 
 Suicide ranks **10th overall** (**2nd** ages 25–35, **3rd** ages 15–24; bimodal **65+/85+** = 25% of suicides; 7× trauma risk; 50% seen ≤1 mo pre-death). Use **C-SRSS**, **SAFE-T**, and **ICARE**: high risk → **admit**; moderate risk → discharge ONLY with **24/7 guardian**, verified next-day therapy, secured lethal means, and 988 plan. In violence emergencies (**past violence = #1**; mental illness **5% → 50%** w/ SUD + nonadherence; equal sex in prisons & schizophrenia), watch **aggressive acts** (pounding/throwing), score **MOAS (physical ×4)**, maintain **equal exit access** (never exit first), and monitor restrained patients for **rhabdomyolysis (CPK >14,000)**.

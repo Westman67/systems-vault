@@ -93,17 +93,17 @@ QRS/ST/T/QT), **[EKG Rate Determination](EKG%20Rate%20Determination.markdown)** 
 [Myocardial Ischemia and Infarction](Myocardial%20Ischemia%20and%20Infarction.markdown). Systematic read: **rhythm → rate → axis → intervals → ischemia by
 territory.**
 
-*(figure not included in the shared copy: Normal EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Normal%20EKG.webp" alt="Normal EKG">
 *A normal 12-lead EKG.*
 
-*(figure not included in the shared copy: Rhythm characteristics of common arrhythmias EKG chart.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Rhythm%20characteristics%20of%20common%20arrhythmias%20EKG%20chart.webp" alt="Rhythm characteristics of common arrhythmias EKG chart">
 *Cross-reference table — atrial rhythm, ventricular rhythm and AV-contraction ratio for every major arrhythmia covered in this module, from sinus tach/brady through AV block.*
 
-*(figure not included in the shared copy: Cardiac Action Potential vs EKG Graph.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20Action%20Potential%20vs%20EKG%20Graph.webp" alt="Cardiac Action Potential vs EKG Graph">
 *How each EKG deflection lines up with the ventricular action potential — phase 0 to the QRS, plateau to the ST segment, phase 3 to the T wave.*
 
 
-*(figure not included in the shared copy: ECG manifestations of cardiac action potentials.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20manifestations%20of%20cardiac%20action%20potentials.webp" alt="ECG manifestations of cardiac action potentials">
 *A fuller version separating the two AP types this vault already distinguishes — SA/AV node
 (pacemaker) AP driving the PR interval vs. ventricular myocyte AP driving QRS/ST/QT — with each
 ionic current phase labeled.*
@@ -114,27 +114,27 @@ ionic current phase labeled.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Normal%20Sinus%20Rhythm%20EKG.webp" width="900" alt="Normal Sinus Rhythm EKG">
 *Normal Sinus Rhythm.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20Cheat%20Sheet.webp" width="900" alt="EKG Cheat Sheet">
 *EKG Cheat Sheet.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Electrocardiogram.webp" width="900" alt="Electrocardiogram">
 *Conduction pathway, pacemaker hierarchy, ECG waves, intervals, and segments in one overview.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20interpretation%20algorithm%20EKG.webp" width="900" alt="ECG interpretation algorithm EKG">
 *Course-aligned supplemental visual — ECG interpretation algorithm.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20All.webp" width="900" alt="EKG All">
 *Supplemental reference — EKG All.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Tachycardia%20differential.webp" width="900" alt="Tachycardia differential">
 *Course-aligned supplemental visual — Tachycardia differential.*
 
 ## Supplemental normal-EKG description card
 
-*(figure not included in the shared copy: 650)*
+<img src="../../../../Cardiovascular/Other/Media/Schematic%20of%20normal%20ECG%20EKG%20description.webp" width="650" alt="Schematic of normal ECG EKG description">
 *Supplemental normal-EKG checklist; the C11 calibration, intervals, lead orientation, and normal tracing remain the complete foundation.*
 
 ## Retrieval prompts

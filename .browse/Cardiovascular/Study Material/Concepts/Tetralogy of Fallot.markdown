@@ -19,14 +19,14 @@ stenosis** → cyanotic neonate → **PGE₁ to maintain PDA patency** (ductal-d
 Illustrates fetal echocardiography and Doppler assessment of [stenosis](Valve%20Stenosis.markdown).
 **First Aid:** congenital heart disease pp. 304–305
 
-*(figure not included in the shared copy: echo-case-tof-color.webp)*
+<img src="../../../../Cardiovascular/Other/Media/echo-case-tof-color.webp" alt="echo-case-tof-color">
 *Neonatal echo with color flow in Tetralogy of Fallot with severe pulmonic stenosis.*
 
 See also [Ventricular Septal Defect](Ventricular%20Septal%20Defect.markdown), another congenital shunt lesion.
 
 ## Cardio Pictures supplement
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Tetralogy%20of%20Fallot.webp" width="900" alt="Tetralogy of Fallot">
 *Supplemental anatomy, CXR cue and PROVe component summary.*
 
 ## In Clinical Cardiology (C39)
@@ -35,7 +35,7 @@ C39 derives all four features from anterior conal-septal malalignment: RV outflo
 overriding aorta, and secondary RVH. Cyanosis severity is driven mainly by the degree of RV outflow
 obstruction. Associated 22q11.2 deletion/DiGeorge syndrome and right aortic arch are emphasized.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-078.webp" width="1400" alt="clinical-c39-slide-078">
 *C39 professor anatomy and conal-septal mechanism.*
 
 A hypercyanotic spell is treated by raising SVR and/or lowering PVR/reducing dynamic RVOT obstruction:
@@ -51,13 +51,13 @@ a small infant with restricted pulmonary flow.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Tet%20spell%20in%20TOF%20-%20Knee-to-chest%20positioning.webp" width="900" alt="Tet spell in TOF - Knee-to-chest positioning">
 *Supplemental Cardio Picture: Tet spell in TOF - Knee-to-chest positioning.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Tetralogy%20of%20Fallot%20%282%29.webp" width="900" alt="Tetralogy of Fallot (2)">
 *Supplemental Cardio Picture: Tetralogy of Fallot (2).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Tetralogy%20of%20Fallot%20copy.webp" width="900" alt="Tetralogy of Fallot copy">
 *Supplemental Cardio Picture: Tetralogy of Fallot.*
 
 <!-- cardio-pictures-2026-08-12:end -->

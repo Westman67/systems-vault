@@ -139,6 +139,143 @@ Death may result from local obstruction and respiratory failure, infection/cache
 | Virus | SARS-CoV-2 (“COVID”) | species | Comparator | Diffuse/bilateral viral pneumonia and ARDS comparator. | transcript pp. 45, 77 |
 | Fungus | *Aspergillus* | genus | Comparator | Aspergilloma colonizing a pre-existing cavity versus invasive aspergillosis in an immunosuppressed host. | transcript pp. 83–84 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Premature%20infant%20with%20respiratory%20distress%20-%20RLS%20p2.webp" width="720" alt="Premature infant with respiratory distress - RLS p2">
+> *P39 RLS, PDF p. 2 · Premature infant with respiratory distress*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Hyaline%20membrane%20disease%20-%20RLS%20p4.webp" width="720" alt="Hyaline membrane disease - RLS p4">
+> *P39 RLS, PDF p. 4 · Hyaline membrane disease*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Alveolar%20collapse%20with%20hyaline%20membranes%20-%20RLS%20p6.webp" width="720" alt="Alveolar collapse with hyaline membranes - RLS p6">
+> *P39 RLS, PDF p. 6 · Alveolar collapse with hyaline membranes*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Immature%20type%20II%20pneumocytes%20and%20surfactant%20deficiency%20-%20RLS%20p8.webp" width="720" alt="Immature type II pneumocytes and surfactant deficiency - RLS p8">
+> *P39 RLS, PDF p. 8 · Immature type II pneumocytes and surfactant deficiency*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Neonatal%20respiratory%20distress%20syndrome%20-%20RLS%20p10.webp" width="720" alt="Neonatal respiratory distress syndrome - RLS p10">
+> *P39 RLS, PDF p. 10 · Neonatal respiratory distress syndrome*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Diffuse%20ground-glass%20neonatal%20RDS%20-%20RLS%20p11.webp" width="720" alt="Diffuse ground-glass neonatal RDS - RLS p11">
+> *P39 RLS, PDF p. 11 · Diffuse ground-glass neonatal RDS*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Airless%20heavy%20dark-red%20neonatal%20lung%20-%20RLS%20p12.webp" width="720" alt="Airless heavy dark-red neonatal lung - RLS p12">
+> *P39 RLS, PDF p. 12 · Airless heavy dark-red neonatal lung*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Dextrocardia%2C%20congenital%20diaphragmatic%20hernia%2C%20and%20bilateral%20pneumothorax%20-%20RLS%20p13.webp" width="720" alt="Dextrocardia, congenital diaphragmatic hernia, and bilateral pneumothorax - RLS p13">
+> *P39 RLS, PDF p. 13 · Dextrocardia, congenital diaphragmatic hernia, and bilateral pneumothorax*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Bronchopulmonary%20dysplasia%20-%20RLS%20p16.webp" width="720" alt="Bronchopulmonary dysplasia - RLS p16">
+> *P39 RLS, PDF p. 16 · Bronchopulmonary dysplasia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Diffuse%20alveolar%20damage%20-%20RLS%20p19.webp" width="720" alt="Diffuse alveolar damage - RLS p19">
+> *P39 RLS, PDF p. 19 · Diffuse alveolar damage*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Diffuse%20alveolar%20damage%20components%20-%20RLS%20p21.webp" width="720" alt="Diffuse alveolar damage components - RLS p21">
+> *P39 RLS, PDF p. 21 · Diffuse alveolar damage components*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Increased-permeability%20alveolar%20injury%20-%20RLS%20p22.webp" width="720" alt="Increased-permeability alveolar injury - RLS p22">
+> *P39 RLS, PDF p. 22 · Increased-permeability alveolar injury*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/ARDS%20diffuse%20bilateral%20opacities%20-%20RLS%20p24.webp" width="720" alt="ARDS diffuse bilateral opacities - RLS p24">
+> *P39 RLS, PDF p. 24 · ARDS diffuse bilateral opacities*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/ARDS%20diffuse%20bilateral%20opacities%20-%20RLS%20p25.webp" width="720" alt="ARDS diffuse bilateral opacities - RLS p25">
+> *P39 RLS, PDF p. 25 · ARDS diffuse bilateral opacities*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Cardiogenic%20edema%2C%20pleural%20effusion%2C%20and%20pulmonary%20contusion%20-%20RLS%20p26.webp" width="720" alt="Cardiogenic edema, pleural effusion, and pulmonary contusion - RLS p26">
+> *P39 RLS, PDF p. 26 · Cardiogenic edema, pleural effusion, and pulmonary contusion*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Recent%20and%20organized%20pulmonary%20thromboembolism%20-%20RLS%20p31.webp" width="720" alt="Recent and organized pulmonary thromboembolism - RLS p31">
+> *P39 RLS, PDF p. 31 · Recent and organized pulmonary thromboembolism*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Pulmonary%20arteries%20adjacent%20to%20airways%20-%20RLS%20p33.webp" width="720" alt="Pulmonary arteries adjacent to airways - RLS p33">
+> *P39 RLS, PDF p. 33 · Pulmonary arteries adjacent to airways*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Recent%20versus%20organized%20thromboembolism%20-%20RLS%20p34.webp" width="720" alt="Recent versus organized thromboembolism - RLS p34">
+> *P39 RLS, PDF p. 34 · Recent versus organized thromboembolism*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Saddle%20and%20branch%20pulmonary%20emboli%20on%20CT%20angiography%20-%20RLS%20p36.webp" width="720" alt="Saddle and branch pulmonary emboli on CT angiography - RLS p36">
+> *P39 RLS, PDF p. 36 · Saddle and branch pulmonary emboli on CT angiography*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Hampton%20hump%20from%20pulmonary%20embolism%20-%20RLS%20p37.webp" width="720" alt="Hampton hump from pulmonary embolism - RLS p37">
+> *P39 RLS, PDF p. 37 · Hampton hump from pulmonary embolism*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Patchy%20confluent%20bronchopneumonia%20-%20RLS%20p42.webp" width="720" alt="Patchy confluent bronchopneumonia - RLS p42">
+> *P39 RLS, PDF p. 42 · Patchy confluent bronchopneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Suppurative%20bronchopneumonia%20-%20RLS%20p43.webp" width="720" alt="Suppurative bronchopneumonia - RLS p43">
+> *P39 RLS, PDF p. 43 · Suppurative bronchopneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Extensive%20bronchopneumonia%20with%20confluent%20areas%20-%20RLS%20p45.webp" width="720" alt="Extensive bronchopneumonia with confluent areas - RLS p45">
+> *P39 RLS, PDF p. 45 · Extensive bronchopneumonia with confluent areas*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Bronchopneumonia%20radiographic%20pattern%20-%20RLS%20p47.webp" width="720" alt="Bronchopneumonia radiographic pattern - RLS p47">
+> *P39 RLS, PDF p. 47 · Bronchopneumonia radiographic pattern*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Bronchopneumonia%20-%20RLS%20p48.webp" width="720" alt="Bronchopneumonia - RLS p48">
+> *P39 RLS, PDF p. 48 · Bronchopneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Round%20pneumonia%20-%20RLS%20p49.webp" width="720" alt="Round pneumonia - RLS p49">
+> *P39 RLS, PDF p. 49 · Round pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Mycoplasma%20pneumonia%20-%20RLS%20p50.webp" width="720" alt="Mycoplasma pneumonia - RLS p50">
+> *P39 RLS, PDF p. 50 · Mycoplasma pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Miliary%20tuberculosis%20-%20RLS%20p51.webp" width="720" alt="Miliary tuberculosis - RLS p51">
+> *P39 RLS, PDF p. 51 · Miliary tuberculosis*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/CHF%20with%20cardiomegaly%20and%20pulmonary%20edema%20-%20RLS%20p52.webp" width="720" alt="CHF with cardiomegaly and pulmonary edema - RLS p52">
+> *P39 RLS, PDF p. 52 · CHF with cardiomegaly and pulmonary edema*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Aspiration%20pneumonia%20-%20RLS%20p54.webp" width="720" alt="Aspiration pneumonia - RLS p54">
+> *P39 RLS, PDF p. 54 · Aspiration pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Post-pneumonic%20lung%20abscess%20-%20RLS%20p55.webp" width="720" alt="Post-pneumonic lung abscess - RLS p55">
+> *P39 RLS, PDF p. 55 · Post-pneumonic lung abscess*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Lung%20abscess%20with%20air-fluid%20level%20-%20RLS%20p57.webp" width="720" alt="Lung abscess with air-fluid level - RLS p57">
+> *P39 RLS, PDF p. 57 · Lung abscess with air-fluid level*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Necrotizing%20and%20organizing%20pneumonia%20-%20RLS%20p60.webp" width="720" alt="Necrotizing and organizing pneumonia - RLS p60">
+> *P39 RLS, PDF p. 60 · Necrotizing and organizing pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Loculated%20empyema%20-%20RLS%20p61.webp" width="720" alt="Loculated empyema - RLS p61">
+> *P39 RLS, PDF p. 61 · Loculated empyema*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Centriacinar%20emphysema%20-%20RLS%20p62.webp" width="720" alt="Centriacinar emphysema - RLS p62">
+> *P39 RLS, PDF p. 62 · Centriacinar emphysema*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Centriacinar%20emphysema%20-%20RLS%20p65.webp" width="720" alt="Centriacinar emphysema - RLS p65">
+> *P39 RLS, PDF p. 65 · Centriacinar emphysema*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Centriacinar%20emphysema%20-%20RLS%20p66.webp" width="720" alt="Centriacinar emphysema - RLS p66">
+> *P39 RLS, PDF p. 66 · Centriacinar emphysema*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Centriacinar%20emphysema%20with%20superimposed%20pneumonia%20-%20RLS%20p67.webp" width="720" alt="Centriacinar emphysema with superimposed pneumonia - RLS p67">
+> *P39 RLS, PDF p. 67 · Centriacinar emphysema with superimposed pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Pneumothorax%20-%20RLS%20p68.webp" width="720" alt="Pneumothorax - RLS p68">
+> *P39 RLS, PDF p. 68 · Pneumothorax*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Necrotic%20invasive%20lung%20carcinoma%20-%20RLS%20p71.webp" width="720" alt="Necrotic invasive lung carcinoma - RLS p71">
+> *P39 RLS, PDF p. 71 · Necrotic invasive lung carcinoma*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Squamous%20cell%20carcinoma%20-%20RLS%20p72.webp" width="720" alt="Squamous cell carcinoma - RLS p72">
+> *P39 RLS, PDF p. 72 · Squamous cell carcinoma*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Squamous%20cell%20carcinoma%20of%20the%20right%20upper%20lobe%20-%20RLS%20p74.webp" width="720" alt="Squamous cell carcinoma of the right upper lobe - RLS p74">
+> *P39 RLS, PDF p. 74 · Squamous cell carcinoma of the right upper lobe*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Right-upper-lobe%20lung%20carcinoma%20-%20RLS%20p75.webp" width="720" alt="Right-upper-lobe lung carcinoma - RLS p75">
+> *P39 RLS, PDF p. 75 · Right-upper-lobe lung carcinoma*
+>
+> <img src="../../../Pulmonary/Other/Media/P39/Golden%20S%20sign%20from%20an%20obstructing%20lung%20mass%20-%20RLS%20p76.webp" width="720" alt="Golden S sign from an obstructing lung mass - RLS p76">
+> *P39 RLS, PDF p. 76 · Golden S sign from an obstructing lung mass*
+
 ## Emphasized Exam Content
 <!-- exam-guidance:P39:emphasized:start -->
 - <!-- emphasis-id:P39-EMPH-01 --> Recognize hyaline membranes with alveolar collapse in premature-neonatal RDS and acute DAD/ARDS in the appropriate setting.
@@ -152,6 +289,6 @@ Death may result from local obstruction and respiratory failure, infection/cache
 No explicit “not tested,” “do not memorize,” or “background only” boundary was stated for P39.
 
 ## Related
-- *(figure not included in the shared copy: P39 clinicopathologic flow)*
+- [P39 clinicopathologic flow](../../../Pulmonary/Study%20Material/Diagrams/P39%20Clinicopathologic%20Image%20Interpretation%20Flow.webp)
 - [Pulmonary organism synthesis](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown)

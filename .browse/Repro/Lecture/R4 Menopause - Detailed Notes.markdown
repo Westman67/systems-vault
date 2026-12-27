@@ -36,7 +36,7 @@
     - At puberty there are about **400,000**
     - Atresia (follicle degeneration) causes a large loss of follicles and oocytes (immature egg cells)
 
-<img src="../../../Repro/Other/Media/3rd%20Party/R1/Primary%20oocytes%20as%20ovarian%20reserve%20-%20Pearl.webp" width="620" alt="Primary oocytes as ovarian reserve - Pearl">
+<img src="../../../Repro/Other/Media/3rd%20Party/R4/Primary%20oocytes%20as%20ovarian%20reserve%20-%20Pearl.webp" width="620" alt="Primary oocytes as ovarian reserve - Pearl">
 
 *3rd Party, R4 · Pearl · Primary oocytes as ovarian reserve*
 
@@ -205,7 +205,7 @@ flowchart TD
 | **Fallopian tubes** | Shrinkage in length<br>Loss of ciliated epithelia and mucosa contributes to loss of fertility |
 | **Vagina** | Loss of elasticity and shortening in length<br>Reduced vaginal secretions and thinning of the epithelial lining<br>These raise the risk of tears, bleeding, and infection |
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R4/Physiological%20Changes%20in%20Female%20Reproductive%20Tract%20-%20Diagram.webp" width="620" alt="Physiological Changes in Female Reproductive Tract - Diagram">
 
 *Lecture Slides Photos, R4 · Physiological changes in the female reproductive tract, RLS p. 9*
 
@@ -238,15 +238,15 @@ flowchart TD
 
 *Sources RLS p. 10, Lecture Slides p. 10, transcript p. 3*
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R4/Menopausal%20changes%20due%20to%20decreased%20estrogen%20-%20Diagram.webp" width="520" alt="Menopausal changes due to decreased estrogen - Diagram">
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R4/Menopause%20clinical%20features%20-%20Diagram.webp" width="620" alt="Menopause clinical features - Diagram">
 
 *3rd Party, R4 · Diagram · Menopause clinical features*
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R4/Menopause%20-%20Table.webp" width="520" alt="Menopause - Table">
 
 *3rd Party, R4 · Table · Menopause*
 
@@ -371,7 +371,7 @@ flowchart TD
 
 - **Hormone therapy is not effective in treating cardiovascular disease or dementia**
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R4/Hormone%20replacement%20therapy%20table%20-%20Diagram.webp" width="620" alt="Hormone replacement therapy table - Diagram">
 
 *3rd Party, R4 · Table · Hormone replacement therapy, adds cardiovascular risk wording beyond R4*
 
@@ -381,11 +381,11 @@ flowchart TD
 
 *Sources RLS p. 16, Lecture Slides p. 16, transcript p. 6*
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R4/Treatment%20of%20menopause%20-%20Algorithm.webp" width="440" alt="Treatment of menopause - Algorithm">
 
 *3rd Party, R4 · Algorithm · Treatment of menopause*
 
-<img src="../../../Repro/Other/Media/3rd%20Party/R1/Estrogen%20and%20thrombosis%20risk%20-%20Pearl.webp" width="620" alt="Estrogen and thrombosis risk - Pearl">
+<img src="../../../Repro/Other/Media/3rd%20Party/R4/Estrogen%20and%20thrombosis%20risk%20-%20Pearl.webp" width="620" alt="Estrogen and thrombosis risk - Pearl">
 
 *3rd Party, R4 · Pearl · Estrogen and thrombosis risk*
 

@@ -34,7 +34,7 @@ Primary CNS tumors divide by origin into neural tube (gliomas, glioneuronal, neu
 - Adult-type diffuse glioma molecular algorithm: IDH1/2 splits the pathway first. Normally IDH converts isocitrate to α-ketoglutarate; mutant IDH produces **2-hydroxyglutarate**, competitively inhibiting KDM histone demethylases and TET DNA hydroxylases to drive **G-CIMP hypermethylation** (better survival than IDH-wildtype). From there, **1p/19q codeletion** (unbalanced translocation; mutually exclusive with ATRX/TP53) defines **oligodendroglioma** (making "mixed astro-oligodendroglioma" obsolete). **ATRX loss / TP53 mutation** without 1p/19q defines **IDH-mutant astrocytoma** (grade 2 = uniform separated nuclei clustering unlike reactive astrocytes; grade 3 = higher cellularity, multinucleation, mitoses without necrosis/MVP; grade 4 = **CDKN2A/2B homozygous deletion**, necrosis, or microvascular endothelial hyperplasia).
 - IDH-wildtype molecular overrides: Any IDH-wildtype diffuse glioma showing necrosis or "glomeruloid" microvascular proliferation (or **perinecrotic palisading**) is **GBM, grade 4**—and even histologically low-grade IDH-wildtype tumors become GBM, grade 4 if they carry **TERT promoter mutation**, **EGFR amplification**, or **+7/−10** (+7 oncogene / −10 *PTEN*). Diffuse infiltration precludes curative resection (palliative debulking only; ~98% survive ≤2 yr), making pre-treatment **MGMT promoter methylation** (blocks DNA alkylation repair → better **temozolomide** response) essential. Conversely, **MYB-mutant** IDH-wildtype diffuse gliomas remain grade 1.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Coronal-brain.webp" width="740" alt="Coronal-brain">
 
 *Coronal brain landmarks mapping key tumor niches: corpus callosum (butterfly GBM), septum pellucidum/lateral ventricle (central neurocytoma), third ventricle/hypothalamus (craniopharyngioma and midline germ cell tumors), and cortical gray/white matter.*
 
@@ -69,6 +69,13 @@ Primary CNS tumors divide by origin into neural tube (gliomas, glioneuronal, neu
 - Primary CNS lymphoma (PCNSL): Older adults or immunocompromised (HIV/AIDS); cerebral hemispheres grossly mimicking diffuse glioma. Usually **CD20+ DLBCL** (T-cell in immunodeficient hosts) showing **angiocentric vessel cuffing** at tumor margins; special variants include en plaque marginal zone lymphoma (meningioma mimic) and intravascular lymphoma (occluding lumens → edema/reactive gliosis).
 - Craniopharyngioma vs. CNS germ cell tumors: Craniopharyngioma (suprasellar, partly cystic, from **Rathke pouch** remnants) mirrors odontogenic **ameloblastoma** histologically (palisaded periphery, stellate reticulum, keratin pearls, marginal brain invasion). Germ cell tumors (young patients, higher Asian incidence, midline pineal/3rd ventricle/hypothalamus from arrested yolk-sac migration) include **germinoma** (polygonal flat-sided cells, clear cytoplasm, **PLAP+ / OCT3/4+**, **exquisitely radiosensitive/curable**), teratoma (all 3 germ layers; rare monodermal ovarian ependymoma), choriocarcinoma (hemorrhagic, **β-hCG+**), yolk sac tumor (**AFP+**, Schiller-Duval bodies), and embryonal carcinoma (OCT3/4+, CD30+).
 - Brain metastases: Most common CNS tumors nationally (**lung > breast > kidney > melanoma > colorectal**); immune evasion lets circulating tumor cells establish an immunosuppressive CNS niche. Classically **multiple, sharply demarcated** nodules (vs. imperceptibly infiltrating gliomas); **melanoma** shows disproportionate CNS tropism and black hemorrhagic gross appearance, while breast cancer classically drives leptomeningeal carcinomatosis.
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Metastases and NF2 cues:** hematogenous brain metastases most often arise from lung, breast, melanoma, renal cell carcinoma, and GI primaries and typically localize supratentorially. NF2 results from mutation of the merlin gene on chromosome 22 (cytoskeletal contact inhibition). *(FA Cases Neuro p.57, p.73)*
 
 ## Navigation
 

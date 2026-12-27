@@ -37,7 +37,7 @@ First reported in 1906, AD affects 4–5 million Americans (~$1 trillion annuall
 | APP | **Chromosome 21** (>50 mutations or *dup-APP*); excess amyloid precursor | 45–60 yr; **trisomy 21 (Down syndrome)** nearly universally develops AD |
 | PSEN2 | >30 mutations; altered γ-secretase processing | 40–70 yr |
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Alzheimers-patho.webp" width="740" alt="Alzheimers-patho">
 
 *Coronal MRI showing temporal/hippocampal atrophy and ventricular expansion alongside microtubule destabilization by hyperphosphorylated tau tangles and extracellular Aβ plaques.*
 

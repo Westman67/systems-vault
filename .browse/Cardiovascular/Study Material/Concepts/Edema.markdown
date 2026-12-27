@@ -112,7 +112,7 @@ cirrhosis also producing **ascites** by portal hypertension, making it the one c
 > Prolonged sweating, vomiting or diarrhea **raise π<sub>c</sub>**, drawing fluid **into** the capillary — which is
 > why *"prolonged sweating"* is the wrong answer to practice Q5.
 
-*(figure not included in the shared copy: lymph-edema-types.webp)*
+<img src="../../../../Cardiovascular/Other/Media/lymph-edema-types.webp" alt="lymph-edema-types">
 *Venous vs. inflammatory edema pathways.*
 
 ## Cardio Pictures visual atlas
@@ -122,7 +122,7 @@ cirrhosis also producing **ascites** by portal hypertension, making it the one c
 >
 > Supplemental visual from `Other/Cardio Pictures`; C6 and C7 remain authoritative for Starling forces and lymphatic physiology.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Generalized%20Edema%20Flowchart.webp" width="900" alt="Generalized Edema Flowchart">
 *A practical sequence: distinguish overfill from underfill physiology, then localize the dominant Starling-force, permeability or lymphatic mechanism.*
 
 ## Appears in

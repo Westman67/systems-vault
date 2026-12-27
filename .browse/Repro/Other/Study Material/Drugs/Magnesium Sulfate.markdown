@@ -15,7 +15,7 @@ It also acts on the cerebral endothelium, where lower cell calcium blocks endoth
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R21/Magnesium%20Sulfate%20Anticonvulsant%20Mechanism%20of%20Action%20-%20Diagram.webp" width="480" alt="Magnesium Sulfate Anticonvulsant Mechanism of Action - Diagram">
 
 *Lecture Slides Photos, R21 · Anticonvulsant action of magnesium sulfate, RLS p. 61*
 

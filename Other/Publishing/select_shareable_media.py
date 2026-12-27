@@ -10,16 +10,16 @@ MEDIA_EXT = {".webp", ".png", ".jpg", ".jpeg", ".gif", ".svg"}
 
 def include_note(path: Path) -> bool:
     rel = path.relative_to(ROOT).as_posix()
-    name = path.name
-    return (
-        name.endswith(" Hub.md")
-        or name.endswith("Comprehensive Study Guide.md")
-        or name.endswith("Emphasized Exam Content.md")
-        or name.endswith("Lectures in One Minute.md")
-        or "Condition Comparators" in name
-        or "Conditions Quick HY Review" in name
-        or "/Study Material/Conditions/Comparator/" in f"/{rel}"
-    )
+    parts = set(path.parts)
+    if parts & {".git", ".browse", ".site", ".obsidian", ".claudian", "node_modules"}:
+        return False
+    if "/Other/Production/" in f"/{rel}" or rel.startswith("Other/"):
+        return False
+    if path.name in {"AGENTS.md", "CLAUDE.md", "README.md", "SOURCES.md"}:
+        return False
+    if ".excalidraw" in path.name.lower():
+        return False
+    return True
 
 
 def main() -> int:
@@ -35,10 +35,10 @@ def main() -> int:
 
     selected = set()
     unresolved = set()
-    notes = [p for p in ROOT.rglob("*.md") if include_note(p) and ".browse" not in p.parts]
+    notes = [p for p in ROOT.rglob("*.md") if include_note(p)]
     for note in notes:
         text = note.read_text(encoding="utf-8", errors="replace")
-        for target in re.findall(r"!\[\[([^\]|#]+)", text):
+        for target in re.findall(r"!?\[\[([^\]|#]+)", text):
             target = target.replace("\\", "").strip()
             if Path(target).suffix.lower() not in MEDIA_EXT:
                 continue

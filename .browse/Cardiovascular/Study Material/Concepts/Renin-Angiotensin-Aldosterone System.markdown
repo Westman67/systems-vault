@@ -67,13 +67,13 @@ II then: **vasoconstriction → ↑TPR → ↑BP** (acute); **→ aldosterone �
 ↑water reabsorption → ↑CBV → ↑VR → ↑BP** (hours–days). Opposed by [Pressure Natriuresis](Pressure%20Natriuresis.markdown) and
 [ANP](Atrial%20Natriuretic%20Peptide.markdown); one of the C 111 mediators.
 
-*(figure not included in the shared copy: bp-raas.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-raas.webp" alt="bp-raas">
 *The renin-angiotensin-aldosterone system — the volume/vasoconstriction axis of long-term BP control.*
 
-*(figure not included in the shared copy: RAAS Feedback and Stim.webp)*
+<img src="../../../../Cardiovascular/Other/Media/RAAS%20Feedback%20and%20Stim.webp" alt="RAAS Feedback and Stim">
 *Renal stimuli for renin release, and the RAAS feedback loop.*
 
-*(figure not included in the shared copy: RAAS.webp)*
+<img src="../../../../Cardiovascular/Other/Media/RAAS.webp" alt="RAAS">
 *The full renin-angiotensin-aldosterone cascade, end to end.*
 
 ## In Cardiovascular Pharmacology (C19)
@@ -111,9 +111,9 @@ inhibitors all cause it, as do NSAIDs and beta blockers (both reduce renin relea
 See C19-1 - RAAS Pharmacology for the full lecture detail, including the RALES/EPHESUS trial
 evidence and worked practice questions.
 
-*(figure not included in the shared copy: c19-raas-hyperkalemia-pathway.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c19-raas-hyperkalemia-pathway.webp" alt="c19-raas-hyperkalemia-pathway">
 
-*(figure not included in the shared copy: Renin-angiotensin-aldosterone system & antihypertensives.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Renin-angiotensin-aldosterone%20system%20%26%20antihypertensives.webp" alt="Renin-angiotensin-aldosterone system & antihypertensives">
 *Where each antihypertensive class intervenes, including beta-blockers' often-overlooked effect: blocking renal sympathetic stimulation of renin release.*
 *RAAS drug sites and the collecting-duct mechanism linking pathway blockade to hyperkalemia.*
 
@@ -124,7 +124,7 @@ evidence and worked practice questions.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Renin-angiotensin-aldosterone%20system%20flowchart.webp" width="900" alt="Renin-angiotensin-aldosterone system flowchart">
 *Course-aligned supplemental visual — Renin-angiotensin-aldosterone system flowchart.*
 
 

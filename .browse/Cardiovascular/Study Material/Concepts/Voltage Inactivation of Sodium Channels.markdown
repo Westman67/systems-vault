@@ -32,7 +32,7 @@ Two consequences run through the whole series:
    depolarized converts [fast APs](Fast%20Response%20Action%20Potential.markdown) into
    [slow APs](Slow%20Response%20Action%20Potential.markdown), and slow APs conduct slowly.
 
-*(figure not included in the shared copy: elec-ionic-currents-ap.webp)*
+<img src="../../../../Cardiovascular/Other/Media/elec-ionic-currents-ap.webp" alt="elec-ionic-currents-ap">
 *The ionic currents that build each phase of the ventricular action potential, including INa inactivation.*
 
 ## Appears in

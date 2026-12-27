@@ -32,10 +32,10 @@ parallel**, keeping RVR constant.
 > pressure and cardiac afterload; RVR is the **venous-side** resistance in the VR equation. Arteriolar tone
 > changes VR mainly through **[PVP](Peripheral%20Venous%20Pressure.markdown)**, not by changing RVR.
 
-*(figure not included in the shared copy: CV Function Curve Exercise or Upward-Shift.webp)*
+<img src="../../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Exercise%20or%20Upward-Shift.webp" alt="CV Function Curve Exercise or Upward-Shift">
 *A parallel shift of the venous return curve — its slope is set by 1/RVR.*
 
-*(figure not included in the shared copy: CV Function Curve Decreased VR.webp)*
+<img src="../../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreased%20VR.webp" alt="CV Function Curve Decreased VR">
 *Decreased venous return shifts the vascular function curve — its slope reflects RVR.*
 
 ## Appears in

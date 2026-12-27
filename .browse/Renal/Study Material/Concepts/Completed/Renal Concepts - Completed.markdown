@@ -124,11 +124,11 @@ flowchart LR
     - A negative molecule is not automatically excluded at every size
 - The lecturer's cue does not establish that every listed molecular constituent or dimensional value was separately declared testable
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R1.1%20Slide%20007%20-%20Glomerular%20Filtration%20Barrier%20Layers.webp" width="620" alt="R1.1 Slide 007 - Glomerular Filtration Barrier Layers">
 
 *Lecture Slides Photos, R1 · Glomerular filtration barrier layers*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R1.1%20Slide%20008%20-%20Glomerular%20Filtration%20Barrier%20Size%20and%20Charge%20Selectivity.webp" width="620" alt="R1.1 Slide 008 - Glomerular Filtration Barrier Size and Charge Selectivity">
 
 *Lecture Slides Photos, R1 · Size and charge selectivity of the glomerular filtration barrier*
 
@@ -260,11 +260,11 @@ $$
 - The lecturer prioritizes **the equivalent plasma-volume meaning and checking units** over formula recitation
 - The 180 L/day table gives Na⁺ filtered load 25,200 mmol/day, excretion 150, and net reabsorption 25,050 or **99.4%**
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R3%20Slide%20016%20-%20Clearance%20Criteria%20for%20Measuring%20GFR.webp" width="620" alt="R3 Slide 016 - Clearance Criteria for Measuring GFR">
 
 *Lecture Slides Photos, R3 · Clearance criteria for measuring GFR*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R3%20Slide%20018%20-%20Clearance%20Change%20with%20Tubular%20Reabsorption.webp" width="620" alt="R3 Slide 018 - Clearance Change with Tubular Reabsorption">
 
 *Lecture Slides Photos, R3 · Clearance change with tubular reabsorption*
 
@@ -321,7 +321,7 @@ $$
     - With hematocrit 0.60, RBF is **1,250 mL/min**
     - These are printed-data results, not reference ranges
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R4%20Slide%20006%20-%20Renal%20Plasma%20Flow%20and%20PAH%20Clearance.webp" width="620" alt="R4 Slide 006 - Renal Plasma Flow and PAH Clearance">
 
 *Lecture Slides Photos, R4 · Renal plasma flow and PAH clearance*
 
@@ -576,7 +576,7 @@ flowchart LR
 | **Later PT Cl⁻ gradient** | Earlier water and HCO₃⁻ removal concentrates luminal Cl⁻, favoring paracellular Cl⁻ movement, and K⁺ also follows water by solvent drag |
 | **Apical SGLT1/2, basolateral GLUT1/2** | Nearly complete normal glucose reabsorption, with finite apical capacity |
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R6%20Slide%20028%20-%20Glucose%20Filtration%20Reabsorption%20and%20Excretion%20Curves.webp" width="620" alt="R6 Slide 028 - Glucose Filtration Reabsorption and Excretion Curves">
 
 *Lecture Slides Photos, R6 · Glucose filtration, reabsorption, and excretion curves*
 
@@ -618,7 +618,7 @@ flowchart LR
     - Water can then move out by osmosis
 - **Without the gradient, ADH-induced permeability alone cannot maximize concentration**
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R7%20Slide%20006%20-%20Countercurrent%20Mechanism%20and%20Medullary%20Osmotic%20Gradient.webp" width="620" alt="R7 Slide 006 - Countercurrent Mechanism and Medullary Osmotic Gradient">
 
 *Lecture Slides Photos, R7 · Countercurrent mechanism and medullary osmotic gradient*
 
@@ -677,7 +677,7 @@ flowchart LR
 
 *Schematic · ADH–V₂–cAMP–AQP2 pathway*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R8%20Slide%20009%20-%20Antidiuretic%20Hormone%20Mechanism%20in%20Principal%20Cells.webp" width="620" alt="R8 Slide 009 - Antidiuretic Hormone Mechanism in Principal Cells">
 
 *Lecture Slides Photos, R8 · Antidiuretic hormone mechanism in principal cells*
 
@@ -798,7 +798,7 @@ flowchart LR
 
 *Schematic · aldosterone to ENaC survival and K⁺ secretion*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R8%20Slide%20006%20-%20Aldosterone%20Mechanism%20in%20Principal%20Cells.webp" width="620" alt="R8 Slide 006 - Aldosterone Mechanism in Principal Cells">
 
 *Lecture Slides Photos, R8 · Aldosterone mechanism in principal cells*
 
@@ -946,7 +946,7 @@ flowchart TD
     - This is the course's simplified electrical model
 - **Amiloride blocks ENaC directly, and spironolactone acts upstream through aldosterone antagonism**, as clarified by the annotated slides
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R7%20Slide%20019%20-%20Diuretic%20Effects%20on%20Potassium%20and%20Acid%20Base%20Balance.webp" width="700" alt="R7 Slide 019 - Diuretic Effects on Potassium and Acid Base Balance">
 
 *Lecture Slides Photos, R7 · Why loops, thiazides, and the Bartter, Gitelman, and Liddle syndromes cause hypokalemia and metabolic alkalosis*
 
@@ -1258,7 +1258,7 @@ $$
 
 *Lecture Slides Photos, R30 · Proximal bicarbonate reclamation schematic*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R9%20Slide%20022%20-%20Renal%20Ammonia%20and%20Ammonium%20Generation.webp" width="620" alt="R9 Slide 022 - Renal Ammonia and Ammonium Generation">
 
 *Lecture Slides Photos, R9 · Renal ammonia and ammonium generation*
 

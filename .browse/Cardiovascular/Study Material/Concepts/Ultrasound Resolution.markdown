@@ -15,7 +15,7 @@
 
 The core trade-off in choosing a transducer; rests on [Ultrasound Physics](Ultrasound%20Physics.markdown).
 
-*(figure not included in the shared copy: echo-axial-lateral-resolution.webp)*
+<img src="../../../../Cardiovascular/Other/Media/echo-axial-lateral-resolution.webp" alt="echo-axial-lateral-resolution">
 *Axial resolution improves with frequency; lateral resolution is best in the near field.*
 
 ## Appears in

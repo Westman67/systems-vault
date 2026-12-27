@@ -30,6 +30,11 @@ This page synthesizes [R15](../../../Lecture/R15%20Urinalysis%20-%20Detailed%20N
 
 *Acute ureteral stone passage:* **Noncontrast CT** is preferred; **[Tamsulosin](../../../Other/Study%20Material/Drugs/Renal%20-%20Tamsulosin.markdown)** eases passage/stent symptoms (never substitutes for urgent drainage if infected); **ESWL "rule of 9s"** predicts poor shockwave fragmentation when skin-to-stone >9 cm, density >900 HU, or lower-pole >9 mm.
 
+### Supplemental calcium phosphate microscopy
+
+<img src="../../../../../Renal/Other/Media/Step%20References/Calcium%20phosphate%20crystals%20-%20Urine%20Microscopy.webp" width="330" alt="Calcium phosphate crystals - Urine Microscopy">
+*The Complete USMLE Step 1 Guide, PDF p. 241 · Calcium phosphate crystal image. Lecture context: R15 Urinalysis RLS pp. 29–33.*
+
 ## 2. Matrix of renal masses & urinary tract malignancies (R28 / R29 / R34)
 
 | Lesion | Origin, histology & genetics | Imaging & syndromic clues | Clinical behavior & discriminators | Lecture |

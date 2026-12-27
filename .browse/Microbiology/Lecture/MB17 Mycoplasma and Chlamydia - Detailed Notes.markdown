@@ -84,3 +84,23 @@
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB17/ID%26HD%2068%20-%20Mycoplasma%20%26%20Chlamydia%20-%20p12.webp" width="720" alt="ID&HD 68 - Mycoplasma & Chlamydia - p12">
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 12*
+>
+> <img src="../../../Microbiology/Other/Media/MB17/ID%26HD%2068%20-%20Mycoplasma%20%26%20Chlamydia%20-%20p11.webp" width="720" alt="ID&HD 68 - Mycoplasma & Chlamydia - p11">
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 11*
+>
+> <img src="../../../Microbiology/Other/Media/MB17/ID%26HD%2068%20-%20Mycoplasma%20%26%20Chlamydia%20-%20p10.webp" width="720" alt="ID&HD 68 - Mycoplasma & Chlamydia - p10">
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 10*
+>
+> <img src="../../../Microbiology/Other/Media/MB17/ID%26HD%2068%20-%20Mycoplasma%20%26%20Chlamydia%20-%20p9.webp" width="720" alt="ID&HD 68 - Mycoplasma & Chlamydia - p9">
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 9*
+>
+> <img src="../../../Microbiology/Other/Media/MB17/ID%26HD%2068%20-%20Mycoplasma%20%26%20Chlamydia%20-%20p4.webp" width="720" alt="ID&HD 68 - Mycoplasma & Chlamydia - p4">
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 4*

@@ -29,11 +29,11 @@ Neurodegenerative diseases exhibit fibrillar aggregates where one misfolded prot
 
 Motor signs emerge once **~70% of SNpc neurons (~80% of striatal dopamine)** degenerate, causing striatal dopamine loss and relative cholinergic excess.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Parkinsons-progression-dopamine-pathways.webp" width="740" alt="Parkinsons-progression-dopamine-pathways">
 
 *SNpc Lewy body accumulation (α-synuclein) and progressive loss across nigrostriatal (early/mid motor) and mesocortical, mesolimbic, and tuberoinfundibular pathways (late cognitive, psychotic, and autonomic complications).*
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Parkinsons-Drugs-MoA.webp" width="740" alt="Parkinsons-Drugs-MoA">
 
 *Peripheral versus central blood-brain barrier drug actions: carbidopa blocks peripheral DOPA decarboxylase; entacapone blocks peripheral COMT (tolcapone acts both peripherally and centrally); dopamine agonists stimulate striatal D1/D2 receptors directly.*
 
@@ -47,7 +47,7 @@ Motor signs emerge once **~70% of SNpc neurons (~80% of striatal dopamine)** deg
 | Antimuscarinics | **Benztropine, Trihexyphenidyl**, Diphenhydramine *(historical hyoscyamine)* | Rebalance striatal cholinergic excess (**improve tremor & rigidity ONLY**, NOT bradykinesia) | Dry mouth, sedation, **confusion/delirium—poorly tolerated in elderly** |
 | DA enhancer / NMDA blocker | **Amantadine** *(original influenza antiviral)* | Enhances DA release; **uniquely reduces L-DOPA dyskinesias** | Short-lived motor benefit (wk–mo); **livedo reticularis** and peripheral edema |
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Drugs-against-Park-Park.webp" width="740" alt="Drugs-against-Park-Park">
 
 *Synaptic PD pharmacology overview integrating peripheral AADC (carbidopa) and COMT (entacapone) blockade with striatal MAO-B (selegiline, rasagiline), central COMT (tolcapone), amantadine, and direct dopamine agonists.*
 

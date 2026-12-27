@@ -19,18 +19,18 @@ size, location and thickness matter.
 worse prognosis; **inferior** → conduction abnormalities, RV involvement. Follows
 [Myocardial Infarction Pathology](Myocardial%20Infarction%20Pathology.markdown). **First Aid:** pp. 307–308
 
-*(figure not included in the shared copy: path-mi-aneurysm.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-mi-aneurysm.webp" alt="path-mi-aneurysm">
 
-*(figure not included in the shared copy: Post-myocardial infarction ACE inhibition.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Post-myocardial%20infarction%20ACE%20inhibition.webp" alt="Post-myocardial infarction ACE inhibition">
 *Why ACE inhibitors are started post-MI — blocking angiotensin II-driven remodeling limits infarct-zone ballooning and preserves contractile function.*
 *Ventricular aneurysm — a late mechanical complication, often with persistent ST elevation.*
 
 
-*(figure not included in the shared copy: Etiologies of pericarditis.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Etiologies%20of%20pericarditis.webp" alt="Etiologies of pericarditis">
 *Pericarditis etiologies broadly — infection (viral, most common), iatrogenic, connective tissue
 disease, **cardiac (Dressler syndrome, 1–6 weeks post-MI)**, uremic, and malignancy.*
 
-*(figure not included in the shared copy: Differentiating acute pericarditis from myocardial infarction EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Differentiating%20acute%20pericarditis%20from%20myocardial%20infarction%20EKG.webp" alt="Differentiating acute pericarditis from myocardial infarction EKG">
 *The bedside EKG distinction that matters when a post-MI patient develops new chest pain —
 pericarditis’s diffuse, concave (“smiley”) ST elevation vs. STEMI’s convex (“frowny”), territorial
 elevation.*
@@ -67,7 +67,7 @@ strength — though it can occur anywhere from **day 1 to day 7**. Rupture withi
 is unusual. **Most patients who die soon after an MI die of ventricular fibrillation instead of
 rupture** — rupture with pericardial tamponade is the less common terminal event.
 
-*(figure not included in the shared copy: path-c34-mi-gross-rupture.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-c34-mi-gross-rupture.webp" alt="path-c34-mi-gross-rupture">
 *A lateral-wall MI with full-thickness rupture and hemorrhage dissecting to the epicardium — this
 particular case ruptured unusually early, ~24 hours post-infarct.*
 
@@ -100,13 +100,13 @@ correlated against this gross image.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Myocardial%20infarction%20complications.webp" width="900" alt="Myocardial infarction complications">
 *Post-infarction complications organized by timing, presentation, and pathology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20findings%20in%20complications%20of%20acute%20myocardial%20infarction.webp" width="900" alt="ECG findings in complications of acute myocardial infarction">
 *Course-aligned supplemental visual — ECG findings in complications of acute myocardial infarction.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Timeline%20of%20most%20common%20post%20myocardial%20infarction%20complications.webp" width="900" alt="Timeline of most common post myocardial infarction complications">
 *Course-aligned supplemental visual — Timeline of most common post myocardial infarction complications.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -117,7 +117,7 @@ correlated against this gross image.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanical%20complications%20of%20acute%20myocardial%20infarction.webp" width="900" alt="Mechanical complications of acute myocardial infarction">
 *Supplemental Cardio Picture: Mechanical complications of acute myocardial infarction.*
 
 <!-- cardio-pictures-2026-08-12:end -->

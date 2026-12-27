@@ -18,7 +18,7 @@ producing a shunt whose direction and consequences change across development.
 
 *(PVR = pulmonary vascular resistance; SVR = systemic vascular resistance.)*
 
-*(figure not included in the shared copy: Ventricular Septal Defect.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Ventricular%20Septal%20Defect.webp" alt="Ventricular Septal Defect">
 *Moderate/large VSD pathophysiology across development — the shunt reverses once pulmonary vascular disease develops.*
 
 ## Why the direction flips
@@ -47,7 +47,7 @@ C39 identifies VSD as the **most common congenital heart defect** and perimembra
 common anatomic type. A small restrictive defect can be loud because jet velocity is high; a large defect
 may be quieter but causes pulmonary overcirculation, LV volume load, failure to thrive, and CHF as PVR falls.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-030.webp" width="1400" alt="clinical-c39-slide-030">
 *C39 professor clinical pattern of a hemodynamically important VSD.*
 
 Management ranges from observation of a small defect to anticongestive/growth support and selected
@@ -62,19 +62,19 @@ device or surgical patch closure. Repair before irreversible pulmonary vascular 
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20hemodynamics%20in%20ventricular%20septal%20defect%20%282%29.webp" width="900" alt="Cardiac hemodynamics in ventricular septal defect (2)">
 *Supplemental Cardio Picture: Cardiac hemodynamics in ventricular septal defect (2).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20hemodynamics%20in%20ventricular%20septal%20defect.webp" width="900" alt="Cardiac hemodynamics in ventricular septal defect">
 *Supplemental Cardio Picture: Cardiac hemodynamics in ventricular septal defect.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hemodynamics%20of%20small%20vs%20large%20VSD.webp" width="900" alt="Hemodynamics of small vs large VSD">
 *Supplemental Cardio Picture: Hemodynamics of small vs large VSD.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Ventricular%20septal%20defect%20copy%202.webp" width="900" alt="Ventricular septal defect copy 2">
 *Supplemental Cardio Picture: Ventricular septal defect.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Ventricular%20septal%20defect%20copy.webp" width="900" alt="Ventricular septal defect copy">
 *Supplemental Cardio Picture: Ventricular septal defect.*
 
 <!-- cardio-pictures-2026-08-12:end -->

@@ -41,7 +41,7 @@
     - The central nervous system regulates peripheral energy expenditure mainly through sympathetic adrenergic signaling, and exercise is voluntary while much expenditure is governed by involuntary processes
     - Therapy tries to restore balance by decreasing intake, increasing expenditure, or altering energy storage
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/Energy%20Balance%20Scale%20-%20Diagram.webp" width="560" alt="Energy Balance Scale - Diagram">
 
 *Lecture Slides Photos, E22 · Energy in as appetite and storage versus energy out as exercise and sympathetic nervous system, RLS p. 3*
 
@@ -142,7 +142,7 @@ $$
     - The lecturer reminds students that this is correlation and not causation
     - The paper has many similar charts for cancer, cardiac disease, peripheral vascular disease, and stroke that show the same J shape
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/BMI%20and%20All-Cause%20Mortality%20Curves%20by%20Sex%20and%20Age%20-%20Diagram.webp" width="420" alt="BMI and All-Cause Mortality Curves by Sex and Age - Diagram">
 
 *Lecture Slides Photos, E22 · Hazard ratio versus BMI by sex and by age, Lancet Diabetes and Endocrinology 2018, RLS p. 15*
 
@@ -175,11 +175,11 @@ $$
     - California had no data in the 2025 map, and the lecturer says earlier maps show it was also affected
     - By map color, no state exceeds 14% in 1990, most states are 15 to 24% in 2000, and states with data are 20% or higher in 2010
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/US%20Adult%20Obesity%20Trend%20Maps%201990%202000%202010%20-%20Diagram.webp" width="560" alt="US Adult Obesity Trend Maps 1990 2000 2010 - Diagram">
 
 *Lecture Slides Photos, E22 · BRFSS obesity trends among US adults 1990, 2000, and 2010, RLS p. 18*
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/US%20Adult%20Obesity%20Prevalence%20Map%20-%20Diagram.webp" width="520" alt="US Adult Obesity Prevalence Map - Diagram">
 
 *Lecture Slides Photos, E22 · Adult obesity prevalence map for 2025, RLS p. 19*
 
@@ -203,7 +203,7 @@ $$
     - **If neither is present it is preclinical obesity, and if either is present it is clinical obesity**
     - The slide draws a green double arrow between no obesity and obesity, and the lecturer says the key distinguishing feature is whether fat mass is in excess
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/Clinical%20vs%20Preclinical%20Obesity%20Flowchart%20-%20Diagram.webp" width="420" alt="Clinical vs Preclinical Obesity Flowchart - Diagram">
 
 *Lecture Slides Photos, E22 · Algorithm from elevated body weight or BMI to preclinical or clinical obesity, Lancet Diabetes and Endocrinology 2025, RLS p. 22*
 
@@ -214,7 +214,7 @@ $$
     - By eye the leaner abdomen looks healthier, which assumes the difference is excess fat
     - BMI-based estimates of individual health risk are unreliable without separating muscle and adipose tissue
 
-*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/Same%20BMI%20Different%20Fat%20Distribution%20Higher%20Abdominal%20Fat%20-%20Clinical%20Photo.webp" width="300" alt="Same BMI Different Fat Distribution Higher Abdominal Fat - Clinical Photo"> <img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/Same%20BMI%20Different%20Fat%20Distribution%20Leaner%20Abdomen%20-%20Clinical%20Photo.webp" width="300" alt="Same BMI Different Fat Distribution Leaner Abdomen - Clinical Photo">
 
 *Lecture Slides Photos, E22 · Two people with the same BMI and different mass distribution, RLS p. 23*
 
@@ -367,7 +367,7 @@ $$
     - Carbohydrate restriction lowers insulin and so lowers insulin inhibition of adipose lipolysis, raising fatty acid availability
     - More fat oxidation does not necessarily mean more net body fat loss, because dietary fat intake must be considered
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/Substrate%20Oxidation%20vs%20Fat%20and%20Non-Fat%20Intake%20-%20Diagram.webp" width="380" alt="Substrate Oxidation vs Fat and Non-Fat Intake - Diagram">
 
 *Lecture Slides Photos, E22 · Fat and non-fat oxidation versus fat and non-fat intake, Hall 2007, RLS p. 39*
 
@@ -378,7 +378,7 @@ $$
     - Because visceral fat is riskier than subcutaneous fat, exercise can improve health without large changes in weight or BMI
     - **The lecturer concludes that diet and exercise together have real benefits**
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/Exercise%20Dose%20Response%20Weight%20Fat%20Mass%20Visceral%20Fat%20-%20Diagram.webp" width="380" alt="Exercise Dose Response Weight Fat Mass Visceral Fat - Diagram">
 
 *Lecture Slides Photos, E22 · Dose response of exercise on body weight, fat mass, and visceral fat, Obesity 2009, RLS p. 40*
 
@@ -398,7 +398,7 @@ $$
     - Leptin also acts on peripheral tissues such as liver and reproductive organs, and 1/adiponectin is drawn with adipose tissue
     - Adiponectin is another adipose hormone linked to increased insulin sensitivity, and the lecturer skips it because it was probably more important in rats than in humans
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/Long-Term%20Leptin%20Regulation%20full%20slide%20-%20Diagram.webp" width="560" alt="Long-Term Leptin Regulation full slide - Diagram">
 
 *Lecture Slides Photos, E22 · Integrated control of long-term regulation with human obesity leptin resistant and elevated leptin, RLS p. 41*
 
@@ -407,7 +407,7 @@ $$
     - It also acts on food intake, energy expenditure, autonomic regulation, insulin, bone marrow for hematopoiesis, and the immune system
     - The lecturer says leptin in the hypothalamus coordinates puberty, which links the need for essential fat in females to the hypothalamic control of fertility
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/Leptin%20Actions%20Network%20-%20Diagram.webp" width="420" alt="Leptin Actions Network - Diagram">
 
 *Lecture Slides Photos, E22 · Adipose as an endocrine gland, leptin has many actions, RLS p. 42*
 
@@ -453,7 +453,7 @@ $$
     - The lecturer says GLP-1 operates in other peripheral tissues, mentions a recent article on migraine headaches, and says effects on heart function are known but risk factors are still low
     - The effects on insulin and glucagon are for the following week's lecture
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E22%20-%20Body%20Weight%20Control/GLP-1%20Receptor%20Signaling%20Brain%20and%20Periphery%20-%20Diagram.webp" width="420" alt="GLP-1 Receptor Signaling Brain and Periphery - Diagram">
 
 *Lecture Slides Photos, E22 · GLP-1R signaling in the brain and periphery regulates energy and glucose metabolism, RLS p. 47*
 

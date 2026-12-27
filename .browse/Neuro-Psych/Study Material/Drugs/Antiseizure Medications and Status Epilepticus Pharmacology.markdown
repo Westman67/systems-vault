@@ -14,7 +14,7 @@
 
 ## 1. Synaptic targets & side-effect matrix (`NP2.13`, `NP2.14`)
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Neuro-Psych/Other/Media/Drug-MoA-at-synapses.webp" width="740" alt="Drug-MoA-at-synapses">
 
 | Drug | Primary molecular target | Spectrum & first-line niche | Classic adverse effects & interactions |
 |---|---|---|---|

@@ -114,3 +114,17 @@ Tiny, non-encapsulated, non-motile Gram-negative coccobacilli infecting **erythr
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB16/ID%26HD%2065%20-%20Vector%20Borne%20Bacterial%20Infections%20-%20p21.webp" width="720" alt="ID&HD 65 - Vector Borne Bacterial Infections - p21">
+> *ID&HD 65 - Vector Borne Bacterial Infections.pdf, PDF p. 21*
+>
+> <img src="../../../Microbiology/Other/Media/MB16/ID%26HD%2065%20-%20Vector%20Borne%20Bacterial%20Infections%20-%20p7.webp" width="720" alt="ID&HD 65 - Vector Borne Bacterial Infections - p7">
+> *ID&HD 65 - Vector Borne Bacterial Infections.pdf, PDF p. 7*
+>
+> <img src="../../../Microbiology/Other/Media/MB16/ID%26HD%2065%20-%20Vector%20Borne%20Bacterial%20Infections%20-%20p3.webp" width="720" alt="ID&HD 65 - Vector Borne Bacterial Infections - p3">
+> *ID&HD 65 - Vector Borne Bacterial Infections.pdf, PDF p. 3*

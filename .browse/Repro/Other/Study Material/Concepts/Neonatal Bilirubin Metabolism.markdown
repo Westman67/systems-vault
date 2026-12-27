@@ -33,7 +33,7 @@
 
 **3rd Party visuals**
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R7/Types%20of%20neonatal%20jaundice.webp" width="620" alt="Types of neonatal jaundice">
 
 *3rd Party, R7 · Table · Types of neonatal jaundice*
 

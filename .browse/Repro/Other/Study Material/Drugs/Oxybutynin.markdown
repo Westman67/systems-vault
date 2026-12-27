@@ -15,7 +15,7 @@ It is given three times daily or as an extended-release once daily tablet, and i
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R24/Antimuscarinic%20Agents%20for%20Urge%20Incontinence%20-%20Diagram.webp" width="480" alt="Antimuscarinic Agents for Urge Incontinence - Diagram">
 
 *Lecture Slides Photos, R24 · Antimuscarinic agents for urge incontinence, RLS p. 14*
 

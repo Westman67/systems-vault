@@ -144,7 +144,7 @@ flowchart TD
 
 *Lecture Slides, E5 · Hyperprolactinemia diagnostic algorithm*
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../../../Endo/Other/Media/E11%20-%20Pituitary%20Diseases/Serum%20Prolactin%20Ranges%20by%20Cause%20of%20Hyperprolactinemia%20-%20Diagram.webp" width="440" alt="Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram">
 
 *Lecture Slides, E11 · Serum prolactin concentration ranges showing overlap below 200 ng/mL*
 
@@ -392,7 +392,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
 
 *Brick, EX.7 · Total serum calcium split into ionized, protein-bound, and complexed fractions*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../../../Endo/Other/Media/E16%20-%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH/Albumin%20Binding%20of%20Calcium%20in%20Acidemia%20and%20Alkalemia%20-%20Diagram.webp" width="420" alt="Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram">
 
 *Lecture Slides, E16 · H⁺ competition on albumin raising ionized calcium in acidemia and lowering it in alkalemia*
 
@@ -420,7 +420,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
 
 *Lecture Slides, E16 · Diagnostic quadrants plotting intact PTH against concurrent serum calcium*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Endo/Other/Media/E23%20-%20Mineral%20Metabolism%20Disorders%20-%20Clinical%20Case%20Study/Hypercalcemia%20Diagnostic%20Testing%20-%20Algorithm.webp" width="620" alt="Hypercalcemia Diagnostic Testing - Algorithm">
 
 *Lecture Slides, E23 · Stepwise vs concurrent hypercalcemia testing algorithm*
 
@@ -452,7 +452,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
 
 *Lecture Slides, E17 · Unequivocal thyroid invasion proving parathyroid carcinoma*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Gene%20Testing%20Approach%20in%20Primary%20Hyperparathyroidism%20-%20Algorithm.webp" width="460" alt="Gene Testing Approach in Primary Hyperparathyroidism - Algorithm">
 
 *Lecture Slides, E17 · Algorithm for genetic counseling and germline testing in primary hyperparathyroidism*
 
@@ -621,7 +621,7 @@ $$\mathrm{BMI}\ (\mathrm{kg/m^2}) = \dfrac{\text{weight (kg)}}{\text{height (m)}
     - **Basic labs** include **CBC, CMP, lipid profile, hemoglobin A1c, and TSH**
 - **Metabolic syndrome** is diagnosed by **any three of five** criteria (waist circumference, triglycerides, HDL, blood pressure, and fasting glucose)
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/Waist%20Circumference%20Measurement%20-%20Diagram.webp" width="480" alt="Waist Circumference Measurement - Diagram">
 
 *Lecture Slides, E21 · Measuring waist circumference at the iliac crest at the end of normal expiration*
 

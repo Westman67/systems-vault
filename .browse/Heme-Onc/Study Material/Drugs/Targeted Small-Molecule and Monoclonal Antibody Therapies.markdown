@@ -11,7 +11,7 @@
 >
 > Targets specific oncogenic drivers (`BCR-ABL, JAK2, BTK, BRAF, HER2, VEGF, BCL2, proteasomes`) or unleashes antitumor T-cells via **immune checkpoints (`CTLA-4`, `PD-1/PD-L1`)** and **CAR-T**, trading classic myelosuppression for distinct mechanism-linked toxicities (`H20`–`H22`, `H25`).
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Heme-Onc/Other/Media/PD-1-or-PD-L1.webp" width="740" alt="PD-1-or-PD-L1">
 
 | Class & Key Agents | Target & mechanism | Classic Heme-Onc indications | Signature toxicity & monitoring pearl |
 |---|---|---|---|
@@ -22,8 +22,8 @@
 | **Immune Checkpoint Inhibitors (`PD-1 / CTLA-4`)** | **`Pembrolizumab / Nivolumab`** (`PD-1`), **`Atezolizumab`** (`PD-L1`), **`Ipilimumab`** (`CTLA-4`) block T-cell exhaustion brakes | **Lynch/`MSI-high`**, Hodgkin lymphoma, melanoma, NSCLC, RCC | **Immune-related adverse events (`irAEs`):** colitis, pneumonitis, **thyroiditis/hypophysitis**, hepatitis, dermatitis → **treat severe irAEs with high-dose corticosteroids!** |
 | **`CAR-T` & Bispecifics (`H20`, `H21`)** | Engineered T-cells (`anti-CD19` B-ALL/DLBCL; `anti-BCMA` Myeloma) | Relapsed/refractory B-ALL, DLBCL, Multiple Myeloma | **Cytokine Release Syndrome (`CRS` — treat w/ `tocilizumab` IL-6R Ab + steroids)** & **ICANS neurotoxicity** |
 
-*(figure not included in the shared copy: 740)*
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Heme-Onc/Other/Media/VEGF-Inhibitors.webp" width="740" alt="VEGF-Inhibitors">
+<img src="../../../../Heme-Onc/Other/Media/Immunosuppressants.webp" width="740" alt="Immunosuppressants">
 
 ## Navigation
 

@@ -19,7 +19,7 @@ hypoperfusion → syncope.
 - **Postural hypocapnia** compounds it: ↓VR → ↓PCO₂ → cerebral vasoconstriction → ↓CBF (see
   [Cerebral Circulation](Cerebral%20Circulation.markdown)).
 
-*(figure not included in the shared copy: bp-valsalva-tilt.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-valsalva-tilt.webp" alt="bp-valsalva-tilt">
 *The head-up tilt test as a bedside probe of orthostatic autonomic compensation.*
 
 ## Cardio Pictures visual atlas
@@ -29,7 +29,7 @@ hypoperfusion → syncope.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Diagnosis%20of%20orthostatic%20hypotension.webp" width="900" alt="Diagnosis of orthostatic hypotension">
 *Diagnosis of orthostatic hypotension.*
 
 ## Appears in

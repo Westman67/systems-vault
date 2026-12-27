@@ -100,10 +100,10 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 - Why traditional drugs lag >4–6 weeks: Acute NET/SERT blockade elevates cleft monoamines, activating inhibitory presynaptic **α2** (NE) and **5-HT1A/1D autoreceptors** to curb further firing; only after **>4 weeks** do these autoreceptors **desensitize** to allow full postsynaptic signaling.
 - STAR*D & clinical rules: **All classes have equivalent efficacy** (~70% response at 6–8 wk, **33% initial remission**, **65% by 6 mo** after switch/augmentation). Continue first-episode MDD 4–9 months post-remission, taper to avoid discontinuation syndrome, and warn families about <25 yr suicidality/behavioral activation.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Antidepressant-MoA.webp" width="740" alt="Antidepressant-MoA">
 *Synaptic mechanisms across SSRIs, SNRIs, TCAs, bupropion, mirtazapine, trazodone, and MAOIs (Bootcamp.com).*
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/SSRIs.webp" width="740" alt="SSRIs">
 *SSRI clinical indications, adverse effects (sexual dysfunction, GI upset, SIADH, serotonin syndrome), paroxetine cautions, and mania switch risk (Bootcamp.com).*
 
 | Class & Prototype Agents | Mechanism of Action | Tolerability, Interactions & Clinical Niche |
@@ -118,7 +118,7 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 - Rapid-acting (<24 h) & augmentation: Intranasal **esketamine** (**NMDA negative allosteric modulator**, 2-h clinic monitoring) relieves TRD within 24 h alongside an SSRI. **Brexanolone (IV)** and **zuranolone (14-d PO)** treat postpartum depression (post-delivery allopregnanolone drop) via **GABA-A** modulation and **AMPA** insertion within 24 h. TRD strategies combine two antidepressants (e.g., SSRI + bupropion) or augment with olanzapine (SGA), lithium, thyroid hormone, or stimulants. Also note atomoxetine (NET inhibitor, ADHD, check BP) and phentermine + topiramate (weight loss).
 - Serotonin syndrome & anxiety: Stacking serotonergics (SSRI + MAOI, meperidine, dextromethorphan, tramadol, triptans, linezolid) causes AMS, hyperthermia (up to 105°F), **brisk DTRs/clonus**/myoclonus, and rhabdomyolysis -> stop all agents and give **cyproheptadine** (or chlorpromazine). Chronic anxiety disorders favor SSRIs/SNRIs + CBT, reserving lorazepam for acute catatonia/mania bridges.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Serotonin-Syndrome.webp" width="740" alt="Serotonin-Syndrome">
 *Diagnostic triad of serotonin syndrome: altered mental status, autonomic hyperactivity (hyperthermia, diaphoresis, mydriasis), and neuromuscular clonus/hyperreflexia (Bootcamp.com).*
 
 ---
@@ -129,6 +129,7 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
 
 - **SUPERior** (Superego): Moral standards and conscience. *(GuruPrep p.128, Psychiatry)*
+- **Schiz-oid likes to av-oid others** (Schizoid vs schizotypal): Schizoid personality disorder features voluntary social withdrawal and avoidance of relationships without the eccentric or magical thinking of schizotypal. *(FA CPR Pysch p.64)*
 
 ## Navigation
 

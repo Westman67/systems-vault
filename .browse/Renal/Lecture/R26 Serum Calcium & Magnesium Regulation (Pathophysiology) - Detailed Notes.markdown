@@ -206,6 +206,26 @@
 | Type 2 diabetes / metabolic syndrome / migraine / colon cancer | conditions | Incidental | Magnesium slide associations only | RLS p. 47 |
 | Hypothyroidism / Addison disease / rhabdomyolysis / tumor lysis syndrome | conditions | Incidental | Hypermagnesemia handout/RLS etiologies | RLS p. 48<br>Magnesium Notes p. 1 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R26/R26%20Serum%20Calcium%20%26%20Magnesium%20Regulation%20Pathophysiology%29%20RLS%20-%20p11.webp" width="720" alt="R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p11">
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 11*
+>
+> <img src="../../../Renal/Other/Media/R26/R26%20Serum%20Calcium%20%26%20Magnesium%20Regulation%20Pathophysiology%29%20RLS%20-%20p5.webp" width="720" alt="R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p5">
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 5*
+>
+> <img src="../../../Renal/Other/Media/R26/R26%20Serum%20Calcium%20%26%20Magnesium%20Regulation%20Pathophysiology%29%20RLS%20-%20p2.webp" width="720" alt="R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p2">
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 2*
+>
+> <img src="../../../Renal/Other/Media/R26/R26%20Serum%20Calcium%20%26%20Magnesium%20Regulation%20Pathophysiology%29%20RLS%20-%20p8.webp" width="720" alt="R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p8">
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 8*
+>
+> <img src="../../../Renal/Other/Media/R26/R26%20Serum%20Calcium%20%26%20Magnesium%20Regulation%20Pathophysiology%29%20RLS%20-%20p4.webp" width="720" alt="R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p4">
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 4*
+
 ## Emphasized Exam Content
 
 - The lecturer says TRPV5 regulators are asked on board examinations and names estrogen, vitamin D, PTH, alkalosis and the slide's klotho/kallikrein entries (RLS p. 12 · transcript p. 7)

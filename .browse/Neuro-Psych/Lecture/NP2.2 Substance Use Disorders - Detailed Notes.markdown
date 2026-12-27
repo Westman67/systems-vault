@@ -38,7 +38,7 @@ Alcohol acutely increases $\text{GABA}_\text{A}$ $\text{Cl}^-$ influx and suppre
 
 *Alcohol withdrawal progression: early autonomic/GI symptoms (3–36 h), generalized tonic-clonic seizures (6–48 h), visual alcoholic hallucinosis (12–48 h), and life-threatening delirium tremens (48+ h).*
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Symptoms-of-Alcohol-Withdrawal.webp" width="740" alt="Symptoms-of-Alcohol-Withdrawal">
 
 *CNS hyperexcitability in alcohol withdrawal beginning ~6–8 h after the last drink: tremors, agitation, insomnia, headache, fever, diaphoresis, tachycardia, hypertension, and GI upset.*
 
@@ -71,6 +71,13 @@ Illicit (heroin, **fentanyl**—now the leading cause of accidental overdose dea
 | LSD, Mescaline, Psilocybin & Ketamine | ↑ 5-HT (LSD/psilocybin; no clear withdrawal); ketamine = PCP-derived NMDA blocker | Hallucinations, illusions, depersonalization, incoordination. **Esketamine / ketamine** (up to 6 infusions w/ crash cart/anesthesia) for **treatment-resistant MDD** |
 | PCP *(Angel dust)* | NMDA antagonist; violent agitation, paranoid delusions, disorganized speech, **nystagmus**, HTN, hyperthermia | **Mimics schizophrenia**; **loss of pain sensation + superhuman strength**; 20 mg → seizures, coma, death (benzos/restraints) |
 | Cannabis vs. K-2/Spice | THC at CB1 (red eyes, tachycardia, ↑ appetite, memory impairment); withdrawal irritability/insomnia | Adolescent **IQ drop & amotivational syndrome**; ***TK1* gene → permanent psychosis/schizophrenia**. **K-2/Spice = up to 100× CB1 potency** → delirium, psychosis, unstable vitals |
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Alcohol withdrawal time course:** autonomic hyperactivity (tachycardia, hypertension, sweating, tremor, agitation) begins 4-10 hours after cessation. Hallucinations (typically visual) and seizures occur at 1-3 days. Delirium tremens (disorientation, hypertension, tachycardia, fever, hallucinations, seizures) emerges at 2-4 days. *(FA Cases Pharm p.10)*
 
 ## Navigation
 

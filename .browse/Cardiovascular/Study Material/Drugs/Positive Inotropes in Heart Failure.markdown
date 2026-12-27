@@ -17,43 +17,43 @@ routine long-term use.
   can cause atrial/ventricular tachyarrhythmias, and carried increased mortality in the cited data.
 - **[Digoxin](Digoxin.markdown):** oral chronic option for selected symptom/hospitalization benefit without mortality benefit.
 
-*(figure not included in the shared copy: c22-beta-agonist-inotropes.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c22-beta-agonist-inotropes.webp" alt="c22-beta-agonist-inotropes">
 *The C22 comparison of short-term IV adrenergic inotropes.*
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanism%20of%20action-%20inotropic%20drugs.webp" width="900" alt="Mechanism of action- inotropic drugs">
 *Supplemental receptor-to-calcium map for positive and negative inotropic drug targets.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Dobutamine%20pharmacology.webp" width="900" alt="Dobutamine pharmacology">
 *Dobutamine pharmacology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Vasopressors%20and%20inotropes.webp" width="900" alt="Vasopressors and inotropes">
 *Vasopressors and inotropes.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Milrinone%20pharmacology.webp" width="900" alt="Milrinone pharmacology">
 *Milrinone pharmacology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Inotropes%20Dobutamine.webp" width="900" alt="Inotropes Dobutamine">
 *Dobutamine hemodynamic profile and beta-adrenergic effects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Inotropes%20Dopamine.webp" width="900" alt="Inotropes Dopamine">
 *Dose-dependent dopamine receptor, beta-1, and alpha effects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Inotropes%20Epinephrine.webp" width="900" alt="Inotropes Epinephrine">
 *Dose-dependent beta and alpha effects of epinephrine.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Inotropes%20Milrinone.webp" width="900" alt="Inotropes Milrinone">
 *Milrinone as a PDE3 inhibitor producing inotropy and vasodilation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Inoconstrictor%20drugs.webp" width="900" alt="Inoconstrictor drugs">
 *Supplemental reference — Inoconstrictor drugs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Inodilator%20drugs.webp" width="900" alt="Inodilator drugs">
 *Supplemental reference — Inodilator drugs.*
 
 ## Retrieval prompts

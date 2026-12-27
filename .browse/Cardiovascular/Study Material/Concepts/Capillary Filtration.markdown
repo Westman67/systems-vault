@@ -50,7 +50,7 @@ pressure promotes filtration.** *(It promotes **absorption**.)*
 
 **First Aid:** p. **301** (*capillary fluid exchange*).
 
-*(figure not included in the shared copy: micro-starling-nfp.webp)*
+<img src="../../../../Cardiovascular/Other/Media/micro-starling-nfp.webp" alt="micro-starling-nfp">
 *The four Starling forces and how net filtration pressure changes along the capillary.*
 
 ## Appears in

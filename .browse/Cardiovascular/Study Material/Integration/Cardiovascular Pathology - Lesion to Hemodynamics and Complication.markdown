@@ -52,10 +52,10 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 | 1–2 weeks | Granulation tissue | Repair is present but incomplete |
 | Weeks onward | Collagenous scar | Permanent noncontractile substrate promotes remodeling and rhythm risk |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Acute%20myocardial%20infarction%20histology.webp" width="900" alt="Acute myocardial infarction histology">
 *Supplemental Cardio Pictures view of acute infarct histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Resolved%20myocardial%20infarcts%20histology.webp" width="900" alt="Resolved myocardial infarcts histology">
 *Supplemental Cardio Pictures view of healed infarct/scar.*
 
 > [!NOTE]
@@ -63,7 +63,7 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanical%20complications%20of%20acute%20myocardial%20infarction.webp" width="900" alt="Mechanical complications of acute myocardial infarction">
 *Supplemental Cardio Picture — Mechanical complications of acute myocardial infarction.*
 
 ## Pressure load, volume load and wall stress
@@ -75,7 +75,7 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 | Infiltration/fibrosis | Thick or stiff wall without equivalent useful contractile mass | No effective compensatory adaptation | Restrictive filling, high pressure and conduction/rhythm consequences |
 | Infarct scar | Noncontractile replacement tissue | Maintains structural continuity after necrosis | Regional dysfunction, remodeling, aneurysm or arrhythmic substrate |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Dilated%20cardiomyopathy%20gross%20view.webp" width="900" alt="Dilated cardiomyopathy gross view">
 *Supplemental Cardio Pictures gross morphology of dilated cardiomyopathy.*
 
 ## Valve pathology: structure predicts hemodynamics
@@ -87,7 +87,7 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 | Aortic root/leaflet failure | Cannot seal in diastole | Diastolic runoff into LV; volume loading | Wide pulse-pressure/runoff logic and diastolic regurgitant murmur |
 | Mitral apparatus failure | Cannot seal during systole | LV-to-LA systolic regurgitation and LA V-wave burden | Holosystolic pattern, pulmonary congestion and volume-overload remodeling |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pathogenesis%20of%20calcific%20aortic%20valve%20disease.webp" width="900" alt="Pathogenesis of calcific aortic valve disease">
 *Supplemental Cardio Pictures sequence for calcific aortic valve disease.*
 
 > [!NOTE]
@@ -95,10 +95,10 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Acute%20rheumatic%20heart%20disease.webp" width="900" alt="Acute rheumatic heart disease">
 *Supplemental Cardio Picture — Acute rheumatic heart disease.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Rheumatic%20mitral%20valve%20disease.webp" width="900" alt="Rheumatic mitral valve disease">
 *Supplemental Cardio Picture — Rheumatic mitral valve disease.*
 
 ## Vascular pathology: caliber versus integrity
@@ -109,7 +109,7 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 - **Aneurysm** is a dilation problem; **dissection** is blood tracking through a damaged wall plane.
 - **Venous valve failure** elevates distal hydrostatic pressure; **venous thrombosis** adds embolic risk.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Takayasu%20arteritis%20imaging.webp" width="900" alt="Takayasu arteritis imaging">
 *Supplemental Cardio Pictures vascular image used with the large-vessel vasculitis framework.*
 
 > [!NOTE]
@@ -117,13 +117,13 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hyaline%20arteriolosclerosis.webp" width="900" alt="Hyaline arteriolosclerosis">
 *Supplemental Cardio Picture — Hyaline arteriolosclerosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hyperplastic%20arteriolosclerosis.webp" width="900" alt="Hyperplastic arteriolosclerosis">
 *Supplemental Cardio Picture — Hyperplastic arteriolosclerosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Aortic%20dissection%20copy.webp" width="900" alt="Aortic dissection copy">
 *Supplemental Cardio Picture — Aortic dissection copy.*
 
 ## Framework differences to preserve
@@ -146,49 +146,49 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Evolution%20of%20myocardial%20infarction.webp" width="900" alt="Evolution of myocardial infarction">
 *Myocardial-infarction tissue evolution over time.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Infective%20endocarditis.webp" width="900" alt="Infective endocarditis">
 *Valve infection with systemic and peripheral findings.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Myocarditis.webp" width="900" alt="Myocarditis">
 *Myocardial inflammation causes and complications.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20tumors.webp" width="900" alt="Cardiac tumors">
 *Atrial myxoma as an obstructive structural lesion.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20tamponade.webp" width="900" alt="Cardiac tamponade">
 *Course-aligned supplemental visual — Cardiac tamponade.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Endocarditis%20classified%20by%20location%20of%20valves%20involved.webp" width="900" alt="Endocarditis classified by location of valves involved">
 *Course-aligned supplemental visual — Endocarditis classified by location of valves involved.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Endocarditis%20classified%20by%20type%20of%20valve%20involved%20and%20clinical%20course.webp" width="900" alt="Endocarditis classified by type of valve involved and clinical course">
 *Course-aligned supplemental visual — Endocarditis classified by type of valve involved and clinical course.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Etiology%20of%20valvular%20heart%20conditions%20.webp" width="900" alt="Etiology of valvular heart conditions ">
 *Course-aligned supplemental visual — Etiology of valvular heart conditions.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Infective%20endocarditis.webp" width="900" alt="Infective endocarditis">
 *Course-aligned supplemental visual — Infective endocarditis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20ANCA-associated%20small-vessel%20vasculitides.webp" width="900" alt="Overview of ANCA-associated small-vessel vasculitides">
 *Course-aligned supplemental visual — Overview of ANCA-associated small-vessel vasculitides.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20large-vessel%20vasculitides.webp" width="900" alt="Overview of large-vessel vasculitides">
 *Course-aligned supplemental visual — Overview of large-vessel vasculitides.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20medium-vessel%20vasculitides.webp" width="900" alt="Overview of medium-vessel vasculitides">
 *Course-aligned supplemental visual — Overview of medium-vessel vasculitides.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Timeline%20of%20most%20common%20post%20myocardial%20infarction%20complications.webp" width="900" alt="Timeline of most common post myocardial infarction complications">
 *Course-aligned supplemental visual — Timeline of most common post myocardial infarction complications.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Types%20of%20aneurysms.webp" width="900" alt="Types of aneurysms">
 *Course-aligned supplemental visual — Types of aneurysms.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Types%20of%20vasculitis.webp" width="900" alt="Types of vasculitis">
 *Course-aligned supplemental visual — Types of vasculitis.*
 
 ## Retrieval prompts

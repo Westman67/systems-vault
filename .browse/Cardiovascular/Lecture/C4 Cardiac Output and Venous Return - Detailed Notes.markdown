@@ -9,7 +9,7 @@
 >
 > Measured via Fick O₂ consumption or thermodilution, steady-state cardiac output equals venous return at the Guyton intersection of the Starling cardiac function curve and the vascular return curve (MSFP minus RAP divided by venous resistance).
 
-*(figure not included in the shared copy: SV and cO Determinants.webp)*
+<img src="../../../Cardiovascular/Other/Media/SV%20and%20cO%20Determinants.webp" alt="SV and cO Determinants">
 *Preload, contractility and afterload converging on SV, then CO.*
 
 ## C4-1 — Basic Concepts and Measurements
@@ -111,7 +111,7 @@ aortic valve closes at **D**, producing the **incisura (notch)** on the aortic p
 > this is a **fourth** worked set. Different illustrative figures, not competing claims. See
 > [Stroke Volume](../Study%20Material/Concepts/Stroke%20Volume.markdown).
 
-*(figure not included in the shared copy: PV Loop Normal.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Normal.webp" alt="PV Loop Normal">
 *SV = EDV − ESV, read directly off the normal pressure-volume loop.*
 
 - **[Preload](../Study%20Material/Concepts/Preload.markdown)** — the force that stretches the relaxed muscle fibres, increasing resting length.
@@ -141,7 +141,7 @@ aortic valve closes at **D**, producing the **incisura (notch)** on the aortic p
 time.* It equals the blood ejected during systole in a single (average) cycle times the number of cycles
 per unit time:
 
-*(figure not included in the shared copy: Cardiac Output.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Output.webp" alt="Cardiac Output">
 *Determinants of cardiac output*
 
 $$\boxed{CO = SV \times HR}$$
@@ -153,7 +153,7 @@ determinant of the CO is the metabolic demand of the body (V̇O₂)"*, with **te
 **[Venous return (VR)](../Study%20Material/Concepts/Venous%20Return.markdown)** — *the total flow of blood returning to the heart during a period
 of time.* Also L/min.
 
-*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreasing%20Venous%20Return.webp" alt="CV Function Curve Decreasing Venous Return">
 *A downward shift of the venous return curve — decreased venous return.*
 
 $$\text{In the steady state: } \boxed{CO = VR}$$
@@ -215,7 +215,7 @@ VR and boost CO**. Rota adds the clinical endpoint: *"if you do not adjust this,
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20output%20equations.webp" width="900" alt="Cardiac output equations">
 *Supplemental Cardio Pictures — Cardiac-output equations and measurement relationships.*
 
 ### 4. Measuring cardiac output (slides 24–27)
@@ -484,7 +484,7 @@ tamponade, advanced HF**. See [Pulse Pressure](../Study%20Material/Concepts/Puls
 > page with slide 33). Splitting would either duplicate or truncate a slide, so the **whole deck is
 > embedded in all four notes** with the relevant slide range named at the top.
 
-*(figure not included in the shared copy: Blood Pressure.webp)*
+<img src="../../../Cardiovascular/Other/Media/Blood%20Pressure.webp" alt="Blood Pressure">
 *The arterial pressure waveform and its components*
 
 ### Related
@@ -552,10 +552,10 @@ $$CO = HR \times SV$$
 | **Coupling factors** | **[Preload](../Study%20Material/Concepts/Preload.markdown)** | *Dependent on function of the heart **and** the vasculature* — a **functional coupling between heart and blood vessels**. |
 | | **[Afterload](../Study%20Material/Concepts/Afterload.markdown)** | *Preload and afterload are themselves determined by cardiac output and by certain vascular characteristics.* |
 
-*(figure not included in the shared copy: PV Loop Increased Preload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Preload.webp" alt="PV Loop Increased Preload">
 *Increased preload widens the loop (↑EDV, ↑SV)*
 
-*(figure not included in the shared copy: PV Loop Decreased Afterload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Decreased%20Afterload.webp" alt="PV Loop Decreased Afterload">
 *Decreased afterload (↓ESV, ↑SV)*
 
 > [!IMPORTANT]
@@ -734,7 +734,7 @@ Volume axis marked **50** and **120 mL**; loop shifts up and to the left (A→A�
 F→F′). See [End-Systolic Pressure-Volume Relationship](../Study%20Material/Concepts/End-Systolic%20Pressure-Volume%20Relationship.markdown) — the C4 study guide calls this same line
 **E<sub>max</sub>**.
 
-*(figure not included in the shared copy: PV Loop Increased Contractility .webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Contractility%20.webp" alt="PV Loop Increased Contractility ">
 *Increased contractility steepens the ESPVR (↓ESV, ↑SV).*
 
 **The muscle-level counterpart**, shown alongside:
@@ -763,7 +763,7 @@ F→F′). See [End-Systolic Pressure-Volume Relationship](../Study%20Material/C
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Stroke%20volume.webp" width="900" alt="Stroke volume">
 *Supplemental Cardio Pictures — Supplemental stroke-volume determinants summary.*
 
 ### 4. Preload (slides 44–45)
@@ -813,10 +813,10 @@ is why the cardiac function curve plateaus rather than rising forever.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Starling%20Curves.webp" width="900" alt="Starling Curves">
 *Supplemental Cardio Pictures — Supplemental Frank-Starling curve comparison.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Frank-Starling%20law.webp" width="900" alt="Frank-Starling law">
 *Supplemental Cardio Pictures — Frank–Starling relationship between filling and stroke volume.*
 
 ### 5. Afterload (slides 46–49)
@@ -934,7 +934,7 @@ pressure that you find in a gas tank into a truck transporting oil, it's going t
 
 See [Myocardial Compensation](../Study%20Material/Concepts/Myocardial%20Compensation.markdown).
 
-*(figure not included in the shared copy: Athlete Heart Adaptation.webp)*
+<img src="../../../Cardiovascular/Other/Media/Athlete%20Heart%20Adaptation.webp" alt="Athlete Heart Adaptation">
 *Physiologic vs. pathologic cardiac remodeling*
 
 ---
@@ -1105,10 +1105,10 @@ with **catecholamines, dobutamine, milrinone, digoxin**; ↓ with **loss of func
   [Respiratory Effects on Venous Return](../Study%20Material/Concepts/Respiratory%20Effects%20on%20Venous%20Return.markdown) · [Aortic Stenosis](../Study%20Material/Concepts/Aortic%20Stenosis.markdown) · [Aortic Regurgitation](../Study%20Material/Concepts/Aortic%20Regurgitation.markdown) ·
   [Mitral Stenosis](../Study%20Material/Concepts/Mitral%20Stenosis.markdown) · [Cardiac Output](../Study%20Material/Concepts/Cardiac%20Output.markdown)
 
-*(figure not included in the shared copy: Cardiac Output.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Output.webp" alt="Cardiac Output">
 *Determinants of cardiac output*
 
-*(figure not included in the shared copy: PV Loop Normal.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Normal.webp" alt="PV Loop Normal">
 *SV = EDV − ESV, read directly off the normal pressure-volume loop.*
 
 ---
@@ -1116,13 +1116,13 @@ with **catecholamines, dobutamine, milrinone, digoxin**; ↓ with **loss of func
 
 ---
 
-*(figure not included in the shared copy: CV Function Curve Increased VR.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Increased%20VR.webp" alt="CV Function Curve Increased VR">
 *Increased venous return shifts the vascular curve up.*
 
-*(figure not included in the shared copy: CV Function Curve Decreased VR.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreased%20VR.webp" alt="CV Function Curve Decreased VR">
 *Decreased venous return shifts the vascular curve down.*
 
-*(figure not included in the shared copy: CV Function Curve Decreased Contractility copy.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreased%20Contractility%20copy.webp" alt="CV Function Curve Decreased Contractility copy">
 *Decreased contractility shifts the cardiac curve down.*
 
 ## C4-3 — Vascular and Cardiac Function Curves
@@ -1160,13 +1160,13 @@ At the conclusion of this presentation, participants will be able to:
 - **Define the vascular function (or venous return) curve**
 - **Discuss Guyton plots and show how they can be used to analyze CO and VR regulation**
 
-*(figure not included in the shared copy: CV Function Curve Normal.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Normal.webp" alt="CV Function Curve Normal">
 *The normal baseline Guyton plot.*
 
-*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreasing%20Venous%20Return.webp" alt="CV Function Curve Decreasing Venous Return">
 *A worked Guyton equilibrium shift — venodilation lowering venous return.*
 
-*(figure not included in the shared copy: CV Function Curve Increased Contractility copy.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Increased%20Contractility%20copy.webp" alt="CV Function Curve Increased Contractility copy">
 *Increased contractility shifts the cardiac curve up.*
 
 ---
@@ -1262,7 +1262,7 @@ See [Total Peripheral Resistance](../Study%20Material/Concepts/Total%20Periphera
 
 ### 3. The vascular function curve (slides 57–59)
 
-*(figure not included in the shared copy: CV Function Curve Shifts.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Shifts.webp" alt="CV Function Curve Shifts">
 *Vascular function curve shifts, and what drives each.*
 
 **Depicts the relationship between venous return and right atrial pressure.**
@@ -1303,7 +1303,7 @@ about **+7 mmHg**.
 > **Practical use:** on a [Guyton plot](../Study%20Material/Concepts/Guyton%20Plot.markdown), **the curve with the flat portion is the vascular
 > one.** That is how you tell the two apart under exam pressure.
 
-*(figure not included in the shared copy: CV Function Curve Increased Contractility.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Increased%20Contractility.webp" alt="CV Function Curve Increased Contractility">
 *Increased contractility shifts the cardiac function curve, moving the intersection with the venous return curve.*
 
 #### Mean circulatory pressure (slide 59)
@@ -1322,7 +1322,7 @@ about **+7 mmHg**.
 
 On this curve it is the **x-intercept**, at about **+7 mmHg**. See [Mean Circulatory Pressure](../Study%20Material/Concepts/Mean%20Circulatory%20Pressure.markdown).
 
-*(figure not included in the shared copy: CV Function Curve Exercise or Upward-Shift.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Exercise%20or%20Upward-Shift.webp" alt="CV Function Curve Exercise or Upward-Shift">
 *Transfusion/venoconstriction raises MSFP, shifting the venous return curve upward in parallel.*
 
 The study guide adds the derivation: veins are **~19–20× more compliant** than arteries, so as blood shifts
@@ -1381,7 +1381,7 @@ CO jumps to 7 L/min, and the point walks back to CO 5, CVP 2.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20and%20vascular%20function%20curves.webp" width="900" alt="Cardiac and vascular function curves">
 *Supplemental Cardio Pictures — Supplemental Guyton-style function-curve shifts.*
 
 ### 5. The four interventions (slides 62–68)
@@ -1734,22 +1734,22 @@ Its table of the three interventions, with clinical examples the lecture does no
   [Preload](../Study%20Material/Concepts/Preload.markdown) · [Afterload](../Study%20Material/Concepts/Afterload.markdown) · [Contractility](../Study%20Material/Concepts/Contractility.markdown) · [Types of Smooth Muscle](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown) ·
   [Metabolic Regulation of Vascular Tone](../Study%20Material/Concepts/Metabolic%20Regulation%20of%20Vascular%20Tone.markdown)
 
-*(figure not included in the shared copy: CV Function Curve Decreased Contractility.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreased%20Contractility.webp" alt="CV Function Curve Decreased Contractility">
 *Decreased contractility shifts it down*
 
-*(figure not included in the shared copy: Cardiac Output.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Output.webp" alt="Cardiac Output">
 *Determinants of cardiac output*
 
-*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreasing%20Venous%20Return.webp" alt="CV Function Curve Decreasing Venous Return">
 *A downward shift of the venous return curve — decreased venous return.*
 
-*(figure not included in the shared copy: PV Loop Increased Contractility .webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Contractility%20.webp" alt="PV Loop Increased Contractility ">
 *Increased contractility steepens ESPVR (↓ESV, ↑SV)*
 
-*(figure not included in the shared copy: PV Loop Increased Preload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Preload.webp" alt="PV Loop Increased Preload">
 *Increased preload widens the loop (↑EDV, ↑SV)*
 
-*(figure not included in the shared copy: PV Loop Decreased Afterload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Decreased%20Afterload.webp" alt="PV Loop Decreased Afterload">
 *Decreased afterload (↓ESV, ↑SV)*
 
 ---
@@ -1770,7 +1770,7 @@ Its table of the three interventions, with clinical examples the lecture does no
 > [C4-3 - Cardiac Output and Venous Return - Vascular and Cardiac Function Curves](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown) to three whole-body
 > scenarios. **It is the highest-yield part of the module.**
 
-*(figure not included in the shared copy: CV Function Curve Increased Contractility.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Increased%20Contractility.webp" alt="CV Function Curve Increased Contractility">
 *Increased contractility shifts the cardiac function curve, moving the intersection with the venous return curve.*
 
 > [!NOTE]
@@ -1812,7 +1812,7 @@ Its table of the three interventions, with clinical examples the lecture does no
 > adjustments."* But CO is restored **at the cost of** a reduced CVP — the lost preload has been traded for
 > increased [contractility](../Study%20Material/Concepts/Contractility.markdown).
 
-*(figure not included in the shared copy: CV Function Curve Decreased Contractility.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreased%20Contractility.webp" alt="CV Function Curve Decreased Contractility">
 *Decreased contractility shifts it down*
 
 > [!WARNING]
@@ -1827,7 +1827,7 @@ Its table of the three interventions, with clinical examples the lecture does no
 > defend [MAP](../Study%20Material/Concepts/Mean%20Arterial%20Pressure.markdown), which *would* change the **slope** of the vascular curve — not
 > shown in this figure.
 
-*(figure not included in the shared copy: Blood Pressure.webp)*
+<img src="../../../Cardiovascular/Other/Media/Blood%20Pressure.webp" alt="Blood Pressure">
 *The arterial pressure waveform and its components*
 
 **The guide's P<sub>mc</sub> values:** baseline **7 mmHg** → acute hemorrhage **4 mmHg** → after venoconstriction
@@ -1976,7 +1976,7 @@ extreme cardiac failure. **Pharmacologic or surgical intervention would be neede
 physiologic response at this point."* And the longer-term picture is complicated by
 **[cardiac remodeling](../Study%20Material/Concepts/Myocardial%20Compensation.markdown)**.
 
-*(figure not included in the shared copy: Athlete Heart Adaptation.webp)*
+<img src="../../../Cardiovascular/Other/Media/Athlete%20Heart%20Adaptation.webp" alt="Athlete Heart Adaptation">
 *Physiologic vs. pathologic cardiac remodeling*
 
 ---
@@ -2135,16 +2135,16 @@ order to ↓wall stress"* — [concentric hypertrophy](../Study%20Material/Conce
   [Ejection Fraction](../Study%20Material/Concepts/Ejection%20Fraction.markdown) · [End-Systolic Pressure-Volume Relationship](../Study%20Material/Concepts/End-Systolic%20Pressure-Volume%20Relationship.markdown) · [Pressure-Volume Loop](../Study%20Material/Concepts/Pressure-Volume%20Loop.markdown) ·
   [Myocardial Compensation](../Study%20Material/Concepts/Myocardial%20Compensation.markdown) · [Cardiac Output](../Study%20Material/Concepts/Cardiac%20Output.markdown) · [Venous Return](../Study%20Material/Concepts/Venous%20Return.markdown) · [Fick Principle](../Study%20Material/Concepts/Fick%20Principle.markdown)
 
-*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreasing%20Venous%20Return.webp" alt="CV Function Curve Decreasing Venous Return">
 *Venodilation shifts the venous return curve down (↓MSFP).*
 
-*(figure not included in the shared copy: CV Function Curve Exercise or Upward-Shift.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Exercise%20or%20Upward-Shift.webp" alt="CV Function Curve Exercise or Upward-Shift">
 *Transfusion/venoconstriction raises MSFP, shifting the venous return curve upward in parallel.*
 
-*(figure not included in the shared copy: PV Loop Increased Contractility .webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Contractility%20.webp" alt="PV Loop Increased Contractility ">
 *Increased contractility steepens the ESPVR (↓ESV, ↑SV).*
 
-*(figure not included in the shared copy: PV Loop Normal.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Normal.webp" alt="PV Loop Normal">
 *Stroke work is the area enclosed by the pressure-volume loop.*
 
 ---

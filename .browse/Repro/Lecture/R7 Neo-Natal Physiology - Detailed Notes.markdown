@@ -99,7 +99,7 @@
     - Hyperplasia predominates in the embryonic and fetal phases
     - After birth, once the cell number reaches a set level, growth shifts to hypertrophy driven by higher cardiac workload
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R7/Overview%20of%20Functional%20Cardiac%20Development%20full%20slide%20-%20Diagram.webp" width="700" alt="Overview of Functional Cardiac Development full slide - Diagram">
 
 *Lecture Slides Photos, R7 · Overview of functional cardiac development, RLS p. 4*
 
@@ -189,7 +189,7 @@
 
 *Sources RLS p. 5, Lecture Slides p. 5, Lecture Notes p. 3, transcript pp. 3–4*
 
-<img src="../../../Repro/Other/Media/3rd%20Party/R5/Umbilical%20vein%20and%20artery%20blood%20flow%20direction%20-%20Pearl.webp" width="620" alt="Umbilical vein and artery blood flow direction - Pearl">
+<img src="../../../Repro/Other/Media/3rd%20Party/R7/Umbilical%20vein%20and%20artery%20blood%20flow%20direction%20-%20Pearl.webp" width="620" alt="Umbilical vein and artery blood flow direction - Pearl">
 
 *3rd Party, R7 · Pearl · Umbilical vein and artery blood flow direction*
 
@@ -513,7 +513,7 @@ $$
 
 *Sources RLS pp. 14–15, Lecture Slides pp. 14–15, Lecture Notes pp. 9–10, transcript pp. 12–13*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R7/Types%20of%20neonatal%20jaundice.webp" width="620" alt="Types of neonatal jaundice">
 
 *3rd Party, R7 · Diagram · Types of neonatal jaundice*
 

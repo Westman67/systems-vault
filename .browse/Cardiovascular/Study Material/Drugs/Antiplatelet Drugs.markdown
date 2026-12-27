@@ -19,16 +19,16 @@ making them especially relevant to platelet-rich arterial thrombosis.
 The shared toxicity is hemorrhage. Clopidogrel/prasugrel require metabolic activation and act
 irreversibly; ticagrelor acts reversibly without prodrug activation.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/c23-professor-slide-28.webp" width="1400" alt="c23-professor-slide-28">
 *C23 — platelet signaling pathways and antiplatelet targets.*
 
-*(figure not included in the shared copy: Antiplatelet medications.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Antiplatelet%20medications.webp" alt="Antiplatelet medications">
 *Every antiplatelet class on one platelet — ADP-receptor blockers, GPIIb/IIIa antagonists, PDE3 inhibitors, and aspirin's COX/TXA₂ blockade, each acting at a different step.*
 
-*(figure not included in the shared copy: Cyclooxygenase inhibitors.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cyclooxygenase%20inhibitors.webp" alt="Cyclooxygenase inhibitors">
 *Why low-dose aspirin is selectively antiplatelet — both COX-1 and COX-2 are blocked, but the antithrombotic effect traces back to COX-1's role in TXA₂/platelet aggregation specifically.*
 
-*(figure not included in the shared copy: Arachidonic acid metabolic pathways.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Arachidonic%20acid%20metabolic%20pathways.webp" alt="Arachidonic acid metabolic pathways">
 *The full arachidonic acid tree — COX-1/2 give thromboxane (prothrombotic) and prostacyclin (antithrombotic), while the 5-lipoxygenase arm (unaffected by aspirin/NSAIDs) drives the leukotriene inflammatory pathway.*
 
 ## Retrieval prompts
@@ -39,8 +39,8 @@ irreversibly; ticagrelor acts reversibly without prodrug activation.
 
 ## Cardio Pictures supplement
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanism%20of%20action-%20drugs%20acting%20against%20primary%20hemostasis.webp" width="900" alt="Mechanism of action- drugs acting against primary hemostasis">
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20antiplatelet%20agents.webp" width="900" alt="Overview of antiplatelet agents">
 *Supplemental platelet-pathway mechanism and class comparison.*
 
 ## Appears in

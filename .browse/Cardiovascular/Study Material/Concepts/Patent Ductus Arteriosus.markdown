@@ -12,7 +12,7 @@
 > Supplemental visual-library entry. Congenital heart disease has not yet been formally completed
 > in the lecture sequence.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Patent%20ductus%20arteriosus.webp" width="900" alt="Patent ductus arteriosus">
 *Supplemental anatomy and association summary for persistent patency of the ductus arteriosus.*
 
 ## In Clinical Cardiology (C39)
@@ -28,7 +28,7 @@ the first postnatal days. Premature lungs oxygenate and clear circulating prosta
 so persistent patency becomes more likely. The RLS estimates PDA in about **45% of infants below 1,750 g**
 and **80% below 1,200 g**.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-044.webp" width="1400" alt="clinical-c39-slide-044">
 *C39 professor clinical PDA slide.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -39,22 +39,22 @@ and **80% below 1,200 g**.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20hemodynamics%20in%20patent%20ductus%20arteriosus.webp" width="900" alt="Cardiac hemodynamics in patent ductus arteriosus">
 *Supplemental Cardio Picture: Cardiac hemodynamics in patent ductus arteriosus.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20oxygenation%20in%20patent%20ductus%20arteriosus.webp" width="900" alt="Cardiac oxygenation in patent ductus arteriosus">
 *Supplemental Cardio Picture: Cardiac oxygenation in patent ductus arteriosus.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Evolution%20of%20the%20pressure%20gradient%20%26%20murmur%20associated%20with%20ductus%20arteriosus.webp" width="900" alt="Evolution of the pressure gradient & murmur associated with ductus arteriosus">
 *Supplemental Cardio Picture: Evolution of the pressure gradient & murmur associated with ductus arteriosus.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20murmur%20in%20patent%20ductus%20arteriosus.webp" width="900" alt="Heart murmur in patent ductus arteriosus">
 *Supplemental Cardio Picture: Heart murmur in patent ductus arteriosus.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hemodynamics%20of%20patent%20ductus%20arteriosus.webp" width="900" alt="Hemodynamics of patent ductus arteriosus">
 *Supplemental Cardio Picture: Hemodynamics of patent ductus arteriosus.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Patent%20ductus%20arteriosus%20copy.webp" width="900" alt="Patent ductus arteriosus copy">
 *Supplemental Cardio Picture: Patent ductus arteriosus.*
 
 <!-- cardio-pictures-2026-08-12:end -->

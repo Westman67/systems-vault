@@ -42,7 +42,7 @@
 | **Gonadal** | Low estradiol with unelevated FSH, or low testosterone with unelevated LH | Estrogen with progesterone, testosterone, or gonadotropins for fertility |
 | **Growth hormone** | Low **IGF-1** and abnormal stimulation test | Recombinant GH while growth plates remain open or for adult body composition |
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/E34%20-%20Endocrine%20Mystery%20Illness%20Exercise/Large%20Sellar%20Mass%20Gadolinium%20MRI%20with%20caption%20-%20Radiograph.webp" width="560" alt="Large Sellar Mass Gadolinium MRI with caption - Radiograph">
 
 *Lecture Slides, E34 · Coronal and sagittal gadolinium MRI of a large gonadotroph macroadenoma elevating the optic chiasm*
 
@@ -96,7 +96,7 @@ flowchart TD
     - **Stop cabergoline or bromocriptine once pregnancy is confirmed** and monitor pregnancy by **headaches and visual fields rather than serum prolactin**
     - Asymptomatic microprolactinomas with regular menses may be observed or treated with combined oral contraceptives, reserving **transsphenoidal surgery** for agonist-refractory or invasive macroadenomas
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/E34%20-%20Endocrine%20Mystery%20Illness%20Exercise/Lactotroph%20Macroadenoma%20Shrinkage%20with%20Cabergoline%20with%20caption%20-%20Radiograph.webp" width="560" alt="Lactotroph Macroadenoma Shrinkage with Cabergoline with caption - Radiograph">
 
 *Lecture Slides, E34 · Serial gadolinium MRI showing dramatic macroprolactinoma shrinkage and prolactin drop from 7248 to 9.2 ng/mL on cabergoline*
 
@@ -113,7 +113,7 @@ flowchart TD
 - **Monitor systemic complications** including **acromegalic cardiomyopathy**, **refractory arthropathy** (often persists despite GH control), **obstructive sleep apnea**, and **up to 40% risk of type 2 diabetes**
 - **Transsphenoidal surgery is first-line** (curing over 85% of microadenomas, 40–50% of macroadenomas, and ~20% with GH > 30 ng/mL or cavernous sinus invasion), with **octreotide**, **pegvisomant**, or dopamine agonists for residual disease
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../../../Endo/Other/Media/E11%20-%20Pituitary%20Diseases/Facial%20Features%20of%20Acromegaly%20-%20Clinical%20Photo.webp" width="380" alt="Facial Features of Acromegaly - Clinical Photo">
 
 *Lecture Slides, E11 · Facial features of acromegaly showing thickened nose, prominent jaw, prognathism, and frontal bossing*
 
@@ -240,7 +240,7 @@ flowchart TD
 |:--:|:--:|
 | *Lecture Slides, E16 · Trousseau sign with cuff-induced carpal spasm* | *Lecture Slides, E16 · Chvostek sign on facial nerve tapping* |
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../../../Endo/Other/Media/E23%20-%20Mineral%20Metabolism%20Disorders%20-%20Clinical%20Case%20Study/Osteoporosis%20Pharmacotherapy%20Thresholds%20-%20Table.webp" width="600" alt="Osteoporosis Pharmacotherapy Thresholds - Table">
 
 *Lecture Slides, E23 · Pharmacologic treatment thresholds in osteoporosis and osteopenia*
 
@@ -292,7 +292,7 @@ flowchart TD
         - **ACTH < 5 pg/mL** points to adrenal CT (ACTH-independent)
         - **ACTH > 20–29 pg/mL** points to pituitary MRI, high-dose 8 mg dexamethasone suppression, and inferior petrosal sinus sampling
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/Cushing%20Syndrome%20Purple%20Striae%20-%20Clinical%20Photo.webp" width="330" alt="Cushing Syndrome Purple Striae - Clinical Photo"> |
+| <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Addison%20Disease%20Hand%20Hyperpigmentation%20-%20Clinical%20Photo.webp" width="330" alt="Addison Disease Hand Hyperpigmentation - Clinical Photo"> | <img src="../../../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/Cushing%20Syndrome%20Purple%20Striae%20-%20Clinical%20Photo.webp" width="330" alt="Cushing Syndrome Purple Striae - Clinical Photo"> |
 |:--:|:--:|
 | *Lecture Slides, E25 · Hand hyperpigmentation in primary adrenal insufficiency* | *Lecture Slides, E24 · Wide purple abdominal striae in Cushing syndrome* |
 
@@ -392,7 +392,7 @@ flowchart TD
 
 *Lecture Slides, E21 · Preclinical versus clinical obesity staging criteria*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/Waist%20Circumference%20Measurement%20-%20Diagram.webp" width="420" alt="Waist Circumference Measurement - Diagram">
 
 *Lecture Slides, E21 · Measuring waist circumference at the iliac crest at end-expiration*
 
@@ -481,7 +481,7 @@ $$\text{Daily energy deficit (kcal/day)} = \frac{\text{target weight loss per we
     - Individualize **nutrition with a registered dietitian** (fiber, vegetables, sodium < 2,300 mg/day)
         - Counsel on delayed alcohol hypoglycemia and ketogenic-diet DKA risk on SGLT2 inhibitors
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../../../Endo/Other/Media/E31%20-%20Diabetes%20from%20a%20Clinician%27s%20Perspective/Acanthosis%20Nigricans%20Neck%20-%20Clinical%20Photo.webp" width="480" alt="Acanthosis Nigricans Neck - Clinical Photo">
 
 *Lecture Slides, E31 · Velvety acanthosis nigricans on the neck marking insulin resistance*
 
@@ -518,7 +518,7 @@ $$\text{Mealtime insulin (units)} = \frac{\text{carbohydrate eaten (g)}}{\text{c
 > - A **25-year-old woman (64 kg)** with type 1 diabetes since childhood transitions from Walmart insulin to basal-bolus analogs using a **1 unit per 15 g carbohydrate ratio** (**4 units** before each **60 g** meal)
 > - Equipped with **glucagon rescue**, **medical ID**, and **fingerstick logs** (premeal and 1–2 hours after meals)
 
-*(figure not included in the shared copy: 580)*
+<img src="../../../../../Endo/Other/Media/E35%20-%20General%20Management%20of%20Diabetes%20and%20Diabetic%20Ketoacidosis/Hypoglycemia%20Rescue%20Supplies%20and%20Medical%20ID%20-%20Diagram.webp" width="580" alt="Hypoglycemia Rescue Supplies and Medical ID - Diagram">
 
 *Lecture Slides, E35 · Fast oral glucose supplies, medical alert bracelet, CGM, and IM/intranasal glucagon rescue kits*
 
@@ -649,7 +649,7 @@ flowchart TD
 |:--:|:--:|:--:|
 | *Lecture Slides, E31 · Nonproliferative retinopathy* | *Lecture Slides, E31 · Proliferative new disc vessels* | *Lecture Slides, E31 · Traction retinal detachment* |
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../../../Endo/Other/Media/E31%20-%20Diabetes%20from%20a%20Clinician%27s%20Perspective/Diabetic%20Foot%20Care%20Tips%20-%20Diagram.webp" width="600" alt="Diabetic Foot Care Tips - Diagram">
 
 *Lecture Slides, E31 · Daily diabetic foot care and ulcer-prevention habits*
 

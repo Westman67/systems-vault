@@ -31,7 +31,7 @@
 
 - Puberty is the transition from juvenile to adult reproductive function
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R1/Female%20Reproductive%20System%20Sagittal%20Section%20-%20Diagram.webp" width="560" alt="Female Reproductive System Sagittal Section - Diagram">
 
 *Lecture Slides Photos, R1 · Female reproductive system sagittal section, RLS p. 4*
 
@@ -40,7 +40,7 @@
     - **Thelarche** is the onset of breast development
     - **Adrenarche** is increased adrenal androgen (male-type sex steroid) secretion
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Female%20sexual%20maturity%20rating%20%28Tanner%20stages%29%20-%20Diagram.webp" width="400" alt="Female sexual maturity rating (Tanner stages) - Diagram">
 
 *3rd Party, R1 · Diagram · Female sexual maturity rating (Tanner stages)*
 
@@ -51,7 +51,7 @@
     - Lower leptin in athletes is associated with later menarche
     - Leptin is described as accelerating hypothalamic GnRH (gonadotropin-releasing hormone) pulses
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Normal%20pubertal%20growth%20in%20girls%20-%20Diagram.webp" width="420" alt="Normal pubertal growth in girls - Diagram">
 
 *3rd Party, R1 · Diagram · Normal pubertal growth in girls*
 
@@ -159,7 +159,7 @@ flowchart TD
     - **Activin promotes FSH**
     - Inhibin and activin are peptide hormones made by granulosa cells
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Steps%20of%20folliculogenesis%20-%20Table.webp" width="640" alt="Steps of folliculogenesis - Table">
 
 *3rd Party, R1 · Table · Steps of folliculogenesis*
 
@@ -174,7 +174,7 @@ flowchart TD
     - The LH surge is the abrupt midcycle peak of LH
     - Ovulation (release of the oocyte from the follicle) follows about **36 hours later** in this lecture
 
-*(figure not included in the shared copy: 360)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Ovulation%20-%20Diagram.webp" width="360" alt="Ovulation - Diagram">
 
 *3rd Party, R1 · Diagram · Ovulation*
 
@@ -263,7 +263,7 @@ flowchart TD
 
 *Sources RLS pp. 15–18 and 26, transcript pp. 4–5 and 8*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Physiological%20effects%20of%20LH%20and%20FSH%20-%20Table.webp" width="620" alt="Physiological effects of LH and FSH - Table">
 
 *3rd Party, R1 · Table · Physiological effects of LH and FSH*
 
@@ -361,7 +361,7 @@ flowchart TD
 - Its major targets here are breast and uterus
     - Brain and dermal (skin) effects are also mentioned
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Estrogen%20table%20-%20Diagram.webp" width="620" alt="Estrogen table - Diagram">
 
 *3rd Party, R1 · Table · Estrogen, adds potency, pregnancy, and receptor detail beyond R1*
 
@@ -392,7 +392,7 @@ flowchart TD
 
 *Sources RLS p. 19 and transcript pp. 5–6*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Overview%20of%20female%20sex%20hormones%20-%20Table.webp" width="620" alt="Overview of female sex hormones - Table">
 
 *3rd Party, R1 · Table · Overview of female sex hormones*
 
@@ -451,7 +451,7 @@ flowchart TD
     - injections and implants
     - hormonal or copper IUDs
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Contraception%20methods%20%26%20adverse%20effects%20-%20Table.webp" width="560" alt="Contraception methods & adverse effects - Table">
 
 *3rd Party, R1 · Table · Contraception methods & adverse effects*
 
@@ -459,13 +459,13 @@ flowchart TD
 
 *3rd Party, R1 · Table · Overview of combined hormonal contraceptives*
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Diaphragm%20contraceptive%20-%20Diagram.webp" width="440" alt="Diaphragm contraceptive - Diagram">
 
 *3rd Party, R1 · Diagram · Diaphragm contraceptive*
 
 - Combined estrogen–progestin pills are illustrated with **21 active days and 7 placebo days**
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Contraindications%20for%20the%20use%20of%20combined%20hormonal%20contraceptives%20-%20Table.webp" width="640" alt="Contraindications for the use of combined hormonal contraceptives - Table">
 
 *3rd Party, R1 · Table · Contraindications for the use of combined hormonal contraceptives*
 
@@ -500,15 +500,15 @@ flowchart TD
 
 *Sources RLS pp. 35–37 and transcript pp. 10–11*
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Copper%20IUD%20-%20Diagram.webp" width="480" alt="Copper IUD - Diagram">
 
 *3rd Party, R1 · Diagram · Copper IUD*
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Levonorgestrel%20IUD%20-%20Diagram.webp" width="480" alt="Levonorgestrel IUD - Diagram">
 
 *3rd Party, R1 · Diagram · Levonorgestrel IUD*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Subdermal%20progestin%20implant%20-%20Diagram.webp" width="420" alt="Subdermal progestin implant - Diagram">
 
 *3rd Party, R1 · Diagram · Subdermal progestin implant*
 
@@ -521,7 +521,7 @@ flowchart TD
 - **Mifepristone competitively binds the intracellular progesterone receptor**
     - It was formerly RU-486 and is listed with the brand Mifeprex
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Antiprogestins%20table%20-%20Diagram.webp" width="620" alt="Antiprogestins table - Diagram">
 
 *3rd Party, R1 · Table · Antiprogestins, also names ulipristal, which R1 does not teach*
 
@@ -536,7 +536,7 @@ flowchart TD
 
 *Sources RLS pp. 38–39 and transcript pp. 11–12*
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R1/Drugs%20influencing%20the%20function%20of%20the%20hypothalamic-pituitary-gonadal-axis%20-%20Diagram.webp" width="640" alt="Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram">
 
 *3rd Party, R1 · Diagram · Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis*
 

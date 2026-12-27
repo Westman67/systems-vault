@@ -96,6 +96,13 @@ Unlike solid organs, BMT requires sharing **at least one HLA Class I and one HLA
 - **Recipient thymic selection:** Developing donor thymocytes undergo positive selection on RECIPIENT thymic cortical epithelial cells (plus potential extrathymic AIRE/FOXN1 backup in skin), restricting them to recipient-type HLA.
 - **Donor APC restriction:** Once exported, mature donor T cells must recognize microbial peptides presented on DONOR-derived tissue macrophages and dendritic cells; without ≥ 1 shared Class I and Class II allele, donor CTLs and helper T cells would be functionally blind, leaving the patient profoundly immunodeficient.
 
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Rejection biopsy histology cues:** hyperacute rejection shows **fibrinoid necrosis of small vessels** with thromboses. Acute rejection can emerge as early as 1 week (or recur whenever immunosuppression lapses) with T-cell and macrophage infiltration. Chronic rejection shows **fibrosis of graft blood vessels** (intimal proliferation/narrowing) leading to a small, scarred organ. *(FA Cases Immuno p.33-34)*
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)
@@ -103,3 +110,23 @@ Unlike solid organs, BMT requires sharing **at least one HLA Class I and one HLA
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Immunology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Immunology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20p17.webp" width="720" alt="ID&HD 35 - Transplantation - p17">
+> *ID&HD 35 - Transplantation.pdf, PDF p. 17*
+>
+> <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20p13.webp" width="720" alt="ID&HD 35 - Transplantation - p13">
+> *ID&HD 35 - Transplantation.pdf, PDF p. 13*
+>
+> <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20p6.webp" width="720" alt="ID&HD 35 - Transplantation - p6">
+> *ID&HD 35 - Transplantation.pdf, PDF p. 6*
+>
+> <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20p11.webp" width="720" alt="ID&HD 35 - Transplantation - p11">
+> *ID&HD 35 - Transplantation.pdf, PDF p. 11*
+>
+> <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20p23.webp" width="720" alt="ID&HD 35 - Transplantation - p23">
+> *ID&HD 35 - Transplantation.pdf, PDF p. 23*

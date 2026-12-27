@@ -32,7 +32,7 @@ Read every tracing with the same questions:
 | **T wave** | Relaxation begins | Aortic closes when aorta > LV | Pressure falls rapidly at fixed ESV | Vertical downstroke | **S2** and dicrotic notch |
 | Electrical diastole | Rapid filling → diastasis | Mitral opens when LA > LV | Volume rises at low pressure | Rightward filling limb | JVP y descent; S3 with rapid volume loading |
 
-*(figure not included in the shared copy: clincard-wiggers-jvp-heartsounds.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-wiggers-jvp-heartsounds.webp" alt="clincard-wiggers-jvp-heartsounds">
 *Wiggers, JVP, and heart sounds share one time axis; the pressure crossings explain the valves and sounds.*
 
 ## Valve logic generates the whole cycle
@@ -68,7 +68,7 @@ reverses. The ECG therefore precedes the mechanical event it initiates.
 | **v wave** | Venous filling of a closed tricuspid valve | Large/merged cv wave in tricuspid regurgitation |
 | **y descent** | Tricuspid opening and RV filling | Represents early diastolic emptying of the atrium |
 
-*(figure not included in the shared copy: clincard-jvp-waveform-labeled.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-jvp-waveform-labeled.webp" alt="clincard-jvp-waveform-labeled">
 *The a–c–x–v–y sequence can be derived from atrial pressure and tricuspid valve state.*
 
 ## Arterial, PA, and wedge tracings
@@ -81,7 +81,7 @@ reverses. The ECG therefore precedes the mechanical event it initiates.
 | **PA pressure** | Pulmonary arterial load | **15–30 / 8–15 mmHg**; mean ~10–20 | Dicrotic notch from pulmonic closure |
 | **PCWP** | Pulmonary venous/left-atrial filling-pressure surrogate | **~6–12 mmHg** | High wedge = left-sided congestion; large systolic V wave suggests MR |
 
-*(figure not included in the shared copy: Pulmonary artery Catheter Waveform.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Pulmonary%20artery%20Catheter%20Waveform.webp" alt="Pulmonary artery Catheter Waveform">
 *Sequential catheter waveforms reflect the chamber and vessel the catheter tip occupies.*
 
 ## Wedge pressure converts congestion into mechanism
@@ -140,70 +140,70 @@ The C15 worked cases make the rule concrete:
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Complete%20Wiggers.webp" width="900" alt="Complete Wiggers">
 *Complete Wiggers integration of pressure, volume, ECG, sounds, and JVP.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Jugular%20venous%20pressure%20tracings.webp" width="900" alt="Jugular venous pressure tracings">
 *JVP waveform pattern comparison.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pressure-volume%20loops%20and%20valvular%20disease.webp" width="900" alt="Pressure-volume loops and valvular disease">
 *Valvular-disease pressure-volume patterns.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20localization%20of%20STEMI.webp" width="900" alt="ECG localization of STEMI">
 *Lead-to-territory STEMI localization.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Abnormalities%20of%20the%20PR%20interval%20.webp" width="900" alt="Abnormalities of the PR interval ">
 *Course-aligned supplemental visual — Abnormalities of the PR interval.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Abnormalities%20of%20the%20ST%20segment.webp" width="900" alt="Abnormalities of the ST segment">
 *Course-aligned supplemental visual — Abnormalities of the ST segment.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Auscultation%20in%20valvular%20defects.webp" width="900" alt="Auscultation in valvular defects">
 *Course-aligned supplemental visual — Auscultation in valvular defects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Deviation%20of%20the%20cardiac%20axis.webp" width="900" alt="Deviation of the cardiac axis">
 *Course-aligned supplemental visual — Deviation of the cardiac axis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20interpretation%20algorithm%20EKG.webp" width="900" alt="ECG interpretation algorithm EKG">
 *Course-aligned supplemental visual — ECG interpretation algorithm.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20Intervals.webp" width="900" alt="EKG Intervals">
 *Course-aligned supplemental visual — EKG Intervals.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Extra%20heart%20sounds%20%28gallops%29.webp" width="900" alt="Extra heart sounds (gallops)">
 *Course-aligned supplemental visual — Extra heart sounds (gallops).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Grading%20of%20murmur%20intensity.webp" width="900" alt="Grading of murmur intensity">
 *Course-aligned supplemental visual — Grading of murmur intensity.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/JVD%20changes.webp" width="900" alt="JVD changes">
 *Course-aligned supplemental visual — JVD changes.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/JVP%20waves%20and%20abnormalities.webp" width="900" alt="JVP waves and abnormalities">
 *Course-aligned supplemental visual — JVP waves and abnormalities.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Normal%20heart%20sounds.webp" width="900" alt="Normal heart sounds">
 *Course-aligned supplemental visual — Normal heart sounds.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Phonocardiogram%20of%20diastolic%20murmurs.webp" width="900" alt="Phonocardiogram of diastolic murmurs">
 *Course-aligned supplemental visual — Phonocardiogram of diastolic murmurs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Phonocardiogram%20of%20systolic%20heart%20murmurs.webp" width="900" alt="Phonocardiogram of systolic heart murmurs">
 *Course-aligned supplemental visual — Phonocardiogram of systolic heart murmurs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Premature%20beats%20EKG.webp" width="900" alt="Premature beats EKG">
 *Course-aligned supplemental visual — Premature beats.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Right%20vs%20left%20bundle%20branch%20block%20EKG.webp" width="900" alt="Right vs left bundle branch block EKG">
 *Course-aligned supplemental visual — RBBB vs LBBB.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Splitting%20of%20heart%20sounds.webp" width="900" alt="Splitting of heart sounds">
 *Course-aligned supplemental visual — Splitting of heart sounds.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/T%20Wave%20variations%20EKG.webp" width="900" alt="T Wave variations EKG">
 *Course-aligned supplemental visual — T Wave variations.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Timing%20of%20heart%20murmurs.webp" width="900" alt="Timing of heart murmurs">
 *Course-aligned supplemental visual — Timing of heart murmurs.*
 
 ## Retrieval prompts

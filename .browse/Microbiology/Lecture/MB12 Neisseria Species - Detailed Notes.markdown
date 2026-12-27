@@ -80,6 +80,13 @@ Spread via **respiratory droplets** and saliva, *N. meningitidis* asymptomatical
 | Primary syndromes | Urethritis, cervicitis, PID, DGI | Adolescent meningitis, DIC, Waterhouse–Friderichsen | **Otitis media**, **sinusitis**, **bronchitis** |
 | Therapy / Trap | IM ceftriaxone (+ doxycycline) | Immediate IV ceftriaxone; MenB = protein | **95% β-lactamase(+)** (penicillin-resistant) |
 
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR)**
+>
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Disseminated gonococcal infection (DGI) triad:** tenosynovitis (tendon insertion pain), pustular or necrotic dermatitis, and migratory polyarthralgias in a sexually active patient distinguish DGI from isolated gonococcal monoarticular septic arthritis and Fitz-Hugh-Curtis perihepatitis. *(FA CPR MB p.48, p.53)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

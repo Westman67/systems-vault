@@ -18,11 +18,11 @@ unstable angina to infarction.
 Builds on [Vulnerable Plaque](Vulnerable%20Plaque.markdown) and [Atherosclerosis](Atherosclerosis.markdown); the necrosis story is
 [Myocardial Infarction Pathology](Myocardial%20Infarction%20Pathology.markdown); EKG correlates in [Myocardial Ischemia and Infarction](Myocardial%20Ischemia%20and%20Infarction.markdown).
 
-*(figure not included in the shared copy: path-ischemic-spectrum.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-ischemic-spectrum.webp" alt="path-ischemic-spectrum">
 *The spectrum: stable angina (fixed stenosis) → unstable angina (non-occlusive thrombus) → AMI/sudden death (occlusive thrombus).*
 
 
-*(figure not included in the shared copy: Myocardial infarction & ischemia.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Myocardial%20infarction%20%26%20ischemia.webp" alt="Myocardial infarction & ischemia">
 *Plaque rupture → platelet/fibrin thrombus → impeded flow → ischemic penumbra distal to the clot.*
 ## In Clinical Cardiology (C17)
 
@@ -50,13 +50,13 @@ see [Percutaneous Coronary Intervention](Percutaneous%20Coronary%20Intervention.
 localizes on the EKG, NSTEMI does not** — see [Myocardial Ischemia and Infarction](Myocardial%20Ischemia%20and%20Infarction.markdown) for the
 localization pearl and worked EKG examples.
 
-*(figure not included in the shared copy: Acute management of acute coronary syndrome.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Acute%20management%20of%20acute%20coronary%20syndrome.webp" alt="Acute management of acute coronary syndrome">
 *Acute ACS management by drug class — nitrates, beta blocker, DAPT, anticoagulation, statin, and the reperfusion pathway by STEMI vs NSTEMI/unstable angina.*
 
-*(figure not included in the shared copy: Contraindications to fibrinolytic therapy for ST-segment elevation myocardial infarction.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Contraindications%20to%20fibrinolytic%20therapy%20for%20ST-segment%20elevation%20myocardial%20infarction.webp" alt="Contraindications to fibrinolytic therapy for ST-segment elevation myocardial infarction">
 *Absolute vs relative contraindications to fibrinolytics — relevant whenever PCI isn't available within the door-to-balloon window.*
 
-*(figure not included in the shared copy: Medical management following myocardial infarction.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Medical%20management%20following%20myocardial%20infarction.webp" alt="Medical management following myocardial infarction">
 *Post-MI discharge medications — DAPT, beta blocker, ACEi/ARB, high-intensity statin, and mineralocorticoid antagonist when EF is reduced.*
 
 ## Cardio Pictures visual atlas
@@ -66,13 +66,13 @@ localization pearl and worked EKG examples.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/NSTEMI%20vs%20STEMI%20vs%20stable%20and%20unstable%20Angina.webp" width="900" alt="NSTEMI vs STEMI vs stable and unstable Angina">
 *Stable angina, unstable angina, NSTEMI, and STEMI compared by pain, troponin, infarction depth, and ECG pattern.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Management%20of%20STEMI.webp" width="900" alt="Management of STEMI">
 *Course-aligned supplemental visual — Management of STEMI.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20acute%20coronary%20syndrome%20%28ACS%29.webp" width="900" alt="Overview of acute coronary syndrome (ACS)">
 *Course-aligned supplemental visual — Overview of acute coronary syndrome (ACS).*
 
 ## Retrieval prompts

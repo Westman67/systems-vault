@@ -15,7 +15,7 @@ Think of energy homeostasis on **two time horizons**:
 1. **Minutes-to-days (fuel switching — E20):** Preserve blood glucose for the brain and RBCs while shifting muscle/liver to fat and eventually ketones. Only the **liver** (and kidney in prolonged starvation, 20–30%) exports glucose to blood; **muscle glycogen** is strictly local; **glucose can become fat, but fat cannot become glucose**.
 2. **Weeks-to-years (body-weight defense — E21/E22):** Adipose stores signal long-term sufficiency via **leptin**, while gut hormones (**ghrelin** for hunger; **PYY, GLP-1, CCK, insulin** for satiety) gate meal size. Losing weight drops leptin and resting energy expenditure, triggering a biologic push back toward the defended set-point unless pharmacotherapy or surgery resets the signal.
 
-*(figure not included in the shared copy: 800)*
+<img src="../../../../Endo/Other/Media/Concept%20Diagrams/Fuel%20Switching%20Timeline.excalidraw.svg" width="800" alt="Fuel Switching Timeline.excalidraw">
 
 *Editable source: open in Excalidraw.*
 

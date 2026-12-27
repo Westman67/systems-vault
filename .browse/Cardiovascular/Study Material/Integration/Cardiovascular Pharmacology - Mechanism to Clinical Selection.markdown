@@ -46,7 +46,7 @@ one hemodynamic state and hazardous in another because it changes more than one 
 | **Platelet activity** | Aspirin, P2Y12, GPIIb/IIIa inhibitors | N/A | Platelet-rich arterial biology is not identical to venous coagulation biology |
 | **Coagulation/fibrin** | Warfarin, direct thrombin/Xa inhibitors, heparin-class agents | Antifibrinolytics preserve fibrin when excessive lysis drives bleeding | Anticoagulation prevents propagation; thrombolysis removes existing fibrin |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pharmacotherapy%20for%20chronic%20heart%20failure%20with%20reduced%20ejection%20fraction.webp" width="900" alt="Pharmacotherapy for chronic heart failure with reduced ejection fraction">
 *Supplemental Cardio Pictures map of chronic HFrEF pharmacotherapy.*
 
 ## Toxicity clusters predict monitoring
@@ -61,7 +61,7 @@ one hemodynamic state and hazardous in another because it changes more than one 
 | **QRS/QT/PR change** | Antiarrhythmic classes and nodal agents | Which tissue/current is targeted and which ECG interval reports the effect |
 | **Increased oxygen demand** | Adrenergic agonists and positive inotropes | Is the immediate perfusion benefit worth ischemia/arrhythmia risk? |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20effects%20of%20antiarrhythmic%20drugs.webp" width="900" alt="ECG effects of antiarrhythmic drugs">
 *Supplemental Cardio Pictures table connecting antiarrhythmic mechanisms to ECG monitoring.*
 
 ## Drug-family decision frameworks
@@ -72,7 +72,7 @@ Use [RAAS Blockade - Integrated Drug Comparison](RAAS%20Blockade%20-%20Integrate
 mineralocorticoid-receptor blockade and direct renin inhibition. All can converge on hyperkalemia,
 but cough/angioedema, renin activity and endocrine adverse effects remain class-specific.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Renin-angiotensin-aldosterone%20system%20%26%20antihypertensives.webp" width="900" alt="Renin-angiotensin-aldosterone system & antihypertensives">
 *Supplemental Cardio Pictures pathway map for target location within RAAS.*
 
 ### Antithrombotic therapy
@@ -81,7 +81,7 @@ Use [Antithrombotic Therapy - Clot Biology to Drug Target and Reversal](Antithro
 target, monitoring and reversal. The core separation is **platelet inhibition vs anticoagulation vs
 fibrinolysis**.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Anticoagulants%20mechanisms%20of%20action.webp" width="900" alt="Anticoagulants mechanisms of action">
 *Supplemental Cardio Pictures map of anticoagulant target locations.*
 
 ### Rhythm pharmacology
@@ -90,7 +90,7 @@ Use [Arrhythmia - Tracing to Drug and Device](Arrhythmia%20-%20Tracing%20to%20Dr
 choosing a drug. Medication can modify conduction or refractoriness; it cannot replace the distinct
 questions answered by cardioversion, ablation, pacing, ICD or CRT.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmic%20drug%20Vaughan%20Williams%20classification.webp" width="900" alt="Antiarrhythmic drug Vaughan Williams classification">
 *Supplemental Cardio Pictures Vaughan Williams overview.*
 
 > [!NOTE]
@@ -98,10 +98,10 @@ questions answered by cardioversion, ablation, pacing, ICD or CRT.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20effects%20of%20antiarrhythmic%20drugs.webp" width="900" alt="EKG effects of antiarrhythmic drugs">
 *Supplemental Cardio Picture — EKG effects of antiarrhythmic drugs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Effects%20and%20indications%20of%20lipid-lowering%20treatments.webp" width="900" alt="Effects and indications of lipid-lowering treatments">
 *Supplemental Cardio Picture — Effects and indications of lipid-lowering treatments.*
 
 ## Endpoint discipline
@@ -134,31 +134,31 @@ questions answered by cardioversion, ablation, pacing, ICD or CRT.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiovascular%20agents%20and%20molecular%20targets.webp" width="900" alt="Cardiovascular agents and molecular targets">
 *Cardiovascular molecular targets across vascular smooth muscle and endothelium.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20Failure%20Treatment%20Pathway.webp" width="900" alt="Heart Failure Treatment Pathway">
 *Heart-failure therapy organized by clinical state.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Lipid-lowering%20agents.webp" width="900" alt="Lipid-lowering agents">
 *Lipid-lowering class comparison.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94potassium%20channel%20blockers%20%28class%20III%29.webp" width="900" alt="Antiarrhythmics—potassium channel blockers (class III)">
 *Class III antiarrhythmic mechanism and toxicity summary.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Additional%20pharmacotherapy%20for%20HErEF.webp" width="900" alt="Additional pharmacotherapy for HErEF">
 *Course-aligned supplemental visual — Additional pharmacotherapy for HErEF.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Inoconstrictor%20drugs.webp" width="900" alt="Inoconstrictor drugs">
 *Supplemental reference — Inoconstrictor drugs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Inodilator%20drugs.webp" width="900" alt="Inodilator drugs">
 *Supplemental reference — Inodilator drugs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Physiologic%20effects%20of%20Beta%20blockers%20and%20Nitrates.webp" width="900" alt="Physiologic effects of Beta blockers and Nitrates">
 *Course-aligned supplemental visual — Physiologic effects of Beta blockers and Nitrates.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pure%20vasoconstrictor%20drugs.webp" width="900" alt="Pure vasoconstrictor drugs">
 *Supplemental reference — Pure vasoconstrictor drugs.*
 
 ## Retrieval prompts

@@ -95,7 +95,7 @@ In skeletal muscle, **reactive hyperemia is the response to sustained isometric 
 e.g. weightlifting — where contraction transiently occludes flow and the post-contraction release produces a
 surge. Contrast [Functional Hyperemia](Functional%20Hyperemia.markdown) (isotonic/aerobic). See [Skeletal Muscle Circulation](Skeletal%20Muscle%20Circulation.markdown).
 
-*(figure not included in the shared copy: micro-reactive-hyperemia.webp)*
+<img src="../../../../Cardiovascular/Other/Media/micro-reactive-hyperemia.webp" alt="micro-reactive-hyperemia">
 *Reactive hyperemia — the flow overshoot following a period of occlusion.*
 
 ## Appears in

@@ -77,3 +77,11 @@ How you deliver the FND diagnosis is therapeutic in itself. Deliver a definitive
 - Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
 - Related Lecture: [NP2.16 — Functional Neurologic Disorders I](NP2.16%20Functional%20Neurologic%20Disorders%20I%20-%20Detailed%20Notes.markdown)
 - Comparators & Integration: [Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies](../Study%20Material/Conditions/Comparator/Psychotic%20Disorders%2C%20Functional%20Neurologic%20Disorders%2C%20and%20Psychiatric%20Emergencies.markdown) · [From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology](../Study%20Material/Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown)
+
+## Lecture visuals
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.28/Functional%20neurologic%20symptoms%20-%20Lecture%20Source.webp" width="720" alt="Functional neurologic symptoms - Lecture Source">
+*LBB28 Functional Neurologic Disorders II.pdf, PDF p. 21 · Functional neurologic symptoms*
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.28/Hoover%20sign%20demonstration%20-%20Lecture%20Source.webp" width="720" alt="Hoover sign demonstration - Lecture Source">
+*LBB28 Functional Neurologic Disorders II.pdf, PDF p. 18 · Hoover sign demonstration*

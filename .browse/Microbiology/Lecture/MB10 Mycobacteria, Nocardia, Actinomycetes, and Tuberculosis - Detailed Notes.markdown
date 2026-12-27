@@ -98,6 +98,7 @@ Over `30` environmental **MOTT** species live in soil and water with no person-t
 
 - **SNAP** (Nocardia vs Actinomyces): Sulfonamide for Nocardia; Actinomyces penicillin. *(First Aid p.158, Microbiology)*
 - **Sulfur granules** (Actinomyces): Yellow granules in draining sinus tracts. *(First Aid p.158, Microbiology)*
+- **Nagging Pests Must Breathe** (Obligate aerobes): *Nocardia*, *Pseudomonas*, *Mycobacteria*, *Bacillus*. *(FA Cases Micro p.7)*
 
 ## Navigation
 
@@ -106,3 +107,8 @@ Over `30` environmental **MOTT** species live in soil and water with no person-t
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+<img src="../../../Microbiology/Other/Media/MB10/Multibacillary%20leprosy%20clinical%20and%20microscopy%20examples%20-%20Lecture%20source.webp" width="680" alt="Multibacillary leprosy clinical and microscopy examples - Lecture source">
+*ID&HD 54 - Mycobacteria : Nocardia : Actinomycetes.pdf, PDF p. 10 · Multibacillary leprosy clinical and microscopy examples*

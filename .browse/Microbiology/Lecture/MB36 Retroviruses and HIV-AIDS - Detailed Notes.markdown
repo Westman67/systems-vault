@@ -136,6 +136,13 @@ Timothy Ray Brown received marrow from a donor with a 32-base-pair CCR5 deletion
 
 Early stigma focused on gay men, Haitians, heroin users, and people with hemophilia, but subsequent evidence established transmission through sex, injected drugs, blood exposure, and pregnancy, delivery, or breastfeeding. A 1992 study found no HIV in sweat. By the late 1980s and early 1990s, HIV had become the leading cause of death among US adults aged 25–44. The history session reported 40.8 million people living with HIV worldwide, 77% receiving ART, 1.3 million new infections and 630,000 AIDS deaths in 2024, while US diagnoses were declining.
 
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **HIV CD4 prophylaxis thresholds:** start TMP-SMX at CD4 <200 cells/mm3 for *Pneumocystis jirovecii*, continue TMP-SMX at CD4 <100 for *Toxoplasma gondii*, and use azithromycin at CD4 <50 for *Mycobacterium avium-intracellulare* (MAC). *(FA Cases Immuno p.24)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

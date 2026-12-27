@@ -82,7 +82,7 @@
     - The tape should be snug but should not compress the skin, and it should be parallel to the floor
     - **The reading is taken at the end of a normal expiration**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/Waist%20Circumference%20Measurement%20-%20Diagram.webp" width="420" alt="Waist Circumference Measurement - Diagram">
 
 *Lecture Slides Photos, E21 · Measuring-tape position for waist (abdominal) circumference in adults, RLS p. 13*
 
@@ -100,7 +100,7 @@
 - **BMI-based definition of obesity separates no obesity, meaning no excess fat mass as in athletes, from obesity, meaning excess fat mass**
     - Obesity splits into people with no ongoing illness and people with ongoing illness
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/BMI-Based%20Definition%20of%20Obesity%20-%20Diagram.webp" width="520" alt="BMI-Based Definition of Obesity - Diagram">
 
 *Lecture Slides Photos, E21 · BMI-based definition of obesity, RLS p. 15*
 
@@ -171,7 +171,7 @@
     - The urinary system shows recurrent or chronic urinary incontinence, the musculoskeletal system shows chronic severe knee or hip pain with joint stiffness and reduced range of motion, and the lymphatic system shows lower limb lymphoedema
     - There are substantial age-adjusted limitations of daily activities
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/Obesity%20Complications%20by%20Organ%20System%20-%20Diagram.webp" width="620" alt="Obesity Complications by Organ System - Diagram">
 
 *Lecture Slides Photos, E21 · Complications of clinical obesity by organ system, RLS p. 25*
 
@@ -215,7 +215,7 @@
     - Read approximately at 1 year after treatment, the combined group still holds about 10 kg of loss, the behavior group about 7 kg, and the VLCD group about 5 kg
     - Read from the graph, all three groups regain weight over the 5 years after treatment, and each is slightly above its starting weight by year 5
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/Long-Term%20Weight%20Loss%20Non-Pharmacologic%20Treatment%20Graph%20-%20Diagram.webp" width="520" alt="Long-Term Weight Loss Non-Pharmacologic Treatment Graph - Diagram">
 
 *Lecture Slides Photos, E21 · Weight change over 5 years after VLCD, BMOD, and combined treatment, RLS p. 31*
 
@@ -270,7 +270,7 @@
     - GI events such as flatulence and anal leakage are related to increased fecal fat excretion
     - **Reductions in fat-soluble vitamin levels and absorption of some medications have been shown, and vitamin supplementation is recommended**
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/Orlistat%20Pancreatic%20Lipase%20Inhibition%20-%20Diagram.webp" width="520" alt="Orlistat Pancreatic Lipase Inhibition - Diagram">
 
 *Lecture Slides Photos, E21 · Orlistat blocking lipase so triglycerides are not broken into monoglycerides and fatty acids, RLS p. 37*
 
@@ -326,7 +326,7 @@
     - The chart shows the three tirzepatide bars in increasing shades and a grey bar at the right of each group, and the slide does not print a legend
     - Values left to right are 85.1, 88.9, 90.9, and 34.5% for at least 5% loss, 68.5, 78.1, 83.5, and 18.8% for at least 10%, 48.0, 66.6, 70.6, and 8.8% for at least 15%, 30.0, 50.1, 56.7, and 3.1% for at least 20%, and 15.3, 32.3, 36.2, and 1.5% for at least 25%
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/SURMOUNT-1%20Weight%20Reduction%20Targets%20Chart%20-%20Diagram.webp" width="420" alt="SURMOUNT-1 Weight Reduction Targets Chart - Diagram">
 
 *Lecture Slides Photos, E21 · SURMOUNT-1, participants who met weight-reduction targets, RLS p. 45*
 
@@ -335,7 +335,7 @@
     - Diarrhea was 18.7, 21.2, and 23.0% versus 7.3%
     - Constipation was 16.8, 17.1, and 11.7% versus 5.8%
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E21%20-%20Obesity%20Medicine/Tirzepatide%20Adverse%20Events%20Chart%20-%20Diagram.webp" width="420" alt="Tirzepatide Adverse Events Chart - Diagram">
 
 *Lecture Slides Photos, E21 · Adverse events in at least 5% of participants, RLS p. 46*
 

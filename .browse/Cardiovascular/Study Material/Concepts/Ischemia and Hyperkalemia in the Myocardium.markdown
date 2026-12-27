@@ -40,7 +40,7 @@ ischemia) predisposes to [torsades](Ventricular%20Arrhythmias.markdown).
 > [!NOTE]
 > **📘 External reference figure — not from the lecture materials**
 >
-> *(figure not included in the shared copy: ext-ecg-hyperkalemia.webp)*
+> <img src="../../../../Cardiovascular/Other/Media/ext-ecg-hyperkalemia.webp" alt="ext-ecg-hyperkalemia">
 > *Hyperkalemia's ECG signature — peaked T waves and small/indiscernible P waves across the precordial leads.*
 > Source: Wikimedia Commons, *ECG in hyperkalemia.svg* (Mikael Häggström), public domain.
 
@@ -55,6 +55,6 @@ note as later lectures reference the same idea. Content drawn only from the supp
 
 ## Supplemental electrolyte EKG description cards
 
-*(figure not included in the shared copy: 600)*
-*(figure not included in the shared copy: 600)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20features%20of%20hypokalemia%20EKG%20description.webp" width="600" alt="ECG features of hypokalemia EKG description">
+<img src="../../../../Cardiovascular/Other/Media/ECG%20findings%20in%20moderate%20to%20severe%20hyperkalemia%20EKG%20description.webp" width="600" alt="ECG findings in moderate to severe hyperkalemia EKG description">
 *Supplemental comparison: hypokalemic ST–T/U-wave change versus hyperkalemic peaked T waves and QRS widening. Module lecture anchors remain first-line.*

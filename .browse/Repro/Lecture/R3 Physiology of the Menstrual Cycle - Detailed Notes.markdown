@@ -42,15 +42,15 @@
     - **Rising estradiol precedes the midcycle LH surge**
     - **Progesterone increases primarily after ovulation** as the corpus luteum (the temporary hormone-secreting structure left after ovulation) develops
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Pearls/R3/Cycle%20timing%20-%20Lecture%20Pearl.webp" width="620" alt="Cycle timing - Lecture Pearl">
 
 *Lecture-derived student pearl, R3 · Cycle timing · RLS pp. 3–4*
 
-<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R1/Hormonal%20Changes%20During%20Menstrual%20Cycle%20-%20Diagram.webp" width="640" alt="Hormonal Changes During Menstrual Cycle - Diagram">
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R3/Hormonal%20Changes%20During%20Menstrual%20Cycle%20-%20Diagram.webp" width="640" alt="Hormonal Changes During Menstrual Cycle - Diagram">
 
 *Lecture Slides Photos, R3 · Hormonal changes during the menstrual cycle, Fig. 44.24, RLS p. 4, the slide's own figure title is clipped in the source image*
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R3/Menstrual%20cycle%20ovarian%20hormonal%20and%20endometrial%20phases%20-%20Diagram.webp" width="640" alt="Menstrual cycle ovarian hormonal and endometrial phases - Diagram">
 
 *3rd Party, R3 · Diagram · Menstrual cycle ovarian hormonal and endometrial phases*
 
@@ -156,7 +156,7 @@ flowchart TD
 
 *3rd Party, R3 · Diagram · Adenomyosis vs fibroids*
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R3/Page%20668%20-%20Uterine%20Leiomyomas%20-%20Gross%20Pathology.webp" width="400" alt="Page 668 - Uterine Leiomyomas - Gross Pathology">
 
 *3rd Party, R3 · Gross pathology · Uterine Leiomyomas*
 
@@ -237,7 +237,7 @@ flowchart TD
 
 *3rd Party, R3 · Table · Most common causes of anovulation, lists causes beyond R3's amenorrhea list*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R3/Primary%20ovarian%20insufficiency%20table%20-%20Diagram.webp" width="620" alt="Primary ovarian insufficiency table - Diagram">
 
 *3rd Party, R3 · Table · Primary ovarian insufficiency, adds karyotype and autoimmune detail that R3 does not teach*
 
@@ -254,7 +254,7 @@ flowchart TD
 - Amenorrhea and oligomenorrhea can occur with polycystic ovarian syndrome (PCOS)
     - The ovaries produce high amounts of androgens (male-type sex steroids)
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R3/Polyendocrine%20metabolic%20ovarian%20syndrome%20clinical%20manifestations%20-%20Diagram.webp" width="600" alt="Polyendocrine metabolic ovarian syndrome clinical manifestations - Diagram">
 
 *3rd Party, R3 · Diagram · Polyendocrine metabolic ovarian syndrome clinical manifestations*
 
@@ -280,7 +280,7 @@ flowchart TD
     - This gives slow GnRH pulses, decreasing FSH, and basal LH
     - Early follicular is days 3 to 7 and late follicular is days 8 to 14
 
-<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R1/Follicular%20Phase%20HPO%20Axis%20Feedback%20-%20Diagram.webp" width="640" alt="Follicular Phase HPO Axis Feedback - Diagram">
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R3/Follicular%20Phase%20HPO%20Axis%20Feedback%20-%20Diagram.webp" width="640" alt="Follicular Phase HPO Axis Feedback - Diagram">
 
 *Lecture Slides Photos, R3 · Follicular phase HPO axis feedback, Fig. 44.23A, RLS p. 16*
 
@@ -294,7 +294,7 @@ flowchart TD
     - Mid-luteal is days 17 to 24 and late luteal is days 25 to 28
     - If there is no implantation there is no rescue by hCG
 
-<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R1/Luteal%20Phase%20HPO%20Axis%20Feedback%20-%20Diagram.webp" width="640" alt="Luteal Phase HPO Axis Feedback - Diagram">
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R3/Luteal%20Phase%20HPO%20Axis%20Feedback%20-%20Diagram.webp" width="640" alt="Luteal Phase HPO Axis Feedback - Diagram">
 
 *Lecture Slides Photos, R3 · Luteal phase HPO axis feedback, Fig. 44.23B, RLS p. 17*
 
@@ -362,7 +362,7 @@ flowchart TD
     - In adults, very high levels of estrogen are required to stop secretion
     - After oophorectomy or menopause, the loss of ovarian negative feedback keeps LH and FSH elevated for the rest of life
 
-<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R1/LH%20and%20FSH%20Secretion%20Throughout%20Life%20-%20Diagram.webp" width="640" alt="LH and FSH Secretion Throughout Life - Diagram">
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R3/LH%20and%20FSH%20Secretion%20Throughout%20Life%20-%20Diagram.webp" width="640" alt="LH and FSH Secretion Throughout Life - Diagram">
 
 *Lecture Slides Photos, R3 · LH and FSH secretion throughout life, Fig. 44.29, RLS p. 20*
 

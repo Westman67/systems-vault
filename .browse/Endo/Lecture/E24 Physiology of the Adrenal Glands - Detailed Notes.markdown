@@ -75,7 +75,7 @@
 - **Venous blood leaves by the suprarenal veins to the inferior vena cava**
     - The right suprarenal vein drains straight into the inferior vena cava and the left drains through the left renal vein
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/Adrenal%20Arterial%20Supply%20and%20Venous%20Drainage%20-%20Diagram.webp" width="560" alt="Adrenal Arterial Supply and Venous Drainage - Diagram">
 
 *Lecture Slides Photos, E24 · Adrenal arterial supply and venous drainage, RLS p. 14*
 
@@ -131,7 +131,7 @@
 | Other stimulators | Angiotensin II, ADH (vasopressin), catecholamines, ghrelin, estradiol |
 | Inhibitors | Oxytocin, somatostatin, dopamine, leptin |
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/CRH%20ACTH%20Hypothalamic%20Pituitary%20Adrenal%20Axis%20-%20Diagram.webp" width="700" alt="CRH ACTH Hypothalamic Pituitary Adrenal Axis - Diagram">
 
 *Lecture Slides Photos, E24 · CRH and ACTH axis with release triggers, RLS p. 17*
 
@@ -230,7 +230,7 @@
     - Renin comes from juxtaglomerular cells when low ECF volume lowers renal perfusion pressure
     - Angiotensin II also constricts vessels
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/Renin%20Angiotensin%20Aldosterone%20System%20-%20Diagram.webp" width="520" alt="Renin Angiotensin Aldosterone System - Diagram">
 
 *Lecture Slides Photos, E24 · Renin-angiotensin-aldosterone cascade, RLS p. 25*
 
@@ -677,7 +677,7 @@ flowchart TD
     - The damage is worse in StAR deficiency
     - This is a two-stage failure, the enzyme defect first and then cell loss
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/StAR%20and%20Cholesterol%20Desmolase%20Deficiency%20-%20Diagram.webp" width="700" alt="StAR and Cholesterol Desmolase Deficiency - Diagram">
 
 *Lecture Slides Photos, E24 · StAR and cholesterol desmolase deficiency, RLS pp. 70–71*
 
@@ -762,7 +762,7 @@ flowchart TD
 
 *Lecture Slides Photos, E24 · Skin crease pigmentation, RLS p. 78*
 
-*(figure not included in the shared copy: 320)*
+<img src="../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/Addison%20Disease%20Features%20-%20Diagram.webp" width="320" alt="Addison Disease Features - Diagram">
 
 *Lecture Slides Photos, E24 · Features of Addison disease, RLS p. 78*
 
@@ -831,7 +831,7 @@ flowchart TD
 
 - The figure also shows red cheeks, thin skin, bruising, distended abdomen, and poor wound healing
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/Cushing%20Syndrome%20Symptom%20Frequency%20-%20Diagram.webp" width="600" alt="Cushing Syndrome Symptom Frequency - Diagram">
 
 *Lecture Slides Photos, E24 · Approximate frequency of Cushing findings, RLS p. 81*
 
@@ -1297,3 +1297,4 @@ flowchart TD
 - **MOON FACIES** (Cushing syndrome): Metabolic syndrome, Obesity, Osteoporosis, Neuropsychiatric, Facial plethora, Androgens, Cataract, Immunosuppression, Ecchymoses, Skin changes. *(First Aid p.373, Endocrine)*
 - **CUSHION** (Cushing syndrome): Truncal obesity and moon facies. *(GuruPrep p.253, Endocrinology)*
 - **MA:** **mineralocorticoids / androgens** (Congenital adrenal hyperplasia): 11β: mineralocorticoid effect ↑, androgen ↑; 17α: mineralocorticoid effect ↑, androgen ↓; 21: mineralocorticoid ↓, androgen ↑. *(GuruPrep p.255, Endocrinology)*
+- **The deeper you go, the sweeter it gets** (Adrenal cortex zones): Outer to inner cortex produces Salt (zona glomerulosa, aldosterone), Sugar (zona fasciculata, cortisol), and Sex (zona reticularis, androgens/DHEAS). *(FA Cases Endo p.40)*

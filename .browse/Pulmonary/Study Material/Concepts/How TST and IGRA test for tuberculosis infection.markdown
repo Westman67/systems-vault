@@ -36,7 +36,7 @@ flowchart TD
     F -- Negative or indeterminate --> L[Interpret in context: recent infection or impaired cellular immunity may limit testing]
 ```
 
-*Rendered PNG: *(figure not included in the shared copy: TST-versus-IGRA flow)**
+*Rendered PNG: [TST-versus-IGRA flow](../../../../Pulmonary/Study%20Material/Diagrams/TST%20versus%20IGRA%20Interpretation%20Flow.webp)*
 
 ## Comparison
 

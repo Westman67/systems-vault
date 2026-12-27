@@ -195,6 +195,26 @@
 |---|---|---|---|---|---|
 | Virus | retroviruses | broader group/common label | Incidental mention | Unspecified endogenous viruses in pig genetic material are raised as a xenotransplant safety concern; no species named. | Transcript p. 23 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R13/R13%20Physiologist%20and%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p4.webp" width="720" alt="R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p4">
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 4*
+>
+> <img src="../../../Renal/Other/Media/R13/R13%20Physiologist%20and%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p10.webp" width="720" alt="R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p10">
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 10*
+>
+> <img src="../../../Renal/Other/Media/R13/R13%20Physiologist%20and%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p8.webp" width="720" alt="R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p8">
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 8*
+>
+> <img src="../../../Renal/Other/Media/R13/R13%20Physiologist%20and%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p21.webp" width="720" alt="R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p21">
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 21*
+>
+> <img src="../../../Renal/Other/Media/R13/R13%20Physiologist%20and%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p20.webp" width="720" alt="R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p20">
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 20*
+
 ## Emphasized Exam Content
 
 - The lecturer explicitly says **micturition content will be on the Thursday physiology quiz** · the supplied ten-item quiz previews the kinds of questions. (Transcript p. 1 · Quiz pp. 2–5)

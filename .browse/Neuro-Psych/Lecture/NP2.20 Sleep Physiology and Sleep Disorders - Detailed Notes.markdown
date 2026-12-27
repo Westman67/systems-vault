@@ -33,7 +33,7 @@ Sleep is a necessary, reversible suspension of consciousness and purposeful beha
 | Process C *(Circadian)* | Autonomous ~24 h rhythm from **SCN**; entrained by light via RHT | Unchanged; continues oscillating regardless of sleep loss | Promotes waking in morning; withdraws in evening |
 | Process S *(Homeostatic)* | Builds proportionally during prior wakefulness; discharged by **SWS** | Rises higher → rebound **↑ total sleep time + ↑ slow-wave activity (SWA)** | **Sleep pressure = Process S − Process C** |
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Sleep.webp" width="740" alt="Sleep">
 
 *Circadian light entrainment and melatonin secretion: blue light stimulates melanopsin ipRGCs projecting via the RHT to the SCN; darkness permits SCN → PVN → IML → SCG sympathetic drive to pineal melatonin release.*
 
@@ -45,7 +45,7 @@ Sleep is a necessary, reversible suspension of consciousness and purposeful beha
 
 Each **~90-minute cycle** (3–6/night) comprises ~80 min NREM followed by ~10 min REM; **deep SWS (N3)** dominates early in the night, whereas **REM bouts lengthen later in the night**.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/K-complex-and-sleep-spindles.webp" width="740" alt="K-complex-and-sleep-spindles">
 
 *Stage N2 NREM EEG markers: high-amplitude biphasic K-complex followed by a waxing-and-waning 12–14 Hz sleep spindle.*
 
@@ -57,7 +57,7 @@ Each **~90-minute cycle** (3–6/night) comprises ~80 min NREM followed by ~10 m
 | N3 NREM (SWS) *(3+4 merged)* | **High-amplitude synchronized delta (0.5–2 Hz)** | HR & RR slow and regular; most restorative | SWA tracks prior sleep debt; **sleepwalking**; early night |
 | REM ("Paradoxical") | Low-voltage fast + **sawtooth theta (5–7 Hz)** | **Postural muscle atonia**, phasic twitches, genital tumescence, irregular ↑HR/RR | Vivid dreams; **RBD**; monoamines silent; lengthens late night |
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Sleep-cycle-changes.webp" width="740" alt="Sleep-cycle-changes">
 
 *Sleep architecture shifts in aging (↓ N3, ↓ REM, ↑ sleep latency, earlier awakening) versus depression (↓ N3, ↓ REM latency, ↑ REM sleep, earlier and nighttime awakenings).*
 

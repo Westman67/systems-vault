@@ -136,3 +136,23 @@ In the heavy-chain constant locus 3′ to VDJ, **Cμ and Cδ** lie closest and a
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Immunology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Immunology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Immunology/Other/Media/IM10/ID%26HD%206%20-%20Antigen%20Recognition%20%26%20B%20Cell%20Development%20-%20p3.webp" width="720" alt="ID&HD 6 - Antigen Recognition & B Cell Development - p3">
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 3*
+>
+> <img src="../../../Immunology/Other/Media/IM10/ID%26HD%206%20-%20Antigen%20Recognition%20%26%20B%20Cell%20Development%20-%20p14.webp" width="720" alt="ID&HD 6 - Antigen Recognition & B Cell Development - p14">
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 14*
+>
+> <img src="../../../Immunology/Other/Media/IM10/ID%26HD%206%20-%20Antigen%20Recognition%20%26%20B%20Cell%20Development%20-%20p9.webp" width="720" alt="ID&HD 6 - Antigen Recognition & B Cell Development - p9">
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 9*
+>
+> <img src="../../../Immunology/Other/Media/IM10/ID%26HD%206%20-%20Antigen%20Recognition%20%26%20B%20Cell%20Development%20-%20p6.webp" width="720" alt="ID&HD 6 - Antigen Recognition & B Cell Development - p6">
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 6*
+>
+> <img src="../../../Immunology/Other/Media/IM10/ID%26HD%206%20-%20Antigen%20Recognition%20%26%20B%20Cell%20Development%20-%20p13.webp" width="720" alt="ID&HD 6 - Antigen Recognition & B Cell Development - p13">
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 13*

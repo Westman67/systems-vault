@@ -101,3 +101,23 @@ All core antihelminthics are given **orally** (`ID&HD 71`):
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB24/ID%26HD%2073%20-%20Protozoa%20%26%20Helminths%20Case%20Based%20Review%20-%20p3.webp" width="720" alt="ID&HD 73 - Protozoa & Helminths Case Based Review - p3">
+> *ID&HD 73 - Protozoa & Helminths Case Based Review.pdf, PDF p. 3*
+>
+> <img src="../../../Microbiology/Other/Media/MB24/ID%26HD%2071%20-%20Introduction%20to%20Helminths%20-%20p15.webp" width="720" alt="ID&HD 71 - Introduction to Helminths - p15">
+> *ID&HD 71 - Introduction to Helminths.pdf, PDF p. 15*
+>
+> <img src="../../../Microbiology/Other/Media/MB24/ID%26HD%2071%20-%20Introduction%20to%20Helminths%20-%20p6.webp" width="720" alt="ID&HD 71 - Introduction to Helminths - p6">
+> *ID&HD 71 - Introduction to Helminths.pdf, PDF p. 6*
+>
+> <img src="../../../Microbiology/Other/Media/MB24/ID%26HD%2073%20-%20Protozoa%20%26%20Helminths%20Case%20Based%20Review%20-%20p7.webp" width="720" alt="ID&HD 73 - Protozoa & Helminths Case Based Review - p7">
+> *ID&HD 73 - Protozoa & Helminths Case Based Review.pdf, PDF p. 7*
+>
+> <img src="../../../Microbiology/Other/Media/MB24/ID%26HD%2071%20-%20Introduction%20to%20Helminths%20-%20p11.webp" width="720" alt="ID&HD 71 - Introduction to Helminths - p11">
+> *ID&HD 71 - Introduction to Helminths.pdf, PDF p. 11*

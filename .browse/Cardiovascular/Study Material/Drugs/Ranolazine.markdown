@@ -39,7 +39,7 @@ antianginal, was also named as an emerging option but not covered in depth.)*
 > (↓contraction, ↓O₂ consumption), different mechanism — described by the lecturer as a
 > "propranolol-like effect" achieved by a different route.
 
-*(figure not included in the shared copy: pharm-ranolazine-late-ina-mechanism.webp)*
+<img src="../../../../Cardiovascular/Other/Media/pharm-ranolazine-late-ina-mechanism.webp" alt="pharm-ranolazine-late-ina-mechanism">
 *Peak, early, and late I<sub>Na</sub> during the ventricular action potential — ranolazine targets
 the late component specifically.*
 
@@ -50,7 +50,7 @@ the late component specifically.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Ranolazine.webp" width="900" alt="Ranolazine">
 *Ranolazine mechanism, refractory-angina use, and adverse effects.*
 
 ## Appears in

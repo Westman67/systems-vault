@@ -102,3 +102,14 @@ Evidence across inpatient and outpatient cohorts shows multidisciplinary care (*
 - Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
 - Related Lecture: [NP2.28 — Functional Neurologic Disorders II](NP2.28%20Functional%20Neurologic%20Disorders%20II%20-%20Detailed%20Notes.markdown)
 - Comparators & Integration: [Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies](../Study%20Material/Conditions/Comparator/Psychotic%20Disorders%2C%20Functional%20Neurologic%20Disorders%2C%20and%20Psychiatric%20Emergencies.markdown) · [From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology](../Study%20Material/Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20p14.webp" width="720" alt="LBB16 Functional Neurologic Disorders - p14">
+> *LBB16 Functional Neurologic Disorders.pdf, PDF p. 14*
+>
+> <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20p5.webp" width="720" alt="LBB16 Functional Neurologic Disorders - p5">
+> *LBB16 Functional Neurologic Disorders.pdf, PDF p. 5*

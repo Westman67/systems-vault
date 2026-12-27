@@ -41,7 +41,7 @@
     - The receptors sit mainly on the parathyroid chief cell surface, which is the most important site, and are also in the thick ascending limb of the loop of Henle and the distal convoluted tubule
     - In the kidney they help regulate calcium reabsorption and urinary calcium excretion
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Endo/Other/Media/E16%20-%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH/Calcium%20Regulation%20by%20PTH%20Feedback%20-%20Diagram.webp" width="380" alt="Calcium Regulation by PTH Feedback - Diagram">
 
 *Lecture Slides Photos, E16 · Low serum calcium acts through CaSR to raise PTH, which raises calcitriol, intestinal calcium absorption, renal calcium reabsorption, renal phosphate excretion, and bone resorption, RLS p. 3*
 
@@ -107,7 +107,7 @@
     - **Most laboratories report total serum calcium and not ionized calcium, and because total calcium includes bound and unbound fractions, abnormal protein levels can give an apparently abnormal calcium despite normal active calcium**
     - An abnormal total calcium does not by itself mean a true disturbance of calcium homeostasis
 
-*(figure not included in the shared copy: 340)*
+<img src="../../../Endo/Other/Media/E16%20-%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH/Total%20Serum%20Calcium%20Fractions%20-%20Diagram.webp" width="340" alt="Total Serum Calcium Fractions - Diagram">
 
 *Lecture Slides Photos, E16 · Total serum calcium as ionized 50%, protein-bound 41%, and anion-complexed 9%, RLS p. 6*
 
@@ -115,7 +115,7 @@
     - **In acidemia hydrogen ions occupy more sites and displace calcium, so ionized calcium rises, and in alkalemia more binding sites are open, so ionized calcium falls without a necessary change in total calcium**
     - **Acute hyperventilation, which causes respiratory alkalosis, can therefore cause perioral paresthesias, muscle spasms, and tetany despite a normal total calcium**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E16%20-%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH/Albumin%20Binding%20of%20Calcium%20in%20Acidemia%20and%20Alkalemia%20-%20Diagram.webp" width="420" alt="Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram">
 
 *Lecture Slides Photos, E16 · Albumin binding of H+ and Ca2+ in acidemia, which raises ionized calcium, and in alkalemia, which lowers it, RLS p. 7*
 
@@ -250,7 +250,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 
 *Lecture Slides Photos, E16 · Bowed legs and a knee radiograph with cupping, fraying, and splaying, RLS p. 14*
 
-*(figure not included in the shared copy: 420)* *(figure not included in the shared copy: 240)*
+<img src="../../../Endo/Other/Media/E16%20-%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH/Rickets%20Wrist%20Radiograph%20-%20Radiograph.webp" width="420" alt="Rickets Wrist Radiograph - Radiograph"> <img src="../../../Endo/Other/Media/E16%20-%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH/Rickets%20Hand%20Photo%20-%20Clinical%20Photo.webp" width="240" alt="Rickets Hand Photo - Clinical Photo">
 
 *Lecture Slides Photos, E16 · Wrist radiograph with growth plate widening, irregular fraying, cupping, and splaying, and a clinical wrist, RLS p. 14*
 
@@ -412,7 +412,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - **The lecture also says to get the calcium back to normal before treating the underlying cause**
 - Disease-specific treatment is parathyroidectomy or monitoring for hyperparathyroidism, a low-calcium diet with glucocorticoids and treatment of the disease for granulomatous disease, and no treatment for FHH
 
-*(figure not included in the shared copy: 340)*
+<img src="../../../Endo/Other/Media/E16%20-%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH/Calcium%20Homeostasis%20Feedback%20Cycle%20-%20Diagram.webp" width="340" alt="Calcium Homeostasis Feedback Cycle - Diagram">
 
 *Lecture Slides Photos, E16 · Closing calcium homeostasis cycle with PTH and calcitonin, RLS p. 27*
 
@@ -823,6 +823,14 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - [E9 Physiologist and Clinician Mini-Case Study Review](E9%20Physiologist%20and%20Clinician%20Mini-Case%20Study%20Review%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Acute hypercalcemia sequence:** start with vigorous hydration, add a loop diuretic if hypercalcemia persists to promote calciuresis, and use calcitonin or bisphosphonates when needed. *(FA Cases Endo p.20)*
+> - **Parathyroidectomy rule:** remove the single affected gland for a solitary adenoma, whereas parathyroid hyperplasia typically requires removing 3.5 glands. *(FA Cases Endo p.20)*
 
 ## Mnemonics
 

@@ -114,3 +114,23 @@ Called **jumping genes**, transposable elements relocate within DNA using **tran
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20p4.webp" width="720" alt="ID&HD 42 - Bacterial Gene Exchange - p4">
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 4*
+>
+> <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20p3.webp" width="720" alt="ID&HD 42 - Bacterial Gene Exchange - p3">
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 3*
+>
+> <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20p2.webp" width="720" alt="ID&HD 42 - Bacterial Gene Exchange - p2">
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 2*
+>
+> <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20p6.webp" width="720" alt="ID&HD 42 - Bacterial Gene Exchange - p6">
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 6*
+>
+> <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20p5.webp" width="720" alt="ID&HD 42 - Bacterial Gene Exchange - p5">
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 5*

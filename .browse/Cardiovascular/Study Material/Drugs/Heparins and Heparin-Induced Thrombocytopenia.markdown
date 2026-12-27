@@ -19,9 +19,9 @@ thrombin as well as factor Xa.
 - C23 management: stop heparin, avoid warfarin during active HIT, and use fondaparinux, argatroban,
   or bivalirudin.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/c23-professor-slide-21.webp" width="1400" alt="c23-professor-slide-21">
 
-*(figure not included in the shared copy: Heparin's mechanism of action.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Heparin%27s%20mechanism%20of%20action.webp" alt="Heparin's mechanism of action">
 *UFH vs LMWH mechanism, side by side — UFH's longer chains bridge antithrombin to both thrombin and factor Xa, while LMWH's shorter chains only reach factor Xa.*
 *C23 — HIT mechanism, timing, complications, and alternatives.*
 

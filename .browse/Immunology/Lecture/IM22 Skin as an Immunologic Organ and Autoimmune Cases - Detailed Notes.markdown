@@ -100,3 +100,20 @@ A **24-year-old woman** was admitted with facial puffiness, bilateral 3+ pitting
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Immunology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Immunology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Immunology/Other/Media/IM22/ID%26HD%2033%20-%20Discussion%20-%20Skin%20as%20Immunologic%20Organ%20-%20p12.webp" width="720" alt="ID&HD 33 - Discussion - Skin as Immunologic Organ - p12">
+> *ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf, PDF p. 12*
+>
+> <img src="../../../Immunology/Other/Media/IM22/ID%26HD%2033%20-%20Discussion%20-%20Skin%20as%20Immunologic%20Organ%20-%20p9.webp" width="720" alt="ID&HD 33 - Discussion - Skin as Immunologic Organ - p9">
+> *ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf, PDF p. 9*
+>
+> <img src="../../../Immunology/Other/Media/IM22/ID%26HD%2033%20-%20Discussion%20-%20Skin%20as%20Immunologic%20Organ%20-%20p6.webp" width="720" alt="ID&HD 33 - Discussion - Skin as Immunologic Organ - p6">
+> *ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf, PDF p. 6*
+>
+> <img src="../../../Immunology/Other/Media/IM22/ID%26HD%2033%20-%20Discussion%20-%20Skin%20as%20Immunologic%20Organ%20-%20p4.webp" width="720" alt="ID&HD 33 - Discussion - Skin as Immunologic Organ - p4">
+> *ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf, PDF p. 4*

@@ -67,7 +67,7 @@ and cancer cells**.
 **First Aid:** the Cardiovascular chapter has **no lymphatic section**; lymphatics appear only as
 *"lymphatic blockage"* under edema on p. **301**.
 
-*(figure not included in the shared copy: lymph-gross-anatomy.webp)*
+<img src="../../../../Cardiovascular/Other/Media/lymph-gross-anatomy.webp" alt="lymph-gross-anatomy">
 *Gross anatomy of the lymphatic system — vessels, nodes, and the thoracic duct.*
 
 ## Appears in

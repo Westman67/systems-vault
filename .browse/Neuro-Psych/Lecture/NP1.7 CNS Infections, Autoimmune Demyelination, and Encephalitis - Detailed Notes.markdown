@@ -99,9 +99,25 @@ Autoimmune encephalitis (13.7/100,000) rivals infectious encephalitis (11.6/100,
 
 ---
 
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**
+>
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **MS visual and heat cues:** optic neuritis classically presents with pain on extraocular movement, red color desaturation, a relative afferent pupillary defect, and symptom worsening with heat exposure (Uhthoff phenomenon). *(FA CPR Neuro p.59)*
+> - **MS epidemiology and CSF specificity:** risk rises in higher latitudes (lower sunlight and vitamin D exposure). Oligoclonal bands are sensitive (85-95%) but not specific, as they can also appear in Lyme disease and SLE. *(FA Cases Neuro p.63-64)*
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
 - Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
 - Sibling Lectures: [NP1.6 Cerebral Cortex Functions, Aphasias, Agnosias, and Apraxias](NP1.6%20Cerebral%20Cortex%20Functions%2C%20Aphasias%2C%20Agnosias%2C%20and%20Apraxias%20-%20Detailed%20Notes.markdown) · [NP1.8 Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage](NP1.8%20Cerebrovascular%20Anatomy%2C%20Ischemic%20Stroke%2C%20and%20Intracranial%20Hemorrhage%20-%20Detailed%20Notes.markdown)
 - Conditions & Integration: [CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care](../Study%20Material/Conditions/Comparator/CNS%20Infections%2C%20Demyelination%2C%20Neuro-Oncology%2C%20and%20Neurocritical%20Care.markdown) · [From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care](../Study%20Material/Integration/From%20Acute%20Focal%20Deficit%20or%20Headache%20to%20Stroke%2C%20Hemorrhage%2C%20and%20Neurocritical%20Care.markdown)
+
+## Lecture visuals
+
+<img src="../../../Neuro-Psych/Other/Media/NP1.7/Multiple%20sclerosis%20MRI%20findings%20-%20Lecture%20Source.webp" width="720" alt="Multiple sclerosis MRI findings - Lecture Source">
+*LBB37 Autoimmune 1 - Demyelination.pdf, PDF p. 21 · Multiple sclerosis MRI findings*
+
+<img src="../../../Neuro-Psych/Other/Media/NP1.7/Demyelination%20pathology%20and%20imaging%20-%20Lecture%20Source.webp" width="720" alt="Demyelination pathology and imaging - Lecture Source">
+*LBB38 Autoimmune 2 - Encephalitis .pdf, PDF p. 27 · Demyelination pathology and imaging*

@@ -36,7 +36,7 @@ slides also show **patent ductus arteriosus** as a *continuous* murmur, without 
 
 **First Aid:** pp. 295, 296
 
-*(figure not included in the shared copy: Cardiac Auscultation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20Auscultation.webp" alt="Cardiac Auscultation">
 *Auscultation areas and murmur timing*
 
 ## In Clinical Cardiology (C13)
@@ -71,7 +71,7 @@ The bedside exam formalizes murmur description into **three necessary descriptor
 | **[Valsalva](Valsalva%20Maneuver.markdown)** | ↑intrathoracic pressure → ↓preload | **Increases** HOCM and mitral valve prolapse (chamber-size-dependent); **decreases** most other murmurs |
 
 
-*(figure not included in the shared copy: Variation in intensity of cardiac murmurs.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Variation%20in%20intensity%20of%20cardiac%20murmurs.webp" alt="Variation in intensity of cardiac murmurs">
 *The full maneuver table, including inspiration/expiration and passive leg raise alongside handgrip/Valsalva/squatting — MVP and HCM are the two lesions that invert the usual preload-intensity relationship.*
 ### Right- vs. left-sided lesions with the same shape
 
@@ -81,11 +81,11 @@ corollary**: right-sided sounds are louder on inspiration, left-sided on expirat
 **[aortic](Aortic%20Regurgitation.markdown)** from **[pulmonic](Pulmonic%20Regurgitation.markdown) regurgitation** —
 same shape, opposite respiratory behavior.
 
-*(figure not included in the shared copy: clincard-systolic-murmurs-schematic.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-systolic-murmurs-schematic.webp" alt="clincard-systolic-murmurs-schematic">
 *Specific systolic murmurs — aortic/pulmonic stenosis (open-valve) vs. mitral/tricuspid
 regurgitation (closed-valve).*
 
-*(figure not included in the shared copy: clincard-diastolic-murmurs-schematic.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-diastolic-murmurs-schematic.webp" alt="clincard-diastolic-murmurs-schematic">
 *Specific diastolic murmurs — aortic/pulmonic regurgitation (closed-valve) vs. mitral/tricuspid
 stenosis (open-valve).*
 
@@ -96,36 +96,36 @@ stenosis (open-valve).*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Diastolic%20Murmor%20Flowchart.webp" width="900" alt="Diastolic Murmor Flowchart">
+<img src="../../../../Cardiovascular/Other/Media/Systolic%20Murmur%20Hyperdynamic%20and%20Stenosis%20Flowchart.webp" width="900" alt="Systolic Murmur Hyperdynamic and Stenosis Flowchart">
+<img src="../../../../Cardiovascular/Other/Media/Systolic%20Murmur%20Incompetent%20Valve%20and%20Other%20Flowchart.webp" width="900" alt="Systolic Murmur Incompetent Valve and Other Flowchart">
 *Supplemental timing-first murmur organizers. Use the professor frameworks in C13 and C31 for examination wording, maneuvers and management thresholds.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Auscultation%20of%20the%20heart.webp" width="900" alt="Auscultation of the heart">
 *Cardiac auscultation areas and the murmurs best heard at each location.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Diastolic%20Murmors.webp" width="900" alt="Diastolic Murmors">
 *Diastolic murmur comparison for aortic regurgitation and mitral stenosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Manuever%20effects.webp" width="900" alt="Manuever effects">
 *Bedside maneuvers compared by preload/afterload change and murmur response.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Systolic%20Murmors.webp" width="900" alt="Systolic Murmors">
 *Systolic murmur comparison for aortic stenosis, AV-valve regurgitation, mitral valve prolapse, and VSD.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Auscultation%20in%20valvular%20defects.webp" width="900" alt="Auscultation in valvular defects">
 *Course-aligned supplemental visual — Auscultation in valvular defects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Grading%20of%20murmur%20intensity.webp" width="900" alt="Grading of murmur intensity">
 *Course-aligned supplemental visual — Grading of murmur intensity.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Phonocardiogram%20of%20diastolic%20murmurs.webp" width="900" alt="Phonocardiogram of diastolic murmurs">
 *Course-aligned supplemental visual — Phonocardiogram of diastolic murmurs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Phonocardiogram%20of%20systolic%20heart%20murmurs.webp" width="900" alt="Phonocardiogram of systolic heart murmurs">
 *Course-aligned supplemental visual — Phonocardiogram of systolic heart murmurs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Timing%20of%20heart%20murmurs.webp" width="900" alt="Timing of heart murmurs">
 *Course-aligned supplemental visual — Timing of heart murmurs.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -136,10 +136,10 @@ stenosis (open-valve).*
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20murmur%20in%20ventricular%20septal%20defect%2C%20mitral%20regurgitation%2C%20and%20tricuspid%20regurgitation.webp" width="900" alt="Heart murmur in ventricular septal defect, mitral regurgitation, and tricuspid regurgitation">
 *Supplemental Cardio Picture: Heart murmur in ventricular septal defect, mitral regurgitation, and tricuspid regurgitation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Variation%20in%20intensity%20of%20cardiac%20murmurs%20copy.webp" width="900" alt="Variation in intensity of cardiac murmurs copy">
 *Supplemental Cardio Picture: Variation in intensity of cardiac murmurs.*
 
 <!-- cardio-pictures-2026-08-12:end -->

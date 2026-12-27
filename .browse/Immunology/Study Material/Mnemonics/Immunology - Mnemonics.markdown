@@ -11,7 +11,7 @@
 > Expansions are paraphrased and not independently fact-checked. Where a cue conflicts with your lecture notes, trust the lecture.
 > Reference files: `Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
 
-**54 entries.**
+**55 entries.**
 
 ## Immunology — First Aid 2023
 
@@ -71,6 +71,12 @@
 | Thrombopoietin agonists | **RomiPLoSTIM; elTHROMBOpag** | Platelet stimulation by TPO receptor agonism. | (First Aid p.140, Immunology) |
 | CGD | **Gamma for granulomatous** | IFN-γ used in CGD. | (First Aid p.140, Immunology) |
 | Therapeutic antibodies | **Denosumab dense bone; palivizumab virus** | RANKL inhibition; RSV prophylaxis. | (First Aid p.141, Immunology) |
+
+## Immunology — First Aid CPR & Cases
+
+| Topic | Cue | Meaning | Source |
+|---|---|---|---|
+| Systemic lupus erythematosus (SLE) classification criteria | **SOAP BRAIN MD** | Serositis, Oral ulcers, Arthritis, Photosensitivity, Blood changes, Renal involvement, ANA, Immunologic changes, Neurologic signs, Malar rash, Discoid rash (>=4 of 11). | (FA Cases MSK p.57) |
 
 - See also
   - [Vault - Mnemonics - General Topics](../../../Other/Mnemonics/Vault%20-%20Mnemonics%20-%20General%20Topics.markdown) for biochemistry, pharmacology, GI, musculoskeletal, pathology and public-health mnemonics that

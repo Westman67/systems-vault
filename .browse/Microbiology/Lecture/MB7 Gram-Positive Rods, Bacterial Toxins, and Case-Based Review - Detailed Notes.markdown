@@ -75,3 +75,23 @@
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20p14.webp" width="720" alt="ID&HD 49 - Gram Positive Rods - p14">
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 14*
+>
+> <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20p3.webp" width="720" alt="ID&HD 49 - Gram Positive Rods - p3">
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 3*
+>
+> <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20p5.webp" width="720" alt="ID&HD 49 - Gram Positive Rods - p5">
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 5*
+>
+> <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20p7.webp" width="720" alt="ID&HD 49 - Gram Positive Rods - p7">
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 7*
+>
+> <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20p15.webp" width="720" alt="ID&HD 49 - Gram Positive Rods - p15">
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 15*

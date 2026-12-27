@@ -11,7 +11,7 @@
 >
 > Antimetabolites mimic endogenous folates, pyrimidines, or purines to halt DNA/RNA synthesis selectively during **`S` phase**, causing prominent **myelosuppression and mucositis** (`H25`).
 
-*(figure not included in the shared copy: 760)*
+<img src="../../../../Heme-Onc/Other/Media/Metho-5FU.webp" width="760" alt="Metho-5FU">
 
 | Drug | Molecular target & pathway | Signature uses | Signature toxicities & rescues |
 |---|---|---|---|
@@ -22,9 +22,9 @@
 | **Cladribine (`2-CdA`)** & Fludarabine | Purine analog resistant to adenosine deaminase (`ADA`) → DNA strand breaks in resting & dividing lymphocytes | **Hairy Cell Leukemia (`Cladribine` curative!)**, **CLL (`Fludarabine`)** | Prolonged **T-cell lymphopenia (`opportunistic infections`)** |
 | **Hydroxyurea** | Inhibits **ribonucleotide reductase (`RNR`)** → blocks `rNDP → dNDP` conversion (`S phase`) | **Sickle cell disease (`↑HbF`!)**, **PV & ET (`cytoreduction`)**, CML cytoreduction | **Megaloblastic anemia (`↑MCV` — classic exam confounder!)**, mild myelosuppression, leg ulcers |
 
-*(figure not included in the shared copy: 740)*
-*(figure not included in the shared copy: 740)*
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Heme-Onc/Other/Media/De-Novo-Nucleotide-Inhibitors.webp" width="740" alt="De-Novo-Nucleotide-Inhibitors">
+<img src="../../../../Heme-Onc/Other/Media/Hydroxyurea.webp" width="740" alt="Hydroxyurea">
+<img src="../../../../Heme-Onc/Other/Media/Purine-Salvage.webp" width="740" alt="Purine-Salvage">
 
 ## Navigation
 

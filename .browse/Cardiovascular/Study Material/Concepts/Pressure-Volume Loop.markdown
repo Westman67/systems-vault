@@ -37,9 +37,9 @@ without aortic stenosis* · **[Stroke Volume](Stroke%20Volume.markdown)** (loop 
 
 **First Aid:** p. 292
 
-*(figure not included in the shared copy: PV Loop Normal.webp)*
+<img src="../../../../Cardiovascular/Other/Media/PV%20Loop%20Normal.webp" alt="PV Loop Normal">
 
-*(figure not included in the shared copy: Cardiac chamber pressures.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20chamber%20pressures.webp" alt="Cardiac chamber pressures">
 *Normal systolic/diastolic pressures in every chamber and great vessel at once — the numeric baseline every PV loop and pressure tracing in this module is read against.*
 *The normal left-ventricular PV loop*
 
@@ -50,16 +50,16 @@ without aortic stenosis* · **[Stroke Volume](Stroke%20Volume.markdown)** (loop 
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/PV%20Systolic%20vs%20Diastolic.webp" width="900" alt="PV Systolic vs Diastolic">
 *Pressure-volume patterns contrasting systolic contractile failure with diastolic loss of compliance.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pressure-volume%20loops%20and%20cardiac%20cycle.webp" width="900" alt="Pressure-volume loops and cardiac cycle">
 *Cardiac-cycle phases and preload, afterload, and contractility shifts on the pressure-volume loop.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pressure-volume%20loops%20and%20valvular%20disease.webp" width="900" alt="Pressure-volume loops and valvular disease">
 *Pressure-volume changes in aortic stenosis/regurgitation and mitral stenosis/regurgitation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pressure-volume%20loops%20of%20the%20left%20ventricle%20in%20systolic%20and%20diastolic%20dysfunction.webp" width="900" alt="Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction">
 *Course-aligned supplemental visual — Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.*
 
 ## Retrieval prompts

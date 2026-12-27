@@ -133,11 +133,11 @@ flowchart LR
 
 *Schematic · ceiling of sodium excretion by class from the course summary table (class pattern, not a patient prediction)*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R17%20RLS%20p24.webp" width="620" alt="R17 RLS p24">
 
 *RLS p. 24, R17 · General effects of diuretics on urinary Na⁺, K⁺, Ca²⁺, Mg²⁺, and Cl⁻ with the notes the lecturer attached*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R17%20RLS%20p07.webp" width="620" alt="R17 RLS p07">
 
 *RLS p. 7, R17 · Sites and mechanisms of action of diuretics (Goodman and Gilman)*
 
@@ -155,7 +155,7 @@ flowchart LR
 
 ### Thick ascending limb, loop diuretics
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R16%20RLS%20p22.webp" width="560" alt="R16 RLS p22">
 
 *RLS p. 22, R16 · Ion transport across the thick ascending limb cell (Katzung)*
 
@@ -173,7 +173,7 @@ flowchart LR
 
 ### Distal convoluted tubule, thiazides and thiazide-like agents
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R17%20RLS%20p09.webp" width="560" alt="R17 RLS p09">
 
 *RLS p. 9, R17 · Ion transport across the distal convoluted tubule with PTH influence (Katzung)*
 
@@ -244,7 +244,7 @@ flowchart TD
 
 *Schematic · loops and thiazides raise distal flow and ENaC-driven K⁺ and H⁺ loss, whereas ENaC and MR blockers do the opposite*
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R7%20Slide%20019%20-%20Diuretic%20Effects%20on%20Potassium%20and%20Acid%20Base%20Balance.webp" width="700" alt="R7 Slide 019 - Diuretic Effects on Potassium and Acid Base Balance">
 
 *Lecture Slides Photos, R7 · Why loops, thiazides, and the Bartter, Gitelman, and Liddle syndromes cause hypokalemia and metabolic alkalosis*
 
@@ -304,11 +304,11 @@ flowchart TD
     - Vitamin D preparations, phosphate binders, cinacalcet, sodium bicarbonate and citrates, ESAs, iron, and daprodustat
 - Keep potassium and volume tradeoffs visible
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../../../Renal/Other/Media/R31/R31%20RLS%20p12.webp" width="600" alt="R31 RLS p12">
 
 *RLS p. 12, R31 · Change in albuminuria versus hazard ratio for the renal end point and ESRD (RENAAL analysis)*
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../../../Renal/Other/Media/R31/R31%20RLS%20p18.webp" width="640" alt="R31 RLS p18">
 
 *RLS p. 18, R31 · CKD mineral and bone pathway with the four listed interventions*
 

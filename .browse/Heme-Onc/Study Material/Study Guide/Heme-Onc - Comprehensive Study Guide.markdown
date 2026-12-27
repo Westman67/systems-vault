@@ -199,10 +199,10 @@ Folate converts to **5-methyl-THF** and donates a methyl group via **B12 (methio
 
 **B12 absorption (`H5`, `H11`):** Gastric acid/pepsin (pH 1.5–2) release animal B12 to bind **haptocorrin (HC)** → pancreatic proteases cleave HC in the duodenum so B12 binds parietal **intrinsic factor (IF)** → **IF–B12** binds **cubam** in the **terminal ileum** and circulates on **transcobalamin II**. *(Historical 4-step Schilling test: IM B12 saturation → oral labeled B12 → corrects with IF = pernicious anemia; antibiotics = bacterial overgrowth; pancreatic enzymes = pancreatic insufficiency, `H11`.)*
 
-*(figure not included in the shared copy: 580)*
+<img src="../../../../Heme-Onc/Other/Media/Simplified-Coagulation.webp" width="580" alt="Simplified-Coagulation">
 *Homocysteine metabolism: B12-dependent methionine synthase (shared with folate) vs. B6-dependent cystathionine synthase (`H5`, `H11`).*
 
-| <img src="../../../../Heme-Onc/Other/Media/De-Novo-Purine-Pyrimidine.webp" width="330" alt="De-Novo-Purine-Pyrimidine"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Heme-Onc/Other/Media/De-Novo-Purine-Pyrimidine.webp" width="330" alt="De-Novo-Purine-Pyrimidine"> | <img src="../../../../Heme-Onc/Other/Media/Purine-Salvage.webp" width="330" alt="Purine-Salvage"> |
 |---|---|
 | *De novo purine & pyrimidine synthesis: THF, DHFR, TS, and RNR blocks driving megaloblastic anemia (`H5`, `H25`).* | *Purine salvage (HGPRT, ADA) and xanthine oxidase degradation linking antimetabolites and TLS (`H5`, `H25`).* |
 
@@ -296,7 +296,7 @@ BMF etiologies divide into autoimmune T-cell injury (~60–70%), inherited syndr
 - Allogeneic HSCT (matched sibling or 10/10 MUD; available for ~20–30%): 2-yr OS **96%**, EFS 92%, curative (`H6`).
 - Triple IST (Horse ATG + Cyclosporine + Eltrombopag): 71.2% ORR (59.8% CR), 12-yr EFS ~25% (~80% relapse off IST → long-term maintenance and MDS/AML/PNH monitoring) (`H6`).
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../../Heme-Onc/Other/Media/Immunosuppressants.webp" width="640" alt="Immunosuppressants">
 *Immunosuppressive drug mechanisms: cyclosporine inhibits calcineurin/NFAT to block autoreactive T-cell cytokines in aplastic anemia (`H6`, `H25`).*
 
 ### Inherited bone marrow failure syndromes compared
@@ -329,7 +329,7 @@ BMF etiologies divide into autoimmune T-cell injury (~60–70%), inherited syndr
 
 Platelets (`150–450k`, lifespan 7–10 d; ~1/3 splenic pool) risk post-traumatic bleed at `20–50k` and spontaneous bleed **<20k** (`H8`). Mechanisms: shortened lifespan (ITP, NAIT, drug, DIC, TTP/HUS), impaired production (B12/folate, leukemia, alcohol, thiazides), dilution, or hypersplenism (`H8`). Three plug steps: (1) Adhesion via **GPIb-IX-V** to subendothelial vWF (endothelial Weibel–Palade bodies and α-granules) and GPVI to collagen; (2) Activation (shape change, COX-1 TXA₂, outward phosphatidylserine flip, dense granules [`ADP/ATP, Ca²⁺, serotonin`] and α-granules [`vWF, fibrinogen, PF4, FV, PDGF, P-selectin`]); (3) Aggregation via **GPIIb/IIIa** binding fibrinogen (`H7`, `H8`).
 
-*(figure not included in the shared copy: 660)*
+<img src="../../../../Heme-Onc/Other/Media/Hemolysis-Mechanisms.webp" width="660" alt="Hemolysis-Mechanisms">
 *Primary hemostasis: vasoconstriction, GPIb–vWF adhesion, granule release (ADP, TXA₂), and GPIIb/IIIa–fibrinogen aggregation (`H8`).*
 
 - Immune Thrombocytopenia (ITP): Anti-GPIIb/IIIa IgG clears platelets in the spleen 1–2 wk post-viral URI in a healthy child (`<20k`, **large platelets**, no splenomegaly, **no routine BM biopsy**) (`H8`). Resolves in 65% by 6 mo. Observe minor bleeds; give steroids or IVIG for major bleed; chronic refractory → splenectomy (vaccinate + ppx), rituximab, or eltrombopag/romiplostim (`H8`).
@@ -348,7 +348,7 @@ Platelets (`150–450k`, lifespan 7–10 d; ~1/3 splenic pool) risk post-traumat
 
 Four-part diagnostic panel: **VWF:Ag, VWF:RCo (or VWF:GPIbM), FVIII activity, and multimer gel** (`<30%` = definitive vWD; `30–50%` + bleeding = vWD) (`H9`). **Blood group O** runs 20–30 U lower baseline vWF; **estrogen/OCPs/pregnancy** raise vWF and FVIII (masking mild vWD—pause estrogen ~1 mo before retesting if safe) (`H9`).
 
-*(figure not included in the shared copy: 540)*
+<img src="../../../../Heme-Onc/Other/Media/Clotting.webp" width="540" alt="Clotting">
 *Core diagnostic panel for von Willebrand disease and platelet function testing (`H9`).*
 
 | vWD Type | Genetics & Defect | Lab & Multimer Clue | Management & Trap |
@@ -391,7 +391,7 @@ In vivo, clotting bypasses FXII (`H7`): Initiation (`TF–FVIIa` generates a cat
 | Factor IX / XI | Liver · 20–24 h / 80 h | IX | IX = Hemophilia B (low in newborns); **XI = AR Ashkenazi (1:10–20)**, unpredictable bleed (`H8`, `H9`) |
 | **Factor XIII** | Liver + Macrophages · **10 d** | No | **Longest `t½`**; **normal PT/aPTT**; umbilical bleed/ICH; **5M urea** lysis (`H8`, `H9`) |
 
-| <img src="../../../../Heme-Onc/Other/Media/Coag-Overview.webp" width="330" alt="Coag-Overview"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Heme-Onc/Other/Media/Coag-Overview.webp" width="330" alt="Coag-Overview"> | <img src="../../../../Heme-Onc/Other/Media/Coag-Pathway.webp" width="330" alt="Coag-Pathway"> |
 |---|---|
 | *Vessel-wall coagulation cascade, fibrinolysis (tPA → plasmin → D-dimer), and hepatic vitamin K cycle (`H7`, `H9`).* | *Intrinsic/extrinsic convergence with TFPI, Antithrombin III, and Thrombomodulin–Protein C/S brakes (`H7`, `H10`).* |
 
@@ -479,7 +479,7 @@ Hospitalization raises VTE risk ~100-fold; "Big Five" triggers are immobilizatio
 <img src="../../../../Heme-Onc/Other/Media/Coag-Cascade.webp" width="680" alt="Coag-Cascade">
 *Coagulation cascade mapped directly to anticoagulant targets: warfarin, Factor Xa blockers, and Factor IIa blockers (`H10`, `H12`).*
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Heme-Onc/Other/Media/Platelet-Mechanisms.webp" width="330" alt="Platelet-Mechanisms"> | <img src="../../../../Heme-Onc/Other/Media/AA-Pathway.webp" width="330" alt="AA-Pathway"> |
 |---|---|
 | *Platelet activation and antiplatelet targets: COX-1, P2Y₁₂, PAR-1, PDE-3, and GPIIb/IIIa (`H8`, `H12`).* | *Arachidonic acid pathway: aspirin irreversibly acetylates COX-1 to halt TXA₂ production (`H12`).* |
 
@@ -631,7 +631,7 @@ flowchart LR
 | AML Risk / OS | 3–7% / ~13–18 yr (`H14`, `H22`) | Low / **~20 yr** (`H14`, `H22`) | **5–30%** / **~6 yr** (`H14`, `H22`) |
 | Therapy | **Phlebotomy (`Hct <45%`) + ASA** ± hydroxyurea / ruxolitinib | **ASA + hydroxyurea** (or **anagrelide**) | **Ruxolitinib** (JAK1/2i), ESAs; **allo-HSCT** only cure |
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../../Heme-Onc/Other/Media/Hydroxyurea.webp" width="640" alt="Hydroxyurea">
 *Hydroxyurea inhibits ribonucleotide reductase (RNR), serving as cytoreduction in PV/ET and HbF induction in SCD (`H4`, `H22`, `H25`).*
 
 **Common trap:** Always check **serum EPO** to separate PV (`↓EPO`) from secondary hypoxic erythrocytosis (COPD/OSA, `↑EPO`), and avoid unnecessary splenectomy (`>1M` reactive platelets) (`H22`).
@@ -734,7 +734,7 @@ Neoplasms consist of **parenchyma** (transformed cells determining behavior/nami
 - Oncogenes (1 hit, gas pedal) vs. TSGs (2 hits, brakes) (`H17`): Oncogenes = RAS (~30%, lost GTPase), `t(9;22)` BCR–ABL, `t(14;18)` BCL2, `t(8;14)` MYC, HER2/neu, RET. TSGs = **TP53 (>75%; p21 arrest, repair, BAX apoptosis, thrombospondin-1)**, RB (E2F), APC (β-catenin), PTEN, BRCA1/2, MLH1/MSH2. Two CRC pathways: **APC/FAP** (`APC → β-catenin → KRAS → TP53`) vs. **Lynch/MMR** (`MLH1/MSH2`, flat/right-sided without dense polyps).
 - Hallmarks & invasion (`H13`, `H16`, `H17`): Warburg aerobic glycolysis (FDG-PET); PD-L1/PD-1 & TGF-β immune escape; angiogenesis (>1–2 mm) via HIF-1α/VHL → VEGF (Folkman); **5-step BM invasion** (↓E-cadherin → laminin → Type IV collagenase → fibronectin [+ desmoplasia] → intravasation); seed-and-soil tropisms (lung → adrenals/brain, colon → liver, **bone mets = "BLT with a Kosher Pickle"** [Breast, Lung, Thyroid, Kidney, Prostate]). TNM stage outweighs grade; target ≥90% necrosis post-neoadjuvant therapy.
 
-| <img src="../../../../Heme-Onc/Other/Media/G1-Checkpoint.webp" width="330" alt="G1-Checkpoint"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Heme-Onc/Other/Media/G1-Checkpoint.webp" width="330" alt="G1-Checkpoint"> | <img src="../../../../Heme-Onc/Other/Media/VEGF-Inhibitors.webp" width="330" alt="VEGF-Inhibitors"> |
 |---|---|
 | *G₁/S checkpoint: RB holds E2F off while p53 induces p21 to halt CDK–Cyclin progression (`H13`, `H17`, `H24`).* | *HIF-1α/VEGF angiogenesis and blockade by bevacizumab and VEGFR TKIs (`H17`, `H25`).* |
 
@@ -811,15 +811,15 @@ Roughly 50–67% of cancer patients receive RT (neoadjuvant/adjuvant, organ-pres
 
 Tumors become detectable at ~10⁹ cells (~1 cm) and lethal at ~10¹² cells (~1 kg); chemo follows first-order cell-kill kinetics, curing high-growth-fraction cancers (leukemia, lymphoma, testicular, choriocarcinoma, Ewing) (`H25`). Regimens (ABVD, CHOP) combine non-overlapping toxicities; P-glycoprotein (`MDR1`) drives multidrug efflux (`H25`). BM nadir hits at **10–14 d** (recovery 21–28 d; **nitrosoureas 6–8 wk**; bleomycin, steroids, vincristine spare marrow). Acute emesis (4–6 h CTZ: cisplatin, alkylators) vs. delayed emesis (2–6 d mucositis: MTX, 5-FU, bleomycin) (`H25`).
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../Heme-Onc/Other/Media/Chemo-Man-Side-Effects.webp" width="330" alt="Chemo-Man-Side-Effects"> |
+| <img src="../../../../Heme-Onc/Other/Media/Cell-Cycle-Inhibitor-Locations.webp" width="330" alt="Cell-Cycle-Inhibitor-Locations"> | <img src="../../../../Heme-Onc/Other/Media/Chemo-Man-Side-Effects.webp" width="330" alt="Chemo-Man-Side-Effects"> |
 |---|---|
 | *Cell-cycle phase specificity of antineoplastic classes (`H25`).* | *"Chemo Man" signature organ toxicities and rescues (`H25`).* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Heme-Onc/Other/Media/Metho-5FU.webp" width="330" alt="Metho-5FU"> | <img src="../../../../Heme-Onc/Other/Media/De-Novo-Nucleotide-Inhibitors.webp" width="330" alt="De-Novo-Nucleotide-Inhibitors"> |
 |---|---|
 | *Methotrexate (DHFR) vs. 5-FU (TS) and opposite leucovorin timing (`H25`).* | *S-phase antimetabolite blockade across purine and pyrimidine synthesis (`H25`).* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Heme-Onc/Other/Media/Cyclophosphamide.webp" width="330" alt="Cyclophosphamide"> | <img src="../../../../Heme-Onc/Other/Media/PD-1-or-PD-L1.webp" width="330" alt="PD-1-or-PD-L1"> |
 |---|---|
 | *Hepatic CYP450 activation of cyclophosphamide to phosphoramide mustard and acrolein (`H25`).* | *PD-L1/PD-1 checkpoint blockade by pembrolizumab, nivolumab, and atezolizumab (`H17`, `H25`, `H26`).* |
 

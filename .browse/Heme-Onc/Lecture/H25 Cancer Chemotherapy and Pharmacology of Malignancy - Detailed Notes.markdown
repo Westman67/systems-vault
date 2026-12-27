@@ -31,7 +31,7 @@
   - Other classic combos: CMF, COP, FAC.
 - General resistance mechanisms: ↓ active uptake, altered molecular target, ↑ DNA repair, defective apoptosis, and overexpression of **P-glycoprotein (`MDR1`)** efflux pumps (multidrug cross-resistance).
 
-*(figure not included in the shared copy: Cell-Cycle-Inhibitor-Locations.webp)*
+<img src="../../../Heme-Onc/Other/Media/Cell-Cycle-Inhibitor-Locations.webp" alt="Cell-Cycle-Inhibitor-Locations">
 
 ### Shared Chemotherapy Toxicities
 
@@ -50,7 +50,7 @@
 
 Shared mechanism: Lose leaving groups via intramolecular cyclization (forming reactive ethyleniminium / carbonium ions) to **covalently alkylate N7 of guanine**, causing miscoding (G pairs with T), depurination, and DNA cross-links. Cytotoxicity manifests in dividing cells (G₁/S susceptible; G₂ arrest). Resistance: ↓ permeability, ↑ DNA repair, ↑ glutathione (nucleophilic thiols). Class risks: secondary tumors, sterility, teratogenicity; vesicants require central venous ports.
 
-*(figure not included in the shared copy: Cyclophosphamide.webp)*
+<img src="../../../Heme-Onc/Other/Media/Cyclophosphamide.webp" alt="Cyclophosphamide">
 
 | Agent | Key Mechanism & PK | Signature Toxicities, Rescue & Clinical Notes |
 |---|---|---|
@@ -70,11 +70,11 @@ Shared mechanism: Lose leaving groups via intramolecular cyclization (forming re
 
 Actively transported into hypermetabolic tumor cells; **all are prodrugs EXCEPT Methotrexate**. Cause severe delayed GI mucositis/diarrhea (not direct acute CNS emesis).
 
-*(figure not included in the shared copy: Metho-5FU.webp)*
+<img src="../../../Heme-Onc/Other/Media/Metho-5FU.webp" alt="Metho-5FU">
 
 <img src="../../../Heme-Onc/Other/Media/De-Novo-Purine-Pyrimidine.webp" alt="De-Novo-Purine-Pyrimidine">
 
-*(figure not included in the shared copy: Purine-Salvage.webp)*
+<img src="../../../Heme-Onc/Other/Media/Purine-Salvage.webp" alt="Purine-Salvage">
 
 | Agent | Exact Enzyme Target & Resistance | Signature Toxicities, Interactions & Rescue Rules |
 |---|---|---|
@@ -91,9 +91,9 @@ Actively transported into hypermetabolic tumor cells; **all are prodrugs EXCEPT 
 
 <img src="../../../Heme-Onc/Other/Media/Imatinib.webp" alt="Imatinib">
 
-*(figure not included in the shared copy: VEGF-Inhibitors.webp)*
+<img src="../../../Heme-Onc/Other/Media/VEGF-Inhibitors.webp" alt="VEGF-Inhibitors">
 
-*(figure not included in the shared copy: Immunosuppressants.webp)*
+<img src="../../../Heme-Onc/Other/Media/Immunosuppressants.webp" alt="Immunosuppressants">
 
 | Class / Agent | Phase & Mechanism | Signature Toxicities, Resistance & Rescue |
 |---|---|---|

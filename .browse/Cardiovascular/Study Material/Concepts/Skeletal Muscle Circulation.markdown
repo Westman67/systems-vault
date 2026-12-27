@@ -26,7 +26,7 @@ Hyperemia type follows contraction pattern: isometric → [Reactive Hyperemia](R
 
 **First Aid:** p. 300
 
-*(figure not included in the shared copy: bp-exercise-redistribution.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-exercise-redistribution.webp" alt="bp-exercise-redistribution">
 *Exercise blood-flow redistribution — metabolite dilation in working muscle.*
 
 ## Appears in

@@ -130,6 +130,26 @@
 |---|---|---|---|---|---|
 | Bacterium | staph | broader group/common label | Comparator | P. 16 postinfectious-GN flowchart says IgA deposits may follow “staph infection”; no species named | RLS p. 16 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R37/R37%20Clinical%20Nephrology%20Case%20Studies%20SEA%20Session%20RLS%20-%20p6.webp" width="720" alt="R37 Clinical Nephrology Case Studies SEA Session RLS - p6">
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 6*
+>
+> <img src="../../../Renal/Other/Media/R37/R37%20Clinical%20Nephrology%20Case%20Studies%20SEA%20Session%20RLS%20-%20p15.webp" width="720" alt="R37 Clinical Nephrology Case Studies SEA Session RLS - p15">
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 15*
+>
+> <img src="../../../Renal/Other/Media/R37/R37%20Clinical%20Nephrology%20Case%20Studies%20SEA%20Session%20RLS%20-%20p29.webp" width="720" alt="R37 Clinical Nephrology Case Studies SEA Session RLS - p29">
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 29*
+>
+> <img src="../../../Renal/Other/Media/R37/R37%20Clinical%20Nephrology%20Case%20Studies%20SEA%20Session%20RLS%20-%20p22.webp" width="720" alt="R37 Clinical Nephrology Case Studies SEA Session RLS - p22">
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 22*
+>
+> <img src="../../../Renal/Other/Media/R37/R37%20Clinical%20Nephrology%20Case%20Studies%20SEA%20Session%20RLS%20-%20p34.webp" width="720" alt="R37 Clinical Nephrology Case Studies SEA Session RLS - p34">
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 34*
+
 ## Emphasized Exam Content
 - No explicit lecturer exam-priority statement appears in the supplied RLS
 - The cases and answer reveals are educational but are not, by themselves, verified lecturer emphasis cues

@@ -104,6 +104,26 @@
 | Virus | HIV | broader group/common label | Comparator | HIV-associated nephropathy is a collapsing-glomerulopathy setting | RLS p. 15; transcript p. 3 |
 | Virus | hepatitis B virus (HBV) | broader group/common label | Incidental mention | Appears in recap summary of infection-related GN from R18, not a new R19 disease mechanism | RLS p. 43 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R19/R19%20Renal%20Pathology%20-%20Glomerular%20Diseases%20%28Part%202%29%20%28Nephrotic%20Diseases%29%20%28Pathology%29%20RLS%20-%20p21.webp" width="720" alt="R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS - p21">
+> *R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf, PDF p. 21*
+>
+> <img src="../../../Renal/Other/Media/R19/R19%20Renal%20Pathology%20-%20Glomerular%20Diseases%20%28Part%202%29%20%28Nephrotic%20Diseases%29%20%28Pathology%29%20RLS%20-%20p20.webp" width="720" alt="R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS - p20">
+> *R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf, PDF p. 20*
+>
+> <img src="../../../Renal/Other/Media/R19/R19%20Renal%20Pathology%20-%20Glomerular%20Diseases%20%28Part%202%29%20%28Nephrotic%20Diseases%29%20%28Pathology%29%20RLS%20-%20p12.webp" width="720" alt="R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS - p12">
+> *R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf, PDF p. 12*
+>
+> <img src="../../../Renal/Other/Media/R19/R19%20Renal%20Pathology%20-%20Glomerular%20Diseases%20%28Part%202%29%20%28Nephrotic%20Diseases%29%20%28Pathology%29%20RLS%20-%20p15.webp" width="720" alt="R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS - p15">
+> *R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf, PDF p. 15*
+>
+> <img src="../../../Renal/Other/Media/R19/R19%20Renal%20Pathology%20-%20Glomerular%20Diseases%20%28Part%202%29%20%28Nephrotic%20Diseases%29%20%28Pathology%29%20RLS%20-%20p26.webp" width="720" alt="R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS - p26">
+> *R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf, PDF p. 26*
+
 ## Emphasized Exam Content
 
 - Know MCD and primary/idiopathic FSGS as the lecturer’s two classic full-nephrotic-syndrome causes, and distinguish syndrome from proteinuria alone. (RLS p. 5 · transcript p. 1) <!-- emphasis-id:R19-EMPH-01 -->

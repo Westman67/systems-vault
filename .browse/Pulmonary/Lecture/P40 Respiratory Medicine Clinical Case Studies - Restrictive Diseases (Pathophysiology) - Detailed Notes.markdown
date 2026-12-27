@@ -121,6 +121,23 @@
   - **HGNS eligibility criteria (`p. 49`):** **`AHI 15–100`**, **`BMI <32`** (recommended optimal cutoff; FDA limit 40), **central/mixed apneas `<25%`**, and **absence of complete concentric collapse of the soft palate** on drug-induced sleep endoscopy.
 - **Preventive & behavioral measures (`p. 50`):** **Weight loss**, **lateral sleep position ("sleep on your side")**, **avoid alcohol and sedative sleeping pills before bed**, exercise, smoking cessation, regular sleep schedule, and treat nasal obstruction/rhinitis.
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Pulmonary/Other/Media/P40/P40%20Respiratory%20Medicine%20Clinical%20Case%20Studies%20-%20Restrictive%20Diseases%20%28Pathophysiology%29%20RLS%20-%20p36.webp" width="720" alt="P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS - p36">
+> *P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS.pdf, PDF p. 36*
+>
+> <img src="../../../Pulmonary/Other/Media/P40/P40%20Respiratory%20Medicine%20Clinical%20Case%20Studies%20-%20Restrictive%20Diseases%20%28Pathophysiology%29%20RLS%20-%20p14.webp" width="720" alt="P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS - p14">
+> *P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS.pdf, PDF p. 14*
+>
+> <img src="../../../Pulmonary/Other/Media/P40/P40%20Respiratory%20Medicine%20Clinical%20Case%20Studies%20-%20Restrictive%20Diseases%20%28Pathophysiology%29%20RLS%20-%20p47.webp" width="720" alt="P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS - p47">
+> *P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS.pdf, PDF p. 47*
+>
+> <img src="../../../Pulmonary/Other/Media/P40/P40%20Respiratory%20Medicine%20Clinical%20Case%20Studies%20-%20Restrictive%20Diseases%20%28Pathophysiology%29%20RLS%20-%20p49.webp" width="720" alt="P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS - p49">
+> *P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS.pdf, PDF p. 49*
+
 ## Related
 
 - [Restrictive and Interstitial Lung Diseases](../Study%20Material/Conditions/Comparator/Restrictive%20and%20Interstitial%20Lung%20Diseases.markdown) · [Upper Airway & Sleep-Disordered Breathing](../Study%20Material/Conditions/Comparator/Upper%20Airway%2C%20Sleep-Disordered%20Breathing%2C%20and%20Congenital%20Lung%20Anomalies.markdown)

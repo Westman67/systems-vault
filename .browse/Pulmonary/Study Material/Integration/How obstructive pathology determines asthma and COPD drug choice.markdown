@@ -33,7 +33,7 @@ flowchart TD
     G --> G1[Improve symptoms; drugs cannot rebuild alveoli]
 ```
 
-*Rendered PNG: *(figure not included in the shared copy: Obstructive disease pathology-to-drug flow)**
+*Rendered PNG: [Obstructive disease pathology-to-drug flow](../../../../Pulmonary/Study%20Material/Diagrams/Obstructive%20Disease%20Pathology%20to%20Drug%20Strategy%20Flow.webp)*
 
 | Pathologic problem | Mechanistic consequence | Drug strategy |
 |---|---|---|

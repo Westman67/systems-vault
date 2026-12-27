@@ -49,7 +49,7 @@ Three clinical errors drive the highest psychiatric liability: failing to assess
 | Psychotic | **20%** | Paranoid delusions + command auditory hallucinations generate overwhelming fear/impaired reality testing | **Antipsychotics** (FGA/SGA ± lorazepam) + inpatient admission; brief concrete explanations; **NO visible note-taking**; restart missed home meds |
 | Psychopathic | **17%** | **ASPD** (mandates childhood/adolescent Conduct Disorder); predatory, premeditated, **NO autonomic arousal**, intimidates staff | Firm limit-setting (*"I cannot give X, I can offer Y"*); **do NOT disclose ASPD diagnosis**; meds only for anxiety/distress; timely structured discharge |
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Delirium-causes.webp" width="740" alt="Delirium-causes">
 *Medical, metabolic, toxic, infectious, neurologic, and withdrawal precipitants of delirium underlying impulsive agitation and aggression.*
 
 ### Impulsive Violence Case Etiologies (Medical Rule-Outs)

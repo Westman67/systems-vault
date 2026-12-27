@@ -53,11 +53,11 @@
     - The omentum has a rich blood supply, so cancer cells favor it
     - The omental involvement suggests spread beyond the pelvic tumor
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/CT%20Abdomen%20Omental%20Findings%20-%20CT.webp" width="560" alt="CT Abdomen Omental Findings - CT">
 
 *Lecture Slides Photos, R27 · Axial abdominal CT with arrows on omental caking, RLS p. 6*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/CT%20Pelvis%20Complex%20Ovarian%20Mass%20-%20CT.webp" width="420" alt="CT Pelvis Complex Ovarian Mass - CT">
 
 *Lecture Slides Photos, R27 · Large complex pelvic mass, RLS p. 6*
 
@@ -86,7 +86,7 @@
     - Dysgerminoma is the most common malignant germ cell tumor
     - **High-grade and low-grade serous are distinct diseases and not grades of one tumor, and the cell of origin does not by itself say whether a lesion is malignant**
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Ovarian%20Cell%20Origins%20and%20Follicle%20-%20Diagram.webp" width="480" alt="Ovarian Cell Origins and Follicle - Diagram">
 
 *Lecture Slides Photos, R27 · Cells of origin within the ovary, RLS p. 8*
 
@@ -140,7 +140,7 @@
     - **Risk-reducing BSO is the only intervention proven to reduce ovarian cancer mortality in carriers, with about an 80% reduction in ovarian and tubal cancer risk**
     - **The BSO ages are 35 to 40 for BRCA1 and 40 to 45 for BRCA2, or once childbearing is complete**
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/BRCA%20Carrier%20Screening%20Timeline%20full%20slide%20-%20Diagram.webp" width="620" alt="BRCA Carrier Screening Timeline full slide - Diagram">
 
 *Lecture Slides Photos, R27 · BRCA1/2 carrier screening and risk-reduction timeline, RLS p. 11*
 
@@ -175,7 +175,7 @@
     - Sampling error, because small lesions need SEE-FIM serial sectioning (sectioning and extensively examining the fimbriated end)
     - Precursor escape, where cells exfoliate directly into the peritoneal cavity
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/STIC%20Lesion%20Fallopian%20Tube%20-%20Histology.webp" width="400" alt="STIC Lesion Fallopian Tube - Histology">
 
 *Lecture Slides Photos, R27 · STIC lesion in the fallopian tube, RLS p. 14, slide credits Bogaerts et al. 2021*
 
@@ -187,7 +187,7 @@
     - Stage III or IV is advanced ovarian cancer
     - The operative photo shows tumor infiltrating the omentum off the transverse colon
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Open%20Surgical%20Debulking%20-%20Clinical%20Photo.webp" width="420" alt="Open Surgical Debulking - Clinical Photo">
 
 *Lecture Slides Photos, R27 · Open surgical debulking of omental disease, RLS p. 15*
 
@@ -209,7 +209,7 @@
     - Borderline tumors can also occur, and the slide notes that seromucinous tumors are linked too
     - Borderline tumors show epithelial proliferation and atypia without destructive stromal invasion
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Endometriosis%20Laparoscopic%20Findings%20-%20Clinical%20Photo.webp" width="480" alt="Endometriosis Laparoscopic Findings - Clinical Photo">
 
 *Lecture Slides Photos, R27 · Laparoscopic findings in endometriosis with adhesions, hyperemia, and an ovarian endometrioma, RLS p. 17, slide credits NEJM*
 
@@ -265,7 +265,7 @@ flowchart TD
     - Stage IA–IB dysgerminoma is observed and all others get BEP (bleomycin, etoposide, cisplatin), with survival over 90%
     - The lecturer says the stage-specific details are higher-level and probably not needed, but BEP is the standard regimen for germ cell tumors and may appear on exams
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Dysgerminoma%20-%20Histology.webp" width="420" alt="Dysgerminoma - Histology">
 
 *Lecture Slides Photos, R27 · Dysgerminoma histology from the case question, RLS p. 19*
 
@@ -276,7 +276,7 @@ flowchart TD
     - Transformation of a mature teratoma into an immature teratoma is uncommon, and an immature teratoma arises as a separate tumor
     - **Immature teratoma is treated by USO and staging, with surveillance for stage I grade 1 and BEP for all others, and it is graded by the amount of immature neuroepithelium**
 
-<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R12/Mature%20Cystic%20Teratoma%20-%20Gross.webp" width="380" alt="Mature Cystic Teratoma - Gross">
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Mature%20Cystic%20Teratoma%20-%20Gross.webp" width="380" alt="Mature Cystic Teratoma - Gross">
 
 *Lecture Slides Photos, R27 · Mature cystic teratoma with hair, RLS p. 23*
 
@@ -285,7 +285,7 @@ flowchart TD
     - Management is fertility-sparing USO with staging and adjuvant BEP for essentially all patients
     - **The pathognomonic finding is the Schiller-Duval body, a glomerulus-like structure with a central vessel surrounded by tumor cells within a space**
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Endodermal%20Sinus%20Tumor%20Schiller-Duval%20Bodies%20-%20Histology.webp" width="380" alt="Endodermal Sinus Tumor Schiller-Duval Bodies - Histology">
 
 *Lecture Slides Photos, R27 · Schiller-Duval body, RLS p. 24*
 
@@ -356,7 +356,7 @@ flowchart TD
     - Primary mucinous ovarian cancers are rare and usually do not cause it
     - On imaging or at surgery it suggests a GI primary, so the right colleagues should be available
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Pseudomyxoma%20Peritonei%20-%20Gross.webp" width="460" alt="Pseudomyxoma Peritonei - Gross">
 
 *Lecture Slides Photos, R27 · Pseudomyxoma peritonei with mucinous deposits, RLS p. 31*
 
@@ -422,7 +422,7 @@ flowchart TD
     - **In postmenopausal women adipose tissue is the main estrogen source, because aromatase (the enzyme that makes estrogen from androgens) converts androstenedione to estrone and then estradiol**
     - Hyperinsulinemia shifts sex hormones toward more bioavailable estrogen and raises inflammatory markers and androgens that convert to estrogen
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Endometrial%20Cancer%20Risk%20Factors%20Table%20-%20Diagram.webp" width="460" alt="Endometrial Cancer Risk Factors Table - Diagram">
 
 *Lecture Slides Photos, R27 · Estimated relative risk of type I uterine corpus cancer from the ACOG table, RLS p. 36*
 
@@ -482,7 +482,7 @@ flowchart TD
     - The algorithm tests POLE sequencing first, then MMR immunohistochemistry, then p53 immunohistochemistry
     - Molecular class increasingly refines adjuvant decisions, and research is still changing practice
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Endometrial%20Cancer%20Molecular%20Classification%20-%20Algorithm.webp" width="460" alt="Endometrial Cancer Molecular Classification - Algorithm">
 
 *Lecture Slides Photos, R27 · Molecular classification algorithm POLE, MMR, p53, RLS p. 39*
 
@@ -516,7 +516,7 @@ flowchart TD
     - Stromal sarcomas and sarcomas have only the mesenchymal component
     - The other options are endometrioid adenocarcinoma, low-grade endometrial stromal sarcoma, and adenosarcoma
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Carcinosarcoma%20-%20Histology.webp" width="420" alt="Carcinosarcoma - Histology">
 
 *Lecture Slides Photos, R27 · Carcinosarcoma histology from the case question, RLS p. 43*
 
@@ -533,7 +533,7 @@ flowchart TD
     - It replaces full lymph node dissection, which lengthens surgery, raises morbidity near the major pelvic vessels, and can cause lymphedema (chronic swelling from impaired lymph drainage)
     - The lecturer notes similar use in breast and vulvar cancers
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R27/Sentinel%20Node%20Mapping%20Laparoscopic%20Views%20-%20Clinical%20Photo.webp" width="380" alt="Sentinel Node Mapping Laparoscopic Views - Clinical Photo">
 
 *Lecture Slides Photos, R27 · Laparoscopic white-light view (A) and fluorescent dye view (B) for sentinel node mapping, RLS p. 45, the arrow in panel B is partly clipped on the slide itself*
 

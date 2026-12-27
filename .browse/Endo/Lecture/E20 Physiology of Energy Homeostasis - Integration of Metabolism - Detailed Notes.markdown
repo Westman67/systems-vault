@@ -36,7 +36,7 @@
     - **The body can never run on 100% non-carbohydrate fuel, and without dietary carbohydrate it synthesizes glucose**
     - Converting amino acids to a usable fuel costs energy before any is returned, so protein is broken down for fuel only in long-term stress, fasting, and starvation, as in the wasted muscle of a starving person
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Energy%20Balance%20Overview%20of%20Energy%20Metabolism%20-%20Diagram.webp" width="520" alt="Energy Balance Overview of Energy Metabolism - Diagram">
 
 *Lecture Slides Photos, E20 · Overview of energy metabolism from input fuels through oxidation to ATP and heat, RLS p. 5*
 
@@ -90,7 +90,7 @@
     - **The lecturer says not to memorize the numbers, which only show that when a marathon runner runs out of energy the runner has not run out of fuel but of the right fuel, glucose**
     - **Glycogen alone would last only about an hour of marathon effort, so the runner must use other stores, and liver glycogen is a relatively small source**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Nutrients%20Available%20to%20Meet%20Energy%20Demands%20Table%20-%20Diagram.webp" width="420" alt="Nutrients Available to Meet Energy Demands Table - Diagram">
 
 *Lecture Slides Photos, E20 · Fuel stores in grams and kilojoules with minutes of supply at walking and marathon rates, RLS p. 29*
 
@@ -105,7 +105,7 @@
 - **The brain and red cells need glucose, protein can supply carbohydrate at a cost, and the kidney can become a significant glucose source in severe stress, so the balance of flow into and out of storage is the job of hormones**
 - **Leg glucose uptake rises quickly at the start of exercise, and about 50 to 60% of VO2 max is the most that can be sustained for hours, and in the first couple of minutes demand is met almost entirely from stores inside the muscle, while use of triglyceride takes time to rise and the rise in glucose uptake then slows as fat use rises**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Leg%20Glucose%20Uptake%20by%20Exercise%20Intensity%20-%20Diagram.webp" width="420" alt="Leg Glucose Uptake by Exercise Intensity - Diagram">
 
 *Lecture Slides Photos, E20 · Leg glucose uptake over 40 minutes in mild, moderate, and heavy exercise, RLS p. 12*
 
@@ -117,11 +117,11 @@
     - **A depleted athlete cannot sustain intensity, which falls to about 50% of maximum in the slides, while a loaded athlete holds a high intensity, so carbohydrate allows higher energy demand**
     - Read approximately over 120 minutes, serum fatty acids rise from about 500 to 1,600 µM when depleted and from about 200 to 500 µM when loaded, and 3-hydroxybutyrate reaches about 500 µM when depleted and stays near 100 µM when loaded
 
-*(figure not included in the shared copy: 420)* *(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Plasma%20Glucose%20During%20Exercise%20CHO-loaded%20vs%20CHO-depleted%20-%20Diagram.webp" width="420" alt="Plasma Glucose During Exercise CHO-loaded vs CHO-depleted - Diagram"> <img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Serum%20Fatty%20Acids%20During%20Exercise%20CHO-loaded%20vs%20CHO-depleted%20-%20Diagram.webp" width="420" alt="Serum Fatty Acids During Exercise CHO-loaded vs CHO-depleted - Diagram">
 
 *Lecture Slides Photos, E20 · Plasma glucose during exercise in carbohydrate-loaded and carbohydrate-depleted states, Serum fatty acids during exercise in loaded and depleted states, RLS p. 13–14*
 
-*(figure not included in the shared copy: 420)* *(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Plasma%203-Hydroxybutyrate%20During%20Exercise%20CHO-loaded%20vs%20CHO-depleted%20-%20Diagram.webp" width="420" alt="Plasma 3-Hydroxybutyrate During Exercise CHO-loaded vs CHO-depleted - Diagram"> <img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Exercise%20Intensity%20CHO-loaded%20vs%20CHO-depleted%20-%20Diagram.webp" width="420" alt="Exercise Intensity CHO-loaded vs CHO-depleted - Diagram">
 
 *Lecture Slides Photos, E20 · Plasma 3-hydroxybutyrate during exercise in loaded and depleted states, Sustainable exercise intensity in loaded and depleted states, RLS p. 15–16*
 
@@ -211,7 +211,7 @@ Read approximately from the graph, blood glucose starts near 90 mg/dL, cortisol 
     - **Fat oxidation is slower than glycogen use, so burning fat alone supports only about 50% of maximum effort, and maximal power output is lower when fat is the source**
     - A marathon runner uses about 4 L of oxygen per minute and about 4 mmol of glucose per minute, so 150 minutes need about 600 mmol of glucose, which must be matched by release from stores to avoid hypoglycemia
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Energy%20Expenditure%20During%20Physical%20Activities%20-%20Diagram.webp" width="520" alt="Energy Expenditure During Physical Activities - Diagram">
 
 *Lecture Slides Photos, E20 · Energy expenditure in kilocalories per minute for sports in males and females, RLS p. 30*
 
@@ -231,7 +231,7 @@ Read approximately from the graph, blood glucose starts near 90 mg/dL, cortisol 
     - The figure shows recovery of intramuscular lipid and glycogen in trained and untrained subjects on high-fat or low-fat diets, and the lecturer says he does not know why the untrained low-fat group restored glycogen fastest and that the groups are probably not very different
     - By 30 hours intramuscular lipid exceeds the pre-exercise level on the high-fat diets and stays below it on the low-fat diets, while glycogen returns to about the pre-exercise level in all groups except the untrained low-fat group, which overshoots to about 150%
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E20%20-%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism/Intramuscular%20Lipid%20and%20Glycogen%20Repletion%20in%20Trained%20vs%20Untrained%20Muscle%20-%20Diagram.webp" width="420" alt="Intramuscular Lipid and Glycogen Repletion in Trained vs Untrained Muscle - Diagram">
 
 *Lecture Slides Photos, E20 · Recovery of intramuscular lipid and glycogen after exercise in trained and untrained subjects on high-fat and low-fat diets, RLS p. 35*
 

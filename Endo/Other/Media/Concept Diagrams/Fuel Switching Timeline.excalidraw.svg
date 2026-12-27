@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 690" width="1080" height="690" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+<rect width="1080" height="690" fill="#ffffff"/>
+<text x="38" y="54.0" fill="#172033" font-size="30" font-weight="bold" text-anchor="start">Fuel switching across metabolic states</text>
+<text x="40" y="82.0" fill="#475569" font-size="16" font-weight="normal" text-anchor="start">Fasting and exercise share falling insulin but differ in demand and timing.</text>
+<rect x="36" y="150" width="238" height="170" rx="14" fill="#eaf8ef" stroke="#23a55a" stroke-width="2"/>
+<text x="54" y="219.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Fed</text>
+<text x="54" y="241.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Insulin high</text>
+<text x="54" y="264.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Glycogen synthesis</text>
+<rect x="291" y="150" width="238" height="170" rx="14" fill="#e9f2ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="309" y="219.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Early fast</text>
+<text x="309" y="241.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">First 12–18 h</text>
+<text x="309" y="264.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Liver glycogen</text>
+<rect x="546" y="150" width="238" height="170" rx="14" fill="#fff5da" stroke="#d99716" stroke-width="2"/>
+<text x="564" y="219.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Prolonged fast</text>
+<text x="564" y="241.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Glucagon high</text>
+<text x="564" y="264.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Fatty acids; later ketones</text>
+<rect x="801" y="150" width="238" height="170" rx="14" fill="#fff0ef" stroke="#df6a62" stroke-width="2"/>
+<text x="819" y="219.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Prolonged exercise</text>
+<text x="819" y="241.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Insulin low</text>
+<text x="819" y="264.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Fat use rises as glycogen falls</text>
+<rect x="78" y="423" width="450" height="126" rx="14" fill="#f6f8fb" stroke="#9aa8b8" stroke-width="2"/>
+<text x="96" y="470.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Liver versus muscle glycogen</text>
+<text x="96" y="492.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Liver can release glucose to blood.</text>
+<text x="96" y="515.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Muscle glycogen serves its own muscle.</text>
+<rect x="550" y="423" width="450" height="126" rx="14" fill="#f6f8fb" stroke="#9aa8b8" stroke-width="2"/>
+<text x="568" y="470.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Sprint is different</text>
+<text x="568" y="492.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Epinephrine drives rapid</text>
+<text x="568" y="515.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">muscle glycogen use.</text>
+<line x1="274" y1="235" x2="291" y2="235" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="529" y1="235" x2="546" y2="235" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="40" y="662.0" fill="#475569" font-size="14" font-weight="normal" text-anchor="start">Sources: Fuel Use in Fed Fasting and Exercise States; E20 detailed note.</text>
+</svg>

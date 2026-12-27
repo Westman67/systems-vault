@@ -8,7 +8,7 @@ A chronic left-to-right shunt produces pulmonary overcirculation and vascular re
 eventually matches and then exceeds systemic resistance, reversing the shunt to right-to-left and
 producing cyanosis.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-025.webp" width="1400" alt="clinical-c39-slide-025">
 *C39 professor sequence: left-to-right shunt → pulmonary vascular disease → reversal.*
 
 C39 emphasizes prevention: repair a significant shunt before irreversible pulmonary vascular disease.

@@ -54,7 +54,7 @@ and the pressure does not radiate.
 > regurgitation to the bicuspid valve. For the congenital-defect association behind this pairing,
 > see **First Aid p. 304**.
 
-*(figure not included in the shared copy: Bicuspid aortic valve disease.webp)*
+<img src="../../../Cardiovascular/Other/Media/Bicuspid%20aortic%20valve%20disease.webp" alt="Bicuspid aortic valve disease">
 *A bicuspid aortic valve — two conjoined cusps with a raphe, against the normal trileaflet valve.*
 
 **Review of systems.** No fever or chills; mild weight gain since her husband passed. No changes in
@@ -95,7 +95,7 @@ carotid pulse and a decrescendo diastolic murmur.
 
 **Diagnostics.** Chest X-ray revealed a **very large cardiac silhouette**.
 
-*(figure not included in the shared copy: c43-cardiomegaly-chest-xray.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-cardiomegaly-chest-xray.webp" alt="c43-cardiomegaly-chest-xray">
 *Chest X-ray — markedly enlarged cardiac silhouette.*
 
 Transthoracic echocardiogram showed an **ejection fraction of 45%** (normal ≥ 55%), **greatly
@@ -134,7 +134,7 @@ The deck frames it as three simultaneous burdens:
 | Total stroke volume = forward + regurgitant volume | Low aortic diastolic pressure + wide pulse pressure → **lower coronary perfusion** | Longer ejection time + tachycardia = shortened diastole → reduced perfusion |
 | Peripheral vascular resistance falls to preserve forward flow | | Rising wall stress → **ischemia even without CAD** |
 
-*(figure not included in the shared copy: c43-ar-pathophysiology-triad.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-ar-pathophysiology-triad.webp" alt="c43-ar-pathophysiology-triad">
 *The three simultaneous burdens of chronic severe AR — volume load, pressure, and ischemia.*
 
 Increased preload → **LV dilation** → **eccentric hypertrophy**. By the
@@ -146,23 +146,23 @@ Increased preload → **LV dilation** → **eccentric hypertrophy**. By the
 - When wall stress outpaces the increase in LV wall thickness → **LV dysfunction**
 - **Oxygen demand > supply**
 
-*(figure not included in the shared copy: c43-laplace-eccentric-hypertrophy.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-laplace-eccentric-hypertrophy.webp" alt="c43-laplace-eccentric-hypertrophy">
 *Increased preload drives LV dilation and eccentric hypertrophy; Laplace explains why the dilated chamber faces rising wall stress.*
 
-*(figure not included in the shared copy: c43-ar-hemodynamics-flowchart.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-ar-hemodynamics-flowchart.webp" alt="c43-ar-hemodynamics-flowchart">
 *Pressure and volume overload in chronic aortic regurgitation. Adapted from Braunwald's Heart Disease, 7th ed.*
 
 ## Question 3 — Normal PV loop, and this patient's
 
-*(figure not included in the shared copy: c43-normal-pv-loop.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-normal-pv-loop.webp" alt="c43-normal-pv-loop">
 *The normal pressure-volume loop across the cardiac cycle, with the effects of contractility, afterload and preload marked.*
 
-*(figure not included in the shared copy: c43-ar-pv-loop.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-ar-pv-loop.webp" alt="c43-ar-pv-loop">
 *The aortic regurgitation PV loop.*
 
 ## Question 4 — Basis for the dyspnea, transient dizziness and chest pain
 
-*(figure not included in the shared copy: c43-ar-symptom-basis-flowchart.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-ar-symptom-basis-flowchart.webp" alt="c43-ar-symptom-basis-flowchart">
 *The AR hemodynamic cascade, with the pathways to dyspnea, reduced output and myocardial ischemia highlighted.*
 
 The deck answers this by tracing the same hemodynamic map, and the diagram carries its own symptom
@@ -188,7 +188,7 @@ wide pulse pressure. See [Peripheral Signs of Aortic Regurgitation](../Study%20M
 
 **Pulsus bisferiens** — 2 systolic peaks separated by a mid-systolic notch.
 
-*(figure not included in the shared copy: c43-pulsus-bisferiens.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-pulsus-bisferiens.webp" alt="c43-pulsus-bisferiens">
 *Pulsus bisferiens — two systolic peaks separated by a mid-systolic notch.*
 
 | Sign | Finding |
@@ -205,7 +205,7 @@ wide pulse pressure. See [Peripheral Signs of Aortic Regurgitation](../Study%20M
 | **Mayne sign** | Diastolic pressure falls more than 15 mmHg with arm elevation |
 | **Rosenbach and Gerhard signs** | Systolic pulsations of the liver and spleen |
 
-*(figure not included in the shared copy: c43-hill-sign.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-hill-sign.webp" alt="c43-hill-sign">
 *Hill sign — popliteal cuff systolic pressure exceeding brachial by more than 20 mmHg when recumbent; the most specific of the peripheral AR signs.*
 
 ## Question 6 — Eccentric vs concentric hypertrophy
@@ -217,10 +217,10 @@ wide pulse pressure. See [Peripheral Signs of Aortic Regurgitation](../Study%20M
 | LV dilation + little increase in wall thickness | LV thickening + little increase in cavity size |
 | **Normal RWT** with high mass | **High RWT** with high mass |
 
-*(figure not included in the shared copy: c43-eccentric-vs-concentric-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-eccentric-vs-concentric-table.webp" alt="c43-eccentric-vs-concentric-table">
 *Eccentric versus concentric hypertrophy — stimulus, sarcomere arrangement, and relative wall thickness.*
 
-*(figure not included in the shared copy: Concentric and eccentric left ventricular hypertrophy.webp)*
+<img src="../../../Cardiovascular/Other/Media/Concentric%20and%20eccentric%20left%20ventricular%20hypertrophy.webp" alt="Concentric and eccentric left ventricular hypertrophy">
 *The same contrast at the sarcomere level — pressure overload adds sarcomeres in parallel (concentric), volume overload adds them in series (eccentric).*
 
 This patient has greatly enlarged LV internal dimensions with only somewhat increased wall thickness
@@ -244,7 +244,7 @@ See [Ejection Fraction](../Study%20Material/Concepts/Ejection%20Fraction.markdow
 - **Austin Flint murmur** — low-pitched apical mid-to-late diastolic rumble, from the **regurgitant
   jet striking the anterior mitral valve leaflet**
 
-*(figure not included in the shared copy: c43-austin-flint-echo.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-austin-flint-echo.webp" alt="c43-austin-flint-echo">
 *Austin Flint — echocardiographic correlate of the regurgitant jet striking the anterior mitral leaflet.*
 
 See [Heart Murmurs](../Study%20Material/Concepts/Heart%20Murmurs.markdown).
@@ -265,7 +265,7 @@ pattern; effect of Valsalva and squatting on the murmur.
 - **Valsalva or bearing down** → reduced venous return → **softer murmur**
 - **Squatting** → increased venous return and preload → **louder murmur**
 
-*(figure not included in the shared copy: c43-aortic-stenosis-flowchart.webp)*
+<img src="../../../Cardiovascular/Other/Media/c43-aortic-stenosis-flowchart.webp" alt="c43-aortic-stenosis-flowchart">
 *Aortic stenosis — obstruction driving afterload, hypertrophy and coronary flow changes, with diastolic dysfunction and O₂ mismatch.*
 
 **Pulsus parvus et tardus** — small-amplitude (*parvus*), delayed and slow-rising (*tardus*) carotid

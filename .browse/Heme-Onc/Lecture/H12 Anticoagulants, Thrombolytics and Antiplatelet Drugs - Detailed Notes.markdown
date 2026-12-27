@@ -70,13 +70,13 @@
 
 ## 5. Antiplatelet Pharmacology
 
-*(figure not included in the shared copy: Platelet-Mechanisms.webp)*
+<img src="../../../Heme-Onc/Other/Media/Platelet-Mechanisms.webp" alt="Platelet-Mechanisms">
 
 ### Aspirin (COX-1) & $\text{P2Y}_{12}$ ADP Receptor Antagonists
 
 - **Aspirin (ASA):** Irreversibly acetylates platelet **COX-1**, blocking **$\text{TXA}_2$** synthesis for the platelet's lifespan. Low oral dose (81–83 mg/day) selectively inhibits platelet COX-1 in the portal circulation before hepatic first-pass inactivation, sparing systemic/gastric $\text{PGE}_1$ mucus protection (chronic prophylaxis). High dose ($\ge$325 mg) rapidly inhibits platelet and systemic COX (acute MI/stroke).
 
-*(figure not included in the shared copy: AA-Pathway.webp)*
+<img src="../../../Heme-Onc/Other/Media/AA-Pathway.webp" alt="AA-Pathway">
 
 - $\text{P2Y}_{12}$ (ADP GPCR) antagonists:
   - **Clopidogrel:** Thienopyridine **prodrug** needing slow 2-step hepatic **CYP2C19** activation $\rightarrow$ irreversible blockade (7–10 days); 300 mg loading (300–150 mg on slide) then 75 mg QD; CYP2C19 poor metabolizers respond poorly (theoretical PPI interaction not clinically validated).
@@ -101,6 +101,7 @@
 - **AspIRin = IRreversible COX** (Aspirin): Irreversibly acetylates COX, reducing platelet thromboxane A2. *(GuruPrep p.321, Hematology)*
 - **Cut this clot PLeASE** (Thrombolytics): –plase drugs activate plasminogen to plasmin. *(GuruPrep p.321, Hematology)*
 - **Enteric baKteria;** **antibiotiKs** (Vitamin K): Gut bacteria synthesize vitamin K; antibiotics may reduce it. *(First Aid p.440, Hematology and oncology)*
+- **WEPT** (Warfarin monitoring): Warfarin affects the Extrinsic pathway, increasing PT (monitored via PT/INR). *(FA Cases HO p.113)*
 
 ## Navigation
 

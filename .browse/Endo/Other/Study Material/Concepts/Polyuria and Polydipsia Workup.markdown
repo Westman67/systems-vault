@@ -15,7 +15,7 @@
 - **Aqueous vasopressin that about doubles urine osmolality shows AVP deficiency, and little response shows renal resistance**
 - **Copeptin can replace water deprivation, with a baseline over 21.4 pmol/L diagnosing nephrogenic DI and hypertonic saline stimulated copeptin under 4.9 pmol/L pointing to central DI**
 
-*(figure not included in the shared copy: 800)*
+<img src="../../../../../Endo/Other/Media/Concept%20Diagrams/Polyuria%20Polydipsia%20Workup.excalidraw.svg" width="800" alt="Polyuria Polydipsia Workup.excalidraw">
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 

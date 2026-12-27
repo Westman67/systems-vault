@@ -32,7 +32,7 @@ contiguous.
 Volume at the end of this phase = **LVEDV** = the beat's [preload](Preload.markdown). Because filling occupies so
 much of the cycle, **tachycardia costs filling time disproportionately**.
 
-*(figure not included in the shared copy: The Cardiac Cycle.webp)*
+<img src="../../../../Cardiovascular/Other/Media/The%20Cardiac%20Cycle.webp" alt="The Cardiac Cycle">
 *The integrated cardiac cycle, including the ventricular filling phase.*
 
 ## Appears in

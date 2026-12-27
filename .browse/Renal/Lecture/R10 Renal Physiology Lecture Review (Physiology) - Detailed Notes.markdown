@@ -232,6 +232,26 @@
 - An infrasacral lesion can interrupt stretch afferents/sacral reflex pathways, leaving a flaccid overfilled bladder and overflow
 - The slide asks for first-urge and fullness volumes but supplies none · that objective remains an explicit source gap. (RLS pp. 40–42 · Lecture Slides pp. 29–30 · transcript p. 22)
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R10/R10%20Renal%20Physiology%20Lecture%20Review%20%28Physiology%29%20Rls%20-%20p17.webp" width="720" alt="R10 Renal Physiology Lecture Review (Physiology) Rls - p17">
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 17*
+>
+> <img src="../../../Renal/Other/Media/R10/R10%20Renal%20Physiology%20Lecture%20Review%20%28Physiology%29%20Rls%20-%20p8.webp" width="720" alt="R10 Renal Physiology Lecture Review (Physiology) Rls - p8">
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 8*
+>
+> <img src="../../../Renal/Other/Media/R10/R10%20Renal%20Physiology%20Lecture%20Review%20%28Physiology%29%20Rls%20-%20p20.webp" width="720" alt="R10 Renal Physiology Lecture Review (Physiology) Rls - p20">
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 20*
+>
+> <img src="../../../Renal/Other/Media/R10/R10%20Renal%20Physiology%20Lecture%20Review%20%28Physiology%29%20Rls%20-%20p35.webp" width="720" alt="R10 Renal Physiology Lecture Review (Physiology) Rls - p35">
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 35*
+>
+> <img src="../../../Renal/Other/Media/R10/R10%20Renal%20Physiology%20Lecture%20Review%20%28Physiology%29%20Rls%20-%20p7.webp" width="720" alt="R10 Renal Physiology Lecture Review (Physiology) Rls - p7">
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 7*
+
 ## Emphasized Exam Content
 
 - Understand size- and charge-selective filtration, what layer injury permits RBCs versus protein to pass, and the fluid-compartment/EABV consequences of hypotonic versus isotonic loss. (Transcript pp. 2, 4–6)

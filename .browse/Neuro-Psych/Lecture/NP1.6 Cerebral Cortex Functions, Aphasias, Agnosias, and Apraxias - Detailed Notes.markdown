@@ -42,7 +42,7 @@ The cerebral cortex integrates sensory inputs with internal goals to generate ad
 | Cortical plasticity | Modifies and reassigns synaptic maps across motor and sensory cortices (primary and association) | Strongest in early childhood (<3–4 yr permits language transfer after hemispherectomy); supports adult rehabilitation |
 | Lateral inhibition | Inhibitory interneurons suppress flanking signals in sensory cortices to sharpen contrast | **No age dependence**; sharpens **two-point discrimination** across the lifespan |
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Coronal-brain.webp" width="740" alt="Coronal-brain">
 *Coronal brain section at the basal ganglia showing the caudate, putamen, globus pallidus, internal capsule, corpus callosum, cingulate gyrus, insula, amygdala, uncus, and optic tract (Bootcamp.com).*
 
 ---

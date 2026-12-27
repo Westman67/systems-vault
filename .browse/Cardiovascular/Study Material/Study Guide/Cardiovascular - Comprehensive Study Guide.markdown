@@ -96,7 +96,7 @@ flowchart LR
 
 **Common trap:** Increasing force after increasing venous return is **preload (Frank–Starling)**, not increased contractility. Likewise, **homeostasis** is an energy-requiring **steady state**, not passive thermodynamic equilibrium (`C0`).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/c0-cardiac-muscle-structure.webp" width="330" alt="c0-cardiac-muscle-structure"> | <img src="../../../../Cardiovascular/Other/Media/muscle-ec-coupling.webp" width="330" alt="muscle-ec-coupling"> |
 |:--:|:--:|
 | *C0 · Branched cardiac myocytes, intercalated discs (desmosomes + gap junctions), and sarcomeric architecture* | *C1 · L-type Ca²⁺ entry triggering RyR2-mediated CICR, troponin C binding, and SERCA/NCX clearance* |
 
@@ -141,7 +141,7 @@ During the **effective refractory period (ERP)** (Phases 0–mid-3), fast Na⁺ 
 
 **Common trap:** Sustained hyperkalemia depolarizes resting $V_m$, **inactivating fast Na⁺ channels**, slowing Phase 0 upstroke, widening QRS, and risking VF/asystole.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/Action%20potential%20and%20ion%20flux%20in%20myocardial%20contractile%20cells.webp" width="330" alt="Action potential and ion flux in myocardial contractile cells"> | <img src="../../../../Cardiovascular/Other/Media/elec-slow-vs-fast-ap.webp" width="330" alt="elec-slow-vs-fast-ap"> |
 |:--:|:--:|
 | *C2 · Fast-response contractile myocyte action potential and dominant ion fluxes across Phases 0–4* | *C2 · Side-by-side comparison of fast-response working/Purkinje vs. slow-response SA/AV nodal action potentials* |
 
@@ -188,11 +188,11 @@ PV loops are bounded by **EDPVR** (diastolic compliance) and **ESPVR** (contract
 
 **Common trap:** Increasing **afterload** in isolation immediately **raises ESV** and **lowers SV** along the *same* ESPVR—it does not reduce intrinsic contractility. On subsequent beats, retained residual volume raises EDV (heterometric Frank–Starling compensation) to partly restore SV at the cost of higher LVEDP and wall stress.
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-wiggers-jvp-heartsounds.webp" width="680" alt="clincard-wiggers-jvp-heartsounds">
 
 *C3 · Integrated Wiggers diagram synchronizing aortic/LV/LA pressures, LV volume, ECG, heart sounds, and JVP*
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/Cardiac%20chamber%20pressures.webp" width="330" alt="Cardiac chamber pressures"> | <img src="../../../../Cardiovascular/Other/Media/c43-normal-pv-loop.webp" width="330" alt="c43-normal-pv-loop"> |
 |:--:|:--:|
 | *C3 · Normal resting pressures and O₂ saturations across cardiac chambers and great vessels* | *C3/C43 · Normal LV pressure–volume loop with preload, afterload, and contractility vectors* |
 
@@ -238,7 +238,7 @@ Plotting both curves on **RAP (x-axis) vs. CO/VR (y-axis)** locates steady state
 
 **Common trap:** Arteriolar vasoconstriction (`↑TPR`) **pivots** the vascular return curve flatter around an **unchanged MSFP**, whereas venoconstriction (`↓venous compliance`) shifts the entire curve **parallel to the right** by raising MSFP. Never confuse a pivot with a parallel shift!
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Shifts.webp" width="680" alt="CV Function Curve Shifts">
 
 *C4 · Guyton cardiac function and vascular return curves showing inotropic, volume/MSFP, and TPR/RVR perturbations*
 
@@ -279,7 +279,7 @@ Veins store **60–65% of blood volume**, split into unstressed volume and press
 
 **Common trap:** Capillary velocity is slowest **not** because capillaries have the highest resistance (arterioles have the highest resistance), but because capillaries have the **largest aggregate cross-sectional area** in parallel.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/c0-poiseuille-law.webp" width="330" alt="c0-poiseuille-law"> | <img src="../../../../Cardiovascular/Other/Media/c0-resistance-series-parallel.webp" width="330" alt="c0-resistance-series-parallel"> |
 |:--:|:--:|
 | *C0/C5 · Poiseuille's Law illustrating the dramatic fourth-power dependence of resistance and flow on vessel radius* | *C0/C5 · Series resistance addition versus parallel organ circuits lowering total systemic resistance* |
 
@@ -322,7 +322,7 @@ Extrinsic compression (skeletal muscle contraction, adjacent arterial pulsation,
 
 **Common trap:** Do not treat **lymphedema** as simple elevated $P_c$—its defining feature is **failure to clear leaked interstitial protein**, which raises $\pi_i$ and makes the edema chronically firm, fibrotic, and resistant to ordinary diuretics.
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Cardiovascular/Other/Media/Myocardial%20perfusion%20during%20the%20cardiac%20cycle.webp" width="680" alt="Myocardial perfusion during the cardiac cycle">
 
 *C6 · Phasic left coronary blood flow showing systolic compression and predominant diastolic myocardial perfusion*
 
@@ -386,7 +386,7 @@ Baroreceptors **reset within 1–2 days**, so they buffer acute orthostasis/hemo
 
 **Common trap:** **Phenylephrine** raises MAP strictly via α₁ vasoconstriction and therefore causes **baroreflex-mediated bradycardia**; **isoproterenol** activates β₁ + β₂, raising HR and pulse pressure while dropping **DBP and MAP**.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/bp-pressor-depressor.webp" width="330" alt="bp-pressor-depressor"> | <img src="../../../../Cardiovascular/Other/Media/bp-exercise-redistribution.webp" width="330" alt="bp-exercise-redistribution"> |
 |:--:|:--:|
 | *C9 · Coordinated baroreceptor pressor and depressor loops across heart, arterioles, and veins* | *C9 · Cardiac output redistribution during dynamic exercise: active-muscle hyperemia vs. visceral vasoconstriction* |
 
@@ -435,7 +435,7 @@ Classic listening areas: **Aortic** (R 2nd ICS), **Pulmonic** (L 2nd ICS), **Tri
 
 **Common trap:** In **C21/C28**, faculty specifically highlight that **Valsalva—not handgrip—is the primary maneuver** to separate **obstructive HCM** (louder with Valsalva) from fixed **aortic stenosis** (softer with Valsalva).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/clincard-jvp-waveform-labeled.webp" width="330" alt="clincard-jvp-waveform-labeled"> | <img src="../../../../Cardiovascular/Other/Media/Manuever%20effects.webp" width="330" alt="Manuever effects"> |
 |:--:|:--:|
 | *C13 · Labeled jugular venous pressure waveform (`a, c, v` waves and `x, y` descents) tied to right-heart mechanics* | *C13 · Dynamic bedside maneuver matrix predicting preload and afterload shifts across murmurs* |
 
@@ -481,11 +481,11 @@ Normal precordial **R-wave progression** shifts smoothly from small `r`/deep `S`
 
 **Common trap:** **ST elevation localizes** the culprit coronary territory, whereas **ST depression generally does NOT localize** (subendocardial ischemia or reciprocal change)—do not assign a culprit artery from isolated NSTEMI ST depressions (`C17`, `C27`).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/ekg-waves-intervals.webp" width="330" alt="ekg-waves-intervals"> | <img src="../../../../Cardiovascular/Other/Media/ekg-coronary-territories.webp" width="330" alt="ekg-coronary-territories"> |
 |:--:|:--:|
 | *C11.2 · Standard ECG waves, segments, and normal interval anchors* | *C20 · Anatomic lead groups mapped to culprit coronary artery territories* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/ekg-rbbb.webp" width="330" alt="ekg-rbbb"> | <img src="../../../../Cardiovascular/Other/Media/ekg-lbbb.webp" width="330" alt="ekg-lbbb"> |
 |:--:|:--:|
 | *C20 · Right bundle branch block (`rSR'` in V1, wide slurred S in V6)* | *C20 · Left bundle branch block (deep QS in V1, broad notched R in V6, discordant ST/T)* |
 
@@ -528,7 +528,7 @@ Poor diets promote visceral obesity/insulin resistance, pro-inflammatory fats/su
 
 **Common trap:** Never combine **gemfibrozil with a statin** (blocks statin glucuronidation → rhabdomyolysis), and never give a **bile-acid resin** to a patient with markedly elevated triglycerides (worsens TG).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/path-vulnerable-plaque.webp" width="330" alt="path-vulnerable-plaque"> | <img src="../../../../Cardiovascular/Other/Media/nutcvd-dash-diet-bp-graph.webp" width="330" alt="nutcvd-dash-diet-bp-graph"> |
 |:--:|:--:|
 | *C12 · Vulnerable plaque architecture: thin collagen cap, macrophage/MMP inflammation, and large necrotic lipid core* | *C16 · DASH trial systolic and diastolic blood pressure reductions across 8 weeks* |
 
@@ -603,11 +603,11 @@ Arterial thrombi are **platelet-rich ("white clot")**, venous thrombi are **fibr
 
 **Common trap:** In **inferior STEMI (`II, III, aVF`)**, always check right-sided lead **V4R** for **RV infarction** before giving nitrates—an RV MI is critically preload-dependent, and nitroglycerin can precipitate catastrophic hypotension.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/clincard-pathogenesis-acs.webp" width="330" alt="clincard-pathogenesis-acs"> | <img src="../../../../Cardiovascular/Other/Media/clincard-c17-stemi-reperfusion-algorithm.webp" width="330" alt="clincard-c17-stemi-reperfusion-algorithm"> |
 |:--:|:--:|
 | *C17 · Plaque disruption, platelet aggregation, thrombin/fibrin clot, and ACS spectrum* | *C17 · STEMI reperfusion timing pathway (90-min DTB, 120-min transfer, 30-min DTN)* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/path-mi-timeline-table.webp" width="330" alt="path-mi-timeline-table"> | <img src="../../../../Cardiovascular/Other/Media/c23-professor-slide-06.webp" width="330" alt="c23-professor-slide-06"> |
 |:--:|:--:|
 | *C12 · Histologic and gross MI timeline tied to early arrhythmia and day 3–7 rupture windows* | *C23 · Coagulation targets for heparins, warfarin, direct Xa inhibitors, and direct thrombin inhibitors* |
 
@@ -669,11 +669,11 @@ flowchart LR
 
 **Common trap:** Never switch directly from an ACE inhibitor to **sacubitril–valsartan (ARNI)** without a **36-hour washout**—overlapping ACE inhibition and neprilysin inhibition spikes bradykinin and risks life-threatening **angioedema**.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/path-hf-systolic-pvloop.webp" width="330" alt="path-hf-systolic-pvloop"> | <img src="../../../../Cardiovascular/Other/Media/path-hf-diastolic-pvloop.webp" width="330" alt="path-hf-diastolic-pvloop"> |
 |:--:|:--:|
 | *C12 · Systolic HF (HFrEF) PV loop: depressed ESPVR, higher ESV/EDV, reduced SV* | *C12 · Diastolic HF (HFpEF) PV loop: steep upward EDPVR causing high LVEDP at normal volume* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/c19-raas-drug-targets.webp" width="330" alt="c19-raas-drug-targets"> | <img src="../../../../Cardiovascular/Other/Media/c24-cold-warm-wet-dry-table.webp" width="330" alt="c24-cold-warm-wet-dry-table"> |
 |:--:|:--:|
 | *C19 · Integrated RAAS cascade showing renin, ACE, AT₁, and mineralocorticoid-receptor targets* | *C24 · Bedside congestion (wet/dry) and perfusion (warm/cold) hemodynamic matrix* |
 
@@ -722,7 +722,7 @@ Before escalating therapy, verify cuff size, seated rest, and adherence. **ABPM/
 
 **Common trap:** Do not treat **asymptomatic severe HTN (urgency)** with rapid IV antihypertensives or sublingual nifedipine—chronic cerebral autoregulation shifts rightward, and sudden MAP collapse can trigger **watershed ischemic stroke**.
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertension%20treatment.webp" width="680" alt="Hypertension treatment">
 
 *C25/C26/C35 · Comorbidity-guided antihypertensive selection across first-tier classes and compelling indications*
 
@@ -769,7 +769,7 @@ Native-valve IE is a **biofilm disease** (`C34`): endothelial injury forms a **f
 
 **Common trap:** Never use a **DOAC** (apixaban, rivaroxaban, dabigatran) for a **mechanical prosthetic valve**—mechanical valves strictly require **warfarin** (`C31`).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/path-c28-as-calcification-histology.webp" width="330" alt="path-c28-as-calcification-histology"> | <img src="../../../../Cardiovascular/Other/Media/path-c28-ms-fish-mouth-gross.webp" width="330" alt="path-c28-ms-fish-mouth-gross"> |
 |:--:|:--:|
 | *C28 · Dystrophic nodular calcification of calcific aortic stenosis* | *C28 · Chronic rheumatic mitral stenosis with commissural fusion and classic "fish-mouth" orifice* |
 
@@ -819,11 +819,11 @@ flowchart TD
 
 **Common trap:** **Acute pericarditis** is distinguished from **STEMI** by **diffuse** (non-coronary-territory) concave ST elevation plus **PR depression** paired with positional pleuritic pain—never rely on ST concavity alone. And remember: a "water-bottle" cardiac silhouette on CXR is nonspecific; **echocardiography is the modality of choice** to confirm effusion and tamponade (`C38`).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/clinical-c38-slide-22.webp" width="330" alt="clinical-c38-slide-22"> | <img src="../../../../Cardiovascular/Other/Media/clinical-c38-slide-26.webp" width="330" alt="clinical-c38-slide-26"> |
 |:--:|:--:|
 | *C38 · Pericardial pressure–volume curves: rapid accumulation (50–200 mL) spikes pressure far faster than slow stretch* | *C38 · Diffuse pericarditis ST elevation and PR depression contrasted against territorial STEMI* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/clinical-c38-slide-33.webp" width="330" alt="clinical-c38-slide-33"> | <img src="../../../../Cardiovascular/Other/Media/clinical-c38-slide-35.webp" width="330" alt="clinical-c38-slide-35"> |
 |:--:|:--:|
 | *C38 · JVP discrimination: blunted `y` descent in tamponade vs. steep `x/y` and Kussmaul physiology in constriction* | *C38 · Mechanism of pulsus paradoxus: inspiratory RV filling shifts septum leftward inside a fixed pericardial volume* |
 
@@ -871,7 +871,7 @@ flowchart TD
 
 **Common trap:** Do **not** apply Class IV antiarrhythmic AV-nodal graphs or rate-control rules to **dihydropyridine CCBs** (`amlodipine, nifedipine`), which are vascular-selective and do not slow AV conduction (`C32`).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/cvpharm-c32-slide-02.webp" width="330" alt="cvpharm-c32-slide-02"> | <img src="../../../../Cardiovascular/Other/Media/EKG%20effects%20of%20antiarrhythmic%20drugs.webp" width="330" alt="EKG effects of antiarrhythmic drugs"> |
 |:--:|:--:|
 | *C32 · Vaughan-Williams antiarrhythmic classification scaffold across ion channels* | *C32 · Surface ECG PR, QRS, and QT interval signatures across antiarrhythmic classes* |
 
@@ -918,7 +918,7 @@ flowchart TD
 
 **Common trap:** Giving a **direct vasodilator (`nitroprusside` or `nicardipine`) BEFORE a β-blocker** in acute aortic dissection triggers **reflex sympathetic tachycardia**, which raises ventricular $dP/dt$ and violently propagates the intimal tear (`C37`). Also remember that **C14's pervasive red slide titles** are global slide styling, not page-by-page exam emphasis.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/clinical-c37-slide-07.webp" width="330" alt="clinical-c37-slide-07"> | <img src="../../../../Cardiovascular/Other/Media/clinical-c37-slide-10.webp" width="330" alt="clinical-c37-slide-10"> |
 |:--:|:--:|
 | *C37 · Stanford (Type A vs. Type B) and DeBakey anatomical classification of aortic dissection* | *C37 · Course thoracic aneurysm surveillance and surgical repair diameter thresholds* |
 
@@ -969,7 +969,7 @@ flowchart TD
 
 **Common trap:** A **small VSD** generates a **louder** murmur than a large VSD because the high pressure gradient across a narrow orifice creates intense turbulence, whereas a large unrestrictive VSD equalizes LV and RV pressures and can sound deceptively quiet (`C39`).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-020.webp" width="330" alt="clinical-c39-slide-020"> | <img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-084.webp" width="330" alt="clinical-c39-slide-084"> |
 |:--:|:--:|
 | *C39 · Systematic classification of congenital heart lesions by shunting, cyanosis, and pulmonary blood flow* | *C39 · Tet-spell physiology and emergency rescue levers (↑SVR, ↓PVR, calm dynamic RVOT spasm)* |
 
@@ -1003,7 +1003,7 @@ flowchart TD
 
 **Common trap:** In **C43**, do not confuse **Austin Flint murmur** (low-pitched apical diastolic rumble caused by a severe **AR** regurgitant jet impinging on the anterior mitral leaflet) with true **mitral stenosis** (which features an opening snap, loud S1, and normal pulse pressure).
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../Cardiovascular/Other/Media/c27-stemi-evolution-grid.webp" width="330" alt="c27-stemi-evolution-grid"> | <img src="../../../../Cardiovascular/Other/Media/c43-ar-pv-loop.webp" width="330" alt="c43-ar-pv-loop"> |
 |:--:|:--:|
 | *C27 · Stepwise STEMI ECG evolution from hyperacute T waves through ST elevation and permanent Q waves* | *C43 · Chronic severe aortic regurgitation PV loop showing huge EDV, wide stroke volume, and lost isovolumic relaxation* |
 

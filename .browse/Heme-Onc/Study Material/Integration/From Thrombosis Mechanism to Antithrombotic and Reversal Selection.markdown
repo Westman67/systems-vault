@@ -35,7 +35,7 @@ flowchart LR
     class B1,B2,B3 out
 ```
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Heme-Onc/Other/Media/Platelet-Mechanisms.webp" width="740" alt="Platelet-Mechanisms">
 
 ## 2. Thrombophilia & antithrombotic selection + reversal matrix (`H10`, `H12`)
 

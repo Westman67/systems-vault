@@ -83,6 +83,35 @@ Rhinovirus is a small nonenveloped +ssRNA picornavirus with several hundred sero
 | Virus | rhinovirus | broader group/common label | Core organism | Small nonenveloped positive-sense RNA common-cold virus with many serotypes and cool-temperature replication. | RLS p. 40; transcript p. 9; practice questions pp. 1–2, 4 |
 | Virus | severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) | species | Core organism | Cause of COVID-19, with ACE2-linked multiorgan disease and characteristic clinical cases. | RLS pp. 19, 21–25; transcript pp. 4–6; practice questions pp. 1–4 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P29/Influenza%20virus%20structure%20-%20RLS%20p6.webp" width="720" alt="Influenza virus structure - RLS p6">
+> *P29 RLS, PDF p. 6 · Influenza virus structure*
+>
+> <img src="../../../Pulmonary/Other/Media/P29/Influenza%20antigenic%20drift%20-%20RLS%20p9.webp" width="720" alt="Influenza antigenic drift - RLS p9">
+> *P29 RLS, PDF p. 9 · Influenza antigenic drift*
+>
+> <img src="../../../Pulmonary/Other/Media/P29/Influenza%20antigenic%20shift%20-%20RLS%20p10.webp" width="720" alt="Influenza antigenic shift - RLS p10">
+> *P29 RLS, PDF p. 10 · Influenza antigenic shift*
+>
+> <img src="../../../Pulmonary/Other/Media/P29/COVID-19%20pathogenesis%20-%20RLS%20p22.webp" width="720" alt="COVID-19 pathogenesis - RLS p22">
+> *P29 RLS, PDF p. 22 · COVID-19 pathogenesis*
+>
+> <img src="../../../Pulmonary/Other/Media/P29/COVID-19%20clinical%20progression%20-%20RLS%20p23.webp" width="720" alt="COVID-19 clinical progression - RLS p23">
+> *P29 RLS, PDF p. 23 · COVID-19 clinical progression*
+>
+> <img src="../../../Pulmonary/Other/Media/P29/RSV%20pathogenesis%20-%20RLS%20p31.webp" width="720" alt="RSV pathogenesis - RLS p31">
+> *P29 RLS, PDF p. 31 · RSV pathogenesis*
+>
+> <img src="../../../Pulmonary/Other/Media/P29/Adenovirus%20structure%20-%20RLS%20p34.webp" width="720" alt="Adenovirus structure - RLS p34">
+> *P29 RLS, PDF p. 34 · Adenovirus structure*
+>
+> <img src="../../../Pulmonary/Other/Media/P29/Adenovirus%20respiratory%20infection%20time%20course%20-%20RLS%20p35.webp" width="720" alt="Adenovirus respiratory infection time course - RLS p35">
+> *P29 RLS, PDF p. 35 · Adenovirus respiratory infection time course*
+
 ## Emphasized Exam Content
 - **P29-EMPH-01:** HA attaches/fuses; NA cleaves sialic acid to escape mucin and release progeny.
 - **P29-EMPH-02:** Drift is gradual and occurs in A/B; shift is abrupt reassortment, A only, with pandemic potential.

@@ -268,7 +268,7 @@ flowchart TD
     - When the allantois lumen is obliterated a thick fibrous cord, the **urachus**, connects the apex of the bladder to the umbilicus
     - In the adult the urachus is the median umbilical ligament
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Umbilical%20cord%20vessels%20and%20allantois%20-%20Diagram.webp" width="520" alt="Umbilical cord vessels and allantois - Diagram">
 
 *3rd Party, R8 · Diagram · Umbilical cord vessels and allantois*
 
@@ -399,7 +399,7 @@ flowchart TD
 
 ### Male genital ducts
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Genital%20embryology%20%28male%29%20-%20Diagram.webp" width="520" alt="Genital embryology (male) - Diagram">
 
 *Third-party diagram, male genital duct development. Source image: 3rd Party.*
 
@@ -422,7 +422,7 @@ flowchart TD
 
 ### Female genital ducts
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Genital%20embryology%20%28female%29%20-%20Diagram.webp" width="520" alt="Genital embryology (female) - Diagram">
 
 *Third-party diagram, female genital duct development. Source image: 3rd Party.*
 
@@ -445,7 +445,7 @@ flowchart TD
 
 - Without testosterone the mesonephric ducts in the female degenerate
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Male%20and%20female%20genital%20duct%20embryology%20-%20Diagram.webp" width="560" alt="Male and female genital duct embryology - Diagram">
 
 *3rd Party, R8 · Diagram · Male and female genital duct embryology, calls anti-Müllerian hormone MIF*
 
@@ -526,7 +526,7 @@ flowchart LR
     - **Uterus arcuatus** is the least severe form with only a slight central indentation
     - **Uterus bicornis** has two horns entering a common vagina and is normal in many mammals below the primates
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Mullerian%20duct%20anomalies%20normal%20septate%20bicornuate%20didelphys%20-%20Diagram.webp" width="620" alt="Mullerian duct anomalies normal septate bicornuate didelphys - Diagram">
 
 *3rd Party, R8 · Diagram · Mullerian duct anomalies normal septate bicornuate didelphys, shows a septate uterus, which R8 does not name*
 
@@ -543,7 +543,7 @@ flowchart LR
 
 ### Indifferent external genitalia
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R8/External%20Genitalia%20at%20the%20Indifferent%20Stage%20-%20EM.webp" width="520" alt="External Genitalia at the Indifferent Stage - EM">
 
 *Textbook figure, indifferent external genitalia. Source: R8 Urogenital System textbook PDF, PDF p. 21; crop recorded in the R8 extraction index.*
 
@@ -560,7 +560,7 @@ flowchart LR
 
 ### Male external genitalia
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R8/Male%20vs%20Female%20External%20Genitalia%20Development%20-%20EM.webp" width="520" alt="Male vs Female External Genitalia Development - EM">
 
 *Textbook figure, male and female external genitalia. Source: R8 Urogenital System textbook PDF, PDF p. 22; crop recorded in the R8 extraction index.*
 
@@ -603,7 +603,7 @@ flowchart LR
 
 - The summary names the analogous structures as penis and clitoris and scrotum and labia majora
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Male%20and%20female%20genital%20homologs%20-%20Diagram.webp" width="640" alt="Male and female genital homologs - Diagram">
 
 *3rd Party, R8 · Diagram · Male and female genital homologs, adds the Bartholin and Skene gland homologs*
 
@@ -624,7 +624,7 @@ flowchart LR
 
 - Errors in production of or sensitivity to testis hormones leave a predominance of female characteristics under the influence of maternal and placental estrogens
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Pearls/R8/Three%20hormone%20jobs%20-%20Lecture%20Pearl.webp" width="620" alt="Three hormone jobs - Lecture Pearl">
 
 *Lecture-derived student pearl, R8 · Three hormone jobs · Urogenital pp. 274, 288*
 
@@ -684,7 +684,7 @@ flowchart LR
 
 - **A bifid or double penis may occur if the genital tubercle splits**
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Congenital%20penile%20abnormalities%20table%20-%20Diagram.webp" width="620" alt="Congenital penile abnormalities table - Diagram">
 
 *3rd Party, R8 · Table · Congenital penile abnormalities, adds associations that R8 does not teach*
 
@@ -707,7 +707,7 @@ flowchart LR
 
 - **46,XY DSD is a male with undermasculinized ambiguous genitalia from low circulating androgens**
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Other%20disorders%20of%20sex%20development%20table%20-%20Diagram.webp" width="620" alt="Other disorders of sex development table - Diagram">
 
 *3rd Party, R8 · Table · Other disorders of sex development*
 
@@ -756,7 +756,7 @@ flowchart TD
 
 ### 46,XY disorders of sex development
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R8/46%20XY%20Infant%20with%20Ambiguous%20Genitalia%20-%20Clinical%20Photo.webp" width="520" alt="46 XY Infant with Ambiguous Genitalia - Clinical Photo">
 
 *Textbook clinical photograph, ambiguous genitalia in a 46,XY infant. Source: R8 Urogenital System textbook PDF, PDF p. 25; crop recorded in the R8 extraction index.*
 
@@ -824,7 +824,7 @@ flowchart TD
     - As the testis nears the internal ring an extra-abdominal portion grows toward the scrotal swellings
     - The gubernaculum forms in females too but stays rudimentary in normal cases
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R8/Descent%20of%20testes%20and%20ovaries%20table%20-%20Diagram.webp" width="620" alt="Descent of testes and ovaries table - Diagram">
 
 *3rd Party, R8 · Table · Descent of testes and ovaries*
 

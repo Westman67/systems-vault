@@ -157,6 +157,26 @@
 | Cerebral edema and seizure | neurologic conditions | Incidental | Prep MDMA and water-load scenario illustrates hypotonic brain-cell swelling | Pre Lecture Lecture Slides p. 1 |
 | Osmotic demyelination / rapid-correction neurologic injury | neurologic condition | Incidental | Prep warns against overly rapid correction of dysnatremia | Pre Lecture Lecture Slides p. 1 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R23/R23%20Fluid%20Regulation%20Disorders%20%28Pathophysiology%29%20RLS%20-%20p28.webp" width="720" alt="R23 Fluid Regulation Disorders (Pathophysiology) RLS - p28">
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 28*
+>
+> <img src="../../../Renal/Other/Media/R23/R23%20Fluid%20Regulation%20Disorders%20%28Pathophysiology%29%20RLS%20-%20p44.webp" width="720" alt="R23 Fluid Regulation Disorders (Pathophysiology) RLS - p44">
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 44*
+>
+> <img src="../../../Renal/Other/Media/R23/R23%20Fluid%20Regulation%20Disorders%20%28Pathophysiology%29%20RLS%20-%20p38.webp" width="720" alt="R23 Fluid Regulation Disorders (Pathophysiology) RLS - p38">
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 38*
+>
+> <img src="../../../Renal/Other/Media/R23/R23%20Fluid%20Regulation%20Disorders%20%28Pathophysiology%29%20RLS%20-%20p41.webp" width="720" alt="R23 Fluid Regulation Disorders (Pathophysiology) RLS - p41">
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 41*
+>
+> <img src="../../../Renal/Other/Media/R23/R23%20Fluid%20Regulation%20Disorders%20%28Pathophysiology%29%20RLS%20-%20p22.webp" width="720" alt="R23 Fluid Regulation Disorders (Pathophysiology) RLS - p22">
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 22*
+
 ## Emphasized Exam Content
 
 - Distinguish free-water dehydration/hypertonicity from salt-and-water volume depletion/low EABV · serum Na⁺ alone does not reveal EABV. (Transcript p. 8) <!-- emphasis-id:R23-EMPH-01 -->

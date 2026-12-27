@@ -27,7 +27,7 @@ The integrated chain is:
 
 **central command + contracting-muscle metabolites → ↑sympathetic activity + local metabolic dilation → cardiac stimulation + venoconstriction + regional redistribution → ↑VR/EDV and ↓ESV → ↑SV and ↑HR → ↑CO → modestly maintained/raised MAP**
 
-*(figure not included in the shared copy: bp-exercise-co-bp.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-exercise-co-bp.webp" alt="bp-exercise-co-bp">
 *Central command, metaboreflex, sympathetic effectors, and the auxiliary pumps converge on CO and BP.*
 
 ## Master synthesis — what changes?
@@ -129,7 +129,7 @@ stimulation alone is self-limited by depletion of the venous reservoir.
 
 ## Blood-flow redistribution
 
-*(figure not included in the shared copy: bp-exercise-redistribution.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-exercise-redistribution.webp" alt="bp-exercise-redistribution">
 *Local metabolic dilation in active beds coexists with sympathetic constriction in inactive beds.*
 
 | Vascular bed | Exercise response | Dominant explanation |
@@ -152,7 +152,7 @@ stimulation alone is self-limited by depletion of the venous reservoir.
 
 ## Pressure–volume loop integration
 
-*(figure not included in the shared copy: PV Loop Exercise.webp)*
+<img src="../../../../Cardiovascular/Other/Media/PV%20Loop%20Exercise.webp" alt="PV Loop Exercise">
 *Rest vs. exercise: increased EDV, reduced ESV, increased peak pressure, and a wider loop.*
 
 The mapped C4 lecture describes the exercise loop as:

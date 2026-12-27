@@ -75,3 +75,23 @@ Protein synthesis inhibitors exploit prokaryotic 70S ribosomes (`30S` + `50S`) o
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20p49.webp" width="720" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p49">
+> *ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II.pdf, PDF p. 49*
+>
+> <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20p33.webp" width="720" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p33">
+> *ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II.pdf, PDF p. 33*
+>
+> <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20p28.webp" width="720" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p28">
+> *ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II.pdf, PDF p. 28*
+>
+> <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20p20.webp" width="720" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p20">
+> *ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II.pdf, PDF p. 20*
+>
+> <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20p16.webp" width="720" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p16">
+> *ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II.pdf, PDF p. 16*

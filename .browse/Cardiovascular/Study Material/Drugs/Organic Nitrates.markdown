@@ -60,13 +60,13 @@ ischemic myocardium**. See [Coronary Flow Reserve](../Concepts/Coronary%20Flow%2
   functionally antagonize the sympathetic venoconstriction that normally prevents venous pooling on
   standing), syncope.
 
-*(figure not included in the shared copy: Nitroglycerin.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Nitroglycerin.webp" alt="Nitroglycerin">
 *Nitroglycerin — NO/cGMP-mediated relief of angina.*
 
 ## In Cardiovascular Pharmacology (C22)
 
 
-*(figure not included in the shared copy: Nitrate mechanism of action.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Nitrate%20mechanism%20of%20action.webp" alt="Nitrate mechanism of action">
 *The shared NO/cGMP endpoint — nitrates donate NO directly (bypassing the endothelium), converging on the same guanylyl cyclase pathway that sildenafil normally prolongs, which is exactly why the combination is dangerous.*
 At lower doses, nitrate venodilation increases venous capacitance and **reduces preload**, relieving
 pulmonary congestion; higher doses also dilate arterial and coronary vessels. IV/sublingual
@@ -76,20 +76,20 @@ highlighted for its demonstrated benefit in African American patients with HF.
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanism%20of%20action-%20nitrates%20and%20phosphodiesterase-5%20inhibitors.webp" width="900" alt="Mechanism of action- nitrates and phosphodiesterase-5 inhibitors">
 *Supplemental cGMP pathway comparison for nitrates and PDE-5 inhibitors.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Nitrates%20effects.webp" width="900" alt="Nitrates effects">
 *Nitrate hemodynamic effects dominated by venodilation and reduced preload.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Nitrates.webp" width="900" alt="Nitrates">
 *Organic-nitrate mechanism, clinical uses, tolerance, and adverse effects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Physiologic%20effects%20of%20Beta%20blockers%20and%20Nitrates.webp" width="900" alt="Physiologic effects of Beta blockers and Nitrates">
 *Course-aligned supplemental visual — Physiologic effects of Beta blockers and Nitrates.*
 
 ## Retrieval prompts

@@ -15,7 +15,7 @@ The IV protocol gives 20 mg over 2 minutes, then 40 mg, then 80 mg at 10-minute 
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R21/Severe%20Hypertension%20Treatment%20Algorithm%20-%20Algorithm.webp" width="480" alt="Severe Hypertension Treatment Algorithm - Algorithm">
 
 *Lecture Slides Photos, R21 · Labetalol mechanism of action, RLS p. 69*
 

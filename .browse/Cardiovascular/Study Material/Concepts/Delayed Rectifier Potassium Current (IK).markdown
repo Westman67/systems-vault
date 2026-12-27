@@ -27,7 +27,7 @@ I<sub>K</sub>**, while flagging that I<sub>K</sub> has at least the two componen
   and as it **decays during phase 4** the loss of this outward, hyperpolarizing influence itself
   **contributes to diastolic depolarization**.
 
-*(figure not included in the shared copy: elec-ionic-currents-ap.webp)*
+<img src="../../../../Cardiovascular/Other/Media/elec-ionic-currents-ap.webp" alt="elec-ionic-currents-ap">
 *The ionic currents that build each phase of the ventricular action potential, including IK.*
 
 ## Appears in

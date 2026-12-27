@@ -33,7 +33,7 @@ flowchart LR
     class B1,B2,B3,B4 out
 ```
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Heme-Onc/Other/Media/Cell-Cycle-Inhibitor-Locations.webp" width="740" alt="Cell-Cycle-Inhibitor-Locations">
 
 ## 2. Connecting oncogenic mechanism to modality & toxicity trap
 
@@ -45,7 +45,7 @@ flowchart LR
 | **Tumor angiogenesis & hypoxia** | **`VHL` loss → `↑HIF-1α` → `↑VEGF`** (`RCC`) · Hypoxic tumor cores resist radiation | **`Bevacizumab`** (anti-VEGF mAb) · **Fractionated XRT** exploits **`4 Rs`** (**reoxygenation** supplies `O₂` for permanent free-radical DNA breaks; normal tissues **repair** between fractions) | **`Bevacizumab`** causes **hypertension, impaired wound healing, GI perforation, hemorrhage/clots**; **hypoxic cores** need radiosensitizing `O₂`/fractionation (`G2/M` redistribution) |
 | **T-cell immune checkpoint escape** | Tumor **`PD-L1`** engages **`PD-1`** (`effector exhaustion`); stromal **`CTLA-4`** blocks priming | **`Pembrolizumab / Nivolumab` (`PD-1`)**, **`Atezolizumab` (`PD-L1`)**, **`Ipilimumab` (`CTLA-4`)** — especially **Lynch `MSI-high`**, melanoma, NSCLC | **Immune-related adverse events (`irAEs`)**: autoimmune **colitis, hypophysitis (`CTLA-4`), thyroiditis, pneumonitis, myocarditis** → treat promptly with **high-dose corticosteroids** |
 
-*(figure not included in the shared copy: 720)*
+<img src="../../../../Heme-Onc/Other/Media/VEGF-Inhibitors.webp" width="720" alt="VEGF-Inhibitors">
 
 ## 3. Clinical decision checkpoints (`H16`, `H18`–`H19`, `H24`–`H25`)
 

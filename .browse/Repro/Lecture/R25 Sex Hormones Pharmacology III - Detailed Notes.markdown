@@ -39,7 +39,7 @@
     - **They reliably cause gynecomastia, since androgen receptor blockade removes the androgen restraint on breast sensitivity to estrogen, and GnRH analogs reduce it by cutting the testosterone available for conversion to estrogen**
     - They also block adrenal androgens (androstenedione and DHEA), so they are used with a GnRH analog for castration-resistant metastatic prostate cancer
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/ANTIANDROGENS%20%3D%20Androgen%20receptor%20%28AR%29%20antagonists%20-%20Diagram.webp" width="560" alt="ANTIANDROGENS = Androgen receptor (AR) antagonists - Diagram">
 
 *Lecture Slides Photos, R25 · Antiandrogens with bicalutamide and enzalutamide structures, RLS p. 58*
 
@@ -47,7 +47,7 @@
     - The GnRH superagonist further lowers LH and FSH even when testosterone is minimal, and the lecturer notes many men die of heart disease or other causes with long survival
     - Eventually tumors become resistant and escape these drugs
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/%E2%9E%A2%20bicalutamide%2C%20nilutamide%2C%20enzalutamide%20used%20-%20Diagram.webp" width="560" alt="➢ bicalutamide, nilutamide, enzalutamide used - Diagram">
 
 *Lecture Slides Photos, R25 · Antiandrogens for castration-resistant prostate cancer, spironolactone, and cyproterone, RLS p. 59*
 
@@ -58,7 +58,7 @@
 - **Abiraterone is a 17-hydroxylase inhibitor for castration-resistant metastatic prostate cancer that blocks both adrenal androgen and cortisol synthesis, so oral prednisone replaces glucocorticoid effects and prevents ACTH and aldosterone increases**
     - Ketoconazole, a systemic antifungal and broad CYP inhibitor, also blocks androgen and corticosteroid synthesis
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Drugs%20inhibiting%20androgen%20synthesis%20-%20Diagram.webp" width="560" alt="Drugs inhibiting androgen synthesis - Diagram">
 
 *Lecture Slides Photos, R25 · Spironolactone, ketoconazole, and abiraterone inhibit androgen synthesis, RLS p. 60*
 
@@ -75,7 +75,7 @@
     - They avoid knocking out all androgen effects, so men keep anabolic effects
 - The lecturer's first poll asks which androgen effect is irreversible and accepts deepening of the voice (larynx and vocal cord thickening) as the best answer, with male pattern baldness also not readily reversible
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Finasteride%20Structure%20-%20Diagram.webp" width="420" alt="Finasteride Structure - Diagram">
 
 *Lecture Slides Photos, R25 · Finasteride structure, RLS p. 61*
 
@@ -87,7 +87,7 @@
     - Uses are breast cancer treatment (tamoxifen, toremifene), breast cancer prevention (tamoxifen, raloxifene), osteoporosis treatment (raloxifene), infertility (clomiphene), and postmenopausal symptoms (bazedoxifene with conjugated estrogens)
     - **All share the estrogen effect on the liver that raises VTE risk, so avoid them with a personal or family history of VTE**
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/ANTIESTROGENS%20AROMATASE%20INHIBITORS%20All%20can%20evoke%20-%20Diagram.webp" width="560" alt="ANTIESTROGENS AROMATASE INHIBITORS All can evoke - Diagram">
 
 *Lecture Slides Photos, R25 · SERMs and their uses, RLS p. 63*
 
@@ -98,14 +98,14 @@
 | **Raloxifene** | Antagonist, less effective than tamoxifen | Agonist | Minimal agonist, low uterine cancer risk | Prevention of breast cancer in high-risk postmenopausal women, and osteoporosis treatment and prevention |
 | **Clomiphene** | Similar to tamoxifen | Not stated | Not stated | Infertility only, 12 days of therapy raises LH and FSH to induce ovulation |
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Tamoxifen%20Potent%20ER%20antagonist%20on%20breast%3B%20effective%20Rx%20-%20Diagram.webp" width="560" alt="Tamoxifen Potent ER antagonist on breast; effective Rx - Diagram">
 
 *Lecture Slides Photos, R25 · Tamoxifen and raloxifene, RLS p. 64*
 
 - **Clomiphene blocks estrogen negative feedback so LH and FSH rise and ovulation can follow, and it works in patients with adequate pituitary LH and FSH reserve**
     - The lecturer suggests a quick GnRH test for a gonadotropin pulse before starting, and calls it an inexpensive alternative to in vitro fertilization
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Clomiphene%20Similar%20to%20tamoxifen%20but%20only%20used%20for%20the%20-%20Diagram.webp" width="560" alt="Clomiphene Similar to tamoxifen but only used for the - Diagram">
 
 *Lecture Slides Photos, R25 · Clomiphene and bazedoxifene, RLS p. 65*
 
@@ -125,11 +125,11 @@
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors and the androgen to estrogen conversion, RLS p. 66*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Letrozole%20Structure%20-%20Diagram.webp" width="420" alt="Letrozole Structure - Diagram">
 
 *Lecture Slides Photos, R25 · Letrozole structure, RLS p. 66*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Exemestane%20Structure%20-%20Diagram.webp" width="420" alt="Exemestane Structure - Diagram">
 
 *Lecture Slides Photos, R25 · Exemestane structure, RLS p. 57*
 
@@ -137,7 +137,7 @@
     - They have no estrogen agonist effects, so they do not raise VTE or endometrial cancer risk
     - Menopausal complaints resemble tamoxifen, and unlike tamoxifen they markedly raise osteoporosis risk, so bone density is checked and bone-protective therapy given
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Aromatase%20inhibitors%20now%20considered%201%20st%20-line%20agents%20-%20Diagram.webp" width="560" alt="Aromatase inhibitors now considered 1 st -line agents - Diagram">
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors as first-line therapy and their osteoporosis risk, RLS p. 67*
 
@@ -145,7 +145,7 @@
     - It is given by subcutaneous depot injection for advanced breast cancer resistant to other therapies, a drug of last resort, and would be expected to raise osteoporosis risk
     - Claims that it degrades the receptor by impairing dimerization and nuclear retention are weak, and there is no evidence degradation is needed for potent antagonism
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Fulvestrant%20Structure%20-%20Diagram.webp" width="420" alt="Fulvestrant Structure - Diagram">
 
 *Lecture Slides Photos, R25 · Fulvestrant, an estradiol nucleus with a side chain, RLS p. 68*
 
@@ -160,7 +160,7 @@
     - Misoprostol stimulates uterine contractions that expel the embryo, and dinoprostone (PGE2) as a 1 mg vaginal suppository could be used too
     - After an induced abortion the lecturer says to confirm the products have left the uterus
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R25/Mifepristone%20Structure%20-%20Diagram.webp" width="420" alt="Mifepristone Structure - Diagram">
 
 *Lecture Slides Photos, R25 · Mifepristone structure, RLS p. 69*
 

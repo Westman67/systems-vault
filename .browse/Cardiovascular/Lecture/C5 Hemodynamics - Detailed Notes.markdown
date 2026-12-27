@@ -80,7 +80,7 @@ Each has a **series arrangement** (arteries → capillaries → veins) and **par
 > through all capillaries = CO.** Almost every "why" question in this lecture is answered by holding **F
 > constant** and reasoning about pressure or velocity. See [Cardiac Output](../Study%20Material/Concepts/Cardiac%20Output.markdown).
 
-*(figure not included in the shared copy: Cardiac Output.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Output.webp" alt="Cardiac Output">
 *Determinants of cardiac output*
 
 *"The heart cannot pump more than it receives, nor can blood accumulate in the periphery indefinitely"* —
@@ -181,7 +181,7 @@ right–left coordination. The lecturer defers the details: *"please refer to Dr
 
 ### 4. Flow, velocity and cross-sectional area (slides 6–7)
 
-*(figure not included in the shared copy: hemo-flow-velocity.webp)*
+<img src="../../../Cardiovascular/Other/Media/hemo-flow-velocity.webp" alt="hemo-flow-velocity">
 *Velocity is inversely related to total cross-sectional area (F = v·A) — slowest in the capillaries.*
 
 > [!TIP]
@@ -233,7 +233,7 @@ constant at ~**5 L/min** (≈ 83 mL/s) throughout.)*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Blood%20flow%20velocity%20vs%20cross%20sectional%20area.webp" width="900" alt="Blood flow velocity vs cross sectional area">
 *Supplemental Cardio Pictures — Inverse relationship between total cross-sectional area and blood-flow velocity.*
 
 ### Key numbers
@@ -374,7 +374,7 @@ $$CO = \frac{MABP - CVP}{TPR} \;\Longrightarrow\; MABP - CVP = CO \cdot TPR$$
 > it comes from."* **MABP rises with ↑HR, ↑SV, or ↑TPR** — the three antihypertensive targets. See
 > [Mean Arterial Pressure](../Study%20Material/Concepts/Mean%20Arterial%20Pressure.markdown).
 
-*(figure not included in the shared copy: Blood Pressure.webp)*
+<img src="../../../Cardiovascular/Other/Media/Blood%20Pressure.webp" alt="Blood Pressure">
 *The arterial pressure waveform and its components*
 
 > [!WARNING]
@@ -400,7 +400,7 @@ $$CO = \frac{MABP - CVP}{TPR} \;\Longrightarrow\; MABP - CVP = CO \cdot TPR$$
 
 ### 2. Blood flow: laminar and turbulent (slides 11–13)
 
-*(figure not included in the shared copy: hemo-turbulent-reynolds.webp)*
+<img src="../../../Cardiovascular/Other/Media/hemo-turbulent-reynolds.webp" alt="hemo-turbulent-reynolds">
 *Laminar vs. turbulent flow and the Reynolds number (↑velocity, ↑diameter, ↓viscosity favour turbulence).*
 
 #### Laminar (streamline) flow
@@ -447,10 +447,10 @@ to viscosity.** **Re > 2000 → turbulence** possible even in a straight vessel.
 
 ### 3. Blood pressure (slides 14–21)
 
-*(figure not included in the shared copy: hemo-pressure-profile.webp)*
+<img src="../../../Cardiovascular/Other/Media/hemo-pressure-profile.webp" alt="hemo-pressure-profile">
 *The systemic and peripheral pressure profile along the vascular tree.*
 
-*(figure not included in the shared copy: hemo-three-pressures.webp)*
+<img src="../../../Cardiovascular/Other/Media/hemo-three-pressures.webp" alt="hemo-three-pressures">
 *The three forms of pressure (hydrostatic/driving, transmural, and hydrostatic gravitational).*
 
 #### a) Pressure units (notes p. 18)
@@ -740,7 +740,7 @@ $$PVR = \frac{MPAP - LAP}{CO} = \frac{15 - 5}{5} = \mathbf{2\ mmHg\cdot min\cdot
 
 ### 2. Poiseuille's law and the fourth-power law (slides 25–26)
 
-*(figure not included in the shared copy: hemo-poiseuille-viscosity.webp)*
+<img src="../../../Cardiovascular/Other/Media/hemo-poiseuille-viscosity.webp" alt="hemo-poiseuille-viscosity">
 *Poiseuille's fourth-power law and the effect of viscosity/hematocrit on resistance.*
 
 $$\boxed{F = \frac{\pi \Delta P\, r^4}{8\eta l}} \qquad\Longrightarrow\qquad R = \frac{8\eta l}{\pi r^4}$$
@@ -820,7 +820,7 @@ factors**: **hematocrit · fibrinogen · vessel radius · flow velocity · tempe
 
 ### 4. Series and parallel arrangement (slides 28–30)
 
-*(figure not included in the shared copy: hemo-series-parallel.webp)*
+<img src="../../../Cardiovascular/Other/Media/hemo-series-parallel.webp" alt="hemo-series-parallel">
 *Series vs. parallel resistances — organs in parallel lower total peripheral resistance.*
 
 #### Series (slide 29)
@@ -977,7 +977,7 @@ except where a clearly-labelled summary block says otherwise.*
 
 ---
 
-*(figure not included in the shared copy: Physiologic age CV changes.webp)*
+<img src="../../../Cardiovascular/Other/Media/Physiologic%20age%20CV%20changes.webp" alt="Physiologic age CV changes">
 *Age-related cardiovascular changes — aortic stiffening, LVH, baroreceptor desensitization.*
 
 ## C5-4 — Compliance and Pulse Pressure
@@ -1026,7 +1026,7 @@ $$\boxed{C = \frac{\Delta V}{\Delta P}} \quad \text{(mL/mmHg)}$$
 
 ### 3. Effect of compliance on pulse pressure (slide 33)
 
-*(figure not included in the shared copy: hemo-compliance-pulse-pressure.webp)*
+<img src="../../../Cardiovascular/Other/Media/hemo-compliance-pulse-pressure.webp" alt="hemo-compliance-pulse-pressure">
 *Low aortic compliance widens pulse pressure for the same stroke volume.*
 
 $$PP = SP - DP$$
@@ -1048,7 +1048,7 @@ $$PP = SP - DP$$
 
 ### 4. Determinants of PP and MAP (slide 34) — the master diagram
 
-*(figure not included in the shared copy: hemo-pp-map-determinants.webp)*
+<img src="../../../Cardiovascular/Other/Media/hemo-pp-map-determinants.webp" alt="hemo-pp-map-determinants">
 *The determinants diagram: PP ← SV & compliance; MAP ← CO & TPR.*
 
 > [!IMPORTANT]
@@ -1132,7 +1132,7 @@ Two distinct aging effects, which the notes separate:
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Age%20Related%20CV%20Changes.webp" width="900" alt="Age Related CV Changes">
 *Supplemental Cardio Pictures — Age-related arterial stiffening and its hemodynamic consequences.*
 
 ### Key numbers
@@ -1214,7 +1214,7 @@ Two distinct aging effects, which the notes separate:
   [Total Peripheral Resistance](../Study%20Material/Concepts/Total%20Peripheral%20Resistance.markdown) · [Afterload](../Study%20Material/Concepts/Afterload.markdown) · [Law of Laplace](../Study%20Material/Concepts/Law%20of%20Laplace.markdown) · [Stroke Volume](../Study%20Material/Concepts/Stroke%20Volume.markdown) ·
   [Autonomic Control of Heart Rate](../Study%20Material/Concepts/Autonomic%20Control%20of%20Heart%20Rate.markdown) · [Beta-Adrenergic Receptor Signaling](../Study%20Material/Concepts/Beta-Adrenergic%20Receptor%20Signaling.markdown)
 
-*(figure not included in the shared copy: Blood Pressure.webp)*
+<img src="../../../Cardiovascular/Other/Media/Blood%20Pressure.webp" alt="Blood Pressure">
 *The arterial pressure waveform and its components*
 
 ---

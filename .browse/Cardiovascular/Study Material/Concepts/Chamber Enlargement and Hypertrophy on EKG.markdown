@@ -31,22 +31,22 @@ Voltage is also raised by a thin chest wall/youth and lowered by effusion/obesit
 with hypertrophy.** Ties to [EKG Leads and Electrical Axis](EKG%20Leads%20and%20Electrical%20Axis.markdown) and the pressure/volume overload of
 [Myocardial Compensation](Myocardial%20Compensation.markdown).
 
-*(figure not included in the shared copy: ekg-lvh.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ekg-lvh.webp" alt="ekg-lvh">
 *Left ventricular hypertrophy — increased left-sided voltage with "strain" ST-T changes.*
 
-*(figure not included in the shared copy: ekg-atrial-enlargement.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ekg-atrial-enlargement.webp" alt="ekg-atrial-enlargement">
 *P-wave changes: peaked "P pulmonale" vs. notched "P mitrale".*
 
-*(figure not included in the shared copy: ECG findings in left atrial & right atrial enlargement.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20findings%20in%20left%20atrial%20%26%20right%20atrial%20enlargement.webp" alt="ECG findings in left atrial & right atrial enlargement">
 *Anatomic basis of P-wave changes — right atrial enlargement (P pulmonale, peaked P) vs left atrial enlargement (P mitrale, notched/biphasic P), across leads V1 and II.*
 
-*(figure not included in the shared copy: Left ventricular hypertrophy EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Left%20ventricular%20hypertrophy%20EKG.webp" alt="Left ventricular hypertrophy EKG">
 *Full 12-lead LVH example — high-voltage S in V1, high-voltage R in V5/V6.*
 
-*(figure not included in the shared copy: Left ventricular hypertrophy EKG 2.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Left%20ventricular%20hypertrophy%20EKG%202.webp" alt="Left ventricular hypertrophy EKG 2">
 *A third example using the limb-lead voltage criterion instead — high S in V3, high R in aVL.*
 
-*(figure not included in the shared copy: Right ventricular hypertrophy EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Right%20ventricular%20hypertrophy%20EKG.webp" alt="Right ventricular hypertrophy EKG">
 *RVH — right axis deviation plus R > S in V1 (the mirror image of the LVH voltage pattern).*
 
 ## Cardio Pictures visual atlas
@@ -56,10 +56,10 @@ with hypertrophy.** Ties to [EKG Leads and Electrical Axis](EKG%20Leads%20and%20
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Concentric%20and%20eccentric%20left%20ventricular%20hypertrophy.webp" width="900" alt="Concentric and eccentric left ventricular hypertrophy">
 *Concentric and eccentric left ventricular hypertrophy.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Left%20ventricular%20enlargement%20X%20Ray.webp" width="900" alt="Left ventricular enlargement X Ray">
 *Supplemental reference — Left ventricular enlargement X Ray.*
 
 ## Appears in

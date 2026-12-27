@@ -23,7 +23,7 @@
 
 Dopaminergic cell bodies in the midbrain **ventral tegmental area (VTA)** project along the **mesolimbic pathway** to the **nucleus accumbens (Acc)**—mediating euphoria ("liking") and **craving ("wanting")**—and the mesocortical pathway to the frontal cortex, driving maladaptive cue learning. Crucially, under **incentive sensitization**, neutral cues (people, places, paychecks, events) acquire **incentive salience** that triggers relentless drug seeking even as tolerance diminishes euphoria. Because detoxified patients lose physical tolerance while retaining cue-triggered psychological dependence, relapsing in familiar drug environments at their former dose frequently proves fatal.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Amphetamines-MoA.webp" width="740" alt="Amphetamines-MoA">
 
 *Presynaptic stimulant mechanism contrast: amphetamines enter via DAT/NET/SERT and VMAT to reverse transport for non-exocytotic catecholamine release, whereas cocaine inhibits reuptake transporters and blocks afferent $\text{Na}^+$ channels.*
 
@@ -42,7 +42,7 @@ Dopaminergic cell bodies in the midbrain **ventral tegmental area (VTA)** projec
 - Route pharmacokinetics: Lipophilic drugs volatilized and inhaled into the lungs (crack free-base cocaine, crystal meth/"ice") rapidly cross alveolar membranes into arterial blood and the CNS, producing steep peak brain levels with minimal time for neuronal adaptation—explaining far greater addictive risk than oral or intranasal salt forms.
 - Endocannabinoid retrograde signaling: Postsynaptic $\text{Ca}^{2+}$ influx stimulates synthesis of **anandamide (AEA)** (via N-acyl transferase) and **2-arachidonoyl-glycerol (2-AG)** (via phospholipase C), which diffuse backward to activate presynaptic $\text{G}_{\alpha i}$-coupled **CB1 receptors** and inhibit neurotransmitter release. Approved cannabinoids include **dronabinol** (AIDS anorexia) and **nabilone** (chemotherapy nausea); the CB1 antagonist rimonabant was withdrawn for causing depression.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Stimulant-MoA.webp" width="740" alt="Stimulant-MoA">
 
 *Comparison of VMAT-displacing amphetamines/stimulants (left) versus DAT/NET reuptake inhibition (right), plus ADHD, narcolepsy, and binge-eating indications.*
 
@@ -50,7 +50,7 @@ Dopaminergic cell bodies in the midbrain **ventral tegmental area (VTA)** projec
 
 Adaptive neuronal homeostasis creates physical dependence whose withdrawal syndrome reverses the acute drug effect while uniformly sharing **anxiety, irritability, and dysphoria**:
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Common-Withdrawal-symptoms.webp" width="740" alt="Common-Withdrawal-symptoms">
 
 *Cross-class withdrawal comparator contrasting seizure/autonomic hazards in alcohol and benzodiazepine cessation against mydriasis/GI distress in opioids and preserved vitals in stimulant, nicotine, and cannabis withdrawal.*
 
@@ -65,7 +65,7 @@ Adaptive neuronal homeostasis creates physical dependence whose withdrawal syndr
 
 ## 3. Relapse-Prevention & Maintenance Pharmacotherapy
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Opioid-Receptor-Physiology.webp" width="740" alt="Opioid-Receptor-Physiology">
 
 *Opioid receptor physiology and pharmacodynamics: $\text{G}_i$-coupled inhibition of adenylyl cyclase and $\text{Ca}^{2+}$ with $\text{K}^+$ hyperpolarization, contrasting full agonists (methadone/heroin), partial agonist (buprenorphine), and antagonists (naltrexone/naloxone).*
 

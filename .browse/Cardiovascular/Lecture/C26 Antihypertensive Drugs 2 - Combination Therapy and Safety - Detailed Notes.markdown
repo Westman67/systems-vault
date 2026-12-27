@@ -25,7 +25,7 @@ The session opens with the distinction between two situations:
 - If pressure still requires further reduction and potassium is low, adding a **potassium-sparing
   antihypertensive** may serve both goals.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/cvpharm-c25-26-slide-23.webp" width="1400" alt="cvpharm-c25-26-slide-23">
 *Potassium-sparing agents are add-on drugs in the lecture rather than default monotherapy.*
 
 ### Mineralocorticoid-receptor antagonists
@@ -48,12 +48,12 @@ not promoted to a core memorization target.
 and are commonly paired with thiazide therapy. In a patient without thiazide-induced potassium loss,
 that same mechanism can cause harmful hyperkalemia.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/cvpharm-c25-26-slide-25.webp" width="1400" alt="cvpharm-c25-26-slide-25">
 *ENaC blockade explains both the potassium-sparing benefit and the hyperkalemia risk.*
 
 ## Why combinations outperform high-dose monotherapy
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/cvpharm-c25-26-slide-28.webp" width="1400" alt="cvpharm-c25-26-slide-28">
 
 A rational combination attacks complementary pathways and offsets predictable adverse effects:
 
@@ -73,15 +73,15 @@ antihypertensive.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Hydralazine.webp" width="900" alt="Hydralazine">
 *Supplemental Cardio Pictures — Supplemental hydralazine summary.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Second-line%20antihypertensive%20medications%20.webp" width="900" alt="Second-line antihypertensive medications ">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Second-line antihypertensive medications.*
 
 ## ACE inhibitors and ARBs: class similarities and the key difference
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/cvpharm-c25-26-slide-31.webp" width="1400" alt="cvpharm-c25-26-slide-31">
 
 Both classes lower the effects of angiotensin II at the AT₁ pathway, reduce aldosterone-mediated
 potassium loss, and reduce maladaptive renal/cardiac/vascular remodeling. Both can be used in the
@@ -104,7 +104,7 @@ or BUN** can accompany effective therapy. The transcript distinguishes this from
 especially with bilateral renal-artery stenosis or markedly impaired baseline function. The clinical
 team, not a single rigid number in this pharmacology lecture, determines when to stop or adjust.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/cvpharm-c25-26-slide-38.webp" width="1400" alt="cvpharm-c25-26-slide-38">
 *RAAS-inhibitor adverse effects converge on potassium and renal-perfusion physiology.*
 
 > [!NOTE]
@@ -112,7 +112,7 @@ team, not a single rigid number in this pharmacology lecture, determines when to
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Hypertension%20management%20in%20chronic%20kidney.webp" width="900" alt="Hypertension management in chronic kidney">
 *Supplemental Cardio Pictures — CKD-focused hypertension treatment considerations.*
 
 ## Safety checklist emphasized by the lecturer
@@ -132,7 +132,7 @@ Before prescribing or escalating, review:
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Antihypertensives%20during%20pregnancy.webp" width="900" alt="Antihypertensives during pregnancy">
 *Supplemental Cardio Pictures — Pregnancy-specific antihypertensive safety overview.*
 
 ## What to retain for application

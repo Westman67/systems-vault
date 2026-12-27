@@ -67,7 +67,7 @@
 - **Tell the patient what you are going to do before doing it**
     - You do not need to wait for a response, so this does not lengthen the exam
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Pearls/RX/Patient%20control%20-%20Lecture%20Pearl.webp" width="620" alt="Patient control - Lecture Pearl">
 
 *Lecture-derived clinical pearl, RX · Patient control · Einstein guide pp. 1–2; NYMC guide p. 4*
 

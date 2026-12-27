@@ -128,6 +128,23 @@
 - Obstruction can arise from an anatomic defect, mass effect, or stones
 - Renal colic and hematuria may accompany stones, and hydronephrosis may or may not be present. (RLS pp. 31–32 · transcript p. 5)
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R14/R14%20Intro%20to%20Renal%20Pathology%20RLS%20-%20p5.webp" width="720" alt="R14 Intro to Renal Pathology RLS - p5">
+> *R14 Intro to Renal Pathology RLS.pdf, PDF p. 5*
+>
+> <img src="../../../Renal/Other/Media/R14/R14%20Intro%20to%20Renal%20Pathology%20RLS%20-%20p6.webp" width="720" alt="R14 Intro to Renal Pathology RLS - p6">
+> *R14 Intro to Renal Pathology RLS.pdf, PDF p. 6*
+>
+> <img src="../../../Renal/Other/Media/R14/R14%20Intro%20to%20Renal%20Pathology%20RLS%20-%20p8.webp" width="720" alt="R14 Intro to Renal Pathology RLS - p8">
+> *R14 Intro to Renal Pathology RLS.pdf, PDF p. 8*
+>
+> <img src="../../../Renal/Other/Media/R14/R14%20Intro%20to%20Renal%20Pathology%20RLS%20-%20p7.webp" width="720" alt="R14 Intro to Renal Pathology RLS - p7">
+> *R14 Intro to Renal Pathology RLS.pdf, PDF p. 7*
+
 ## Emphasized Exam Content
 
 - Be familiar with the renal clinical-presentation terms and understand that they are not mutually exclusive · a patient may have CKD with superimposed AKI. This is the lecturer's explicit study direction, not an inferred disease-specific exam list. (Transcript p. 3)

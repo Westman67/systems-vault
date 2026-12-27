@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 690" width="1080" height="690" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+<rect width="1080" height="690" fill="#ffffff"/>
+<text x="38" y="54.0" fill="#172033" font-size="30" font-weight="bold" text-anchor="start">Polyuria and polydipsia: qualitative work-up</text>
+<text x="40" y="82.0" fill="#475569" font-size="16" font-weight="normal" text-anchor="start">Use the source note for numeric criteria; its urine-osmolality cutoffs conflict.</text>
+<rect x="325" y="120" width="430" height="85" rx="14" fill="#e9f2ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="343" y="169.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Confirm polyuria + review serum/urine</text>
+<rect x="95" y="285" width="330" height="114" rx="14" fill="#fff5da" stroke="#d99716" stroke-width="2"/>
+<text x="113" y="326.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">First exclude</text>
+<text x="113" y="348.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Hyperglycemia, hypercalcemia,</text>
+<text x="113" y="371.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">hypokalemia, osmotic diuresis</text>
+<rect x="620" y="285" width="360" height="114" rx="14" fill="#eaf8ef" stroke="#23a55a" stroke-width="2"/>
+<text x="638" y="326.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Then assess water handling</text>
+<text x="638" y="348.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Serum and urine osmolality</text>
+<text x="638" y="371.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">plus supervised testing if needed</text>
+<rect x="95" y="480" width="385" height="120" rx="14" fill="#e9f2ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="113" y="524.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">AVP challenge: large rise in urine osm</text>
+<text x="113" y="546.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Supports AVP deficiency</text>
+<text x="113" y="569.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">(central diabetes insipidus)</text>
+<rect x="595" y="480" width="385" height="120" rx="14" fill="#fff0ef" stroke="#df6a62" stroke-width="2"/>
+<text x="613" y="524.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">AVP challenge: little response</text>
+<text x="613" y="546.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Supports AVP resistance</text>
+<text x="613" y="569.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">(nephrogenic diabetes insipidus)</text>
+<line x1="540" y1="205" x2="260" y2="285" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="425" y1="345" x2="620" y2="345" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="770" y1="399" x2="300" y2="480" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="790" y1="399" x2="790" y2="480" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="40" y="662.0" fill="#475569" font-size="14" font-weight="normal" text-anchor="start">Source: Polyuria and Polydipsia Workup; E7 Source Conflicts. No contested cutoff is encoded.</text>
+</svg>

@@ -18,7 +18,7 @@ The lesson notes ask you to distinguish **pacemaker rate** from **conduction vel
 the phase of the AP responsible for each: phase 4 slope governs pacemaker rate, while the **amplitude
 and slope of phase 0** govern conduction velocity.
 
-*(figure not included in the shared copy: Conducting System of the Heart.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Conducting%20System%20of%20the%20Heart.webp" alt="Conducting System of the Heart">
 *SA → AV → His → bundles → Purkinje — the anatomy conductivity depends on.*
 
 ## Appears in

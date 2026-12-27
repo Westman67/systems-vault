@@ -91,3 +91,23 @@ First, **discontinue inciting antibiotics** whenever clinically safe (sufficient
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB9/ID%26HD%2053%20-%20Clostridium%20Difficile%20-%20p9.webp" width="720" alt="ID&HD 53 - Clostridium Difficile - p9">
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 9*
+>
+> <img src="../../../Microbiology/Other/Media/MB9/ID%26HD%2053%20-%20Clostridium%20Difficile%20-%20p15.webp" width="720" alt="ID&HD 53 - Clostridium Difficile - p15">
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 15*
+>
+> <img src="../../../Microbiology/Other/Media/MB9/ID%26HD%2053%20-%20Clostridium%20Difficile%20-%20p3.webp" width="720" alt="ID&HD 53 - Clostridium Difficile - p3">
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 3*
+>
+> <img src="../../../Microbiology/Other/Media/MB9/ID%26HD%2053%20-%20Clostridium%20Difficile%20-%20p13.webp" width="720" alt="ID&HD 53 - Clostridium Difficile - p13">
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 13*
+>
+> <img src="../../../Microbiology/Other/Media/MB9/ID%26HD%2053%20-%20Clostridium%20Difficile%20-%20p12.webp" width="720" alt="ID&HD 53 - Clostridium Difficile - p12">
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 12*

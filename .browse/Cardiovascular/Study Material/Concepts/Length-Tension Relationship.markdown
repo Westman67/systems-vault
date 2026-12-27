@@ -50,7 +50,7 @@ for the ventricle is the basis of the [Frank-Starling relationship](Frank-Starli
 The [PV loop](Pressure-Volume%20Loop.markdown)'s lower border, traced during [filling](Ventricular%20Filling.markdown), is the
 **passive (diastolic) limb** of that relationship.
 
-*(figure not included in the shared copy: muscle-length-tension-active.webp)*
+<img src="../../../../Cardiovascular/Other/Media/muscle-length-tension-active.webp" alt="muscle-length-tension-active">
 *The length-tension relationship — active tension peaks at optimal filament overlap.*
 
 ## Appears in

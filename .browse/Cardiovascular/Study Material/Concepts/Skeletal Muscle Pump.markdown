@@ -66,7 +66,7 @@ effects:
 This is why VR rises steeply at the very onset of exercise.
 
 
-*(figure not included in the shared copy: venous-skeletal-muscle-pump.webp)*
+<img src="../../../../Cardiovascular/Other/Media/venous-skeletal-muscle-pump.webp" alt="venous-skeletal-muscle-pump">
 *The skeletal muscle pump — contraction/relaxation and the venous valves.*
 
 ## Appears in

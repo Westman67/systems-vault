@@ -28,7 +28,7 @@ favouring interaction with actin.
 > Titin, not the contractile proteins, is what governs **passive compliance during diastole** — the
 > reasoning behind Cardiac Muscle Practice Questions Q5 on diastolic stiffness.
 
-*(figure not included in the shared copy: muscle-sarcomere.webp)*
+<img src="../../../../Cardiovascular/Other/Media/muscle-sarcomere.webp" alt="muscle-sarcomere">
 *The sarcomere — titin spans Z-line to M-line as the elastic spring.*
 
 ## Appears in

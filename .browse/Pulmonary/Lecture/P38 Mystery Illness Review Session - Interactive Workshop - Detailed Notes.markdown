@@ -146,6 +146,59 @@ Think beyond the lung: chronic sinusitis/nasal polyps; pancreatic insufficiency,
 | Bacterium | *Pseudomonas aeruginosa* | species | Core organism | Mucoid BAL isolate driving the CF pulmonary exacerbation and targeted IV therapy. | Extra handout p. 1; RLS p. 23; transcript pp. 23–24 |
 | Bacterium | *Burkholderia cepacia* complex (“B. cepacia”) | broader group/common label | Comparator | Prognostically important CF airway isolate named during culture-directed treatment discussion. | transcript p. 24 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Digital%20clubbing%20and%20positive%20Schamroth%20sign%20-%20RLS%20p4.webp" width="720" alt="Digital clubbing and positive Schamroth sign - RLS p4">
+> *P38 RLS, PDF p. 4 · Digital clubbing and positive Schamroth sign*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Autosomal%20recessive%20cystic-fibrosis%20inheritance%20-%20RLS%20p10.webp" width="720" alt="Autosomal recessive cystic-fibrosis inheritance - RLS p10">
+> *P38 RLS, PDF p. 10 · Autosomal recessive cystic-fibrosis inheritance*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Cystic-fibrosis%20bronchiectasis%20with%20mucus%20plugging%20and%20air%20trapping%20-%20RLS%20p17.webp" width="720" alt="Cystic-fibrosis bronchiectasis with mucus plugging and air trapping - RLS p17">
+> *P38 RLS, PDF p. 17 · Cystic-fibrosis bronchiectasis with mucus plugging and air trapping*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Five%20mechanisms%20of%20hypoxemia%20-%20RLS%20p19.webp" width="720" alt="Five mechanisms of hypoxemia - RLS p19">
+> *P38 RLS, PDF p. 19 · Five mechanisms of hypoxemia*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Alveolar%20gas%20equation%20and%20A-a%20gradient%20-%20RLS%20p21.webp" width="720" alt="Alveolar gas equation and A-a gradient - RLS p21">
+> *P38 RLS, PDF p. 21 · Alveolar gas equation and A-a gradient*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Hypoxemia%20response%20and%20A-a%20framework%20-%20RLS%20p22.webp" width="720" alt="Hypoxemia response and A-a framework - RLS p22">
+> *P38 RLS, PDF p. 22 · Hypoxemia response and A-a framework*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Room-air%20A-a%20gradient%20calculation%20-%20RLS%20p25.webp" width="720" alt="Room-air A-a gradient calculation - RLS p25">
+> *P38 RLS, PDF p. 25 · Room-air A-a gradient calculation*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Pneumothorax%20complicating%20cystic%20fibrosis%20-%20RLS%20p29.webp" width="720" alt="Pneumothorax complicating cystic fibrosis - RLS p29">
+> *P38 RLS, PDF p. 29 · Pneumothorax complicating cystic fibrosis*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/CF%20air%20trapping%20and%20cough%20causing%20pneumothorax%20-%20RLS%20p30.webp" width="720" alt="CF air trapping and cough causing pneumothorax - RLS p30">
+> *P38 RLS, PDF p. 30 · CF air trapping and cough causing pneumothorax*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Affected-side-up%20positioning%20in%20unilateral%20pneumothorax%20-%20RLS%20p32.webp" width="720" alt="Affected-side-up positioning in unilateral pneumothorax - RLS p32">
+> *P38 RLS, PDF p. 32 · Affected-side-up positioning in unilateral pneumothorax*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Multiorgan%20cystic-fibrosis%20manifestations%20-%20RLS%20p33.webp" width="720" alt="Multiorgan cystic-fibrosis manifestations - RLS p33">
+> *P38 RLS, PDF p. 33 · Multiorgan cystic-fibrosis manifestations*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/CFTR%20mutation%20classes%20and%20protein%20fate%20-%20RLS%20p35.webp" width="720" alt="CFTR mutation classes and protein fate - RLS p35">
+> *P38 RLS, PDF p. 35 · CFTR mutation classes and protein fate*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/CFTR%20mutation%20class%20reference%20-%20RLS%20p37.webp" width="720" alt="CFTR mutation class reference - RLS p37">
+> *P38 RLS, PDF p. 37 · CFTR mutation class reference*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/CFTR%20modulator%20combinations%20-%20RLS%20p39.webp" width="720" alt="CFTR modulator combinations - RLS p39">
+> *P38 RLS, PDF p. 39 · CFTR modulator combinations*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Cystic-fibrosis%20survival%20improvement%20-%20RLS%20p41.webp" width="720" alt="Cystic-fibrosis survival improvement - RLS p41">
+> *P38 RLS, PDF p. 41 · Cystic-fibrosis survival improvement*
+>
+> <img src="../../../Pulmonary/Other/Media/P38/Mutation-agnostic%20CF%20genetic%20therapies%20-%20RLS%20p42.webp" width="720" alt="Mutation-agnostic CF genetic therapies - RLS p42">
+> *P38 RLS, PDF p. 42 · Mutation-agnostic CF genetic therapies*
+
 ## Emphasized Exam Content
 <!-- exam-guidance:P38:emphasized:start -->
 - <!-- emphasis-id:P38-EMPH-01 --> Treat high-90s sweat chloride plus a compatible phenotype as diagnostic CF evidence.
@@ -158,6 +211,6 @@ Think beyond the lung: chronic sinusitis/nasal polyps; pancreatic insufficiency,
 No explicit “not tested,” “do not memorize,” or “background only” boundary was stated for P38.
 
 ## Related
-- *(figure not included in the shared copy: P38 integrated CF flow)*
+- [P38 integrated CF flow](../../../Pulmonary/Study%20Material/Diagrams/P38%20Cystic%20Fibrosis%20Integrated%20Reasoning%20Flow.webp)
 - [Pulmonary organism synthesis](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown)

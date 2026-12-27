@@ -48,7 +48,7 @@
     - Stage 1 includes the events of phase 2 and part of phase 3
     - Stage 2 is delivery of the baby and stage 3 is delivery of the placenta
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Phases%20of%20Parturition%20and%20Stages%20of%20Labor%20-%20Diagram.webp" width="700" alt="Phases of Parturition and Stages of Labor - Diagram">
 
 *Lecture Slides Photos, R14.1 · Phases of parturition and clinical stages of labor, RLS p. 3*
 
@@ -74,11 +74,11 @@
     - It upregulates oxytocin receptors
     - Synchronized contraction works mainly in phase 3, but upregulation takes time through DNA, mRNA, and protein, so it starts early
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Phase%201%20to%20Phase%202%20Hormonal%20Changes%20-%20Diagram.webp" width="700" alt="Phase 1 to Phase 2 Hormonal Changes - Diagram">
 
 *Lecture Slides Photos, R14.1 · Phase 1 to phase 2 hormonal changes and clinical events, RLS p. 4*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Collagen%20Fiber%20Changes%20in%20Cervical%20Ripening%20-%20Diagram.webp" width="560" alt="Collagen Fiber Changes in Cervical Ripening - Diagram">
 
 *Lecture Slides Photos, R14.1 · Collagen fibers tightly packed before ripening and loosely packed during it, RLS p. 5*
 
@@ -112,15 +112,15 @@ flowchart TD
 
 *Course study map of functional progesterone withdrawal*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Fetal%20HPA%20Axis%20and%20Placental%20CRH%20Signaling%20-%20Diagram.webp" width="420" alt="Fetal HPA Axis and Placental CRH Signaling - Diagram">
 
 *Lecture Slides Photos, R14.1 · Fetal hypothalamic-pituitary-adrenal axis and placental CRH signaling, RLS p. 6*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/hCG%20Estrogen%20and%20Progesterone%20Across%20Pregnancy%20-%20Diagram.webp" width="420" alt="hCG Estrogen and Progesterone Across Pregnancy - Diagram">
 
 *Lecture Slides Photos, R14.1 · hCG, estrogen, and progesterone across pregnancy, RLS p. 6*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R14.1/Hormone%20levels%20across%20gestation%20-%20Diagram.webp" width="420" alt="Hormone levels across gestation - Diagram">
 
 *3rd Party, R14.1 · First Aid Diagram · Hormone levels across gestation, adds human placental lactogen and prolactin beyond R14.1*
 
@@ -149,7 +149,7 @@ flowchart TD
     - The third and fourth palpate above the pubic bone for the presenting part, and a hard head is vertex
     - Here the back is on the right and the vertex is just above the symphysis pubis
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Leopold%20Maneuvers%20-%20Diagram.webp" width="420" alt="Leopold Maneuvers - Diagram">
 
 *Lecture Slides Photos, R14.1 · Leopold maneuvers, RLS p. 8*
 
@@ -159,7 +159,7 @@ flowchart TD
     - Accelerations are reassuring
     - This tracing is in the 150s with moderate variability, accelerations, no decelerations, and contractions every 2 to 3 minutes
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Fetal%20Heart%20Rate%20and%20Contraction%20Tracing%20-%20Diagram.webp" width="560" alt="Fetal Heart Rate and Contraction Tracing - Diagram">
 
 *Lecture Slides Photos, R14.1 · Fetal heart rate and contraction tracing, RLS p. 10*
 
@@ -175,7 +175,7 @@ flowchart TD
     - Phase 3 keeps the increased prostaglandins and the estrogen-driven upregulation of PG synthase, oxytocin receptors, and gap junctions
     - **The most important addition in phase 3 is increased oxytocin release**
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Phase%203%20Stimulation%20Hormonal%20and%20Mechanical%20Changes%20-%20Diagram.webp" width="700" alt="Phase 3 Stimulation Hormonal and Mechanical Changes - Diagram">
 
 *Lecture Slides Photos, R14.1 · Phase 3 hormonal and mechanical changes, RLS p. 17*
 
@@ -192,11 +192,11 @@ flowchart TD
     - The baby cannot pass until the cervix is 10 cm
     - Fingers are used to judge dilation, with one finger as 1 cm and two fingers as 2 cm
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Cervical%20Effacement%20vs%20Dilation%20-%20Diagram.webp" width="560" alt="Cervical Effacement vs Dilation - Diagram">
 
 *Lecture Slides Photos, R14.1 · Cervical effacement versus dilation, RLS p. 18*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Cervical%20Effacement%20and%20Dilation%20Sequence%20-%20Diagram.webp" width="560" alt="Cervical Effacement and Dilation Sequence - Diagram">
 
 *Lecture Slides Photos, R14.1 · Sequence of effacement and dilation, RLS p. 22*
 
@@ -211,7 +211,7 @@ flowchart TD
     - Oxytocin release drops right after the surgery, and the tract regenerates over weeks so release returns
     - This suggests oxytocin is a facilitator and not an absolute requirement
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Oxytocin%20Release%20with%20Cervical%20Stretch%20Neurogenic%20Signaling%20-%20Diagram.webp" width="420" alt="Oxytocin Release with Cervical Stretch Neurogenic Signaling - Diagram">
 
 *Lecture Slides Photos, R14.1 · Oxytocin release with cervical stretch, RLS p. 24*
 
@@ -221,7 +221,7 @@ flowchart TD
     - A head 1 cm above the spines is minus 1, and after full dilation it can descend to plus 1, plus 2, plus 3, and plus 5 when crowning
     - A patient should not push at 8 cm, because she would push against her own cervix and can tear it
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Fetal%20Station%20-%20Diagram.webp" width="420" alt="Fetal Station - Diagram">
 
 *Lecture Slides Photos, R14.1 · Fetal station, RLS p. 25*
 
@@ -235,7 +235,7 @@ flowchart TD
     - Stage 3 averages 10 minutes
     - The patient at 10 cm is in stage 2
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Stages%20of%20Labor%20-%20Diagram.webp" width="420" alt="Stages of Labor - Diagram">
 
 *Lecture Slides Photos, R14.1 · Three stages of labor, RLS p. 28*
 
@@ -255,7 +255,7 @@ flowchart TD
     - The video notes delaying cord clamping at least 30 seconds if possible, and the lecturer says most clamp at 30 to 60 seconds because long delay caused polycythemia
 - Delivery on a bed is avoided because room is needed if the shoulders are stuck
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Vaginal%20Delivery%20of%20the%20Fetal%20Head%20-%20Diagram.webp" width="420" alt="Vaginal Delivery of the Fetal Head - Diagram">
 
 *Lecture Slides Photos, R14.1 · Delivery of the fetal head, RLS p. 31*
 
@@ -269,7 +269,7 @@ flowchart TD
     - The uterus contracts down toward the umbilicus once the placenta detaches, and this clamps the vessels and prevents postpartum hemorrhage
     - Pulling on an attached placenta can invert the uterus, an iatrogenic disaster, so one hand supports the uterus and the placenta is delivered only after detachment
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Third%20Stage%20of%20Labor%20Illustration%20-%20Diagram.webp" width="420" alt="Third Stage of Labor Illustration - Diagram">
 
 *Lecture Slides Photos, R14.1 · Third stage of labor, RLS p. 35*
 
@@ -284,11 +284,11 @@ flowchart TD
     - A 10 is rare because most babies have blue hands
     - Grimace is the sneeze, cough, or cry that the obstetrician waits for
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/APGAR%20Score%20Table%20-%20Diagram.webp" width="560" alt="APGAR Score Table - Diagram">
 
 *Lecture Slides Photos, R14.1 · APGAR score components and what each reflects, RLS p. 37*
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R14.1/Apgar%20score%20table%20-%20Diagram.webp" width="700" alt="Apgar score table - Diagram">
 
 *3rd Party, R14.1 · First Aid Table · Apgar score, adds a score under 7 needing further evaluation beyond R14.1*
 
@@ -296,7 +296,7 @@ flowchart TD
     - Surfactant is a complex mixture of lipids, proteins, and carbohydrates secreted by type II alveolar cells from 24 to 28 weeks
     - Water has high surface tension from hydrogen bonding that collapses the alveoli, and surfactant lowers it so the lungs can expand
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R14.1/Pulmonary%20Surfactant%20-%20Diagram.webp" width="700" alt="Pulmonary Surfactant - Diagram">
 
 *Lecture Slides Photos, R14.1 · Pulmonary surfactant, RLS p. 39*
 

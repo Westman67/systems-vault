@@ -35,10 +35,10 @@ All catecholamine dopamine receptors are G-protein-coupled: **D1-like (D1, D5)**
 
 Because positive symptoms respond (~80%) while negative symptoms (poverty of speech, blunted affect, apathy, social withdrawal) progress with poor drug response, lifelong maintenance is typically required to prevent relapse. Distinguish the immediate tranquilizing effect (rapidly calming agitated/combative patients, especially IM) from the true antipsychotic effect (attenuating delusions and hallucinations), which requires weeks of chronic dosing.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Antipsychotics-Pathways.webp" width="740" alt="Antipsychotics-Pathways">
 *Pathway-specific pharmacology of typical (D2) vs. atypical (5-HT2A + D2) antipsychotics across mesolimbic, mesocortical, nigrostriatal, and tuberoinfundibular tracts (Bootcamp.com).*
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/5-HT-2A.webp" width="740" alt="5-HT-2A">
 *5-HT2A synaptic mechanism showing second-generation antipsychotic blockade alongside antidepressants and serotonergic agents.*
 
 | Dopaminergic Pathway | Circuit Origin → Target | Physiological & Disease Role | Effect of Antipsychotic D2 Blockade |
@@ -79,10 +79,10 @@ Atypical antipsychotics bind **5-HT2A (70–90% occupancy)** more strongly than 
 
 Every classic antipsychotic motor syndrome stems from nigrostriatal D2 blockade, whereas off-target blockade explains H1 sedation/hyperphagia/T2DM, α1 orthostasis/reflex tachycardia, M dry mouth/blurred vision/constipation/urinary retention, 5-HT2A anxiety/insomnia, and lowered seizure threshold/impaired thermoregulation.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/NMS.webp" width="740" alt="NMS">
 *Neuroleptic malignant syndrome hallmark findings: lead-pipe rigidity, autonomic instability, encephalopathy, fever, and elevated CK, WBC, and potassium.*
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/SS-vs-NMS-drugs.webp" width="740" alt="SS-vs-NMS-drugs">
 *Causative drug classes distinguishing serotonin syndrome (SSRIs, SNRIs, TCAs, MAOIs, linezolid, tramadol, triptans, meperidine, MDMA) from neuroleptic malignant syndrome (typical > atypical antipsychotics, metoclopramide).*
 
 <img src="../../../Neuro-Psych/Other/Media/SS-vs-NMS-symptoms-venn.webp" width="740" alt="SS-vs-NMS-symptoms-venn">

@@ -90,3 +90,23 @@ Short, plump, environmental non-fermenter and occasional colonizer; forms the "A
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB14/ID%26HD%2063%20-%20Gram%20Negative%20Rods%20IV%20-%20p13.webp" width="720" alt="ID&HD 63 - Gram Negative Rods IV - p13">
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 13*
+>
+> <img src="../../../Microbiology/Other/Media/MB14/ID%26HD%2063%20-%20Gram%20Negative%20Rods%20IV%20-%20p6.webp" width="720" alt="ID&HD 63 - Gram Negative Rods IV - p6">
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 6*
+>
+> <img src="../../../Microbiology/Other/Media/MB14/ID%26HD%2063%20-%20Gram%20Negative%20Rods%20IV%20-%20p16.webp" width="720" alt="ID&HD 63 - Gram Negative Rods IV - p16">
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 16*
+>
+> <img src="../../../Microbiology/Other/Media/MB14/ID%26HD%2063%20-%20Gram%20Negative%20Rods%20IV%20-%20p12.webp" width="720" alt="ID&HD 63 - Gram Negative Rods IV - p12">
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 12*
+>
+> <img src="../../../Microbiology/Other/Media/MB14/ID%26HD%2063%20-%20Gram%20Negative%20Rods%20IV%20-%20p5.webp" width="720" alt="ID&HD 63 - Gram Negative Rods IV - p5">
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 5*

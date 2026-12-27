@@ -104,3 +104,11 @@ Host cells possess nuclear DNA-dependent DNA/RNA polymerases but **lack RNA-depe
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB26/ID%26HD%2077%20-%20Introduction%20to%20Virology%20%20-%20p3.webp" width="720" alt="ID&HD 77 - Introduction to Virology  - p3">
+> *ID&HD 77 - Introduction to Virology .pdf, PDF p. 3*

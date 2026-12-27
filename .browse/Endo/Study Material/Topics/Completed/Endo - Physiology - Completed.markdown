@@ -205,7 +205,7 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 
 *Lecture Slides, E2 · Dose response with spare receptors and downregulation*
 
-*(figure not included in the shared copy: 540)*
+<img src="../../../../../Endo/Other/Media/E13%20-%20Quiz%201%20Review/Dose-Response%20Curves%20for%20Four%20Hormones%20-%20Diagram.webp" width="540" alt="Dose-Response Curves for Four Hormones - Diagram">
 
 *Lecture Slides, E13 · Dose-response curves comparing potency by EC50 across hormones A through D*
 
@@ -260,11 +260,11 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 
 *Lecture Slides, E1 · Parathyroid embryology from the third and fourth pouches*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/EX.1%20-%20Development%20of%20the%20Endocrine%20System/Adrenal%20gland%20development.webp" width="560" alt="Adrenal gland development">
 
 *Brick, EX.1 · Adrenal cortex mesodermal zonation and neural crest medullary origin*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/EX.1%20-%20Development%20of%20the%20Endocrine%20System/Pancreatic%20bud%20development.webp" width="560" alt="Pancreatic bud development">
 
 *Brick, EX.1 · Dorsal and ventral pancreatic bud development*
 
@@ -291,7 +291,7 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 - **Adrenal cortex** cells are **granule-free steroid secretors** packed with smooth ER, tubular-cristae mitochondria, and LDL-derived lipid droplets, arranged as **zona glomerulosa (aldosterone)**, **zona fasciculata (cortisol)**, and **zona reticularis (DHEA, testosterone)** over the **chromaffin medulla**
 - **Pancreatic islets** contain interspersed **β cells (~60%)**, **α cells (~30%)**, **δ cells (~10%)**, and **PP cells** permitting local paracrine crosstalk
 
-| <img src="../../../../../Endo/Other/Media/EX.2%20-%20Histology%20of%20the%20Endocrine%20System/Anterior%20pituitary%20histology.webp" width="330" alt="Anterior pituitary histology"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../../Endo/Other/Media/EX.2%20-%20Histology%20of%20the%20Endocrine%20System/Anterior%20pituitary%20histology.webp" width="330" alt="Anterior pituitary histology"> | <img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Posterior%20pituitary%20H%26E%20-%20Histology.webp" width="330" alt="Posterior pituitary H&E - Histology"> |
 |:--:|:--:|
 | *Brick, EX.2 · Anterior pituitary acidophils, basophils, and chromophobes* | *Lecture Slides, E1 · Posterior pituitary pale neural tissue beside anterior lobe* |
 
@@ -299,19 +299,19 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 
 *Lecture Slides, E1 · Anterior pituitary cell types with chromophobe about 50%, acidophilic about 40%, and basophilic about 10%*
 
-*(figure not included in the shared copy: 500)*
+<img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Pituicytes%20and%20Herring%20bodies%20-%20Diagram.webp" width="500" alt="Pituicytes and Herring bodies - Diagram">
 
 *Lecture Slides, E1 · Pituicytes retracting processes around Herring bodies and fenestrated capillaries*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Thyroid%20follicular%20cells%20H%26E%20-%20Histology.webp" width="560" alt="Thyroid follicular cells H&E - Histology">
 
 *Lecture Slides, E1 · Thyroid follicular cell polarity with apical colloid and basal vasculature*
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Parathyroid%20chief%20cells%20and%20oxyphils%20-%20Histology.webp" width="330" alt="Parathyroid chief cells and oxyphils - Histology"> |
+| <img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Parafollicular%20cells%20calcitonin%20IHC%20and%20H%26E%20-%20Histology.webp" width="330" alt="Parafollicular cells calcitonin IHC and H&E - Histology"> | <img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Parathyroid%20chief%20cells%20and%20oxyphils%20-%20Histology.webp" width="330" alt="Parathyroid chief cells and oxyphils - Histology"> |
 |:--:|:--:|
 | *Lecture Slides, E1 · Parafollicular C cells on calcitonin IHC and H&E* | *Lecture Slides, E1 · Parathyroid chief cells and oxyphils* |
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Steroid%20secreting%20cell%20-%20EM.webp" width="560" alt="Steroid secreting cell - EM">
 
 *Lecture Slides, E1 · Steroid-secreting adrenocortical cell electron micrograph showing SER, mitochondria, and LDL lipid droplets*
 
@@ -648,7 +648,7 @@ flowchart TD
 - **Follicular functional state**: **resting follicles** have low cuboidal cells and **dense fractured colloid**, whereas **hyperfunctioning follicles** have tall cells and **pale scalloped colloid**
 - **Parafollicular C cells** lie outside the HPT axis and secrete **calcitonin**, which **inhibits osteoclast-mediated bone resorption** and lowers blood calcium (serum calcitonin also serves as a marker for medullary thyroid carcinoma)
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Normal%20Thyroid%20Histology%20-%20Histology.webp" width="560" alt="Normal Thyroid Histology - Histology">
 
 *Lecture Slides, E12 · Normal resting thyroid follicles showing cuboidal cells and fractured dense colloid*
 
@@ -706,7 +706,7 @@ flowchart LR
 
 *Mechanism · seven-step thyroid hormone biosynthesis and points of physiologic or pharmacologic block*
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Thyroid%20Hormone%20Synthesis%20in%20the%20Follicular%20Cell%20-%20Diagram.webp" width="640" alt="Thyroid Hormone Synthesis in the Follicular Cell - Diagram">
 
 *Lecture Slides, E10 · Seven steps of thyroid hormone synthesis, storage, endocytosis, and proteolysis*
 
@@ -856,7 +856,7 @@ flowchart TD
 
 *Lecture Slides, E1 · Chief cell calcium sensing*
 
-*(figure not included in the shared copy: 540)*
+<img src="../../../../../Endo/Other/Media/E14%20-%20Physiology%20of%20the%20Parathyroid%20Glands%2C%20Calcium%2C%20Vit.%20D/PTH%20and%20Calcitonin%20Secretion%20Versus%20Plasma%20Calcium%20-%20Diagram.webp" width="540" alt="PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram">
 
 *Lecture Slides, E14 · Reciprocal PTH and calcitonin secretion across plasma calcium concentrations*
 
@@ -1022,7 +1022,7 @@ flowchart TD
 - **Aldosterone actions** increase **ENaC, Na⁺/K⁺ ATPase, ROMK, and NCC**, driving sodium/water retention alongside **potassium and hydrogen excretion**
 - **Renal 11β-HSD2 protection**: cortisol binds the mineralocorticoid receptor as strongly as aldosterone, so **renal 11β-HSD2 converts cortisol into inactive cortisone** to prevent glucocorticoid-driven mineralocorticoid excess
 
-*(figure not included in the shared copy: 540)*
+<img src="../../../../../Endo/Other/Media/E24%20-%20Physiology%20of%20the%20Adrenal%20Glands/Renin%20Angiotensin%20Aldosterone%20System%20-%20Diagram.webp" width="540" alt="Renin Angiotensin Aldosterone System - Diagram">
 
 *Lecture Slides, E24 · Renin-angiotensin-aldosterone system regulating zona glomerulosa output*
 
@@ -1347,7 +1347,7 @@ flowchart TD
 
 *Mechanism · beta-cell glucose triggering and glucose-dependent incretin amplification*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/E28%20-%20Physiology%20of%20the%20Endocrine%20Pancreas/Beta%20Cell%20Glucose-Stimulated%20Insulin%20Secretion%20-%20Diagram.webp" width="560" alt="Beta Cell Glucose-Stimulated Insulin Secretion - Diagram">
 
 *Lecture Slides, E28 · Glucose-stimulated insulin secretion via ATP-sensitive potassium channels and calcium influx*
 
@@ -1367,7 +1367,7 @@ flowchart TD
 
 *Lecture Slides, E28 · Integrated control of insulin secretion*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/E32%20-%20Interactive%20Case-Based%20Diabetes%20Review/Physiologic%2024-Hour%20Insulin%20and%20Glucose%20Profile%20-%20Diagram.webp" width="560" alt="Physiologic 24-Hour Insulin and Glucose Profile - Diagram">
 
 *Lecture Slides, E32 · Physiologic 24-hour insulin and glucose peaks around meals over basal secretion*
 

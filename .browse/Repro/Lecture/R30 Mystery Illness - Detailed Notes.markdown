@@ -154,14 +154,14 @@ flowchart TD
     - If 6 months pass and then a period occurs, the 12-month clock restarts
     - The average age of menopause is 51 and has not changed for hundreds of years, unlike menarche, which is getting younger, and women now spend about one third of life postmenopausal (the lecturer gives a US lifespan of about 80)
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R30/Womans%20Lifetime%20Perimenopause%20and%20Menopause%20-%20Diagram.webp" width="560" alt="Womans Lifetime Perimenopause and Menopause - Diagram">
 
 *Lecture Slides Photos, R30 · Perimenopause and menopause across a woman's lifetime, RLS p. 31*
 
 - **The two key changes are loss of primary ovarian follicles and the resulting fall in serum and tissue estradiol**
     - The ovary fails (unlike PCOS, where the ovary is healthy but certain functions do not work), so follicles and the stroma that makes testosterone are lost
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R30/Menopause%20Two%20Key%20Physiological%20Changes%20full%20slide%20-%20Diagram.webp" width="560" alt="Menopause Two Key Physiological Changes full slide - Diagram">
 
 *Lecture Slides Photos, R30 · Two key physiological changes of menopause, RLS p. 34*
 
@@ -187,7 +187,7 @@ flowchart TD
 
 - **The origin of the change is the ovary, with no follicle, no ovulation, low estrogen, and low progesterone, and loss of sex steroid negative feedback on the hypothalamus gives high FSH and high LH (hypergonadotropic hypogonadism)**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R30/Hypothalamic%20Pituitary%20Ovarian%20Axis%20-%20Diagram.webp" width="420" alt="Hypothalamic Pituitary Ovarian Axis - Diagram">
 
 *Lecture Slides Photos, R30 · Hypothalamic pituitary ovarian axis, RLS p. 37*
 
@@ -228,7 +228,7 @@ flowchart TD
 
 - Other systemic symptoms are fatigue, reduced sexual desire (partly from lost ovarian testosterone), anxiety, irritability and depression, cognitive difficulties during the transition, and backache and stiffness
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R30/Menopause-related%20Symptoms%20Table%20-%20Diagram.webp" width="560" alt="Menopause-related Symptoms Table - Diagram">
 
 *Lecture Slides Photos, R30 · Vasomotor, genitourinary, and other systemic menopausal symptoms, RLS p. 55*
 

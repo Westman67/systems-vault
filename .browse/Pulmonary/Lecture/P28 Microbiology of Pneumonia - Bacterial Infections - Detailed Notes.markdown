@@ -89,6 +89,29 @@ BCYE plus cysteine/iron and intracellular growth identifies *Legionella*, favori
 | Bacterium | viridans streptococci | broader group/common label | Question distractor | Alpha-hemolytic comparator distinguished from S. pneumoniae by optochin; question-only mention. | practice questions p. 2 |
 | Virus | influenza virus | broader group/common label | Core organism | Damages lung defenses and permits secondary bacterial invasion, especially H. influenzae and pneumococcus. | RLS pp. 5, 9; transcript pp. 1, 3–4 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P28/Streptococcus%20pneumoniae%20-%20RLS%20p5.webp" width="720" alt="Streptococcus pneumoniae - RLS p5">
+> *P28 RLS, PDF p. 5 · Streptococcus pneumoniae*
+>
+> <img src="../../../Pulmonary/Other/Media/P28/Staphylococcus%20aureus%20-%20RLS%20p6.webp" width="720" alt="Staphylococcus aureus - RLS p6">
+> *P28 RLS, PDF p. 6 · Staphylococcus aureus*
+>
+> <img src="../../../Pulmonary/Other/Media/P28/Legionella%20pneumophila%20-%20RLS%20p7.webp" width="720" alt="Legionella pneumophila - RLS p7">
+> *P28 RLS, PDF p. 7 · Legionella pneumophila*
+>
+> <img src="../../../Pulmonary/Other/Media/P28/Klebsiella%20pneumoniae%20-%20RLS%20p10.webp" width="720" alt="Klebsiella pneumoniae - RLS p10">
+> *P28 RLS, PDF p. 10 · Klebsiella pneumoniae*
+>
+> <img src="../../../Pulmonary/Other/Media/P28/Mycoplasma%20pneumoniae%20-%20RLS%20p15.webp" width="720" alt="Mycoplasma pneumoniae - RLS p15">
+> *P28 RLS, PDF p. 15 · Mycoplasma pneumoniae*
+>
+> <img src="../../../Pulmonary/Other/Media/P28/Chlamydia%20trachomatis%20pneumonia%20-%20RLS%20p16.webp" width="720" alt="Chlamydia trachomatis pneumonia - RLS p16">
+> *P28 RLS, PDF p. 16 · Chlamydia trachomatis pneumonia*
+
 ## Emphasized Exam Content
 - **P28-EMPH-01:** Distinguish *Chlamydia* (envelope without peptidoglycan) from *Mycoplasma* (no cell wall); explicitly framed as a tricky exam distinction.
 - **P28-EMPH-02:** Lactose fermentation alone does not uniquely identify *E. coli*; complete biochemical identification, such as TSI.
@@ -102,3 +125,10 @@ No explicit negative study guidance was identified.
 - [Pulmonary - Diagnostics](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown)
 - [Pulmonary - Clinical](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown)
 - [Pulmonary - Pharmacology](../Other/Study%20Material/Topics/Pulmonary%20-%20Pharmacology.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Age-stratified CAP pattern:** *Mycoplasma pneumoniae* (no cell wall, only bacterial membrane containing cholesterol) is the leading cause of atypical "walking" pneumonia in teenagers and young adults (18-40 years), whereas *S. pneumoniae*, *H. influenzae*, anaerobes, and viruses predominate across older adult groups. *(FA Cases Pulm p.39)*

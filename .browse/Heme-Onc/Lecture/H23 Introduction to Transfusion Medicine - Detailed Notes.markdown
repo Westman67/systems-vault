@@ -90,3 +90,23 @@
 - [Transfusion Medicine and Blood Product Reactions](../Study%20Material/Conditions/Comparator/Transfusion%20Medicine%20and%20Blood%20Product%20Reactions.markdown)
 - [H8 — Primary Hemostasis Disorders](H8%20Primary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown)
 - [H9 — Secondary Hemostasis Disorders](H9%20Secondary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Heme-Onc/Other/Media/H23/23%20Introduction_to_Transfusion_Medicine_3-12-2026%20-%20p11.webp" width="720" alt="23 Introduction_to_Transfusion_Medicine_3-12-2026 - p11">
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 11*
+>
+> <img src="../../../Heme-Onc/Other/Media/H23/23%20Introduction_to_Transfusion_Medicine_3-12-2026%20-%20p12.webp" width="720" alt="23 Introduction_to_Transfusion_Medicine_3-12-2026 - p12">
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 12*
+>
+> <img src="../../../Heme-Onc/Other/Media/H23/23%20Introduction_to_Transfusion_Medicine_3-12-2026%20-%20p17.webp" width="720" alt="23 Introduction_to_Transfusion_Medicine_3-12-2026 - p17">
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 17*
+>
+> <img src="../../../Heme-Onc/Other/Media/H23/23%20Introduction_to_Transfusion_Medicine_3-12-2026%20-%20p16.webp" width="720" alt="23 Introduction_to_Transfusion_Medicine_3-12-2026 - p16">
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 16*
+>
+> <img src="../../../Heme-Onc/Other/Media/H23/23%20Introduction_to_Transfusion_Medicine_3-12-2026%20-%20p10.webp" width="720" alt="23 Introduction_to_Transfusion_Medicine_3-12-2026 - p10">
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 10*

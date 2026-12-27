@@ -39,7 +39,7 @@ leaflets) over HCM (structurally normal aortic valve, normal S2). Age is support
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Systolic%20Murmors.webp" width="900" alt="Systolic Murmors">
 *Supplemental Cardio Pictures — Supplemental systolic-murmur comparison.*
 
 ## Conceptual framework for valve disease
@@ -49,13 +49,13 @@ leaflets) over HCM (structurally normal aortic valve, normal S2). Age is support
 nutritional), **valve** problem (congenital or acquired), **electrical** problem, **pericardial**
 problem, and **other** (metabolic/hyperthyroid, anemia).
 
-*(figure not included in the shared copy: path-c28-heart-failure-conceptual-framework.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-heart-failure-conceptual-framework.webp" alt="path-c28-heart-failure-conceptual-framework">
 *Five mechanistic categories of heart failure — muscle, valve, electrical, pericardial, other — with
 valve disease's own congenital/acquired split shown alongside.*
 
 **Valvular disease itself splits along two independent axes:**
 
-*(figure not included in the shared copy: path-c28-valvular-disease-etiology-framework.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-valvular-disease-etiology-framework.webp" alt="path-c28-valvular-disease-etiology-framework">
 *Etiology (congenital vs. acquired; structural vs. functional dysfunction; infectious vs.
 non-infectious — degenerative, inflammatory, thrombotic, neoplastic e.g. carcinoid, ischemia-related)
 crossed against functional consequence (stenosis vs. regurgitation). **Over 75% of clinically
@@ -95,10 +95,10 @@ overloaded (eccentric) than pressure-overloaded (concentric) states**.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Diastolic%20Murmors.webp" width="900" alt="Diastolic Murmors">
 *Supplemental Cardio Pictures — Supplemental diastolic-murmur comparison.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Etiology%20of%20valvular%20heart%20conditions%20.webp" width="900" alt="Etiology of valvular heart conditions ">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Etiology of valvular heart conditions.*
 
 ## Normal valve anatomy and histology
@@ -113,7 +113,7 @@ where the cusps meet centrally is the **nodule of Arantius**; the true **line of
 proximal to a rim of redundant leaflet tissue and is where infectious/thrombotic vegetations
 classically arise (repetitive mechanical trauma is the presumed reason).
 
-*(figure not included in the shared copy: path-c28-aortic-valve-anatomy.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-aortic-valve-anatomy.webp" alt="path-c28-aortic-valve-anatomy">
 *Aortic valve anatomy — LVOT, membranous septum, nodule of Arantius, line of closure, and fibrous
 continuity with the anterior mitral leaflet.*
 
@@ -123,7 +123,7 @@ leaflet** (~2/3 of the circumference). Chordae tendineae from both leaflets atta
 and posteromedial papillary muscles — analogized to the many tethers holding down a parade float, so
 that no single chorda failing untethers the whole leaflet.
 
-*(figure not included in the shared copy: path-c28-mitral-valve-anatomy.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-mitral-valve-anatomy.webp" alt="path-c28-mitral-valve-anatomy">
 *Mitral valve anatomy — anterior vs. posterior leaflet, medial/lateral commissures, papillary muscles.*
 
 **Valve histology** — four layers, of which two dominate: the **fibrosa** (structural layer, the
@@ -133,7 +133,7 @@ tricuspid), the spongiosa faces the inflow (atrial) side, cushioning the impact 
 ventricle; in a **semilunar valve** (aortic, pulmonic), the orientation is reversed. Endocardium lines
 both surfaces. Different diseases can selectively affect either layer, or both.
 
-*(figure not included in the shared copy: path-c28-normal-valve-histology-fibrosa-spongiosa.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-normal-valve-histology-fibrosa-spongiosa.webp" alt="path-c28-normal-valve-histology-fibrosa-spongiosa">
 *Normal valve histology — fibrosa and spongiosa layers, oriented per valve type.*
 
 **Three major categories of valve pathology:** stenosis, regurgitation, or endocarditis (typically
@@ -143,7 +143,7 @@ infectious).
 
 ### Epidemiology and etiology
 
-*(figure not included in the shared copy: path-c28-as-epidemiology-etiology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-as-epidemiology-etiology.webp" alt="path-c28-as-epidemiology-etiology">
 *Acquired vs. congenital causes of AS, with typical age at presentation for each.*
 
 **Acquired (overwhelming majority):**
@@ -167,7 +167,7 @@ In the normal valve, the **fibrosa** faces the aortic side. Pathologic calcifica
 fibrosa and expands toward (and fills) the sinuses of Valsalva, pushing the leaflets centrally and
 progressively narrowing the orifice.
 
-*(figure not included in the shared copy: path-c28-as-calcification-histology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-as-calcification-histology.webp" alt="path-c28-as-calcification-histology">
 *Calcification (magenta-staining material) originating in the fibrosa and expanding toward the
 sinus of Valsalva.*
 
@@ -181,7 +181,7 @@ apoptosis during leaflet separation in development — an important clue for ide
 valve on gross exam, since commissural fusion alone can make two leaflets mimic a congenitally
 bicuspid appearance.
 
-*(figure not included in the shared copy: path-c28-as-etiology-comparison-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-as-etiology-comparison-gross.webp" alt="path-c28-as-etiology-comparison-gross">
 *Senile calcific AS (intact commissures) vs. unicuspid AS (teardrop orifice) vs. rheumatic AS
 (commissural fusion) vs. bicuspid AS (unequal cusps, raphe).*
 
@@ -204,11 +204,11 @@ the ventricle must generate higher pressure to eject blood through the narrowed 
 - Eventually the hypertrophied ventricle fails (apoptosis, impaired calcium handling) and **dilates**,
   producing systolic (pump) failure superimposed on the original pressure-overload picture.
 
-*(figure not included in the shared copy: path-c28-as-concentric-lvh-histology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-as-concentric-lvh-histology.webp" alt="path-c28-as-concentric-lvh-histology">
 *Concentric LV hypertrophy — gross heart and myocyte histology: expanded cytoplasm (parallel
 sarcomere addition) and enlarged, often rectangular ("boxcar") nuclei, vs. normal myocytes at left.*
 
-*(figure not included in the shared copy: path-c28-as-wiggers-diagram.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-as-wiggers-diagram.webp" alt="path-c28-as-wiggers-diagram">
 *Wiggers-style LV vs. aortic pressure tracing, healthy vs. AS — the persistent systolic LV-aortic
 gradient (and the aorta's slower, blunted pressure rise) is the AS signature.*
 
@@ -231,7 +231,7 @@ is to intervene before heart failure develops** — surgical aortic valve replac
 aortic valve replacement (**TAVR**, delivered by arterial catheter and expanded in place across the
 stenotic valve), can be life-saving when done early enough to preserve LV function.
 
-*(figure not included in the shared copy: path-c28-as-natural-history-survival.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-as-natural-history-survival.webp" alt="path-c28-as-natural-history-survival">
 *Percent survival vs. age — latent period, then rapidly diverging survival curves once angina,
 syncope, or heart failure (worst prognosis) develop.*
 
@@ -240,10 +240,10 @@ syncope, or heart failure (worst prognosis) develop.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pathogenesis%20of%20calcific%20aortic%20valve%20disease.webp" width="900" alt="Pathogenesis of calcific aortic valve disease">
 *Supplemental Cardio Pictures — Pathogenesis of calcific aortic-valve disease.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Transcatheter%20aortic%20valve%20implantation.webp" width="900" alt="Transcatheter aortic valve implantation">
 *Supplemental Cardio Pictures — Transcatheter aortic-valve implantation.*
 
 > [!NOTE]
@@ -251,7 +251,7 @@ syncope, or heart failure (worst prognosis) develop.*
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Transcatheter%20aortic%20valve%20implantation%20copy.webp" width="900" alt="Transcatheter aortic valve implantation copy">
 *Supplemental Cardio Picture — Transcatheter aortic valve implantation copy.*
 
 ## Mitral stenosis
@@ -274,7 +274,7 @@ valvular inflammation has fully fibrosed the valve.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Rheumatic%20fever.webp" width="900" alt="Rheumatic fever">
 *Supplemental Cardio Pictures — Supplemental rheumatic-fever summary.*
 
 ### Gross and histologic pathology
@@ -283,7 +283,7 @@ Acute rheumatic fever leaves small, wart-like ("verrucous") **non-infectious thr
 along the line of valve closure — sterile, since the streptococcal infection itself has already
 resolved by the time these lesions form.
 
-*(figure not included in the shared copy: path-c28-rf-acute-gross-vegetations.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-rf-acute-gross-vegetations.webp" alt="path-c28-rf-acute-gross-vegetations">
 *Acute rheumatic fever — small, verrucous fibrin vegetations along the valve line of closure, plus
 valve edema.*
 
@@ -293,14 +293,14 @@ macrophage whose chromatin condenses into a central, irregular, wavy bar with fi
 resembling a caterpillar in longitudinal section. Aschoff bodies are classically **perivascular**, and
 can occur anywhere in the heart.
 
-*(figure not included in the shared copy: path-c28-rf-aschoff-body-anitschkow-cell.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-rf-aschoff-body-anitschkow-cell.webp" alt="path-c28-rf-aschoff-body-anitschkow-cell">
 *Aschoff body with Anitschkow ("caterpillar") cells, shown in longitudinal and cross-section.*
 
 **Diagnosis is clinical** (never made at autopsy) via the **Jones criteria** — evidence of a recent
 GAS infection (positive rapid antigen/culture, or, once the pharyngitis itself has resolved, a
 positive/rising **ASO titer**) **plus** either 2 major criteria or 1 major + 2 minor criteria.
 
-*(figure not included in the shared copy: path-c28-rf-jones-criteria.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-rf-jones-criteria.webp" alt="path-c28-rf-jones-criteria">
 *Jones criteria — major (carditis, arthritis, Sydenham chorea, erythema marginatum, subcutaneous
 nodules) and minor (prolonged PR interval, fever, arthralgia, prior rheumatic fever, elevated ESR/CRP)
 criteria, plus evidence of antecedent strep infection.*
@@ -311,11 +311,11 @@ criteria, plus evidence of antecedent strep infection.*
 fused papillary muscles; thickened leaflets. Viewed from the atrium, the stenotic orifice takes on the
 classic **"fish-mouth" appearance**.
 
-*(figure not included in the shared copy: path-c28-rhd-chronic-histology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-rhd-chronic-histology.webp" alt="path-c28-rhd-chronic-histology">
 *Chronic post-rheumatic valve changes — fibrosis (reduced ability to discern the normal fibrosa/
 spongiosa layering), neovascularization, calcification, and commissural fusion.*
 
-*(figure not included in the shared copy: path-c28-ms-fish-mouth-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-ms-fish-mouth-gross.webp" alt="path-c28-ms-fish-mouth-gross">
 *Chronic rheumatic mitral stenosis, viewed from the left atrium — the classic "fish-mouth" orifice.*
 
 **Valve involvement pattern:** isolated mitral involvement in ~75% of cases; combined mitral + aortic
@@ -345,7 +345,7 @@ stiffened ventricle from a separate cause** (most commonly hypertensive LVH, occ
 "a double whammy" limiting filling further; and (2) **tachycardia** (exercise, fever), which shortens
 diastolic filling time on top of the fixed mitral orifice.
 
-*(figure not included in the shared copy: path-c28-ms-pressure-tracing.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-ms-pressure-tracing.webp" alt="path-c28-ms-pressure-tracing">
 *LA vs. LV pressure during diastole — the persistent LA-LV gradient (shaded) is the mitral stenosis
 signature, present throughout diastolic filling, not just early or late.*
 
@@ -369,13 +369,13 @@ of volume-overload states. Prognosis is excellent (benign, resectable); fragment
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/A2-to-opening%20snap%20interval%20and%20mitral%20stenosis%20severity.webp" width="900" alt="A2-to-opening snap interval and mitral stenosis severity">
 *Supplemental Cardio Pictures — A2-to-opening-snap interval as a visual marker of mitral-stenosis severity.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Mitral%20stenosis.webp" width="900" alt="Mitral stenosis">
 *Supplemental Cardio Pictures — Valve morphology and hemodynamics of mitral stenosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Mitral%20valve%20calcification.webp" width="900" alt="Mitral valve calcification">
 *Supplemental Cardio Pictures — Calcific change affecting the mitral valve.*
 
 > [!NOTE]
@@ -383,7 +383,7 @@ of volume-overload states. Prognosis is excellent (benign, resectable); fragment
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20tumors.webp" width="900" alt="Cardiac tumors">
 *Supplemental Cardio Pictures — Supplemental atrial-myxoma structural mimic.*
 
 > [!NOTE]
@@ -391,20 +391,20 @@ of volume-overload states. Prognosis is excellent (benign, resectable); fragment
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Acute%20rheumatic%20fever.webp" width="900" alt="Acute rheumatic fever">
 *Supplemental Cardio Picture — Acute rheumatic fever.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Acute%20rheumatic%20heart%20disease.webp" width="900" alt="Acute rheumatic heart disease">
 *Supplemental Cardio Picture — Acute rheumatic heart disease.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Rheumatic%20mitral%20valve%20disease.webp" width="900" alt="Rheumatic mitral valve disease">
 *Supplemental Cardio Picture — Rheumatic mitral valve disease.*
 
 ## Aortic regurgitation
 
 ### Etiology
 
-*(figure not included in the shared copy: path-c28-ar-etiology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-ar-etiology.webp" alt="path-c28-ar-etiology">
 *AR etiology — secondary to aortic disease (most common) vs. intrinsic valve disease.*
 
 **Secondary to aortic root/annular dilation (most common mechanism) — the leaflets themselves are
@@ -421,7 +421,7 @@ endocarditis**, which can acutely destroy a previously normal leaflet.
 
 ### Gross and histologic pathology
 
-*(figure not included in the shared copy: path-c28-ar-dilated-root-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-ar-dilated-root-gross.webp" alt="path-c28-ar-dilated-root-gross">
 *A dilated aortic root — leaflets pulled apart and unable to coapt (measured, not eyeballed, since
 dilation isn't always visually obvious); leaflet edges appear thickened from altered mechanical
 stress.*
@@ -442,11 +442,11 @@ pulmonary edema** — a medical/surgical emergency. **Chronic AR** allows **ecce
 compensate for the progressively rising volume load; PMI becomes laterally and/or inferiorly
 displaced.
 
-*(figure not included in the shared copy: path-c28-ar-pathophysiology-eccentric-lvh.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-ar-pathophysiology-eccentric-lvh.webp" alt="path-c28-ar-pathophysiology-eccentric-lvh">
 *Chronic AR — eccentric LV hypertrophy and dilation compensating for the chronic diastolic volume
 load.*
 
-*(figure not included in the shared copy: path-c28-ar-pressure-tracings-mild-severe.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-ar-pressure-tracings-mild-severe.webp" alt="path-c28-ar-pressure-tracings-mild-severe">
 *Aortic pressure tracings, mild vs. severe chronic AR — progressively lower diastolic pressure and
 wider pulse pressure as regurgitant volume increases.*
 
@@ -476,14 +476,14 @@ sounds, Quincke's sign) already covered in [Aortic Regurgitation](../Study%20Mat
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pathophysiology%20of%20chronic%20aortic%20regurgitation.webp" width="900" alt="Pathophysiology of chronic aortic regurgitation">
 *Supplemental Cardio Pictures — Pathophysiology of chronic aortic regurgitation.*
 
 ## Mitral regurgitation
 
 ### Etiology
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-ar-etiology.webp" width="400" alt="path-c28-ar-etiology">
 *(Same pressure/volume-load framework as above — mitral regurgitation is a volume load on the
 **left atrium**, in contrast to aortic regurgitation's LV volume load.)*
 
@@ -514,11 +514,11 @@ Chronically, this produces **eccentric LV dilation** and **LA dilation** — the
 also creates turbulent flow and a **risk of LV thrombus**, which is more immediately dangerous than an
 LA thrombus (a single heartbeat from the systemic circulation).
 
-*(figure not included in the shared copy: path-c28-mr-pathophysiology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-mr-pathophysiology.webp" alt="path-c28-mr-pathophysiology">
 *Acute MR (pulmonary edema, no time to compensate) vs. chronic MR (LA/LV dilation, preserved output
 until severe) — the same acute/chronic logic already established for AR.*
 
-*(figure not included in the shared copy: path-c28-mr-pressure-tracing.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-c28-mr-pressure-tracing.webp" alt="path-c28-mr-pressure-tracing">
 *LA pressure during systole in MR — a prominent, tall systolic **v-wave** as regurgitant blood is
 ejected backward into the atrium during ventricular contraction, distinct from mitral stenosis's
 diastolic gradient.*
@@ -531,10 +531,10 @@ stenosis's rising-and-falling ejection murmur.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Causes%20of%20mitral%20regurgitation.webp" width="900" alt="Causes of mitral regurgitation">
 *Supplemental Cardio Pictures — Structural causes of mitral regurgitation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Mitral%20valve%20prolapse%20standing%20vs%20squatting.webp" width="900" alt="Mitral valve prolapse standing vs squatting">
 *Supplemental Cardio Pictures — Effect of standing and squatting on mitral-valve-prolapse findings.*
 
 ## First Aid cross-reference
@@ -567,6 +567,14 @@ vault's primary source for that material.
 
 ---
 
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**
+>
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Acute vs subacute IE valve context:** acute endocarditis (*S. aureus*, *N. gonorrhoeae*, *S. pneumoniae*) attacks previously normal valves. Subacute endocarditis (*S. viridans*, *S. epidermidis*, enterococci, HACEK) colonizes previously damaged or prosthetic valves. *(FA Cases Cardio p.37)*
+> - **Nonbacterial vegetations:** marantic (nonbacterial thrombotic) endocarditis accompanies malignancy or hypercoagulable states, whereas Libman-Sacks endocarditis accompanies SLE. *(FA CPR MB p.44, FA Cases Cardio p.37)*
 
 ## Mnemonics
 

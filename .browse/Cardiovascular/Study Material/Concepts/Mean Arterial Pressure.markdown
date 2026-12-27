@@ -24,7 +24,7 @@ $$CO = \frac{MAP - RAP}{TPR}$$
 > **everywhere** if the circulation stopped. Different quantities, different conditions, ~13× different
 > magnitude.
 
-*(figure not included in the shared copy: BP Determinants.webp)*
+<img src="../../../../Cardiovascular/Other/Media/BP%20Determinants.webp" alt="BP Determinants">
 *Determinants of blood pressure — systolic BP = diastolic BP + pulse pressure; diastolic BP rises
 with ↑SVR or ↑arterial blood volume, pulse pressure rises with ↑SV or ↓aortic compliance.*
 
@@ -91,7 +91,7 @@ the normal MABP (~90 mmHg)** over an operating range of **60–200 mmHg**. It is
 short-term (neural) and long-term (renal, via CBV) blood-pressure control, and defines cerebral perfusion:
 **CPP = MABP − ICP** (see [Cerebral Circulation](Cerebral%20Circulation.markdown)).
 
-*(figure not included in the shared copy: Blood Pressure.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Blood%20Pressure.webp" alt="Blood Pressure">
 *The arterial pressure waveform and its components*
 
 ## Retrieval prompts

@@ -33,7 +33,7 @@
 > overall. In the **first 24 hours of life**, profound cyanosis with little or no murmur should make
 > D-transposition especially prominent.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-002.webp" width="1400" alt="clinical-c39-slide-002">
 *Professor incidence and “most common” framing.*
 
 ## 1. Developmental bridge: weeks 3–8
@@ -43,10 +43,10 @@ sinus venosus. The **first heart field** contributes the morphologic LV; the **s
 contributes the distal bulbus cordis/outflow tracts. By approximately day 22–23, cardiac activity can
 be detected. The tube normally completes a rightward **D-loop** around days 24–26.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-003.webp" width="1400" alt="clinical-c39-slide-003">
 *Professor overview of the third embryologic week.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-005.webp" width="1400" alt="clinical-c39-slide-005">
 *D-looping and early chamber development in week 4.*
 
 The lecturer's practical rule is to identify ventricles by morphology:
@@ -61,10 +61,10 @@ Week 5 brings further conduction-system, valve, pulmonary-venous, and septal dev
 complete the conal/outflow septa, membranous ventricular septum, aortic arches, pulmonary artery, and
 ductus arteriosus. Developmental arrest at different points produces different lesions.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-006.webp" width="1400" alt="clinical-c39-slide-006">
 *Week-5 development: valves, conduction tissue, pulmonary vasculature, and ventricular septation.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-007.webp" width="1400" alt="clinical-c39-slide-007">
 *Weeks 6–8: outflow separation, membranous septum, and arch completion.*
 
 ## 2. Aortic arches and vascular rings
@@ -74,10 +74,10 @@ arch system, and the **sixth arches** contribute the pulmonary arteries and duct
 arch is defined by passage over the **left mainstem bronchus**; a right arch passes over the right
 mainstem bronchus.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-008.webp" width="1400" alt="clinical-c39-slide-008">
 *Professor aortic-arch developmental map.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-009.webp" width="1400" alt="clinical-c39-slide-009">
 *Normal left aortic arch and branch pattern.*
 
 A vascular ring compresses the trachea and/or esophagus. The clinical clues are stridor, apnea,
@@ -89,13 +89,13 @@ a useful first test rather than immediately jumping to advanced imaging.
 - **Second most common:** right aortic arch with aberrant left subclavian artery and a ligamentum/ductal remnant completing the ring.
 - Repair divides the constricting component; selected aberrant-subclavian anatomy may also require diverticulum resection and reimplantation.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-010.webp" width="1400" alt="clinical-c39-slide-010">
 *Professor vascular-ring orientation and compressive anatomy.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-011.webp" width="1400" alt="clinical-c39-slide-011">
 *Double aortic arch: the most common vascular ring in this lecture.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-013.webp" width="1400" alt="clinical-c39-slide-013">
 *Right arch with aberrant left subclavian artery and retroesophageal compression.*
 
 > [!NOTE]
@@ -103,10 +103,10 @@ a useful first test rather than immediately jumping to advanced imaging.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Aortic%20%28pharyngeal%29%20arch%20arteries%20%26%20derivatives.webp" width="900" alt="Aortic (pharyngeal) arch arteries & derivatives">
 *Supplemental Cardio Picture — Aortic (pharyngeal) arch arteries & derivatives.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Vascular%20ring%2C%20posterior%20view.webp" width="900" alt="Vascular ring, posterior view">
 *Supplemental Cardio Picture — Vascular ring, posterior view.*
 
 ## 3. Fetal circulation and transition at birth
@@ -119,10 +119,10 @@ aorta, preferentially supplying the coronary and cerebral circulations.
 The fetal RV provides most combined ventricular output. Because fetal PVR is high and the lungs
 receive little flow, most RV output crosses the ductus arteriosus into the descending aorta.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-015.webp" width="1400" alt="clinical-c39-slide-015">
 *Professor fetal circulation: placental return, foramen ovale, ductus arteriosus, and parallel flow.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-017.webp" width="1400" alt="clinical-c39-slide-017">
 *Why fetal shunts support normal and selected congenital circulations before birth.*
 
 At birth:
@@ -146,15 +146,15 @@ A lesion may therefore be tolerated in utero yet become critical when the ductus
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Fetal%20and%20postnatal%20circulation.webp" width="900" alt="Fetal and postnatal circulation">
 *Supplemental Cardio Picture — Fetal and postnatal circulation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Transition%20from%20fetal%20to%20neonatal%20circulation.webp" width="900" alt="Transition from fetal to neonatal circulation">
 *Supplemental Cardio Picture — Transition from fetal to neonatal circulation.*
 
 ## 4. Classify before memorizing
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-020.webp" width="1400" alt="clinical-c39-slide-020">
 *Professor classification of acyanotic and cyanotic congenital lesions.*
 
 Use four questions:
@@ -169,10 +169,10 @@ Use four questions:
 - **Pressure load** adds sarcomeres in parallel and produces concentric hypertrophy: wall thickening without proportional chamber dilation.
 - **Volume load** adds sarcomeres in series and produces eccentric hypertrophy/dilation.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-023.webp" width="1400" alt="clinical-c39-slide-023">
 *Pressure overload: concentric hypertrophy.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-024.webp" width="1400" alt="clinical-c39-slide-024">
 *Volume overload: chamber dilation/eccentric hypertrophy.*
 
 ### Left-to-right shunt physiology
@@ -182,7 +182,7 @@ acyanotic but increases pulmonary flow and may produce failure to thrive, tachyp
 feeds, recurrent respiratory symptoms, and heart failure. Chronic pulmonary overcirculation can raise
 PVR until the shunt reverses: **Eisenmenger physiology**.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-025.webp" width="1400" alt="clinical-c39-slide-025">
 *Professor left-to-right shunt sequence and pulmonary vascular consequence.*
 
 > [!CAUTION]
@@ -197,10 +197,10 @@ PVR until the shunt reverses: **Eisenmenger physiology**.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Hemodynamic%20effects%20of%20common%20congenital%20heart%20defects.webp" width="900" alt="Hemodynamic effects of common congenital heart defects">
 *Supplemental Cardio Picture — Hemodynamic effects of common congenital heart defects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20shunts%20%26%20the%20development%20of%20Eisenmenger%20syndrome.webp" width="900" alt="Cardiac shunts & the development of Eisenmenger syndrome">
 *Supplemental Cardio Picture — Cardiac shunts & the development of Eisenmenger syndrome.*
 
 ## 5. Ventricular septal defect
@@ -209,10 +209,10 @@ VSD is the most common congenital heart defect. The lecture shows muscular, inle
 and perimembranous locations; **perimembranous** is the most common type. The hemodynamic effect depends
 on defect size and the pressure/resistance gradient, not merely the visible hole.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-026.webp" width="1400" alt="clinical-c39-slide-026">
 *Professor VSD anatomy and common locations.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-028.webp" width="1400" alt="clinical-c39-slide-028">
 *Anatomic specimen and schematic localizing the ventricular septal opening.*
 
 - A small restrictive VSD may be asymptomatic and loud because the high-velocity jet creates turbulence.
@@ -221,10 +221,10 @@ on defect size and the pressure/resistance gradient, not merely the visible hole
 - Many small defects close spontaneously; larger or hemodynamically important defects require follow-up and possible closure.
 - Medical therapy treats congestion and growth while awaiting closure/repair; definitive treatment is surgical patch or selected catheter-device closure.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-030.webp" width="1400" alt="clinical-c39-slide-030">
 *Professor clinical pattern of a hemodynamically important VSD.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-033.webp" width="1400" alt="clinical-c39-slide-033">
 *Professor device-closure sequence for a selected VSD.*
 
 > [!NOTE]
@@ -232,7 +232,7 @@ on defect size and the pressure/resistance gradient, not merely the visible hole
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Hemodynamics%20of%20small%20vs%20large%20VSD.webp" width="900" alt="Hemodynamics of small vs large VSD">
 *Supplemental Cardio Picture — Hemodynamics of small vs large VSD.*
 
 ## 6. Atrial septal defect
@@ -249,7 +249,7 @@ it “probably” the second most common defect, with PDA as the close comparato
 takeaway—**ASD is second most common after VSD**—is therefore reasonable, but the transcript's qualifier
 should remain visible.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-036.webp" width="1400" alt="clinical-c39-slide-036">
 *Professor ASD types and septal anatomy.*
 
 The classic examination pattern is:
@@ -258,7 +258,7 @@ The classic examination pattern is:
 - **wide, fixed split S₂** from chronically increased RV volume and delayed pulmonic closure; and
 - right-heart enlargement when the shunt is important.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-037.webp" width="1400" alt="clinical-c39-slide-037">
 *Why ASD produces a pulmonic flow murmur and fixed S₂ splitting.*
 
 Defects with adequate rims can be closed by transcatheter device; others require surgery. The goal is
@@ -270,7 +270,7 @@ pulmonary hypertension from an isolated ASD is unusual and should prompt a searc
 pulmonary problem. Surgery can close all ASD types; transcatheter closure is mainly for secundum defects
 with adequate primum/secundum rims.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-039.webp" width="1400" alt="clinical-c39-slide-039">
 *Professor transcatheter ASD closure.*
 
 > [!NOTE]
@@ -278,7 +278,7 @@ with adequate primum/secundum rims.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20oxygenation%20in%20atrial%20septal%20defect.webp" width="900" alt="Cardiac oxygenation in atrial septal defect">
 *Supplemental Cardio Picture — Cardiac oxygenation in atrial septal defect.*
 
 ## 7. Patent ductus arteriosus
@@ -292,16 +292,16 @@ arterial oxygen constrict ductal smooth muscle. Premature infants are more likel
 their lungs oxygenate and clear circulating prostaglandin less effectively. The RLS gives the striking
 weight association: PDA in about **45% below 1,750 g** and **80% below 1,200 g**.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-042.webp" width="1400" alt="clinical-c39-slide-042">
 *Professor PDA anatomy and postnatal shunt direction.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-044.webp" width="1400" alt="clinical-c39-slide-044">
 *Professor PDA clinical pattern and continuous murmur location.*
 
 An important PDA creates pulmonary overcirculation and left-heart volume load. The lecture's management
 sequence includes medical support, surgical ligation, and catheter closure with a coil or occluder.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-046.webp" width="1400" alt="clinical-c39-slide-046">
 *Professor coil/device closure of the ductus.*
 
 > [!NOTE]
@@ -309,7 +309,7 @@ sequence includes medical support, surgical ligation, and catheter closure with 
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Hemodynamics%20of%20patent%20ductus%20arteriosus.webp" width="900" alt="Hemodynamics of patent ductus arteriosus">
 *Supplemental Cardio Picture — Hemodynamics of patent ductus arteriosus.*
 
 ## 8. Atrioventricular canal defect
@@ -317,7 +317,7 @@ sequence includes medical support, surgical ligation, and catheter closure with 
 AV canal defect reflects endocardial-cushion failure and combines atrial and ventricular septal defects
 with abnormal/common AV-valve tissue. It is strongly associated with **trisomy 21/Down syndrome**.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-049.webp" width="1400" alt="clinical-c39-slide-049">
 *Professor AV canal anatomy: partial versus complete forms.*
 
 Findings combine ASD and VSD physiology: holosystolic LLSB and pulmonic-flow murmurs, wide fixed S₂,
@@ -325,7 +325,7 @@ large-defect CHF/failure to thrive, cardiomegaly, and a superior/leftward fronta
 The lecturer notes that examination plus EKG can strongly suggest the diagnosis. Complete defects
 require surgical septation and creation/repair of separate AV valves.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-052.webp" width="1400" alt="clinical-c39-slide-052">
 *Professor surgical reconstruction of complete AV canal anatomy.*
 
 ## 9. Coarctation of the aorta
@@ -333,7 +333,7 @@ require surgical septation and creation/repair of separate AV valves.
 Coarctation is a discrete or long-segment narrowing—often near the ductal insertion—with possible arch
 hypoplasia. The lecture highlights **Turner syndrome** and associated bicuspid aortic valve.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-054.webp" width="1400" alt="clinical-c39-slide-054">
 *Professor coarctation anatomy and common associations.*
 
 Reason from the obstruction:
@@ -349,7 +349,7 @@ Reason from the obstruction:
 > Restore ductal systemic flow with **Prostin/PGE₁**, support shock, and proceed to repair. Catheter
 > balloon/stent therapy is age/anatomy dependent; the RLS lists stenting mainly after age 2 years.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-055.webp" width="1400" alt="clinical-c39-slide-055">
 *Professor diagnostic examination pattern and management pathway.*
 
 > [!NOTE]
@@ -357,7 +357,7 @@ Reason from the obstruction:
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Collateral%20circulation%20in%20aortic%20coarctation.webp" width="900" alt="Collateral circulation in aortic coarctation">
 *Supplemental Cardio Picture — Collateral circulation in aortic coarctation.*
 
 ## 10. Oxygen content, cyanosis, and the hyperoxia test
@@ -370,16 +370,16 @@ $$C_{aO_2}=\left(Hgb\times1.36\times\frac{SaO_2}{100}\right)+(0.003\times P_{aO_
 
 About 98.5% of arterial oxygen is hemoglobin-bound at sea level; only about 1.5% is dissolved.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-057.webp" width="1400" alt="clinical-c39-slide-057">
 *Professor hemoglobin oxygen-carrying capacity.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-064.webp" width="1400" alt="clinical-c39-slide-064">
 *Worked course example: 14 g/dL hemoglobin, 96% saturation, PaO₂ 100 mm Hg → 18.6 mL/dL.*
 
 The oxygen–hemoglobin curve shifts right with lower pH, higher temperature, increased 2,3-DPG, and
 increased CO₂, promoting tissue unloading.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-060.webp" width="1400" alt="clinical-c39-slide-060">
 *Professor right-shift conditions and oxygen unloading.*
 
 The alveolar-gas equation explains why altitude lowers available oxygen:
@@ -388,7 +388,7 @@ $$P_{AO_2}=(P_{barometric}-P_{H_2O})F_{IO_2}-\frac{P_{ACO_2}}{0.8}$$
 
 The RLS compares about 100 mm Hg at sea level with about 58 mm Hg using its higher-altitude example.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-067.webp" width="1400" alt="clinical-c39-slide-067">
 *Professor altitude calculation.*
 
 ### Cyanosis depends on deoxygenated hemoglobin mass
@@ -404,10 +404,10 @@ $$\text{unsaturated Hgb (g/dL)}=Hgb\times\left(1-\frac{SaO_2}{100}\right)$$
 At 85% saturation, a newborn with Hgb 22 g/dL has 3.3 g/dL unsaturated Hgb and may look cyanotic; a
 newborn with Hgb 10 g/dL has only 1.5 g/dL and may not look blue despite the same saturation.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-071.webp" width="1400" alt="clinical-c39-slide-071">
 *Professor threshold concept: visible cyanosis depends on absolute unsaturated hemoglobin.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-073.webp" width="1400" alt="clinical-c39-slide-073">
 *Same saturation, different hemoglobin concentration, different visible cyanosis.*
 
 ### Hyperoxia test
@@ -416,7 +416,7 @@ newborn with Hgb 10 g/dL has only 1.5 g/dL and may not look blue despite the sam
 2. Give **100% FiO₂ for 10 minutes**.
 3. Repeat the ABG and interpret the **PaO₂—not pulse oximetry**.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-075.webp" width="1400" alt="clinical-c39-slide-075">
 *Professor hyperoxia-test procedure.*
 
 A pulmonary cause generally produces a substantial PaO₂ rise. A fixed right-to-left cardiac shunt,
@@ -441,7 +441,7 @@ parallel circulation, or critically restricted pulmonary blood flow.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Approach%20to%20neonatal%20cyanosis.webp" width="900" alt="Approach to neonatal cyanosis">
 *Supplemental Cardio Picture — Approach to neonatal cyanosis.*
 
 ## 11. Tetralogy of Fallot
@@ -454,20 +454,20 @@ complex:
 3. overriding aorta; and
 4. secondary RV hypertrophy.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-078.webp" width="1400" alt="clinical-c39-slide-078">
 *Professor TOF anatomy and conal-septal malalignment.*
 
 Severity is driven mainly by the degree of RV outflow obstruction. The lecture associates TOF with
 **22q11.2 deletion**/DiGeorge or velocardiofacial syndrome and possible right aortic arch.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-080.webp" width="1400" alt="clinical-c39-slide-080">
 *Professor TOF associations.*
 
 The murmur is a harsh crescendo–decrescendo systolic ejection murmur from RV outflow obstruction. A
 very severe/atretic obstruction may yield less audible flow despite greater cyanosis. A **boot-shaped
 heart** reflects RV hypertrophy with the apex lifted from the diaphragm.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-082.webp" width="1400" alt="clinical-c39-slide-082">
 *Professor examination and chest-radiograph pattern.*
 
 ### Hypercyanotic (“tet”) spell
@@ -481,7 +481,7 @@ those determinants:
 - beta blockade → slow rate, improve filling, and reduce dynamic obstruction; and
 - morphine/sedation → calm catecholamine-driven worsening.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-084.webp" width="1400" alt="clinical-c39-slide-084">
 *Professor tet-spell physiology and immediate maneuvers.*
 
 Definitive repair closes the VSD and relieves/reconstructs the RV outflow tract. If the infant is too
@@ -489,7 +489,7 @@ small or pulmonary flow is severely restricted, maintain the ductus or place a s
 shunt as a bridge. Later pulmonary insufficiency or conduit outgrowth may require catheter or surgical
 reintervention.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-086.webp" width="1400" alt="clinical-c39-slide-086">
 *Professor palliative shunt and complete-repair strategy.*
 
 > [!NOTE]
@@ -497,7 +497,7 @@ reintervention.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Tet%20spell%20in%20TOF%20-%20Knee-to-chest%20positioning.webp" width="900" alt="Tet spell in TOF - Knee-to-chest positioning">
 *Supplemental Cardio Picture — Tet spell in TOF - Knee-to-chest positioning.*
 
 ## 12. D-transposition of the great arteries
@@ -506,14 +506,14 @@ In D-TGA, the RV gives rise to the aorta and the LV gives rise to the pulmonary 
 run **in parallel**: systemic venous blood returns to the body and pulmonary venous blood returns to
 the lungs. Survival requires mixing through an atrial communication, PDA, and/or VSD.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-088.webp" width="1400" alt="clinical-c39-slide-088">
 *Professor ventriculoarterial discordance and parallel circulation.*
 
 The high-yield newborn pattern is severe cyanosis in the first day, often with no prominent murmur,
 poor hyperoxia response, a relatively normal heart size, and a narrow mediastinal **“egg-on-a-string”**
 appearance.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-090.webp" width="1400" alt="clinical-c39-slide-090">
 *Professor clinical and radiographic recognition of D-TGA.*
 
 ### Stabilization and repair
@@ -523,20 +523,20 @@ appearance.
 - Modern definitive treatment is the **arterial switch operation**, transecting/reconnecting the great
   arteries and reimplanting the coronary buttons.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-092.webp" width="1400" alt="clinical-c39-slide-092">
 *Professor mixing sites and the physiologic goal before surgery.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-094.webp" width="1400" alt="clinical-c39-slide-094">
 *Rashkind balloon atrial septostomy.*
 
 The older atrial-switch operation redirected venous return with a baffle but left the morphologic RV as
 the systemic ventricle and produced late rhythm/baffle morbidity. The lecturer explicitly says this
 history is **unlikely to be tested**; retain it only to understand why arterial switch replaced it.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-098.webp" width="1400" alt="clinical-c39-slide-098">
 *Professor atrial-switch history and late complications.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c39-slide-100.webp" width="1400" alt="clinical-c39-slide-100">
 *Professor arterial-switch reconstruction.*
 
 > [!NOTE]
@@ -544,7 +544,7 @@ history is **unlikely to be tested**; retain it only to understand why arterial 
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Parallel%20circulation%20in%20transposition%20of%20the%20great%20arteries.webp" width="900" alt="Parallel circulation in transposition of the great arteries">
 *Supplemental Cardio Picture — Parallel circulation in transposition of the great arteries.*
 
 ## Rapid lesion comparison
@@ -594,13 +594,13 @@ history is **unlikely to be tested**; retain it only to understand why arterial 
 >
 > These inspected images reinforce the course concepts. Professor slides above remain the controlling source.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/LEFT-TO-RIGHT%20SHUNTS%20Congenital.webp" width="900" alt="LEFT-TO-RIGHT SHUNTS Congenital">
 *Supplemental left-to-right shunt overview.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/RIGHT-TO-LEFT%20SHUNTS%20Congential.webp" width="900" alt="RIGHT-TO-LEFT SHUNTS Congential">
 *Supplemental right-to-left shunt overview.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Tetralogy%20of%20Fallot.webp" width="900" alt="Tetralogy of Fallot">
 *Supplemental TOF anatomy and radiographic cue.*
 
 ## Sources

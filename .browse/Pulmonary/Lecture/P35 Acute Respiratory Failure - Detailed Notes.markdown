@@ -181,6 +181,44 @@ Controller failure may reflect:
 - A markedly lethargic patient who cannot protect the airway may require intubation and invasive ventilation.
 - Correct the underlying cause immediately. For opioid overdose, give **naloxone (Narcan)** while ventilation is supported with bagging, NIV, or invasive ventilation as appropriate.
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Controller%E2%80%93ventilatory%20pump%E2%80%93gas%20exchanger%20model%20of%20respiratory%20failure%20-%20RLS%20p4.webp" width="720" alt="Controller–ventilatory pump–gas exchanger model of respiratory failure - RLS p4">
+> *P35 RLS, PDF p. 4 · Controller–ventilatory pump–gas exchanger model of respiratory failure*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Right%20upper%20lobe%20pneumonia%20-%20RLS%20p5.webp" width="720" alt="Right upper lobe pneumonia - RLS p5">
+> *P35 RLS, PDF p. 5 · Right upper lobe pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Mechanisms%20of%20hypoxemic%20respiratory%20failure%20-%20RLS%20p7.webp" width="720" alt="Mechanisms of hypoxemic respiratory failure - RLS p7">
+> *P35 RLS, PDF p. 7 · Mechanisms of hypoxemic respiratory failure*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Acute%20respiratory%20distress%20syndrome%20%28ARDS%29%20-%20RLS%20p8.webp" width="720" alt="Acute respiratory distress syndrome (ARDS) - RLS p8">
+> *P35 RLS, PDF p. 8 · Acute respiratory distress syndrome (ARDS)*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Normal%20chest%20radiograph%20in%20ventilatory-pump%20failure%20-%20RLS%20p10.webp" width="720" alt="Normal chest radiograph in ventilatory-pump failure - RLS p10">
+> *P35 RLS, PDF p. 10 · Normal chest radiograph in ventilatory-pump failure*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Carbon%20dioxide%20is%20much%20more%20soluble%20than%20oxygen%20-%20RLS%20p12.webp" width="720" alt="Carbon dioxide is much more soluble than oxygen - RLS p12">
+> *P35 RLS, PDF p. 12 · Carbon dioxide is much more soluble than oxygen*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/PaCO2%20varies%20inversely%20with%20alveolar%20ventilation%20-%20RLS%20p13.webp" width="720" alt="PaCO2 varies inversely with alveolar ventilation - RLS p13">
+> *P35 RLS, PDF p. 13 · PaCO2 varies inversely with alveolar ventilation*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Myasthenic%20ptosis%20due%20to%20ventilatory-pump%20weakness%20-%20RLS%20p15.webp" width="720" alt="Myasthenic ptosis due to ventilatory-pump weakness - RLS p15">
+> *P35 RLS, PDF p. 15 · Myasthenic ptosis due to ventilatory-pump weakness*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Respiratory%20system%20equation%20of%20motion%20-%20RLS%20p19.webp" width="720" alt="Respiratory system equation of motion - RLS p19">
+> *P35 RLS, PDF p. 19 · Respiratory system equation of motion*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Pressure%20control%20sets%20pressure%3B%20volume%20control%20sets%20tidal%20volume%20and%20flow%20-%20RLS%20p20.webp" width="720" alt="Pressure control sets pressure; volume control sets tidal volume and flow - RLS p20">
+> *P35 RLS, PDF p. 20 · Pressure control sets pressure; volume control sets tidal volume and flow*
+>
+> <img src="../../../Pulmonary/Other/Media/P35/Low-volume%20chest%20radiograph%20in%20obesity%20hypoventilation%20-%20RLS%20p21.webp" width="720" alt="Low-volume chest radiograph in obesity hypoventilation - RLS p21">
+> *P35 RLS, PDF p. 21 · Low-volume chest radiograph in obesity hypoventilation*
+
 ## Emphasized Exam Content
 - **Localize first:** gas exchanger versus ventilatory pump versus controller, then match support to the failed physiology. <!-- emphasis-id:P35-EMPH-01 -->
 - **For type 1 failure**, identify V/Q mismatch, diffusion impairment, and shunt; use the P/F ratio to quantify impaired oxygenation. <!-- emphasis-id:P35-EMPH-02 -->
@@ -207,3 +245,10 @@ Controller failure may reflect:
 - [Acute respiratory failure localization](../Study%20Material/Integration/How%20controller%20pump%20and%20gas%20exchanger%20failure%20localize%20acute%20respiratory%20failure.markdown)
 - [Restrictive disease localization](../Study%20Material/Integration/How%20physiology%20pathology%20and%20imaging%20localize%20restrictive%20lung%20disease.markdown)
 - [Pulmonary - Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR)**
+>
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **ARDS timeline and three phases:** noncardiogenic pulmonary edema (normal PCWP, PaO2/FiO2 <300, bilateral infiltrates) typically develops 6-72 hours after insult (sepsis, pneumonia, aspiration, trauma, pancreatitis) and progresses through exudative (<7-10 d, neutrophil/ROS endothelial leak), proliferative (1-2 wk, type II pneumocyte hyperplasia), and fibrotic (>2 wk) stages. *(FA CPR Pulm p.16-17)*

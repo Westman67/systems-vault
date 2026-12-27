@@ -16,7 +16,7 @@
 - Nutritional vitamin D3 (ergocalciferol) is a separate first intervention in the same pathway
 - One option within a wider CKD strategy, not an individual treatment order
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../../../Renal/Other/Media/R31/R31%20RLS%20p18.webp" width="640" alt="R31 RLS p18">
 
 *RLS p. 18, R31 · CKD mineral and bone pathway with the four listed interventions*
 

@@ -193,6 +193,17 @@
 - The RLS frames continued decline over the next five years as a possibility, especially because recurrent low forward flow in CHF may further injure an incompletely recovered kidney · it does not predict this individual's outcome
 - The lecturer's final integration point is that cardiac, pulmonary, infectious, medication, and renal processes are interdependent, including iatrogenic risks from treatment and hospital-acquired infection. (RLS p. 30 · Lecture Slides p. 30 · transcript pp. 15–16)
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R38/R38%20Nephrology%20Clinical%20Case%20Discussion%20RLS%20-%20p20.webp" width="720" alt="R38 Nephrology Clinical Case Discussion RLS - p20">
+> *R38 Nephrology Clinical Case Discussion RLS.pdf, PDF p. 20*
+>
+> <img src="../../../Renal/Other/Media/R38/R38%20Nephrology%20Clinical%20Case%20Discussion%20RLS%20-%20p13.webp" width="720" alt="R38 Nephrology Clinical Case Discussion RLS - p13">
+> *R38 Nephrology Clinical Case Discussion RLS.pdf, PDF p. 13*
+
 ## Emphasized Exam Content
 
 - Rule out acute MI in this new-onset CHF case, then promptly support this profoundly hypotensive patient with fluid while reassessing congestion risk. (Transcript pp. 1–2 · RLS pp. 3–5)

@@ -149,7 +149,7 @@
     - Oxytocin is present in both sexes and may help parent-offspring bonding
     - Evidence for this behavioral role is stronger in rodents than in humans
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E2%20-%20Introduction%20to%20Endocrine%20Physiology/Classical%20endocrine%20system%20-%20Diagram.webp" width="420" alt="Classical endocrine system - Diagram">
 
 *Lecture Slides Photos, E2 · Classical endocrine system with hypothalamic and pituitary hormones, RLS p. 10*
 
@@ -161,11 +161,11 @@
     - Pancreatic exocrine function and digestion belong to the GI module
 - The ovary makes estrogen and progesterone and the menstrual cycle, and the testis makes testosterone and supports spermatogenesis, as covered in Repro
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E2%20-%20Introduction%20to%20Endocrine%20Physiology/Peripheral%20endocrine%20organs%20-%20Diagram.webp" width="420" alt="Peripheral endocrine organs - Diagram">
 
 *Lecture Slides Photos, E2 · Peripheral endocrine organs, RLS p. 11*
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E2%20-%20Introduction%20to%20Endocrine%20Physiology/Hormones%20produced%20by%20the%20endocrine%20system%20-%20Diagram.webp" width="440" alt="Hormones produced by the endocrine system - Diagram">
 
 *Lecture Slides Photos, E2 · Hormones produced by the endocrine system, RLS p. 13*
 
@@ -313,7 +313,7 @@
     - Neural integration of the light-dark cycle and sleep-wake pattern synchronizes endocrine and metabolic activity with daily change
     - Neuroscience covers the clock generators
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E2%20-%20Introduction%20to%20Endocrine%20Physiology/Circadian%20rhythm%20pathway%20-%20Diagram.webp" width="400" alt="Circadian rhythm pathway - Diagram">
 
 *Lecture Slides Photos, E2 · Circadian rhythm pathway, RLS p. 23*
 
@@ -359,7 +359,7 @@
     - **The cascade amplifies the signal, so a few receptor events can produce a large cellular response**
     - Second messenger production is the example the notes give, with cAMP as the classic one
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E2%20-%20Introduction%20to%20Endocrine%20Physiology/Peptide%20hormone%20cAMP%20action%20-%20Diagram.webp" width="560" alt="Peptide hormone cAMP action - Diagram">
 
 *Lecture Slides Photos, E2 · Typical peptide hormone action through cAMP, RLS p. 26*
 

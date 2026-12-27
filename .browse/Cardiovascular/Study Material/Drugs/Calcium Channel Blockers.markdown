@@ -47,25 +47,25 @@ often combined with a β-blocker.
 effort exercise longer before reaching the same "double product" (HR × BP ÷ 100) — see the worked
 example in the lecture note.
 
-*(figure not included in the shared copy: Calcium Channel Blockers MoA.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Calcium%20Channel%20Blockers%20MoA.webp" alt="Calcium Channel Blockers MoA">
 
-*(figure not included in the shared copy: Pharmacologic effects of calcium channel blockers.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Pharmacologic%20effects%20of%20calcium%20channel%20blockers.webp" alt="Pharmacologic effects of calcium channel blockers">
 *Dihydropyridine vs nondihydropyridine at a glance — DHPs hit SVR hardest, non-DHPs hit conduction/contractility hardest, explaining why they aren't interchangeable.*
 *Calcium-channel-blocker mechanism of action.*
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/CCB%20Pacemaker%20Graph%20Effect.webp" width="900" alt="CCB Pacemaker Graph Effect">
 *Supplemental nodal-action-potential map — verapamil and diltiazem decrease pacemaker slope and nodal conduction and prolong the PR interval; this does not describe vascular-selective dihydropyridines.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20calcium%20channel%20blockers.webp" width="900" alt="Overview of calcium channel blockers">
 *Supplemental dihydropyridine versus non-dihydropyridine comparison.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Calcium%20channel%20blockers.webp" width="900" alt="Calcium channel blockers">
 *Dihydropyridine and non-dihydropyridine calcium-channel blockers compared by target, use, and adverse effects.*
 
 ## Retrieval prompts

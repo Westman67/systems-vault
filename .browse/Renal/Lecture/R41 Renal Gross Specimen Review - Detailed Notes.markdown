@@ -189,6 +189,26 @@
 | Bacterium | *Proteus* | genus | Core organism | Classical urease-producing UTI association with alkaline urine and struvite staghorn calculus; no species named. | Guide p. 9 |
 | Bacterium | coliform bacteria | broader group/common label | Comparator | Usual high-colony-count urine-culture group in the pyelonephritis case; no genus or species named. | Guide p. 10 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R41/R41%20Renal%20Gross%20Specimen%20Review%20RLS%20-%20p4.webp" width="720" alt="R41 Renal Gross Specimen Review RLS - p4">
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 4*
+>
+> <img src="../../../Renal/Other/Media/R41/R41%20Renal%20Gross%20Specimen%20Review%20RLS%20-%20p8.webp" width="720" alt="R41 Renal Gross Specimen Review RLS - p8">
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 8*
+>
+> <img src="../../../Renal/Other/Media/R41/R41%20Renal%20Gross%20Specimen%20Review%20RLS%20-%20p14.webp" width="720" alt="R41 Renal Gross Specimen Review RLS - p14">
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 14*
+>
+> <img src="../../../Renal/Other/Media/R41/R41%20Renal%20Gross%20Specimen%20Review%20RLS%20-%20p36.webp" width="720" alt="R41 Renal Gross Specimen Review RLS - p36">
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 36*
+>
+> <img src="../../../Renal/Other/Media/R41/R41%20Renal%20Gross%20Specimen%20Review%20RLS%20-%20p11.webp" width="720" alt="R41 Renal Gross Specimen Review RLS - p11">
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 11*
+
 ## Emphasized Exam Content
 
 - No explicit lecturer exam-priority statement was identified

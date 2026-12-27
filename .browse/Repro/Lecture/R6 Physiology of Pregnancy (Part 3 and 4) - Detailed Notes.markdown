@@ -88,7 +88,7 @@
     - Estrogen stimulates PG production
     - Estrogen upregulates oxytocin receptor and PG receptor expression
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R6/Hormone%20Levels%20Across%20Pregnancy%20to%20Parturition%20-%20Diagram.webp" width="560" alt="Hormone Levels Across Pregnancy to Parturition - Diagram">
 
 *Lecture Slides Photos, R6 · hCG, estrogens, and progesterone across pregnancy to parturition, RLS p. 1*
 
@@ -148,7 +148,7 @@
     - It shows fetus, placenta, hypothalamus and CRH, fetal pituitary, ACTH, fetal adrenal gland, cortisol, DHEA-S, and estrogens and progesterone
     - The source slide clips the right edge of this picture
 
-<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R5/Fetal%20Hypothalamic%20Pituitary%20Adrenal%20Axis%20-%20Diagram.webp" width="480" alt="Fetal Hypothalamic Pituitary Adrenal Axis - Diagram">
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R6/Fetal%20Hypothalamic%20Pituitary%20Adrenal%20Axis%20-%20Diagram.webp" width="480" alt="Fetal Hypothalamic Pituitary Adrenal Axis - Diagram">
 
 *Lecture Slides Photos, R6 · Fetal hypothalamic–pituitary–adrenal axis, RLS p. 2, the source slide clips the right edge*
 
@@ -162,7 +162,7 @@
     - The posterior pituitary releases more oxytocin, which enhances contraction
     - Stronger contraction stretches the cervix further, and the cycle repeats until the baby comes out
 
-<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R5/Cervical%20Stretch%20Oxytocin%20Positive%20Feedback%20-%20Diagram.webp" width="520" alt="Cervical Stretch Oxytocin Positive Feedback - Diagram">
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R6/Cervical%20Stretch%20Oxytocin%20Positive%20Feedback%20-%20Diagram.webp" width="520" alt="Cervical Stretch Oxytocin Positive Feedback - Diagram">
 
 *Lecture Slides Photos, R6 · Cervical stretch and oxytocin positive feedback, RLS p. 3*
 
@@ -182,7 +182,7 @@
 - The hormones potentiate one another to create a positive feedback cycle, and increased mechanical force intensifies it
     - The two systemic factors combined lead to completion of parturition
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R6/Hormones%20of%20the%20posterior%20pituitary%20gland%20-%20Table.webp" width="620" alt="Hormones of the posterior pituitary gland - Table">
 
 *3rd Party, R6 · Table · Hormones of the posterior pituitary gland, the antidiuretic hormone row is outside this lecture*
 
@@ -220,7 +220,7 @@ flowchart TD
     - Clinical stages less accurately reflect the hormonal changes in each stage
     - The phase of parturition describes the major hormonal changes and correlates them with the clinical observations
 
-<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R5/Phases%20of%20Parturition%20and%20Stages%20of%20Labor%20full%20slide%20-%20Diagram.webp" width="700" alt="Phases of Parturition and Stages of Labor full slide - Diagram">
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R6/Phases%20of%20Parturition%20and%20Stages%20of%20Labor%20full%20slide%20-%20Diagram.webp" width="700" alt="Phases of Parturition and Stages of Labor full slide - Diagram">
 
 *Lecture Slides Photos, R6 · Phases of parturition and stages of labor, RLS p. 4*
 
@@ -300,7 +300,7 @@ flowchart TD
     - **Clinical stage 2** is delivery of the baby
     - **Clinical stage 3** is delivery of the placenta
 
-<img src="../../../Repro/Other/Media/3rd%20Party/R5/Cervical%20effacement%20%26%20dilation%20-%20Diagram.webp" width="520" alt="Cervical effacement & dilation - Diagram">
+<img src="../../../Repro/Other/Media/3rd%20Party/R6/Cervical%20effacement%20%26%20dilation%20-%20Diagram.webp" width="520" alt="Cervical effacement & dilation - Diagram">
 
 *3rd Party, R6 · Diagram · Cervical effacement and dilation, the centimeter values are outside this lecture*
 
@@ -348,7 +348,7 @@ flowchart TD
     - Estrogen and progesterone block the action of prolactin in the breasts
     - Prolactin inhibitory hormone (PIH), which is hypothalamus-derived dopamine, also holds prolactin action down
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R6/Hormones%20of%20Pregnancy%20Graph%20-%20Diagram.webp" width="480" alt="Hormones of Pregnancy Graph - Diagram">
 
 *Lecture Slides Photos, R6 · Hormones of pregnancy with HCG, prolactin, progesterone, and estriol, RLS p. 9*
 
@@ -362,7 +362,7 @@ flowchart TD
     - The Lecture Slides annotation says rising prolactin in pregnancy does not give substantial milk secretion because elevated estrogen and progesterone inhibit prolactin's effects on the breast
     - Their decline after placental delivery allows prolactin to stimulate lactation
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R6/Hormonal%20changes%20in%20pregnancy%20-%20Diagram.webp" width="420" alt="Hormonal changes in pregnancy - Diagram">
 
 *3rd Party, R6 · Diagram · Hormonal changes in pregnancy*
 
@@ -398,7 +398,7 @@ flowchart TD
     - **Myoepithelial cells** (contractile cells) cover the outside of the alveolus and carry oxytocin receptors, so they are the oxytocin targets
         - They contract like smooth muscle to eject milk from the lumen into the ductule and duct system, which is **milk let-down**
 
-<img src="../../../Repro/Other/Media/3rd%20Party/R5/Milk%20production%20-%20Diagram.webp" width="640" alt="Milk production - Diagram">
+<img src="../../../Repro/Other/Media/3rd%20Party/R6/Milk%20production%20-%20Diagram.webp" width="640" alt="Milk production - Diagram">
 
 *3rd Party, R6 · Diagram · Milk production*
 
@@ -414,7 +414,7 @@ flowchart TD
     - **Oxytocin is responsible for milk ejection (let-down)** from the alveolar lumen to the ductule by contracting myoepithelial cells that carry oxytocin receptors
     - **Baby suckling connects the two and starts a positive feedback loop** by sending a neurogenic signal that raises pituitary release of prolactin and oxytocin during nursing
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R6/Lactation%20table%20-%20Diagram.webp" width="620" alt="Lactation table - Diagram">
 
 *3rd Party, R6 · Table · Lactation, adds breast milk detail beyond R6*
 
@@ -471,7 +471,7 @@ flowchart TD
     - After several months, especially when the mother nurses only some of the time, the inhibition on the hypothalamus declines
     - GnRH release returns, followed by pituitary FSH and LH, and the cycle restarts even though nursing continues
 
-<img src="../../../Repro/Other/Media/3rd%20Party/R3/Prolactin%20%26%20amenorrhea%20-%20Diagram.webp" width="420" alt="Prolactin & amenorrhea - Diagram">
+<img src="../../../Repro/Other/Media/3rd%20Party/R6/Prolactin%20%26%20amenorrhea%20-%20Diagram.webp" width="420" alt="Prolactin & amenorrhea - Diagram">
 
 *3rd Party, R6 · Diagram · Prolactin and amenorrhea*
 
@@ -486,7 +486,7 @@ flowchart TD
     - If prolactin inhibition predominates, milk production is mainly inhibited
     - If oxytocin release is inhibited, milk ejection is inhibited
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Pearls/R6/Stress%20and%20lactation%20-%20Lecture%20Pearl.webp" width="620" alt="Stress and lactation - Lecture Pearl">
 
 *Lecture-derived clinical pearl, R6 · Stress and lactation · RLS p. 11; transcript p. 6*
 

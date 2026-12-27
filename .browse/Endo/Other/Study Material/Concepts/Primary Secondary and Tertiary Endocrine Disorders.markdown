@@ -16,7 +16,7 @@
 - **Tertiary disease is a problem where the signal comes from another hormone, such as hypothalamic TRH driving pituitary TSH**
 - **The key to diagnosis is whether the gland's hormonal response fits the signals that control it**
 
-*(figure not included in the shared copy: 800)*
+<img src="../../../../../Endo/Other/Media/Concept%20Diagrams/Levels%20of%20Endocrine%20Dysfunction.excalidraw.svg" width="800" alt="Levels of Endocrine Dysfunction.excalidraw">
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 

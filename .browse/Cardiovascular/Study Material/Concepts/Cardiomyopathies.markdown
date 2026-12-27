@@ -15,7 +15,7 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
   blocker or non-DHP calcium-channel blocker, then disopyramide/mavacamten, then septal reduction if
   symptoms persist. Avoid dehydration and high-dose diuresis that aggravate obstruction.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c37-slide-40.webp" width="1400" alt="clinical-c37-slide-40">
 *C37 professor slide — stepwise management of symptomatic obstructive HCM with a 70-mm Hg gradient.*
 
 ## Cardio Pictures visual atlas
@@ -25,78 +25,78 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Management%20of%20hypertrophic%20cardiomyopathy.webp" width="900" alt="Management of hypertrophic cardiomyopathy">
 *Management of hypertrophic cardiomyopathy.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Distinguishing%20hypertrophic%20cardiomyopathy%20from%20athlete%27s%20heart.webp" width="900" alt="Distinguishing hypertrophic cardiomyopathy from athlete's heart">
 *Distinguishing hypertrophic cardiomyopathy from athlete's heart.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Chagas%20disease%20histology.webp" width="900" alt="Chagas disease histology">
 *Chagas disease histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertrophic%20cardiomyopathy%20gross%20view.webp" width="900" alt="Hypertrophic cardiomyopathy gross view">
 *Hypertrophic cardiomyopathy gross view.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Chagas%20Disease.webp" width="900" alt="Chagas Disease">
 *Chagas Disease.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Myocarditis%20histology.webp" width="900" alt="Myocarditis histology">
 *Myocarditis histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertrophic%20cardiomyopathy%20stain%20histology.webp" width="900" alt="Hypertrophic cardiomyopathy stain histology">
 *Hypertrophic cardiomyopathy stain histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertrophic%20cardiomyopathy.webp" width="900" alt="Hypertrophic cardiomyopathy">
 *Hypertrophic cardiomyopathy.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Amyloid%20histology%20.webp" width="900" alt="Amyloid histology ">
 *Amyloid histology .*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Effect%20of%20maneuvers%20on%20hypertrophic%20cardiomyopathy.webp" width="900" alt="Effect of maneuvers on hypertrophic cardiomyopathy">
 *Effect of maneuvers on hypertrophic cardiomyopathy.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Dilated%20cardiomyopathy%20gross%20view.webp" width="900" alt="Dilated cardiomyopathy gross view">
 *Dilated cardiomyopathy gross view.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Causes%20of%20myocarditis.webp" width="900" alt="Causes of myocarditis">
 *Causes of myocarditis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Physical%20examination%20features%20of%20LVOT%20obstruction%20due%20to%20aortic%20stenosis%20%26%20ypertrophic%20cardiomyopathy.webp" width="900" alt="Physical examination features of LVOT obstruction due to aortic stenosis & ypertrophic cardiomyopathy">
 *Physical examination features of LVOT obstruction due to aortic stenosis & hypertrophic cardiomyopathy.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Dilated%20cardiomyopathy.webp" width="900" alt="Dilated cardiomyopathy">
 *Dilated cardiomyopathy.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertrophic%20cardiomyopathy%20EKG.webp" width="900" alt="Hypertrophic cardiomyopathy EKG">
 *Hypertrophic cardiomyopathy EKG.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Trypanosoma%20cruzi%20stain.webp" width="900" alt="Trypanosoma cruzi stain">
 *Trypanosoma cruzi stain.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertrophic%20cardiomyopathy%20vs%20normal%20histology.webp" width="900" alt="Hypertrophic cardiomyopathy vs normal histology">
 *Hypertrophic cardiomyopathy vs normal histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Takotsubo%20Cardiomyopathy.webp" width="900" alt="Takotsubo Cardiomyopathy">
 *Takotsubo Cardiomyopathy.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Restrictive%20cardiomyopathy%20vs%20constrictive%20pericarditis.webp" width="900" alt="Restrictive cardiomyopathy vs constrictive pericarditis">
 *Restrictive cardiomyopathy vs constrictive pericarditis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Myocarditis.webp" width="900" alt="Myocarditis">
 *Myocarditis causes, presentation, and major complications.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Nonischemic%20Cardiomyopathy%20EKG.webp" width="900" alt="Nonischemic Cardiomyopathy EKG">
 *Tachycardia-mediated cardiomyopathy as a reversible nonischemic cause of systolic dysfunction.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Differential%20diagnosis%20of%20major%20cardiomyopathies.webp" width="900" alt="Differential diagnosis of major cardiomyopathies">
 *Supplemental reference — Differential diagnosis of major cardiomyopathies.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20cardiomyopathies.webp" width="900" alt="Overview of cardiomyopathies">
 *Course-aligned supplemental visual — Overview of cardiomyopathies.*
 
 ## Supplemental EKG description card
 
-*(figure not included in the shared copy: 500)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertrophic%20cardiomyopathy%20EKG%20description.webp" width="500" alt="Hypertrophic cardiomyopathy EKG description">
 *Supplemental HCM description card; diagnosis remains multimodal and the professor/material-based LVH plus repolarization framework remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -107,10 +107,10 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20sarcoidosis.webp" width="900" alt="Cardiac sarcoidosis">
 *Supplemental Cardio Picture: Cardiac sarcoidosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Takotsubo%20cardiomyopathy%20%28text%20extract%29.webp" width="900" alt="Takotsubo cardiomyopathy (text extract)">
 *Supplemental Cardio Picture: Takotsubo cardiomyopathy (text extract).*
 
 <!-- cardio-pictures-2026-08-12:end -->

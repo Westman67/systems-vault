@@ -107,3 +107,23 @@ Clinical practice reverses classroom learning: physicians work backward from **p
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Immunology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Immunology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Immunology/Other/Media/IM8/ID%26HD%2030%20-%20Inflammation%20%26%20Repair%20CS%20-%20p61.webp" width="720" alt="ID&HD 30 - Inflammation & Repair CS - p61">
+> *ID&HD 30 - Inflammation & Repair CS.pdf, PDF p. 61*
+>
+> <img src="../../../Immunology/Other/Media/IM8/ID%26HD%2030%20-%20Inflammation%20%26%20Repair%20CS%20-%20p63.webp" width="720" alt="ID&HD 30 - Inflammation & Repair CS - p63">
+> *ID&HD 30 - Inflammation & Repair CS.pdf, PDF p. 63*
+>
+> <img src="../../../Immunology/Other/Media/IM8/ID%26HD%2030%20-%20Inflammation%20%26%20Repair%20CS%20-%20p60.webp" width="720" alt="ID&HD 30 - Inflammation & Repair CS - p60">
+> *ID&HD 30 - Inflammation & Repair CS.pdf, PDF p. 60*
+>
+> <img src="../../../Immunology/Other/Media/IM8/ID%26HD%2030%20-%20Inflammation%20%26%20Repair%20CS%20-%20p22.webp" width="720" alt="ID&HD 30 - Inflammation & Repair CS - p22">
+> *ID&HD 30 - Inflammation & Repair CS.pdf, PDF p. 22*
+>
+> <img src="../../../Immunology/Other/Media/IM8/ID%26HD%2030%20-%20Inflammation%20%26%20Repair%20CS%20-%20p54.webp" width="720" alt="ID&HD 30 - Inflammation & Repair CS - p54">
+> *ID&HD 30 - Inflammation & Repair CS.pdf, PDF p. 54*

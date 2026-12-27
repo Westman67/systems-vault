@@ -147,6 +147,26 @@
 - It recommends postnatal ultrasound in 24–48 hours, with targeted VCUG for reflux/PUV or diuretic renography for UPJ concern · bilateral disease, ureter/bladder dilatation, renal impairment, infection, or oligohydramnios escalate evaluation
 - Again, use these as lecture teaching rather than current management directions. (RLS pp. 39–40 · congenital transcript p. 8 · Atlas p. 19)
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R22/R22%20Renal%20Pathology%20-%20Cystic%20Diseases%20%26%20Congenital%20Anomalies%20%28Pathology%29%20RLS%20-%20p33.webp" width="720" alt="R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p33">
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 33*
+>
+> <img src="../../../Renal/Other/Media/R22/R22%20Renal%20Pathology%20-%20Cystic%20Diseases%20%26%20Congenital%20Anomalies%20%28Pathology%29%20RLS%20-%20p2.webp" width="720" alt="R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p2">
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 2*
+>
+> <img src="../../../Renal/Other/Media/R22/R22%20Renal%20Pathology%20-%20Cystic%20Diseases%20%26%20Congenital%20Anomalies%20%28Pathology%29%20RLS%20-%20p30.webp" width="720" alt="R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p30">
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 30*
+>
+> <img src="../../../Renal/Other/Media/R22/R22%20Renal%20Pathology%20-%20Cystic%20Diseases%20%26%20Congenital%20Anomalies%20%28Pathology%29%20RLS%20-%20p5.webp" width="720" alt="R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p5">
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 5*
+>
+> <img src="../../../Renal/Other/Media/R22/R22%20Renal%20Pathology%20-%20Cystic%20Diseases%20%26%20Congenital%20Anomalies%20%28Pathology%29%20RLS%20-%20p4.webp" width="720" alt="R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p4">
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 4*
+
 ## Emphasized Exam Content
 
 - The congenital lecturer explicitly calls the 30–50% childhood replacement-therapy CAKUT contribution important to know, particularly for longitudinal pediatric-to-adult care. (Congenital transcript p. 1) <!-- emphasis-id:R22-EMPH-01 -->
@@ -160,3 +180,10 @@
 ## Related
 
 - [R20 interstitial disease](R20%20Interstitial%20Diseases%20%28Pathology%29%20-%20Detailed%20Notes.markdown) · [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Integration](../Study%20Material/Integration/From%20Vesicoureteral%20Reflux%20to%20Renal%20Scarring.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**
+>
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Pediatric VUR workup and prognosis:** children under age 2 with a febrile UTI warrant renal and bladder ultrasound first, followed by voiding cystourethrogram (VCUG) if abnormal. Roughly 80% of low-grade VUR resolves spontaneously versus only ~12% of high-grade VUR. *(FA CPR Renal p.71, FA Cases Renal p.68)*

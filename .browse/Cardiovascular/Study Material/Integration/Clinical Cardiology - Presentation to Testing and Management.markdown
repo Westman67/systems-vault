@@ -50,7 +50,7 @@
 | Peripheral pulses/ABI | Arterial flow limitation and pressure transmission | A vascular exam does not replace anatomic imaging when intervention is considered |
 | Edema/orthopnea | Elevated hydrostatic/filling-pressure context | Edema is not specific to left-sided systolic failure |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20auscultatory%20locations.webp" width="900" alt="Cardiac auscultatory locations">
 *Supplemental Cardio Pictures map of auscultatory locations.*
 
 ## Hemodynamic profiles: treat the pattern, not one number
@@ -63,7 +63,7 @@
 | Low pressure + malperfusion | Shock physiology | Stabilize perfusion and identify the pump, rhythm or structural cause urgently |
 | Large wedge V wave | Marked systolic LA pressure transmission in the supplied MR case | A waveform abnormality can identify a structural mechanism behind “low output” |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pulmonary%20artery%20Catheter%20Waveform.webp" width="900" alt="Pulmonary artery Catheter Waveform">
 *Supplemental Cardio Pictures sequence of right-heart catheter waveforms.*
 
 ## Chest pain: separate four clinical questions
@@ -76,7 +76,7 @@
 Use [Ischemic Heart Disease - Supply Demand to Reperfusion](Ischemic%20Heart%20Disease%20-%20Supply%20Demand%20to%20Reperfusion.markdown) for the causal chain and
 [Antithrombotic Therapy - Clot Biology to Drug Target and Reversal](Antithrombotic%20Therapy%20-%20Clot%20Biology%20to%20Drug%20Target%20and%20Reversal.markdown) for clot-target decisions.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Normal%20Cardiac%20X-Ray%20Points.webp" width="900" alt="Normal Cardiac X-Ray Points">
 *Supplemental Cardio Pictures chest-radiograph orientation; radiography is one structural clue, not a complete hemodynamic diagnosis.*
 
 ## Pericardial disease: distinguish inflammation, fluid and external constraint
@@ -95,19 +95,19 @@ constraint → lower stroke volume/output → compensatory venous pressure rise*
 effusion can therefore cause tamponade while a much larger slowly accumulating effusion may initially
 remain tolerated.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c38-slide-26.webp" width="1400" alt="clinical-c38-slide-26">
 *C38 professor RLS figure — diffuse pericarditis ECG changes compared with regional infarction.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c38-slide-22.webp" width="1400" alt="clinical-c38-slide-22">
 *C38 professor RLS figure — pressure-volume behavior explains why accumulation rate dominates tamponade risk.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c38-slide-33.webp" width="1400" alt="clinical-c38-slide-33">
 *C38 professor RLS figure — JVP waveform distinctions across normal, tamponade and constriction.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c38-slide-35.webp" width="1400" alt="clinical-c38-slide-35">
 *C38 professor RLS figure — ventricular interdependence during inspiration produces pulsus paradoxus.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20tamponade.webp" width="900" alt="Cardiac tamponade">
 *Supplemental Cardio Pictures summary; the C38 professor figures above remain first-line.*
 
 > [!NOTE]
@@ -115,10 +115,10 @@ remain tolerated.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Characteristics%20of%20cardiac%20tamponade.webp" width="900" alt="Characteristics of cardiac tamponade">
 *Supplemental Cardio Picture — Characteristics of cardiac tamponade.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20tamponade%20JVP%20waveform.webp" width="900" alt="Cardiac tamponade JVP waveform">
 *Supplemental Cardio Picture — Cardiac tamponade JVP waveform.*
 
 ## Acute aortic syndrome: anatomy changes the endpoint
@@ -133,10 +133,10 @@ structural intervention in one decision path:
 | What should be controlled first? | Both heart rate and pressure drive propagation | IV beta blocker **before** vasodilator to avoid reflex tachycardia |
 | Is this chronic aneurysm rather than acute dissection? | Size, growth rate, inherited/bicuspid substrate and need for concurrent AVR | Serial TTE/CTA/MRA or elective repair at the C37 course thresholds |
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c37-slide-07.webp" width="1400" alt="clinical-c37-slide-07">
 *C37 professor slide — Stanford and DeBakey anatomy; the lecture's retrieval rule is A = ascending.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c37-slide-10.webp" width="1400" alt="clinical-c37-slide-10">
 *C37 professor slide — the acute management split and the source-specific aneurysm thresholds.*
 
 The first C37 case then tests a critical distinction: severe abdominal pain after catheterization
@@ -179,10 +179,10 @@ plan. See C37.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pacemaker%20types%20overview.webp" width="900" alt="Pacemaker types overview">
 *Supplemental Cardio Picture — Pacemaker types overview.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Indications%20for%20implantable%20cardioverter-defibrillator%20placement.webp" width="900" alt="Indications for implantable cardioverter-defibrillator placement">
 *Supplemental Cardio Picture — Indications for implantable cardioverter-defibrillator placement.*
 
 ## Valve disease: anatomy, hemodynamics and timing
@@ -211,13 +211,13 @@ repair/replacement/TAVR decision**
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hemodynamic%20effects%20of%20common%20congenital%20heart%20defects.webp" width="900" alt="Hemodynamic effects of common congenital heart defects">
 *Supplemental Cardio Picture — Hemodynamic effects of common congenital heart defects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Tet%20spell%20in%20TOF%20-%20Knee-to-chest%20positioning.webp" width="900" alt="Tet spell in TOF - Knee-to-chest positioning">
 *Supplemental Cardio Picture — Tet spell in TOF - Knee-to-chest positioning.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Parallel%20circulation%20in%20transposition%20of%20the%20great%20arteries.webp" width="900" alt="Parallel circulation in transposition of the great arteries">
 *Supplemental Cardio Picture — Parallel circulation in transposition of the great arteries.*
 
 ## Framework differences and limits
@@ -248,43 +248,43 @@ repair/replacement/TAVR decision**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Auscultation%20of%20the%20heart.webp" width="900" alt="Auscultation of the heart">
 *Auscultation locations and associated lesions.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Manuever%20effects.webp" width="900" alt="Manuever effects">
 *Maneuver-driven murmur changes.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20Failure%20Signs.webp" width="900" alt="Heart Failure Signs">
 *Forward-failure bedside findings.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Normal%20resting%20cardiac%20pressures.webp" width="900" alt="Normal resting cardiac pressures">
 *Normal invasive pressure reference.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Classification%20of%20acute%20heart%20failure.webp" width="900" alt="Classification of acute heart failure">
 *Course-aligned supplemental visual — Classification of acute heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Classification%20of%20shock.webp" width="900" alt="Classification of shock">
 *Course-aligned supplemental visual — Classification of shock.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Clinical%20features%20of%20infective%20endocarditis.webp" width="900" alt="Clinical features of infective endocarditis">
 *Course-aligned supplemental visual — Clinical features of infective endocarditis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Clinical%20features%20of%20shock.webp" width="900" alt="Clinical features of shock">
 *Course-aligned supplemental visual — Clinical features of shock.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Features%20of%20arterial%2C%20venous%2C%20and%20neuropathic%20ulcers.webp" width="900" alt="Features of arterial, venous, and neuropathic ulcers">
 *Course-aligned supplemental visual — Features of arterial, venous, and neuropathic ulcers.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Management%20of%20cardiogenic%20shock.webp" width="900" alt="Management of cardiogenic shock">
 *Course-aligned supplemental visual — Management of cardiogenic shock.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20prosthetic%20heart%20valve%20replacement%20options.webp" width="900" alt="Overview of prosthetic heart valve replacement options">
 *Supplemental reference — Overview of prosthetic heart valve replacement options.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Palpation%20of%20the%20arterial%20pulse.webp" width="900" alt="Palpation of the arterial pulse">
 *Course-aligned supplemental visual — Palpation of the arterial pulse.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Typical%20hemodynamic%20parameters%20of%20types%20of%20shock.webp" width="900" alt="Typical hemodynamic parameters of types of shock">
 *Course-aligned supplemental visual — Typical hemodynamic parameters of types of shock.*
 
 ## Retrieval prompts

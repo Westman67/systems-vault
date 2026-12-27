@@ -97,7 +97,7 @@ Several conditions lower GnRH secretion and therefore LH and FSH, which halts ov
 
 **3rd Party visuals**
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Drugs%20influencing%20the%20function%20of%20the%20hypothalamic-pituitary-gonadal-axis%20-%20Diagram.webp" width="640" alt="Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram">
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis*
 
@@ -242,7 +242,7 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 *3rd Party, R5 · Table · Differences of sex development*
 
-*(figure not included in the shared copy: 360)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Androgen%20insensitivity%20syndrome%20-%20Diagram.webp" width="360" alt="Androgen insensitivity syndrome - Diagram">
 
 *3rd Party, R5 · Diagram · Androgen insensitivity syndrome*
 
@@ -250,7 +250,7 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 *3rd Party, R5 · Table · Development of external genitalia*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Genital%20development%20-%20Diagram.webp" width="420" alt="Genital development - Diagram">
 
 *3rd Party, R5 · Diagram · Genital development*
 
@@ -494,7 +494,7 @@ Falling estrogen acts on the hypothalamus, genital tract, bone, and CNS, and it 
 
 **3rd Party visuals**
 
-*(figure not included in the shared copy: 500)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Menopausal%20changes%20due%20to%20decreased%20estrogen%20-%20Diagram.webp" width="500" alt="Menopausal changes due to decreased estrogen - Diagram">
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
@@ -1152,7 +1152,7 @@ R17 adds that p57 is lost in complete mole and retained in partial mole, that a 
 
 **3rd Party visuals**
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R7/Types%20of%20neonatal%20jaundice.webp" width="620" alt="Types of neonatal jaundice">
 
 *3rd Party, R7 · Table · Types of neonatal jaundice*
 

@@ -13,7 +13,7 @@ determines which pharmacologic mechanism is most useful.
 C29 maps the Fredrickson phenotypes to LDL- versus triglyceride-directed therapy and uses the LDL
 receptor as the common endpoint linking statins, ezetimibe, bile-acid sequestrants, and PCSK9 blockade.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/cvpharm-c29-slide-03.webp" width="1400" alt="cvpharm-c29-slide-03">
 *Lipoprotein origin, processing, and receptor-mediated clearance.*
 
 ## In Clinical Cardiology
@@ -28,7 +28,7 @@ and escalation beyond statins.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Secondary%20causes%20of%20dyslipidemia.webp" width="900" alt="Secondary causes of dyslipidemia">
 *Course-aligned supplemental visual — Secondary causes of dyslipidemia.*
 
 
@@ -40,16 +40,16 @@ and escalation beyond statins.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Common%20patterns%20of%20dyslipidemias%20%26%20their%20causes.webp" width="900" alt="Common patterns of dyslipidemias & their causes">
 *Supplemental Cardio Picture: Common patterns of dyslipidemias & their causes.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Important%20inherited%20hyperlipoproteinemias.webp" width="900" alt="Important inherited hyperlipoproteinemias">
 *Supplemental Cardio Picture: Important inherited hyperlipoproteinemias.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Lipoprotein%20lipase.webp" width="900" alt="Lipoprotein lipase">
 *Supplemental Cardio Picture: Lipoprotein lipase.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Lipoproteins.webp" width="900" alt="Lipoproteins">
 *Supplemental Cardio Picture: Lipoproteins.*
 
 <!-- cardio-pictures-2026-08-12:end -->

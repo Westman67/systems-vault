@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 690" width="1080" height="690" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+<rect width="1080" height="690" fill="#ffffff"/>
+<text x="38" y="54.0" fill="#172033" font-size="30" font-weight="bold" text-anchor="start">Thyroid nodule: which test answers which question?</text>
+<text x="40" y="82.0" fill="#475569" font-size="16" font-weight="normal" text-anchor="start">Keep initial evaluation, tissue diagnosis, and follow-up separate.</text>
+<rect x="365" y="115" width="350" height="78" rx="14" fill="#e9f2ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="383" y="160.75" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">History/exam + TSH + ultrasound</text>
+<rect x="65" y="270" width="280" height="118" rx="14" fill="#fff5da" stroke="#d99716" stroke-width="2"/>
+<text x="83" y="313.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Low TSH</text>
+<text x="83" y="335.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Radionuclide scan</text>
+<text x="83" y="358.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Hot nodule: rarely malignant</text>
+<rect x="400" y="270" width="280" height="118" rx="14" fill="#eaf8ef" stroke="#23a55a" stroke-width="2"/>
+<text x="418" y="313.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Suspicious ultrasound</text>
+<text x="418" y="335.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">FNA if indicated</text>
+<text x="418" y="358.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Bethesda cytology</text>
+<rect x="735" y="270" width="280" height="118" rx="14" fill="#fff0ef" stroke="#df6a62" stroke-width="2"/>
+<text x="753" y="313.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">FNA limitation</text>
+<text x="753" y="335.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Cannot establish capsular</text>
+<text x="753" y="358.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">or vascular invasion</text>
+<rect x="95" y="485" width="410" height="108" rx="14" fill="#f6f8fb" stroke="#9aa8b8" stroke-width="2"/>
+<text x="113" y="534.5" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Staging after diagnosis</text>
+<text x="113" y="557.0" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">AJCC: mortality  •  ATA: recurrence</text>
+<rect x="575" y="485" width="410" height="108" rx="14" fill="#f6f8fb" stroke="#9aa8b8" stroke-width="2"/>
+<text x="593" y="523.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Surveillance after treatment</text>
+<text x="593" y="545.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Differentiated: Tg + anti-Tg</text>
+<text x="593" y="568.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Medullary: calcitonin + CEA</text>
+<line x1="470" y1="193" x2="205" y2="270" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="540" y1="193" x2="540" y2="270" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="680" y1="330" x2="735" y2="330" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="540" y1="388" x2="300" y2="485" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="505" y1="539" x2="575" y2="539" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="40" y="662.0" fill="#475569" font-size="14" font-weight="normal" text-anchor="start">Source: Thyroid Nodule Work-up and Thyroid Cancer Staging concept note.</text>
+</svg>

@@ -27,7 +27,7 @@ Acute neurologic catastrophes collapse cardiopulmonary function—and systemic c
 
 ## 2. Monro–Kellie Doctrine, ICP Waveforms & Cerebral Autoregulation
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Coronal-brain.webp" width="740" alt="Coronal-brain">
 
 *Coronal brain relationships governing neurocritical monitoring and herniation: lateral ventricles (EVD target leveled at tragus), cingulate gyrus below the falx (subfalcine herniation), and medial temporal uncus (lateral transtentorial CN III compression).*
 

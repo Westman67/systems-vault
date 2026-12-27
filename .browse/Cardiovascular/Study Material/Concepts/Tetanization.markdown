@@ -22,7 +22,7 @@ instead. The refractory period itself is developed in the electrophysiology modu
 Being able to sketch the AP-versus-twitch timing and explain from it why the heart cannot tetanize is
 an explicit handout objective.
 
-*(figure not included in the shared copy: elec-refractory-period.webp)*
+<img src="../../../../Cardiovascular/Other/Media/elec-refractory-period.webp" alt="elec-refractory-period">
 *The long refractory period that keeps cardiac muscle from tetanizing.*
 
 ## Appears in

@@ -106,10 +106,10 @@ elastin-poor wall must stretch and compliance **falls sharply** (ΔP: 0→10 mmH
 > very different compliance if starting volumes differ.
 
 
-*(figure not included in the shared copy: hemo-compliance-pulse-pressure.webp)*
+<img src="../../../../Cardiovascular/Other/Media/hemo-compliance-pulse-pressure.webp" alt="hemo-compliance-pulse-pressure">
 *Low compliance widens pulse pressure for the same stroke volume.*
 
-*(figure not included in the shared copy: Physiologic age CV changes.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Physiologic%20age%20CV%20changes.webp" alt="Physiologic age CV changes">
 *Age-related aortic stiffening — the structural basis of falling compliance.*
 
 ## Retrieval prompts

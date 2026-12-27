@@ -8,7 +8,7 @@ Ventriculoarterial discordance connects the RV to the aorta and the LV to the pu
 creating **parallel** rather than serial circuits. Survival requires mixing through an ASD/PFO, PDA,
 and/or VSD.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-088.webp" width="1400" alt="clinical-c39-slide-088">
 *C39 professor figure: parallel D-TGA circulations.*
 
 High-yield newborn pattern: severe first-day cyanosis, little/no murmur, poor hyperoxia response,
@@ -16,7 +16,7 @@ normal-sized heart with a narrow mediastinal “egg-on-a-string” appearance. M
 PGE₁; perform balloon atrial septostomy if atrial mixing is inadequate; definitive treatment is an
 arterial switch with coronary reimplantation.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-100.webp" width="1400" alt="clinical-c39-slide-100">
 *C39 professor arterial-switch reconstruction.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -27,25 +27,25 @@ arterial switch with coronary reimplantation.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Intracardiac%20shunt%20in%20the%20transposition%20of%20the%20great%20vessels.webp" width="900" alt="Intracardiac shunt in the transposition of the great vessels">
 *Supplemental Cardio Picture: Intracardiac shunt in the transposition of the great vessels.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Parallel%20circulation%20in%20transposition%20of%20the%20great%20arteries.webp" width="900" alt="Parallel circulation in transposition of the great arteries">
 *Supplemental Cardio Picture: Parallel circulation in transposition of the great arteries.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Transposition%20of%20the%20great%20arteries%20%282%29.webp" width="900" alt="Transposition of the great arteries (2)">
 *Supplemental Cardio Picture: Transposition of the great arteries (2).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Transposition%20of%20the%20great%20arteries%20%283%29.webp" width="900" alt="Transposition of the great arteries (3)">
 *Supplemental Cardio Picture: Transposition of the great arteries (3).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Transposition%20of%20the%20great%20arteries.webp" width="900" alt="Transposition of the great arteries">
 *Supplemental Cardio Picture: Transposition of the great arteries.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Transposition%20of%20the%20great%20vessels%20%28TGV%29.webp" width="900" alt="Transposition of the great vessels (TGV)">
 *Supplemental Cardio Picture: Transposition of the great vessels (TGV).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Transposition%20of%20the%20great%20vessels.webp" width="900" alt="Transposition of the great vessels">
 *Supplemental Cardio Picture: Transposition of the great vessels.*
 
 <!-- cardio-pictures-2026-08-12:end -->

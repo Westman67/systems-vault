@@ -81,3 +81,23 @@ Daily 9-month isoniazid (**`9H`**, `270` doses) cuts progression by `~80%` (plat
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB11/ID%26HD%2057%20-%20Chemotherapy%20of%20Mycobacterial%20Diseases%20Discussion%20-%20p15.webp" width="720" alt="ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p15">
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 15*
+>
+> <img src="../../../Microbiology/Other/Media/MB11/ID%26HD%2057%20-%20Chemotherapy%20of%20Mycobacterial%20Diseases%20Discussion%20-%20p7.webp" width="720" alt="ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p7">
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 7*
+>
+> <img src="../../../Microbiology/Other/Media/MB11/ID%26HD%2057%20-%20Chemotherapy%20of%20Mycobacterial%20Diseases%20Discussion%20-%20p10.webp" width="720" alt="ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p10">
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 10*
+>
+> <img src="../../../Microbiology/Other/Media/MB11/ID%26HD%2057%20-%20Chemotherapy%20of%20Mycobacterial%20Diseases%20Discussion%20-%20p14.webp" width="720" alt="ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p14">
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 14*
+>
+> <img src="../../../Microbiology/Other/Media/MB11/ID%26HD%2057%20-%20Chemotherapy%20of%20Mycobacterial%20Diseases%20Discussion%20-%20p11.webp" width="720" alt="ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p11">
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 11*

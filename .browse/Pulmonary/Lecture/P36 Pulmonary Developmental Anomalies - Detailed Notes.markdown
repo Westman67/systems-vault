@@ -240,7 +240,7 @@ flowchart LR
     G --> H[Right-ventricular dysfunction]
 ```
 
-*Rendered PNG: *(figure not included in the shared copy: Congenital diaphragmatic hernia physiology flow)**
+*Rendered PNG: [Congenital diaphragmatic hernia physiology flow](../../../Pulmonary/Study%20Material/Diagrams/Congenital%20Diaphragmatic%20Hernia%20Physiology%20Flow.webp)*
 
 Clinical clues are severe neonatal respiratory distress and cyanosis, bowel loops in the chest, an enteric tube curling into the thorax, reduced abdominal gas, and a **scaphoid abdomen** from loss of abdominal contents. CPAM and diaphragmatic eventration/paralysis are important imaging differentials. After surgical reduction, a very lucent ipsilateral hemithorax may temporarily reflect **ex vacuo space** before the hypoplastic lung expands rather than a new pneumothorax.
 
@@ -281,6 +281,137 @@ Pectus carinatum is outward displacement of the sternum/ribs (“pigeon breast�
 
 Causes include post-surgical or post-traumatic malunion, congenital premature fusion, and most commonly idiopathic onset during growth spurts. CXR evaluates scoliosis; echocardiography assesses cardiac effects. Bracing applies sustained pressure to remodel the chest wall. Rarely, a Ravitch procedure removes abnormal costal cartilage, repositions the sternum, and may use temporary bar support.
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Stages%20of%20lung%20development%20-%20RLS%20p5.webp" width="720" alt="Stages of lung development - RLS p5">
+> *P36 RLS, PDF p. 5 · Stages of lung development*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pulmonary%20agenesis%2C%20aplasia%2C%20and%20hypoplasia%20-%20RLS%20p13.webp" width="720" alt="Pulmonary agenesis, aplasia, and hypoplasia - RLS p13">
+> *P36 RLS, PDF p. 13 · Pulmonary agenesis, aplasia, and hypoplasia*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Right%20pulmonary%20agenesis%20with%20compensatory%20left-lung%20hyperinflation%20-%20RLS%20p14.webp" width="720" alt="Right pulmonary agenesis with compensatory left-lung hyperinflation - RLS p14">
+> *P36 RLS, PDF p. 14 · Right pulmonary agenesis with compensatory left-lung hyperinflation*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Right%20pulmonary%20agenesis%20-%20RLS%20p15.webp" width="720" alt="Right pulmonary agenesis - RLS p15">
+> *P36 RLS, PDF p. 15 · Right pulmonary agenesis*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Bronchogenic%20cyst%20-%20RLS%20p17.webp" width="720" alt="Bronchogenic cyst - RLS p17">
+> *P36 RLS, PDF p. 17 · Bronchogenic cyst*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Mediastinal%20bronchogenic%20cyst%20causing%20airway%20compression%20-%20RLS%20p20.webp" width="720" alt="Mediastinal bronchogenic cyst causing airway compression - RLS p20">
+> *P36 RLS, PDF p. 20 · Mediastinal bronchogenic cyst causing airway compression*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Bronchogenic%20cyst%20-%20RLS%20p21.webp" width="720" alt="Bronchogenic cyst - RLS p21">
+> *P36 RLS, PDF p. 21 · Bronchogenic cyst*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Bronchogenic%20cyst%20-%20RLS%20p22.webp" width="720" alt="Bronchogenic cyst - RLS p22">
+> *P36 RLS, PDF p. 22 · Bronchogenic cyst*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Bronchogenic%20cyst%20-%20RLS%20p23.webp" width="720" alt="Bronchogenic cyst - RLS p23">
+> *P36 RLS, PDF p. 23 · Bronchogenic cyst*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Congenital%20pulmonary%20airway%20malformation%20-%20RLS%20p24.webp" width="720" alt="Congenital pulmonary airway malformation - RLS p24">
+> *P36 RLS, PDF p. 24 · Congenital pulmonary airway malformation*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Stocker%20CPAM%20morphologic%20types%20I%2C%20II%2C%20and%20III%20-%20RLS%20p26.webp" width="720" alt="Stocker CPAM morphologic types I, II, and III - RLS p26">
+> *P36 RLS, PDF p. 26 · Stocker CPAM morphologic types I, II, and III*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Hyperinflated%20multicystic%20CPAM%20with%20contralateral%20mediastinal%20shift%20-%20RLS%20p29.webp" width="720" alt="Hyperinflated multicystic CPAM with contralateral mediastinal shift - RLS p29">
+> *P36 RLS, PDF p. 29 · Hyperinflated multicystic CPAM with contralateral mediastinal shift*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/CPAM%20type%204%20versus%20pleuropulmonary%20blastoma%20-%20RLS%20p30.webp" width="720" alt="CPAM type 4 versus pleuropulmonary blastoma - RLS p30">
+> *P36 RLS, PDF p. 30 · CPAM type 4 versus pleuropulmonary blastoma*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/CPAM%20type%203%20-%20RLS%20p31.webp" width="720" alt="CPAM type 3 - RLS p31">
+> *P36 RLS, PDF p. 31 · CPAM type 3*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/CPAM%20with%20an%20air-fluid%20level%20-%20RLS%20p32.webp" width="720" alt="CPAM with an air-fluid level - RLS p32">
+> *P36 RLS, PDF p. 32 · CPAM with an air-fluid level*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/CPAM%20with%20sequestration%20hybrid%20lesion%20-%20RLS%20p33.webp" width="720" alt="CPAM with sequestration hybrid lesion - RLS p33">
+> *P36 RLS, PDF p. 33 · CPAM with sequestration hybrid lesion*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pulmonary%20sequestration%20-%20RLS%20p38.webp" width="720" alt="Pulmonary sequestration - RLS p38">
+> *P36 RLS, PDF p. 38 · Pulmonary sequestration*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Intralobar%20versus%20extralobar%20pulmonary%20sequestration%20-%20RLS%20p40.webp" width="720" alt="Intralobar versus extralobar pulmonary sequestration - RLS p40">
+> *P36 RLS, PDF p. 40 · Intralobar versus extralobar pulmonary sequestration*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Infected%20pulmonary%20sequestration%20-%20RLS%20p41.webp" width="720" alt="Infected pulmonary sequestration - RLS p41">
+> *P36 RLS, PDF p. 41 · Infected pulmonary sequestration*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pulmonary%20sequestration%20supplied%20by%20the%20aorta%20-%20RLS%20p42.webp" width="720" alt="Pulmonary sequestration supplied by the aorta - RLS p42">
+> *P36 RLS, PDF p. 42 · Pulmonary sequestration supplied by the aorta*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pulmonary%20sequestration%20-%20RLS%20p43.webp" width="720" alt="Pulmonary sequestration - RLS p43">
+> *P36 RLS, PDF p. 43 · Pulmonary sequestration*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pulmonary%20sequestration%20-%20RLS%20p44.webp" width="720" alt="Pulmonary sequestration - RLS p44">
+> *P36 RLS, PDF p. 44 · Pulmonary sequestration*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Congenital%20lobar%20emphysema%20-%20RLS%20p46.webp" width="720" alt="Congenital lobar emphysema - RLS p46">
+> *P36 RLS, PDF p. 46 · Congenital lobar emphysema*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Congenital%20lobar%20emphysema%20-%20RLS%20p49.webp" width="720" alt="Congenital lobar emphysema - RLS p49">
+> *P36 RLS, PDF p. 49 · Congenital lobar emphysema*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Right%20upper-lobe%20congenital%20lobar%20emphysema%20-%20RLS%20p50.webp" width="720" alt="Right upper-lobe congenital lobar emphysema - RLS p50">
+> *P36 RLS, PDF p. 50 · Right upper-lobe congenital lobar emphysema*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Improving%20congenital%20lobar%20emphysema%20-%20RLS%20p51.webp" width="720" alt="Improving congenital lobar emphysema - RLS p51">
+> *P36 RLS, PDF p. 51 · Improving congenital lobar emphysema*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pulmonary%20arteriovenous%20malformation%20-%20RLS%20p56.webp" width="720" alt="Pulmonary arteriovenous malformation - RLS p56">
+> *P36 RLS, PDF p. 56 · Pulmonary arteriovenous malformation*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pulmonary%20arteriovenous%20malformation%20-%20RLS%20p57.webp" width="720" alt="Pulmonary arteriovenous malformation - RLS p57">
+> *P36 RLS, PDF p. 57 · Pulmonary arteriovenous malformation*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Congenital%20diaphragmatic%20hernia%20defect%20distribution%20-%20RLS%20p60.webp" width="720" alt="Congenital diaphragmatic hernia defect distribution - RLS p60">
+> *P36 RLS, PDF p. 60 · Congenital diaphragmatic hernia defect distribution*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Congenital%20diaphragmatic%20hernia%20-%20RLS%20p61.webp" width="720" alt="Congenital diaphragmatic hernia - RLS p61">
+> *P36 RLS, PDF p. 61 · Congenital diaphragmatic hernia*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Scaphoid%20abdomen%20in%20congenital%20diaphragmatic%20hernia%20-%20RLS%20p62.webp" width="720" alt="Scaphoid abdomen in congenital diaphragmatic hernia - RLS p62">
+> *P36 RLS, PDF p. 62 · Scaphoid abdomen in congenital diaphragmatic hernia*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Congenital%20diaphragmatic%20hernia%20physiology%20-%20RLS%20p63.webp" width="720" alt="Congenital diaphragmatic hernia physiology - RLS p63">
+> *P36 RLS, PDF p. 63 · Congenital diaphragmatic hernia physiology*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pulmonary%20hypoplasia%20after%20congenital%20diaphragmatic%20hernia%20-%20RLS%20p64.webp" width="720" alt="Pulmonary hypoplasia after congenital diaphragmatic hernia - RLS p64">
+> *P36 RLS, PDF p. 64 · Pulmonary hypoplasia after congenital diaphragmatic hernia*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Diaphragmatic%20eventration%20-%20RLS%20p67.webp" width="720" alt="Diaphragmatic eventration - RLS p67">
+> *P36 RLS, PDF p. 67 · Diaphragmatic eventration*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Diaphragmatic%20eventration%20-%20RLS%20p68.webp" width="720" alt="Diaphragmatic eventration - RLS p68">
+> *P36 RLS, PDF p. 68 · Diaphragmatic eventration*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Diaphragmatic%20plication%20-%20RLS%20p69.webp" width="720" alt="Diaphragmatic plication - RLS p69">
+> *P36 RLS, PDF p. 69 · Diaphragmatic plication*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pectus%20excavatum%20-%20RLS%20p70.webp" width="720" alt="Pectus excavatum - RLS p70">
+> *P36 RLS, PDF p. 70 · Pectus excavatum*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Haller%20index%20for%20pectus%20excavatum%20-%20RLS%20p71.webp" width="720" alt="Haller index for pectus excavatum - RLS p71">
+> *P36 RLS, PDF p. 71 · Haller index for pectus excavatum*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Nuss%20repair%20of%20pectus%20excavatum%20-%20RLS%20p72.webp" width="720" alt="Nuss repair of pectus excavatum - RLS p72">
+> *P36 RLS, PDF p. 72 · Nuss repair of pectus excavatum*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pectus%20carinatum%20-%20RLS%20p73.webp" width="720" alt="Pectus carinatum - RLS p73">
+> *P36 RLS, PDF p. 73 · Pectus carinatum*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/Pectus%20carinatum%20versus%20pectus%20arcuatum%20-%20RLS%20p74.webp" width="720" alt="Pectus carinatum versus pectus arcuatum - RLS p74">
+> *P36 RLS, PDF p. 74 · Pectus carinatum versus pectus arcuatum*
+>
+> <img src="../../../Pulmonary/Other/Media/P36/External%20bracing%20for%20pectus%20carinatum%20-%20RLS%20p75.webp" width="720" alt="External bracing for pectus carinatum - RLS p75">
+> *P36 RLS, PDF p. 75 · External bracing for pectus carinatum*
+
 ## Emphasized Exam Content
 - **Developmental timing:** lung growth begins around 3 weeks and continues through childhood; conducting-airway branching is complete by roughly 16 weeks, surfactant production begins around 24 weeks, and alveolar number increases after birth. <!-- emphasis-id:P36-EMPH-01 -->
 - **The exam will pair images with discriminating cues:** describe the abnormality first, then use age, clinical findings, airway anatomy, vascular supply, and associated anomalies rather than guessing from the image alone. <!-- emphasis-id:P36-EMPH-02 -->
@@ -309,6 +440,13 @@ Causes include post-surgical or post-traumatic malunion, congenital premature fu
 - [Congenital neonatal distress integration](../Study%20Material/Integration/How%20anatomy%20and%20imaging%20localize%20congenital%20causes%20of%20neonatal%20respiratory%20distress.markdown)
 - [P33 — Upper Airway Pathology](P33%20Otolaryngology%20-%20Upper%20Airway%20Pathology%20-%20Detailed%20Notes.markdown)
 - [Pulmonary - Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Neonatal RDS clinical cues:** insufficient surfactant causes adhesive atelectasis with CXR "ground-glass opacities" and air bronchograms. Cortisol promotes surfactant synthesis (antenatal dexamethasone lowers risk), whereas fetal hyperinsulinemia impairs it (increasing risk in infants of diabetic mothers and elective C-section deliveries). *(FA Cases Pulm p.27)*
 
 ## Mnemonics
 

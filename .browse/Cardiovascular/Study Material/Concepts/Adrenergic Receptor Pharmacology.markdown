@@ -25,9 +25,9 @@ family, and underlies [Beta-Adrenergic Receptor Signaling](Beta-Adrenergic%20Rec
 > **⚠️ Any β₁-agonist activity raises arrhythmia risk in ischemic myocardium.**
 >
 
-*(figure not included in the shared copy: Beta vs. Alpha Receptors.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Beta%20vs.%20Alpha%20Receptors.webp" alt="Beta vs. Alpha Receptors">
 
-*(figure not included in the shared copy: Autonomic nervous system effects.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Autonomic%20nervous%20system%20effects.webp" alt="Autonomic nervous system effects">
 *The full sympathetic/parasympathetic receptor map across every organ system, not just the cardiovascular one — useful for placing the heart's β1/M2 response in the broader autonomic pattern.*
 *α vs. β receptor distribution and effects*
 
@@ -38,25 +38,25 @@ family, and underlies [Beta-Adrenergic Receptor Signaling](Beta-Adrenergic%20Rec
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/a-2%20receptor%20agonists.webp" width="900" alt="a-2 receptor agonists">
 *a-2 receptor agonists.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/a-1%20receptor%20agonists.webp" width="900" alt="a-1 receptor agonists">
 *a-1 receptor agonists.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Autonomic%20nervous%20system%20overview.webp" width="900" alt="Autonomic nervous system overview">
 *Autonomic nervous system overview.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hemodynamic%20effects%20of%20autonomic%20agonists.webp" width="900" alt="Hemodynamic effects of autonomic agonists">
 *Hemodynamic effects of autonomic agonists.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hemodynamic%20effects%20of%20autonomic%20antagonists%20%28blockers%29.webp" width="900" alt="Hemodynamic effects of autonomic antagonists (blockers)">
 *Hemodynamic effects of autonomic antagonists (blockers).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Autonomic%20nervous%20system%20receptor%20characteristics.webp" width="900" alt="Autonomic nervous system receptor characteristics">
 *Autonomic nervous system receptor characteristics.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Peripheral%20receptors%20in%20the%20autonomic%20nervous%20system.webp" width="900" alt="Peripheral receptors in the autonomic nervous system">
 *Peripheral receptors in the autonomic nervous system.*
 
 ## Appears in

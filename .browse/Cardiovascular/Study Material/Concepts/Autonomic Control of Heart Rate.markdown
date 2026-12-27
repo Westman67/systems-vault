@@ -115,7 +115,7 @@ Pharmacologic levers on the same wiring: **[M2](Muscarinic%20Receptors.markdown)
 **[dobutamine/isoproterenol](../Drugs/Sympathomimetics.markdown)**. Atropine also blocks the vagal **reflex bradycardia**
 that an α₁ pressor (norepinephrine, phenylephrine) provokes via the [Baroreceptor Reflex](Baroreceptor%20Reflex.markdown).
 
-*(figure not included in the shared copy: elec-autonomic-hr.webp)*
+<img src="../../../../Cardiovascular/Other/Media/elec-autonomic-hr.webp" alt="elec-autonomic-hr">
 *Autonomic modulation of the pacemaker — sympathetic steepens, vagal flattens phase-4 depolarization.*
 
 ## Appears in

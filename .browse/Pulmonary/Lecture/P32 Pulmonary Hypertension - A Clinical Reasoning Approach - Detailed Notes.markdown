@@ -131,6 +131,35 @@ BMPR2 mutation was taught as the most common known genetic cause; the spoken pre
 | Virus | hepatitis C virus | broader group/common label | Incidental mention | Direct-acting hepatitis-C antivirals appear in the possible drug/toxin association list; the virus itself is not otherwise taught. | RLS p. 15 |
 | Parasite | schistosomiasis | broader group/common label | Comparator | Parasitic disease label associated with Group 1 PAH; no genus or species is inferred. | RLS pp. 7, 14 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P32/Pulmonary%20arterial%20hypertension%20arteriopathy%20-%20RLS%20p8.webp" width="720" alt="Pulmonary arterial hypertension arteriopathy - RLS p8">
+> *P32 RLS, PDF p. 8 · Pulmonary arterial hypertension arteriopathy*
+>
+> <img src="../../../Pulmonary/Other/Media/P32/Right-heart%20strain%20on%20ECG%20-%20RLS%20p23.webp" width="720" alt="Right-heart strain on ECG - RLS p23">
+> *P32 RLS, PDF p. 23 · Right-heart strain on ECG*
+>
+> <img src="../../../Pulmonary/Other/Media/P32/Central%20pulmonary-artery%20enlargement%20with%20peripheral%20pruning%20-%20RLS%20p24.webp" width="720" alt="Central pulmonary-artery enlargement with peripheral pruning - RLS p24">
+> *P32 RLS, PDF p. 24 · Central pulmonary-artery enlargement with peripheral pruning*
+>
+> <img src="../../../Pulmonary/Other/Media/P32/Right-ventricular%20pressure%20overload%20on%20echocardiography%20-%20RLS%20p25.webp" width="720" alt="Right-ventricular pressure overload on echocardiography - RLS p25">
+> *P32 RLS, PDF p. 25 · Right-ventricular pressure overload on echocardiography*
+>
+> <img src="../../../Pulmonary/Other/Media/P32/Mismatched%20perfusion%20defects%20suggesting%20chronic%20thromboembolic%20PH%20-%20RLS%20p27.webp" width="720" alt="Mismatched perfusion defects suggesting chronic thromboembolic PH - RLS p27">
+> *P32 RLS, PDF p. 27 · Mismatched perfusion defects suggesting chronic thromboembolic PH*
+>
+> <img src="../../../Pulmonary/Other/Media/P32/Survival%20advantage%20in%20long-term%20CCB%20responders%20-%20RLS%20p49.webp" width="720" alt="Survival advantage in long-term CCB responders - RLS p49">
+> *P32 RLS, PDF p. 49 · Survival advantage in long-term CCB responders*
+>
+> <img src="../../../Pulmonary/Other/Media/P32/Four%20therapeutic%20pathways%20in%20PAH%20-%20RLS%20p53.webp" width="720" alt="Four therapeutic pathways in PAH - RLS p53">
+> *P32 RLS, PDF p. 53 · Four therapeutic pathways in PAH*
+>
+> <img src="../../../Pulmonary/Other/Media/P32/Potts%20shunt%20physiology%20-%20RLS%20p60.webp" width="720" alt="Potts shunt physiology - RLS p60">
+> *P32 RLS, PDF p. 60 · Potts shunt physiology*
+
 ## Emphasized Exam Content
 - **P32-EMPH-01:** The updated PH threshold around 20 mmHg is quiz-relevant; preserve the source's ≥20-versus->20 wording difference.
 - **P32-EMPH-02:** Distinguish PH from PAH and pre-capillary from post-capillary physiology; the wrong vasodilator phenotype can cause pulmonary edema.

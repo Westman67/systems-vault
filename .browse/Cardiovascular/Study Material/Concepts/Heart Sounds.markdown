@@ -38,7 +38,7 @@ pressure → more venous return → greater RV end-diastolic volume → by
 time**, delaying pulmonic valve closure.
 
 
-*(figure not included in the shared copy: Splitting of S2.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Splitting%20of%20S2.webp" alt="Splitting of S2">
 *Physiologic vs. pathologic splitting — widened (delayed P2: pulmonic stenosis, pulmonary HTN, ASD,
 RBBB), narrowed, and paradoxical (delayed A2: aortic stenosis, LBBB, HCM) patterns, inspiration vs.
 expiration.*
@@ -52,16 +52,16 @@ The extra heart sounds localize the failure type: **S3** (early diastolic) with 
 failure (HFrEF)**; **S4** (late diastolic) with a **stiff, non-compliant ventricle (HFpEF, LVH)**. See
 [Heart Failure](Heart%20Failure.markdown).
 
-*(figure not included in the shared copy: Pathologic S2 Splitting.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Pathologic%20S2%20Splitting.webp" alt="Pathologic S2 Splitting">
 *Patterns of S2 splitting*
 
-*(figure not included in the shared copy: S3.webp)*
+<img src="../../../../Cardiovascular/Other/Media/S3.webp" alt="S3">
 *The S3 gallop (early diastolic)*
 
-*(figure not included in the shared copy: Extra Heart Sounds.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Extra%20Heart%20Sounds.webp" alt="Extra Heart Sounds">
 *S3 and S4 — features and the disorders each is associated with.*
 
-*(figure not included in the shared copy: Extra Heart Sounds S3 Explanation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Extra%20Heart%20Sounds%20S3%20Explanation.webp" alt="Extra Heart Sounds S3 Explanation">
 *A worked S3 case: heart failure with rapid ventricular filling.*
 
 ## In Clinical Cardiology (C13)
@@ -85,9 +85,9 @@ Bedside additions to the splitting mechanism above:
   [mitral valve prolapse](Mitral%20Valve%20Prolapse.markdown)** (chordae tendineae snapping taut as the leaflet
   everts).
 
-*(figure not included in the shared copy: clincard-murmur-timing.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-murmur-timing.webp" alt="clincard-murmur-timing">
 
-*(figure not included in the shared copy: Cardiac auscultatory locations.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20auscultatory%20locations.webp" alt="Cardiac auscultatory locations">
 *The five auscultation areas (aortic, pulmonic, tricuspid, mitral, left midsternal border) and which lesion's murmur is loudest at each.*
 *Timing of S1, S2, S3 and S4 across two cardiac cycles.*
 
@@ -98,16 +98,16 @@ Bedside additions to the splitting mechanism above:
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Splitting%20of%20S2%20copy.webp" width="900" alt="Splitting of S2 copy">
 *Physiologic, wide, fixed, and paradoxical splitting of S2.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Extra%20heart%20sounds%20%28gallops%29.webp" width="900" alt="Extra heart sounds (gallops)">
 *Course-aligned supplemental visual — Extra heart sounds (gallops).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Normal%20heart%20sounds.webp" width="900" alt="Normal heart sounds">
 *Course-aligned supplemental visual — Normal heart sounds.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Splitting%20of%20heart%20sounds.webp" width="900" alt="Splitting of heart sounds">
 *Course-aligned supplemental visual — Splitting of heart sounds.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -118,7 +118,7 @@ Bedside additions to the splitting mechanism above:
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Splitting%20of%20S2%20chart.webp" width="900" alt="Splitting of S2 chart">
 *Supplemental Cardio Picture: Splitting of S2 chart.*
 
 <!-- cardio-pictures-2026-08-12:end -->

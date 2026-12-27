@@ -35,19 +35,19 @@ Where phase 4 is **not** flat, it is instead called the **diastolic depolarizati
 APs differ by region: see [Fast Response Action Potential](Fast%20Response%20Action%20Potential.markdown) and [Slow Response Action Potential](Slow%20Response%20Action%20Potential.markdown).
 Their **duration** is not fixed either — see [Action Potential Duration and Rate Adaptation](Action%20Potential%20Duration%20and%20Rate%20Adaptation.markdown).
 
-*(figure not included in the shared copy: elec-ventricular-ap-phases.webp)*
+<img src="../../../../Cardiovascular/Other/Media/elec-ventricular-ap-phases.webp" alt="elec-ventricular-ap-phases">
 *The ventricular action potential and its five phases (0–4).*
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Action%20potential%20and%20ion%20flux%20in%20myocardial%20contractile%20cells.webp" width="900" alt="Action potential and ion flux in myocardial contractile cells">
 *Supplemental Cardio Pictures visual — ventricular-myocyte action-potential phases and major ion fluxes.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Myocardial%20action%20potential.webp" width="900" alt="Myocardial action potential">
 *Fast-response myocardial action-potential phases, ion currents, and refractory period.*
 
 ## Appears in

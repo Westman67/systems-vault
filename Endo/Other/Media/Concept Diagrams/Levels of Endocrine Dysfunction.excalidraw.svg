@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 690" width="1080" height="690" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+<rect width="1080" height="690" fill="#ffffff"/>
+<text x="38" y="54.0" fill="#172033" font-size="30" font-weight="bold" text-anchor="start">Where is the endocrine defect?</text>
+<text x="40" y="82.0" fill="#475569" font-size="16" font-weight="normal" text-anchor="start">Read the signal together with the target-gland hormone and its feedback.</text>
+<rect x="80" y="155" width="250" height="90" rx="14" fill="#e9f2ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="98" y="195.5" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Hypothalamus</text>
+<text x="98" y="218.0" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">releasing signal</text>
+<rect x="415" y="155" width="250" height="90" rx="14" fill="#e9f2ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="433" y="195.5" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Pituitary</text>
+<text x="433" y="218.0" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">tropic signal</text>
+<rect x="750" y="155" width="250" height="90" rx="14" fill="#e9f2ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="768" y="195.5" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Peripheral gland</text>
+<text x="768" y="218.0" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">final hormone</text>
+<rect x="80" y="360" width="250" height="142" rx="14" fill="#fff5da" stroke="#d99716" stroke-width="2"/>
+<text x="98" y="415.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Tertiary</text>
+<text x="98" y="437.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Defect begins at the</text>
+<text x="98" y="460.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">hypothalamic signal</text>
+<rect x="415" y="360" width="250" height="142" rx="14" fill="#eaf8ef" stroke="#23a55a" stroke-width="2"/>
+<text x="433" y="415.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Secondary</text>
+<text x="433" y="437.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Defect begins at the</text>
+<text x="433" y="460.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">pituitary signal</text>
+<rect x="750" y="360" width="250" height="142" rx="14" fill="#fff0ef" stroke="#df6a62" stroke-width="2"/>
+<text x="768" y="415.25" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Primary</text>
+<text x="768" y="437.75" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">Defect begins at the</text>
+<text x="768" y="460.25" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">target gland</text>
+<rect x="230" y="565" width="620" height="62" rx="14" fill="#f6f8fb" stroke="#9aa8b8" stroke-width="2"/>
+<text x="248" y="591.5" fill="#172033" font-size="18" font-weight="bold" text-anchor="start">Compare the upstream signal with the final hormone</text>
+<text x="248" y="614.0" fill="#172033" font-size="18" font-weight="normal" text-anchor="start">to locate an inappropriate response.</text>
+<line x1="330" y1="200" x2="415" y2="200" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="665" y1="200" x2="750" y2="200" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="205" y1="245" x2="205" y2="360" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="540" y1="245" x2="540" y2="360" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="875" y1="245" x2="875" y2="360" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="40" y="662.0" fill="#475569" font-size="14" font-weight="normal" text-anchor="start">Sources: Primary Secondary and Tertiary Endocrine Disorders; E2 and E9 detailed notes.</text>
+</svg>

@@ -95,7 +95,7 @@
   - Clinical impact: **Reduces spleen volume**, suppresses inflammatory constitutional symptoms (fatigue, anorexia), and improves survival in MF and PV.
 - Additional PMF options: Erythropoiesis-stimulating agents (ESAs, e.g., Procrit) for anemia, interferon, androgens, lenalidomide, and **allogeneic bone marrow transplant** (curative option for fit candidates). *(Investigational CALR-targeted drugs are in trials.)*
 
-*(figure not included in the shared copy: Hydroxyurea.webp)*
+<img src="../../../Heme-Onc/Other/Media/Hydroxyurea.webp" alt="Hydroxyurea">
 
 ### Exclusionary Testing, Splenectomy Warning & TLS Prophylaxis
 
@@ -109,6 +109,13 @@
 
 ---
 
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR)**
+>
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **PV microvascular vignette cues:** erythromelalgia (intermittent red, warm, puffy, intensely burning extremities) and splanchnic thrombosis (such as splenic vein thrombosis) are classic board triggers for polycythemia vera. *(FA CPR HO p.48)*
 
 ## Mnemonics
 

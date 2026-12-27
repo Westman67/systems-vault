@@ -23,7 +23,7 @@ smooth-muscle migration/matrix → fibrofatty plaque**
 | Stable/fixed | Thick fibrous cap, smaller lipid/inflammatory core | Progressive stenosis and impaired reserve |
 | Vulnerable | Thin inflamed cap, large lipid core, macrophage/MMP activity | Rupture/erosion and acute thrombosis |
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/path-vulnerable-plaque.webp" width="1050" alt="path-vulnerable-plaque">
 *Professor-derived C12 morphology: vulnerable-plaque architecture and the processes that weaken the
 fibrous cap.*
 
@@ -36,7 +36,7 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Formation%20of%20atheroma.webp" width="900" alt="Formation of atheroma">
 *Supplemental Cardio Pictures — Stepwise development of an atheromatous plaque.*
 
 ## Ischemic syndromes and myocardial infarction
@@ -71,7 +71,7 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 
 **[LECTURER]** C34 stresses **serial troponin measurement and dynamic change**, not an isolated value.
 
-*(figure not included in the shared copy: 1100)*
+<img src="../../../../../Cardiovascular/Other/Media/path-mi-timeline-table.webp" width="1100" alt="path-mi-timeline-table">
 *Professor-derived MI morphology timeline.*
 
 > [!NOTE]
@@ -79,7 +79,7 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Morphologic%20Changes%20in%20Myocardial%20Infarction.webp" width="900" alt="Morphologic Changes in Myocardial Infarction">
 *Supplemental Cardio Pictures — Time-linked morphologic changes after myocardial infarction.*
 
 > [!NOTE]
@@ -87,7 +87,7 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Mechanical%20complications%20of%20acute%20myocardial%20infarction.webp" width="900" alt="Mechanical complications of acute myocardial infarction">
 *Supplemental Cardio Picture — Mechanical complications of acute myocardial infarction.*
 
 ## Heart failure morphology
@@ -101,7 +101,7 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 
 | HFrEF pressure–volume phenotype | HFpEF pressure–volume phenotype |
 |---|---|
-| *(figure not included in the shared copy: 470)* | *(figure not included in the shared copy: 470)* |
+| <img src="../../../../../Cardiovascular/Other/Media/path-hf-systolic-pvloop.webp" width="470" alt="path-hf-systolic-pvloop"> | <img src="../../../../../Cardiovascular/Other/Media/path-hf-diastolic-pvloop.webp" width="470" alt="path-hf-diastolic-pvloop"> |
 
 *Professor-derived C12 comparison: depressed contractile function shifts the systolic relation,
 whereas reduced compliance shifts the diastolic relation upward/left.*
@@ -128,7 +128,7 @@ maladaptive through oxygen demand, afterload, congestion, fibrosis, apoptosis, a
 > course material highlights that **Valsalva—not handgrip—is the useful maneuver to distinguish the
 > HCM murmur from aortic stenosis** in its framework.
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/Differential%20diagnosis%20of%20major%20cardiomyopathies.webp" width="1050" alt="Differential diagnosis of major cardiomyopathies">
 *[SUPPLEMENTAL] Cardio Pictures broad differential. Use the compact course matrix above for first-pass
 retrieval; use this larger reference only after you can separate dilated, hypertrophic, and restrictive
 phenotypes unaided.*
@@ -144,7 +144,7 @@ phenotypes unaided.*
 
 | Calcific aortic stenosis | Chronic rheumatic mitral stenosis |
 |---|---|
-| *(figure not included in the shared copy: 470)* | *(figure not included in the shared copy: 470)* |
+| <img src="../../../../../Cardiovascular/Other/Media/path-c28-as-calcification-histology.webp" width="470" alt="path-c28-as-calcification-histology"> | <img src="../../../../../Cardiovascular/Other/Media/path-c28-ms-fish-mouth-gross.webp" width="470" alt="path-c28-ms-fish-mouth-gross"> |
 
 *Professor-derived C28 morphology: nodular calcification of the aortic valve versus commissural
 fusion and the classic fish-mouth mitral orifice.*
@@ -160,7 +160,7 @@ fusion and the classic fish-mouth mitral orifice.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Pathogenesis%20of%20calcific%20aortic%20valve%20disease.webp" width="900" alt="Pathogenesis of calcific aortic valve disease">
 *Supplemental Cardio Pictures — Pathogenesis of calcific aortic-valve disease.*
 
 > [!NOTE]
@@ -168,7 +168,7 @@ fusion and the classic fish-mouth mitral orifice.*
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Acute%20rheumatic%20heart%20disease.webp" width="900" alt="Acute rheumatic heart disease">
 *Supplemental Cardio Picture — Acute rheumatic heart disease.*
 
 ## Endocarditis and inflammatory disease
@@ -200,12 +200,12 @@ chronic deforming valve disease, especially mitral involvement.
 
 | Fibrinous “bread-and-butter” surface | Hemorrhagic effusion/hemopericardium |
 |---|---|
-| *(figure not included in the shared copy: 500)* | *(figure not included in the shared copy: 500)* |
+| <img src="../../../../../Cardiovascular/Other/Media/clinical-c38-slide-14.webp" width="500" alt="clinical-c38-slide-14"> | <img src="../../../../../Cardiovascular/Other/Media/clinical-c38-slide-21.webp" width="500" alt="clinical-c38-slide-21"> |
 
 *Professor-derived C38 morphology: inflammation creates rough opposing surfaces; blood or fluid in a
 relatively inelastic space can convert a lesion into a filling emergency.*
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/clinical-c38-slide-23.webp" width="1050" alt="clinical-c38-slide-23">
 *Professor-derived C38 constriction specimen: chronic scarring/calcification turns the pericardium
 into an external restraint.*
 
@@ -236,13 +236,13 @@ page-by-page exam emphasis. The disease selection comes from the course objectiv
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Hyaline%20arteriolosclerosis.webp" width="900" alt="Hyaline arteriolosclerosis">
 *Supplemental Cardio Picture — Hyaline arteriolosclerosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Hyperplastic%20arteriolosclerosis.webp" width="900" alt="Hyperplastic arteriolosclerosis">
 *Supplemental Cardio Picture — Hyperplastic arteriolosclerosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Aortic%20dissection%20copy.webp" width="900" alt="Aortic dissection copy">
 *Supplemental Cardio Picture — Aortic dissection copy.*
 
 ## Cardiac and vascular neoplasms

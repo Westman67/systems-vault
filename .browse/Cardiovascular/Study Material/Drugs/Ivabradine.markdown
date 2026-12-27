@@ -12,7 +12,7 @@ direct beta-receptor blockade.
 The lecture presents reduced death or hospitalization in HF patients not taking beta blockers,
 including those unable to tolerate beta blockade because of very brittle asthma.
 
-*(figure not included in the shared copy: c22-ivabradine-outcomes.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c22-ivabradine-outcomes.webp" alt="c22-ivabradine-outcomes">
 *Ivabradine outcome curve and the lecture's beta-blocker limitation.*
 
 **First Aid:** p. 328
@@ -24,7 +24,7 @@ including those unable to tolerate beta blockade because of very brittle asthma.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Ivabradine.webp" width="900" alt="Ivabradine">
 *Ivabradine funny-current mechanism, heart-failure use, and adverse effects.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -35,7 +35,7 @@ including those unable to tolerate beta blockade because of very brittle asthma.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Ivabradine%20mechanism%20of%20action.webp" width="900" alt="Ivabradine mechanism of action">
 *Supplemental Cardio Picture: Ivabradine mechanism of action.*
 
 <!-- cardio-pictures-2026-08-12:end -->

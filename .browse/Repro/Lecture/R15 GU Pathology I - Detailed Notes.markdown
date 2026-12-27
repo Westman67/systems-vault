@@ -37,7 +37,7 @@
     - **Congenital anomalies, inflammatory conditions, and neoplasms repeat in all of these organs**
     - The Lecture Slides annotation reads the list as principal entities chosen from a much larger field and not an exhaustive account
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Kidneys%20Ureters%20Bladder%20and%20Urethra%20full%20slide%20-%20Diagram.webp" width="560" alt="Kidneys Ureters Bladder and Urethra full slide - Diagram">
 
 *Lecture Slides Photos, R15 · Kidneys, ureters, bladder, and urethra, RLS p. 6*
 
@@ -66,15 +66,15 @@
     - The Lecture Slides annotation adds that this reversible change is a normal adaptation to filling, so epithelial thickness alone cannot establish abnormality
     - The umbrella cells lining the lumen change shape as the bladder fills
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Collecting%20System%20Urothelium%20Histology%20-%20Histology.webp" width="420" alt="Collecting System Urothelium Histology - Histology">
 
 *Lecture Slides Photos, R15 · Urothelium in the distended bladder, RLS p. 7*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Collecting%20System%20Urothelium%20Histology%20-%20Histology%20%282%29.webp" width="420" alt="Collecting System Urothelium Histology - Histology (2)">
 
 *Lecture Slides Photos, R15 · Urothelium in the empty bladder, RLS p. 7*
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Normal%20Bladder%20Wall%20Layers%20Histology%20-%20Histology.webp" width="600" alt="Normal Bladder Wall Layers Histology - Histology">
 
 *Lecture Slides Photos, R15 · Normal urothelium, lamina propria, and detrusor muscle, RLS p. 8*
 
@@ -131,7 +131,7 @@
     - The Lecture Slides annotation explains that exposed mucosa is open to chronic irritation and infection, with metaplasia and a higher malignancy risk
 - The clinical photograph shows exstrophy together with epispadias (abnormal urethral opening on the dorsal surface of the penis)
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Bladder%20Exstrophy%20with%20Epispadias%20with%20caption%20-%20Clinical%20Photo.webp" width="600" alt="Bladder Exstrophy with Epispadias with caption - Clinical Photo">
 
 *Lecture Slides Photos, R15 · Exstrophy of the bladder with epispadias, RLS p. 14*
 
@@ -146,7 +146,7 @@
     - Deep nests can look like invading cancer, so the lecturer says you worry about cancer when you see them on a slide
     - The Lecture Slides annotation states the nests are benign and that their rounded, circumscribed architecture must be weighed, not depth alone
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Brunn%20Nests%20Histology%20with%20caption%20-%20Histology.webp" width="600" alt="Brunn Nests Histology with caption - Histology">
 
 *Lecture Slides Photos, R15 · Brunn nests in the lamina propria, RLS p. 15*
 
@@ -165,7 +165,7 @@
     - The lecturer calls this a very important idea
     - The Lecture Slides annotation calls it a proposed association and not proof that ordinary cystitis glandularis progresses to cancer
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Cystitis%20Cystica%20et%20Glandularis%20Histology%20with%20caption%20-%20Histology.webp" width="600" alt="Cystitis Cystica et Glandularis Histology with caption - Histology">
 
 *Lecture Slides Photos, R15 · Cystitis cystica et glandularis, RLS p. 16*
 
@@ -212,7 +212,7 @@
 - In the histology image the urothelium is intact and the lamina propria holds eosinophils, plasma cells, lymphocytes, and rare neutrophils
     - Eosinophils are easy to recognize by their red sparkling granules
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Chronic%20Cystitis%20Histology%20-%20Histology.webp" width="420" alt="Chronic Cystitis Histology - Histology">
 
 *Lecture Slides Photos, R15 · Chronic cystitis with intact urothelium and lamina propria inflammation, RLS p. 18*
 
@@ -227,11 +227,11 @@
     - **Treatment is antibiotics**
 - The Lecture Slides annotation stresses that the findings reflect impaired intracellular bacterial degradation and not a neoplastic process
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Malakoplakia%20Bladder%20with%20caption%20-%20Gross.webp" width="600" alt="Malakoplakia Bladder with caption - Gross">
 
 *Lecture Slides Photos, R15 · Malakoplakia of the bladder, RLS p. 19*
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Malakoplakia%20Michaelis-Gutmann%20Bodies%20Histology%20with%20caption%20-%20Histology.webp" width="600" alt="Malakoplakia Michaelis-Gutmann Bodies Histology with caption - Histology">
 
 *Lecture Slides Photos, R15 · Michaelis-Gutmann bodies in foamy histiocytes with arrows, RLS p. 19*
 
@@ -247,7 +247,7 @@
 - **If the lining is mucinous with basal nuclei, like cervical epithelium, the diagnosis is endocervicosis and not endometriosis**
 - The gross specimen shows multiple small reddish spots protruding from the bladder surface
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Endometriosis%20of%20Bladder%20with%20caption%20-%20Gross.webp" width="600" alt="Endometriosis of Bladder with caption - Gross">
 
 *Lecture Slides Photos, R15 · Gross endometriosis of the bladder, RLS p. 20*
 
@@ -298,19 +298,19 @@
     - **Flat CIS has no mass, only a velvety, bluish discoloration**
     - The Lecture Slides annotation notes that flat CIS can be much less conspicuous grossly than a papillary tumor
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Renal%20Pelvic%20Papillary%20Urothelial%20Carcinoma%20-%20Gross.webp" width="440" alt="Renal Pelvic Papillary Urothelial Carcinoma - Gross">
 
 *Lecture Slides Photos, R15 · Renal pelvic papillary urothelial carcinoma, RLS p. 23*
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Ureteral%20Papillary%20Urothelial%20Carcinoma%20-%20Gross.webp" width="380" alt="Ureteral Papillary Urothelial Carcinoma - Gross">
 
 *Lecture Slides Photos, R15 · Ureteral papillary urothelial carcinoma, RLS p. 23*
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Bladder%20Papillary%20Urothelial%20Carcinoma%20-%20Gross.webp" width="440" alt="Bladder Papillary Urothelial Carcinoma - Gross">
 
 *Lecture Slides Photos, R15 · Bladder papillary urothelial carcinoma, RLS p. 23*
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Bladder%20Flat%20Carcinoma%20in%20Situ%20-%20Gross.webp" width="440" alt="Bladder Flat Carcinoma in Situ - Gross">
 
 *Lecture Slides Photos, R15 · Bladder flat carcinoma in situ, RLS p. 23*
 
@@ -336,7 +336,7 @@
     - A tumor can recur without becoming invasive
     - Outcomes worsen across the carcinoma categories as invasive disease and high-grade histology become more significant
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Noninvasive%20Papillary%20Urothelial%20Neoplasm%20Outcomes%20Table%20-%20Diagram.webp" width="620" alt="Noninvasive Papillary Urothelial Neoplasm Outcomes Table - Diagram">
 
 *Lecture Slides Photos, R15 · Noninvasive papillary urothelial neoplasm outcomes table, RLS p. 24*
 
@@ -350,7 +350,7 @@
 - The Lecture Slides annotation says a papillary pattern alone does not establish malignancy
     - The architecture is abnormal because of the projections, but the cells are normal
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Papilloma%20Histology%20-%20Histology.webp" width="560" alt="Papilloma Histology - Histology">
 
 *Lecture Slides Photos, R15 · Papilloma with fibrovascular cores, RLS p. 25*
 
@@ -386,7 +386,7 @@
 - The Lecture Slides annotation says these are different molecular routes and not one obligatory progression from low to high grade
     - A high recurrence rate does not necessarily mean aggressive progression
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Pathogenesis%20of%20Urothelial%20Carcinoma%20Two%20Pathways%20-%20Diagram.webp" width="620" alt="Pathogenesis of Urothelial Carcinoma Two Pathways - Diagram">
 
 *Lecture Slides Photos, R15 · Two pathways of urothelial carcinoma pathogenesis, RLS p. 27*
 
@@ -408,11 +408,11 @@
 
 *Lecture Slides Photos, R15 · Low-grade papillary urothelial carcinoma, RLS p. 28*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/High%20Grade%20Papillary%20Urothelial%20Carcinoma%20Necrosis%20Histology%20with%20caption%20-%20Histology.webp" width="620" alt="High Grade Papillary Urothelial Carcinoma Necrosis Histology with caption - Histology">
 
 *Lecture Slides Photos, R15 · High-grade papillary urothelial carcinoma with necrosis, RLS p. 29*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/High%20Grade%20Papillary%20Urothelial%20Carcinoma%20Histology%20-%20Histology.webp" width="460" alt="High Grade Papillary Urothelial Carcinoma Histology - Histology">
 
 *Lecture Slides Photos, R15 · High-grade nuclei with marked atypia, RLS p. 29*
 
@@ -429,11 +429,11 @@
     - In the right image the pink fascicles are detrusor muscle with irregular malignant cells between them, which is **detrusor muscle invasion**
     - The Lecture Slides annotation calls this direct evidence of muscle invasion
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Flat%20Urothelial%20Carcinoma%20in%20Situ%20Histology%20with%20caption%20-%20Histology.webp" width="620" alt="Flat Urothelial Carcinoma in Situ Histology with caption - Histology">
 
 *Lecture Slides Photos, R15 · Flat urothelial carcinoma in situ, RLS p. 30*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Invasive%20Urothelial%20Carcinoma%20Tentacular%20Pattern%20Histology%20with%20caption%20-%20Histology.webp" width="620" alt="Invasive Urothelial Carcinoma Tentacular Pattern Histology with caption - Histology">
 
 *Lecture Slides Photos, R15 · Invasive urothelial carcinoma with tentacular pattern and detrusor muscle invasion, RLS p. 31*
 
@@ -474,14 +474,14 @@ flowchart TD
     - **The most important role of the cytologist is to say whether high-grade urothelial carcinoma is present**
     - Cytology cannot establish depth of invasion
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Cystoscopic%20Biopsy%20vs%20Urine%20Cytology%20-%20Diagram.webp" width="560" alt="Cystoscopic Biopsy vs Urine Cytology - Diagram">
 
 *Lecture Slides Photos, R15 · Cystoscopic biopsy and urine cytology, RLS p. 33*
 
 - High-grade urothelial carcinoma in urine shows small cells with a high N/C (nuclear-to-cytoplasmic) ratio, dark nuclei, and irregular membranes
     - The Lecture Slides annotation marks the red-arrow cells and says these features support high-grade carcinoma but cannot show wall invasion
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Urine%20Cytology%20Urothelial%20Carcinoma%20with%20caption%20-%20Urine%20Microscopy.webp" width="560" alt="Urine Cytology Urothelial Carcinoma with caption - Urine Microscopy">
 
 *Lecture Slides Photos, R15 · Urine cytology of urothelial carcinoma, RLS p. 34*
 
@@ -493,7 +493,7 @@ flowchart TD
     - Examples are adenocarcinoma including clear cell carcinoma, lymphoma, and melanoma
     - The Lecture Slides annotation says cells must be classified by tumor type and not assumed urothelial
 
-*(figure not included in the shared copy: 500)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Urine%20Cytology%20Other%20Malignancies%20-%20Urine%20Microscopy.webp" width="500" alt="Urine Cytology Other Malignancies - Urine Microscopy">
 
 *Lecture Slides Photos, R15 · Cytology category Other with adenocarcinoma, clear cell adenocarcinoma of the bladder, lymphoma, and melanoma, RLS p. 36*
 
@@ -523,23 +523,23 @@ flowchart TD
 - Schistosoma can sometimes be seen in the tissue
     - The arrows in the Lecture Slides image mark parasite eggs embedded in the tissue
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Squamous%20Cell%20Carcinoma%20of%20Bladder%20Histology%20-%20Histology.webp" width="460" alt="Squamous Cell Carcinoma of Bladder Histology - Histology">
 
 *Lecture Slides Photos, R15 · Squamous cell carcinoma of the bladder, RLS p. 38*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/SCC%20Intercellular%20Bridges%20Histology%20-%20Histology.webp" width="420" alt="SCC Intercellular Bridges Histology - Histology">
 
 *Lecture Slides Photos, R15 · Intercellular bridges marked by the arrow, RLS p. 39*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/SCC%20Keratin%20Pearl%20Histology%20-%20Histology.webp" width="420" alt="SCC Keratin Pearl Histology - Histology">
 
 *Lecture Slides Photos, R15 · Keratin pearl marked by the arrow, RLS p. 39*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Schistosoma%20Associated%20SCC%20Histology%20-%20Histology.webp" width="460" alt="Schistosoma Associated SCC Histology - Histology">
 
 *Lecture Slides Photos, R15 · Schistosoma eggs in squamous cell carcinoma tissue, RLS p. 40*
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Schistosoma%20haematobium%20Eggs%20-%20Histology.webp" width="380" alt="Schistosoma haematobium Eggs - Histology">
 
 *Lecture Slides Photos, R15 · Schistosoma haematobium eggs, RLS p. 40*
 
@@ -560,23 +560,23 @@ flowchart TD
     - Mucinous adenocarcinoma with signet ring cells has abundant mucin and cells whose nucleus is pushed to the periphery by mucin
 - The lecturer says once you see one signet ring cell you see a hundred
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Adenocarcinoma%20of%20Bladder%20with%20caption%20-%20Gross.webp" width="620" alt="Adenocarcinoma of Bladder with caption - Gross">
 
 *Lecture Slides Photos, R15 · Adenocarcinoma of the bladder, gross, RLS p. 41*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Adenocarcinoma%20in%20Situ%20of%20Bladder%20Histology%20with%20caption%20-%20Histology.webp" width="420" alt="Adenocarcinoma in Situ of Bladder Histology with caption - Histology">
 
 *Lecture Slides Photos, R15 · Adenocarcinoma in situ of the bladder, RLS p. 42*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Bladder%20Adenocarcinoma%20NOS%20Histology%20-%20Histology.webp" width="420" alt="Bladder Adenocarcinoma NOS Histology - Histology">
 
 *Lecture Slides Photos, R15 · Adenocarcinoma NOS, RLS p. 42*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Mucinous%20Bladder%20Adenocarcinoma%20Histology%20-%20Histology.webp" width="420" alt="Mucinous Bladder Adenocarcinoma Histology - Histology">
 
 *Lecture Slides Photos, R15 · Mucinous adenocarcinoma, RLS p. 42*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Signet%20Ring%20Cell%20Bladder%20Adenocarcinoma%20Histology%20-%20Histology.webp" width="420" alt="Signet Ring Cell Bladder Adenocarcinoma Histology - Histology">
 
 *Lecture Slides Photos, R15 · Mucinous adenocarcinoma with signet ring cells, RLS p. 42*
 
@@ -601,15 +601,15 @@ flowchart TD
     - The photograph shows moderate edema of the retracted foreskin entrapped behind the coronal sulcus (groove just behind the glans)
     - The Lecture Slides annotation calls it a urological emergency because constriction can compromise blood flow
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Hypospadias%20and%20Epispadias%20full%20slide%20-%20Diagram.webp" width="700" alt="Hypospadias and Epispadias full slide - Diagram">
 
 *Lecture Slides Photos, R15 · Hypospadias and epispadias with exstrophy, and disorders of the foreskin, RLS p. 45*
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Phimosis%20with%20caption%20-%20Clinical%20Photo.webp" width="380" alt="Phimosis with caption - Clinical Photo">
 
 *Lecture Slides Photos, R15 · Phimosis, RLS p. 46*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Paraphimosis%20with%20caption%20-%20Clinical%20Photo.webp" width="460" alt="Paraphimosis with caption - Clinical Photo">
 
 *Lecture Slides Photos, R15 · Paraphimosis, RLS p. 46*
 
@@ -625,11 +625,11 @@ flowchart TD
     - The lecturer calls 6 and 11 low risk
     - It was covered in the previous gynecology lecture
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Candida%20Balanitis%20-%20Clinical%20Photo.webp" width="420" alt="Candida Balanitis - Clinical Photo">
 
 *Lecture Slides Photos, R15 · Candida balanitis in an elderly patient, RLS p. 47*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Condyloma%20Acuminatum%20of%20Penis%20with%20caption%20-%20Clinical%20Photo.webp" width="560" alt="Condyloma Acuminatum of Penis with caption - Clinical Photo">
 
 *Lecture Slides Photos, R15 · Condyloma acuminatum of the penis, RLS p. 48*
 
@@ -648,7 +648,7 @@ flowchart TD
     - HPV types 16 and 18 are often involved
     - The Lecture Slides annotation calls 16 and 18 high-risk oncogenic types and contrasts them with low-risk 6 and 11
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Penile%20Intraepithelial%20Neoplasia%20Plaque%20with%20caption%20-%20Clinical%20Photo.webp" width="420" alt="Penile Intraepithelial Neoplasia Plaque with caption - Clinical Photo">
 
 *Lecture Slides Photos, R15 · PeIN, a solitary plaque on the penile shaft, RLS p. 49*
 
@@ -664,7 +664,7 @@ flowchart TD
 - The cervical biopsy shows a normal gland beside crowded, irregular malignant glands, which is **adenocarcinoma**
     - A tissue biopsy preserves glandular architecture
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Cervical%20Adenocarcinoma%20Biopsy%20with%20caption%20-%20Histology.webp" width="560" alt="Cervical Adenocarcinoma Biopsy with caption - Histology">
 
 *Lecture Slides Photos, R15 · Cervical adenocarcinoma biopsy, RLS Extra p. 1*
 
@@ -672,7 +672,7 @@ flowchart TD
     - Koilocytosis is characteristic of HPV infection
     - The lecturer asked whether it was low grade or high grade and answered low grade
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Koilocytes%20on%20Pap%20Smear%20LSIL%20with%20caption%20-%20Histology.webp" width="560" alt="Koilocytes on Pap Smear LSIL with caption - Histology">
 
 *Lecture Slides Photos, R15 · Koilocytes on a Pap smear consistent with LSIL, RLS Extra p. 2*
 
@@ -680,7 +680,7 @@ flowchart TD
     - The basal layer is at the bottom and the superficial layers keep some maturation
     - The Lecture Slides annotation corresponds this to CIN1 and not a high-grade lesion
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/LSIL%20CIN1%20Cervical%20Biopsy%20with%20caption%20-%20Histology.webp" width="560" alt="LSIL CIN1 Cervical Biopsy with caption - Histology">
 
 *Lecture Slides Photos, R15 · LSIL biopsy with koilocytes, RLS Extra p. 8*
 
@@ -689,14 +689,14 @@ flowchart TD
 - Well-demarcated solid masses of different sizes in the endometrial cavity, wall, and subserosa are **fibroids (leiomyomas)**
     - Submucosal project toward the cavity, intramural develop within the wall, and subserosal project toward the outer surface
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Uterine%20Leiomyomas%20Submucosal%20Intramural%20Subserosal%20with%20caption%20-%20Gross.webp" width="440" alt="Uterine Leiomyomas Submucosal Intramural Subserosal with caption - Gross">
 
 *Lecture Slides Photos, R15 · Uterine leiomyomas, RLS Extra p. 3*
 
 - A tumor with hair and teeth is a **teratoma**, called a mature cystic teratoma or dermoid cyst in the Lecture Slides annotation
     - The mix of mature tissue types is the gross recognition clue
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Mature%20Cystic%20Teratoma%20Dermoid%20Cyst%20with%20caption%20-%20Gross.webp" width="560" alt="Mature Cystic Teratoma Dermoid Cyst with caption - Gross">
 
 *Lecture Slides Photos, R15 · Mature cystic teratoma with hair and teeth, RLS Extra p. 5*
 
@@ -711,11 +711,11 @@ flowchart TD
     - The scattered red punctate lesions on the cervix are the gross correlate of trichomoniasis
     - Pathologists compare findings to foods, such as shish kebab, strawberry cervix, and cherry red
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Trichomonas%20vaginalis%20on%20Pap%20Smear%20with%20caption%20-%20Histology.webp" width="560" alt="Trichomonas vaginalis on Pap Smear with caption - Histology">
 
 *Lecture Slides Photos, R15 · Trichomonas vaginalis on a Pap smear, RLS Extra p. 4*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Trichomonas%20Strawberry%20Cervix%20with%20caption%20-%20Clinical%20Photo.webp" width="420" alt="Trichomonas Strawberry Cervix with caption - Clinical Photo">
 
 *Lecture Slides Photos, R15 · Strawberry cervix from Trichomonas vaginalis infection, RLS Extra p. 9*
 
@@ -723,7 +723,7 @@ flowchart TD
     - **The lecturer says you cannot just remember shish kebab, you must remember shish kebab equals *Candida***
     - The Lecture Slides annotation names fungal pseudohyphae (chains of connected yeast cells) as the key and not epithelial nuclei
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Candida%20Pseudohyphae%20on%20Pap%20Smear%20with%20caption%20-%20Histology.webp" width="560" alt="Candida Pseudohyphae on Pap Smear with caption - Histology">
 
 *Lecture Slides Photos, R15 · Candida pseudohyphae on a Pap smear, RLS Extra p. 6*
 
@@ -732,7 +732,7 @@ flowchart TD
     - Chromatin margination moves chromatin toward the nuclear edge
     - Nuclear molding is adjacent nuclei pressing together into complementary shapes
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Herpes%20Simplex%20Multinucleated%20Cells%20with%20caption%20-%20Histology.webp" width="560" alt="Herpes Simplex Multinucleated Cells with caption - Histology">
 
 *Lecture Slides Photos, R15 · Herpes simplex multinucleated cells, RLS Extra p. 7*
 
@@ -741,7 +741,7 @@ flowchart TD
 - Muscle with blue stroma and glands that have holes in them is **endometriosis**, meaning endometrial glands and stroma
     - The Lecture Slides annotation says both components must be present and that the glandular spaces must not be mistaken for other structures
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Endometriosis%20Glands%20and%20Stroma%20in%20Smooth%20Muscle%20with%20caption%20-%20Histology.webp" width="560" alt="Endometriosis Glands and Stroma in Smooth Muscle with caption - Histology">
 
 *Lecture Slides Photos, R15 · Endometriosis glands and stroma in smooth muscle, RLS Extra p. 9*
 
@@ -749,7 +749,7 @@ flowchart TD
     - The lecturer says the keratin lets you point to the origin of the tumor
     - The Lecture Slides annotation says differentiation describes how closely cells resemble their origin and not whether the tumor is invasive
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Well%20Differentiated%20SCC%20with%20Keratin%20Pearls%20with%20caption%20-%20Histology.webp" width="560" alt="Well Differentiated SCC with Keratin Pearls with caption - Histology">
 
 *Lecture Slides Photos, R15 · Well-differentiated squamous cell carcinoma with keratin pearls, RLS Extra p. 10*
 
@@ -757,7 +757,7 @@ flowchart TD
     - The lecturer says the closing slide shows you now know what you do not know
     - The Lecture Slides annotation says the pale zone is altered connective tissue beneath the epithelium and not an epithelial lesion
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R15/Lichen%20Sclerosus%20with%20caption%20-%20Histology.webp" width="560" alt="Lichen Sclerosus with caption - Histology">
 
 *Lecture Slides Photos, R15 · Lichen sclerosus, RLS Extra p. 11*
 

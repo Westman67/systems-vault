@@ -36,7 +36,7 @@
 
 ## 2. Inherited & Acquired Thrombophilias
 
-*(figure not included in the shared copy: Coag-Pathway.webp)*
+<img src="../../../Heme-Onc/Other/Media/Coag-Pathway.webp" alt="Coag-Pathway">
 
 ### "The Big Five" Inherited Thrombophilias
 

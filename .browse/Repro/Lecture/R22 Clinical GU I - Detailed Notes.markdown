@@ -38,11 +38,11 @@
     - **Any prostate disease can therefore affect voiding, since enlargement narrows the urethra and inflammation causes frequency, burning, and hematuria**
     - It secretes a fluid rich in enzymes and prostaglandins that is vital for sperm maturation
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Male%20Pelvic%20Sagittal%20Anatomy%20-%20Diagram.webp" width="480" alt="Male Pelvic Sagittal Anatomy - Diagram">
 
 *Lecture Slides Photos, R22 · Male pelvic sagittal anatomy with the prostate below the bladder, RLS p. 6*
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Normal%20and%20Enlarged%20Prostate%20-%20Diagram.webp" width="480" alt="Normal and Enlarged Prostate - Diagram">
 
 *Lecture Slides Photos, R22 · Normal and enlarged prostate, RLS p. 7*
 
@@ -54,7 +54,7 @@
     - The lecturer says the glandular tissue is mostly what enlarges
     - The Lecture Slides annotation says BPH is hyperplasia (more cells), mainly in the transition zone around the urethra, and not hypertrophy as the lecturer says
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Composition%20-%20Histology.webp" width="480" alt="Prostate Composition - Histology">
 
 *Lecture Slides Photos, R22 · Prostate glands in stroma, RLS p. 7*
 
@@ -62,7 +62,7 @@
     - Histologic BPH is 20% at ages 41 to 50, 50% at 51 to 60, and over 90% above 80, whether or not symptoms are present
     - Symptomatic BPH affects 25% of men at 55 and 50% at 75
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Symptomatic%20BPH%20Table%20-%20Diagram.webp" width="420" alt="Symptomatic BPH Table - Diagram">
 
 *Lecture Slides Photos, R22 · Symptomatic BPH by age, RLS p. 9*
 
@@ -71,7 +71,7 @@
     - Irritative symptoms are daytime frequency, urgency, and nocturia, which the lecturer attributes to pressure at the bladder base where nerve endings are dense
     - The annotation adds detrusor overactivity as an established mechanism of urgency and frequency
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/BPH%20Bladder%20Prostate%20Urethra%20-%20Diagram.webp" width="420" alt="BPH Bladder Prostate Urethra - Diagram">
 
 *Lecture Slides Photos, R22 · Enlarged prostate narrowing the urethra, RLS p. 10*
 
@@ -79,7 +79,7 @@
     - Items are incomplete emptying, frequency within 2 hours, intermittency, urgency, weak stream, straining, and nocturia
     - **Mild is 0 to 7, moderate is 8 to 19, and severe is 20 to 35**
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/AUA%20Symptom%20Index%20Table%20-%20Diagram.webp" width="560" alt="AUA Symptom Index Table - Diagram">
 
 *Lecture Slides Photos, R22 · AUA symptom index, RLS p. 11*
 
@@ -95,7 +95,7 @@
 - The physical exam checks for a distended bladder, the DRE estimates size and looks for nodules or induration that suggest cancer, and a focused neurologic exam covers mental status, ambulation, anal sphincter tone, and lower extremity function
     - The annotation says a smoothly enlarged prostate favors BPH and focal hardness raises concern for cancer
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Digital%20Rectal%20Examination%20-%20Diagram.webp" width="420" alt="Digital Rectal Examination - Diagram">
 
 *Lecture Slides Photos, R22 · Digital rectal examination estimates prostate size, contour, and consistency, RLS p. 15*
 
@@ -110,7 +110,7 @@
     - **Biopsy is indicated by a PSA above the age-specific level or a suspicious DRE, even with a normal PSA**
     - The annotation says these thresholds are illustrative and that current practice often adds repeat PSA and prostate MRI before biopsy
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/PSA%20in%20Prostatic%20Epithelium%20-%20Diagram.webp" width="480" alt="PSA in Prostatic Epithelium - Diagram">
 
 *Lecture Slides Photos, R22 · PSA secreted into the gland lumen with a small amount entering blood, RLS p. 35*
 
@@ -127,11 +127,11 @@
     - **Alpha-adrenergic fibers in the prostatic urethra contract it, so blocking them opens it without shrinking the gland**
     - The annotation says the alpha-1A subtype predominates in the prostate and bladder neck
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Alpha%20Receptor%20Distribution%20in%20Prostate%20-%20Diagram.webp" width="420" alt="Alpha Receptor Distribution in Prostate - Diagram">
 
 *Lecture Slides Photos, R22 · Alpha-1 receptor subtypes at the prostate and bladder neck, RLS p. 23*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Adrenergic%20Receptor%20Subtypes%20-%20Diagram.webp" width="560" alt="Adrenergic Receptor Subtypes - Diagram">
 
 *Lecture Slides Photos, R22 · Adrenergic receptor subtypes, RLS p. 23*
 
@@ -140,7 +140,7 @@
 | **Alpha blockers** | Tamsulosin (Flomax) 0.4 mg, silodosin (Rapaflo) 4 to 8 mg, alfuzosin (Uroxatral) 10 mg, terazosin (Hytrin) 1 to 10 mg, doxazosin (Cardura) 1 to 5 mg | Within days, with similar efficacy | **Orthostatic hypotension and retrograde ejaculation**, fatigue, edema |
 | **5-alpha reductase inhibitors** | Finasteride (Proscar) 5 mg, dutasteride (Avodart) 0.5 mg | Months, shrinks the gland | Erectile dysfunction, altered libido, gynecomastia |
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Common%20Alpha%20Adrenergic%20Receptor%20Blockers%20Table%20-%20Diagram.webp" width="480" alt="Common Alpha Adrenergic Receptor Blockers Table - Diagram">
 
 *Lecture Slides Photos, R22 · Common alpha-adrenergic receptor blockers, RLS p. 24*
 
@@ -155,15 +155,15 @@
     - Risks are incontinence, retrograde ejaculation, and bleeding
     - Patients need monitoring for incomplete emptying, recurrent UTI, bladder stone, hematuria, and hydronephrosis
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/TURP%20Wire%20Loop%20Resection%20-%20Diagram.webp" width="420" alt="TURP Wire Loop Resection - Diagram">
 
 *Lecture Slides Photos, R22 · TURP with a wire loop resectoscope, RLS p. 27*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Before%20TURP%20-%20Diagram.webp" width="420" alt="Prostate Before TURP - Diagram">
 
 *Lecture Slides Photos, R22 · Prostate before TURP, RLS p. 27*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20After%20TURP%20-%20Diagram.webp" width="420" alt="Prostate After TURP - Diagram">
 
 *Lecture Slides Photos, R22 · Prostate after TURP, RLS p. 27*
 
@@ -182,7 +182,7 @@
 - **About 80% of cases are early and asymptomatic and found by PSA, about 15% are locally advanced and cause urinary symptoms, and 5 to 10% are metastatic with bone pain**
     - The annotation says tumors usually start in the peripheral zone away from the urethra, and metastases often reach the vertebrae
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Cancer%20Presentation%20Table%20-%20Diagram.webp" width="480" alt="Prostate Cancer Presentation Table - Diagram">
 
 *Lecture Slides Photos, R22 · How prostate cancer presents, RLS p. 33*
 
@@ -204,19 +204,19 @@
     - **Most biopsies now are transperineal with ultrasound and MRI guidance to avoid rectal infection**
     - Cores sample the transition, central, and peripheral zones and the pathologist then grades the glands
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Seminal%20Vesicle%20Ultrasound%20-%20Echo.webp" width="420" alt="Seminal Vesicle Ultrasound - Echo">
 
 *Lecture Slides Photos, R22 · Transrectal ultrasound image used to guide biopsy, RLS p. 39*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Zones%20-%20Diagram.webp" width="420" alt="Prostate Zones - Diagram">
 
 *Lecture Slides Photos, R22 · Transition, central, and peripheral zones, RLS p. 40*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Biopsy%20Sites%20-%20Diagram.webp" width="420" alt="Prostate Biopsy Sites - Diagram">
 
 *Lecture Slides Photos, R22 · Systematic biopsy sites, RLS p. 40*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Biopsy%20Cores%20-%20Gross.webp" width="420" alt="Prostate Biopsy Cores - Gross">
 
 *Lecture Slides Photos, R22 · Biopsy cores, RLS p. 40*
 
@@ -242,11 +242,11 @@
 
 *Lecture Slides Photos, R22 · Gleason grade, score, and grade group, RLS p. 41*
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Gleason%20Pattern%20Drawings%20-%20Diagram.webp" width="480" alt="Gleason Pattern Drawings - Diagram">
 
 *Lecture Slides Photos, R22 · Gleason pattern drawings, RLS p. 41*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Gleason%20Histology%20Panels%20-%20Histology.webp" width="420" alt="Gleason Histology Panels - Histology">
 
 *Lecture Slides Photos, R22 · Gleason patterns 3, 4, and 5 on histology, RLS p. 41*
 
@@ -261,23 +261,23 @@
 - Low risk carries under 1% risk of metastasis and death at 10 years
 - The lecturer describes intermediate risk by hardness in one lobe and high risk by both lobes, whereas the slide uses T2b or T2c and T3, and the annotation clarifies that both lobes is T2c and T3 means beyond the capsule or seminal vesicle invasion
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Cancer%20T1%20and%20T2%20Staging%20-%20Diagram.webp" width="480" alt="Prostate Cancer T1 and T2 Staging - Diagram">
 
 *Lecture Slides Photos, R22 · Clinical stages T1 and T2, RLS p. 43*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Cancer%20T3%20Staging%20-%20Diagram.webp" width="420" alt="Prostate Cancer T3 Staging - Diagram">
 
 *Lecture Slides Photos, R22 · Clinical stage T3 extending beyond the prostate, RLS p. 45*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Cancer%20Histology%20-%20Histology.webp" width="420" alt="Prostate Cancer Histology - Histology">
 
 *Lecture Slides Photos, R22 · Histology shown with the low-risk slide, RLS p. 43*
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Cancer%20Histology%20%282%29%20-%20Histology.webp" width="480" alt="Prostate Cancer Histology (2) - Histology">
 
 *Lecture Slides Photos, R22 · Histology shown with the intermediate-risk slide, RLS p. 44*
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Prostate%20Cancer%20Histology%20%283%29%20-%20Histology.webp" width="480" alt="Prostate Cancer Histology (3) - Histology">
 
 *Lecture Slides Photos, R22 · Histology shown with the high-risk slide, RLS p. 45*
 
@@ -309,15 +309,15 @@
     - Blood supply is the internal spermatic (testicular), deferential, and cremasteric arteries, with venous drainage through the pampiniform plexus
     - The annotation says anastomoses between the internal spermatic and deferential arteries may preserve flow if one is divided, although survival is not guaranteed
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Scrotal%20Contents%20Anatomy%20-%20Diagram.webp" width="560" alt="Scrotal Contents Anatomy - Diagram">
 
 *Lecture Slides Photos, R22 · Scrotal contents, RLS p. 52*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Spermatic%20Cord%20Coverings%20-%20Diagram.webp" width="420" alt="Spermatic Cord Coverings - Diagram">
 
 *Lecture Slides Photos, R22 · Spermatic cord coverings, RLS p. 58*
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Testis%20and%20Spermatic%20Cord%20Blood%20Supply%20-%20Diagram.webp" width="480" alt="Testis and Spermatic Cord Blood Supply - Diagram">
 
 *Lecture Slides Photos, R22 · Testis and spermatic cord blood supply, RLS p. 54*
 
@@ -326,11 +326,11 @@
     - A mass only in the scrotum that does not change with position is more likely a hydrocele
     - Examine supine and standing, hold the cord with the left thumb and index finger, and palpate the testis gently for any mass that suggests neoplasm
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Enlarged%20Scrotum%20Photo%20-%20Clinical%20Photo.webp" width="420" alt="Enlarged Scrotum Photo - Clinical Photo">
 
 *Lecture Slides Photos, R22 · Enlarged scrotum on inspection, RLS p. 55*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Scrotal%20Palpation%20Technique%20-%20Clinical%20Photo.webp" width="420" alt="Scrotal Palpation Technique - Clinical Photo">
 
 *Lecture Slides Photos, R22 · Palpation of the scrotal contents, RLS p. 56*
 
@@ -347,11 +347,11 @@
     - It presents with scrotal pain, fever, and bacteriuria, with tenderness, reactive hydrocele, and scrotal wall erythema
     - Diagnosis is clinical with urinalysis, urine culture, and NAAT, and treatment is antibiotics, NSAIDs, and scrotal elevation
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Acute%20Epididymo-orchitis%20-%20Clinical%20Photo.webp" width="420" alt="Acute Epididymo-orchitis - Clinical Photo">
 
 *Lecture Slides Photos, R22 · Acute epididymo-orchitis, RLS p. 57*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Epididymis%20Anatomy%20-%20Diagram.webp" width="420" alt="Epididymis Anatomy - Diagram">
 
 *Lecture Slides Photos, R22 · Globus major and globus minor of the epididymis, RLS p. 57*
 
@@ -361,14 +361,14 @@
     - The lecturer wants diagnosis within about 2 hours and says that after 4 hours a necrotic testis is likely, and the slide notes say over 12 hours of ischemia is irreversible
     - The annotation says these are urgency goals and surgical exploration should be within about 6 hours and not delayed when torsion is strongly suspected
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Testicular%20Torsion%20-%20Diagram.webp" width="420" alt="Testicular Torsion - Diagram">
 
 *Lecture Slides Photos, R22 · Torsion of the testicle and spermatic cord, RLS p. 58*
 
 - **Fournier gangrene is necrotizing fasciitis of the perineum and scrotum, seen in men aged 60 to 80 with diabetes and obesity**
     - It presents with severe pain, bullae, crepitus, and sometimes pus, CT shows air along fascial planes, and treatment is immediate surgical debridement with antibiotics
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Fournier%20Gangrene%20-%20Clinical%20Photo.webp" width="420" alt="Fournier Gangrene - Clinical Photo">
 
 *Lecture Slides Photos, R22 · Fournier gangrene of the scrotum, RLS p. 59*
 
@@ -380,15 +380,15 @@
     - It is idiopathic or reactive to torsion, infection, or trauma, transilluminates, and appears as a black fluid rim around the testis on ultrasound
     - Observe unless symptomatic and then do hydrocelectomy
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Simple%20Hydrocele%20-%20Diagram.webp" width="420" alt="Simple Hydrocele - Diagram">
 
 *Lecture Slides Photos, R22 · Simple hydrocele, RLS p. 60*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Hydrocele%20Ultrasound%20Left%20Testicle%20-%20Echo.webp" width="420" alt="Hydrocele Ultrasound Left Testicle - Echo">
 
 *Lecture Slides Photos, R22 · Hydrocele on ultrasound, RLS p. 60*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Hydrocele%20Ultrasound%20Transverse%20-%20Echo.webp" width="420" alt="Hydrocele Ultrasound Transverse - Echo">
 
 *Lecture Slides Photos, R22 · Hydrocele in transverse view, RLS p. 60*
 
@@ -398,7 +398,7 @@
     - **It is the most common correctable cause of male infertility, as pooled warm blood impairs spermatogenesis**
     - Treatment is observation, with surgery for chronic pain, infertility over 1 year, or testicular atrophy, and the Palomo procedure ligates the internal spermatic vein retroperitoneally
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R22/Varicocele%20Photo%20-%20Clinical%20Photo.webp" width="420" alt="Varicocele Photo - Clinical Photo">
 
 *Lecture Slides Photos, R22 · Varicocele, RLS p. 61*
 
@@ -519,6 +519,13 @@
 - [R16 GU Pathology II](R16%20GU%20Pathology%20II%20-%20Detailed%20Notes.markdown)
 - [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Acute scrotum exam discriminator:** epididymitis shows normal Doppler flow and a positive Prehn sign (pain relieved with scrotal elevation), whereas testicular torsion lacks cremasteric reflex and Doppler flow and requires emergent surgical detorsion/orchiopexy. *(FA Cases Repro p.55)*
 
 ## Mnemonics
 

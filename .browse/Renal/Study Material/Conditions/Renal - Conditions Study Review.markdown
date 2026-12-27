@@ -739,7 +739,7 @@ Compare with [Diabetes insipidus and primary polydipsia](#diabetes-insipidus-and
 
 Compare with [Diabetes insipidus and primary polydipsia](#diabetes-insipidus-and-primary-polydipsia) · [Syndrome of inappropriate antidiuretic hormone secretion (SIADH)](#syndrome-of-inappropriate-antidiuretic-hormone-secretion-siadh) · [Cerebral salt wasting](#cerebral-salt-wasting) · [Reset osmostat](#reset-osmostat)
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../Renal/Other/Media/Conditions%20Review%20-%20Lecture%20Slides%20Photos/R24%20-%20Conditions%20photo%20147.webp" width="560" alt="R24 - Conditions photo 147">
 
 *Lecture Slides Photos, R24 · Low-solute causes of hyponatremia, primary polydipsia, tea and toast, and beer potomania*
 
@@ -3607,7 +3607,7 @@ Compare with [Multicystic dysplastic kidney (MCDK)](#multicystic-dysplastic-kidn
     - Compare with a perinephric hematoma after renal laceration
     - The "hairy kidney" perirenal appearance is linked to Erdheim–Chester disease
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../Renal/Other/Media/Conditions%20Review%20-%20Lecture%20Slides%20Photos/R25%20-%20Conditions%20photo%20114.webp" width="560" alt="R25 - Conditions photo 114">
 
 *Lecture Slides Photos, R25 · Renal lymphangiectasia beside the Erdheim–Chester hairy kidney sign*
 
@@ -3689,7 +3689,7 @@ Compare with [Multicystic dysplastic kidney (MCDK)](#multicystic-dysplastic-kidn
 - **Associated with unilateral renal agenesis**
     - The instructor illustrates a **bicornuate uterus**
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../Renal/Other/Media/Conditions%20Review%20-%20Lecture%20Slides%20Photos/R25%20-%20Conditions%20photo%20147.webp" width="560" alt="R25 - Conditions photo 147">
 
 *Lecture Slides Photos, R25 · Bicornuate uterus on CT, associated with unilateral renal agenesis*
 
@@ -4301,11 +4301,11 @@ Compare with [Renal oncocytoma](#renal-oncocytoma) · [Angiomyolipoma](#angiomyo
     - In HD the transmembrane pressure drives water removal, and in PD dextrose creates an osmotic gradient (the RLS calls it "oncotic pressure")
 - Peritonitis is also a prerenal sequestration cause of hypovolemia in the R38 list
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../Renal/Other/Media/Conditions%20Review%20-%20Lecture%20Slides%20Photos/R31%20-%20Conditions%20photo%20005.webp" width="560" alt="R31 - Conditions photo 005">
 
 *Lecture Slides Photos, R31 · Dialysis diffusion principle*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../Renal/Other/Media/Conditions%20Review%20-%20Lecture%20Slides%20Photos/R31%20-%20Conditions%20photo%20006.webp" width="560" alt="R31 - Conditions photo 006">
 
 *Lecture Slides Photos, R31 · Hemodialysis AV graft*
 
@@ -4503,7 +4503,7 @@ These entries are conditions the renal course cites as causes, associations, com
     - Described as a Step 1 and UWorld association
     - Compare with renal lymphangiectasia and perinephric hematoma after laceration
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../Renal/Other/Media/Conditions%20Review%20-%20Lecture%20Slides%20Photos/R25%20-%20Conditions%20photo%20113.webp" width="560" alt="R25 - Conditions photo 113">
 
 *Lecture Slides Photos, R25 · Renal lymphangiectasia and the hairy kidney sign of Erdheim–Chester disease*
 

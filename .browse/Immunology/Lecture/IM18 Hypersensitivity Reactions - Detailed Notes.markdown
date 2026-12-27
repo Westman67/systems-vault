@@ -127,6 +127,14 @@ Rising allergy prevalence in developed nations reflects two complementary evolut
 ---
 
 
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR)**
+>
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **PPD induration clinical cutoffs (read at 48-72 h):** **>=5 mm** (HIV/AIDS, transplant/immunosuppressed, close TB contact), **>=10 mm** (healthcare workers, endemic-region immigrants, IVDU), and **>=15 mm** (general population with no risk factors). IGRA is unaffected by prior BCG vaccination and requires no return visit. *(FA CPR IM p.29, p.31)*
+> - **Type I anaphylactic transfusion pattern:** pruritus, generalized urticaria, wheezing, and hypotension within ~15 minutes of transfusion onset with normal CBC/UA (classic in selective IgA deficiency) requires stopping the transfusion immediately and administering **epinephrine**. *(FA CPR IM p.33)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Immunology - Mnemonics](../Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown).

@@ -36,7 +36,7 @@ right-atrial-sample trap.
 
 **First Aid:** no direct Cardiovascular entry for any of these methods — follow the lecture.
 
-*(figure not included in the shared copy: Cardiac Output.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20Output.webp" alt="Cardiac Output">
 *Determinants of cardiac output — the quantities every measurement method must capture.*
 
 ## In Clinical Cardiology (C15)

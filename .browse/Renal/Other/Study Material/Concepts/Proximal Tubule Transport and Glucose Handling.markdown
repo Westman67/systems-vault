@@ -29,7 +29,7 @@
 | **Later PT Cl⁻ gradient** | Earlier water and HCO₃⁻ removal concentrates luminal Cl⁻, favoring paracellular Cl⁻ movement, and K⁺ also follows water by solvent drag |
 | **Apical SGLT1/2, basolateral GLUT1/2** | Nearly complete normal glucose reabsorption, with finite apical capacity |
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R6%20Slide%20028%20-%20Glucose%20Filtration%20Reabsorption%20and%20Excretion%20Curves.webp" width="620" alt="R6 Slide 028 - Glucose Filtration Reabsorption and Excretion Curves">
 
 *Lecture Slides Photos, R6 · Glucose filtration, reabsorption, and excretion curves*
 

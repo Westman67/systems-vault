@@ -51,7 +51,7 @@ The trigeminal nerve (CN V) is the largest cranial nerve, formed by a large sens
 
 ## 3. Clinical Presentation, History & Multiple Sclerosis Distinction
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Trigeminal-Neuralgia.webp" width="740" alt="Trigeminal-Neuralgia">
 
 *Clinical profile of trigeminal neuralgia highlighting shooting/electric V2–V3 facial pain triggered by talking, chewing, or light touch, typically unremarkable routine MRI, and first-line carbamazepine sodium-channel blockade.*
 

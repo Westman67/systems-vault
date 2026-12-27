@@ -37,7 +37,7 @@
 - **Only 1 in 3 mothers achieve the recommended weight gain, and most pregnant women gain too much**
     - Individualized weight management matters, because more gain does not necessarily help the fetus
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Maternal%20Weight%20Gain%20Pie%20Chart%20-%20Diagram.webp" width="420" alt="Maternal Weight Gain Pie Chart - Diagram">
 
 *Lecture Slides Photos, R33 · Weight gain pie chart showing gained too much, too little, and the recommended amount, RLS p. 4*
 
@@ -51,7 +51,7 @@
 - **Normal-weight mothers gain about a pound a week in the second and third trimesters and obese mothers about 0.4–0.5 lb a week**
     - The ranges apply to singleton pregnancies
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Maternal%20Weight%20Gain%20Guidelines%20by%20BMI%20-%20Diagram.webp" width="420" alt="Maternal Weight Gain Guidelines by BMI - Diagram">
 
 *Lecture Slides Photos, R33 · Maternal weight gain guidelines by prepregnancy weight, RLS p. 5*
 
@@ -65,7 +65,7 @@
     - **Appropriate for gestational age is the 10th–90th percentile, small is under the 10th, and large is over the 90th**
     - Birth weight must be read against gestational age, so a premature infant can be low weight without being small for gestational age
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Classification%20of%20Newborn%20by%20Gestational%20Age%20and%20Birth%20Weight%20-%20Diagram.webp" width="560" alt="Classification of Newborn by Gestational Age and Birth Weight - Diagram">
 
 *Lecture Slides Photos, R33 · Classification of newborn by gestational age, birth weight, and weight percentile, RLS p. 6*
 
@@ -106,7 +106,7 @@
     - Daily turnover rises from a higher metabolic rate, more renal losses, and more skin losses
     - The pie chart splits maternal fluid among fetus, blood, uterus and breast, extracellular fluid, amniotic fluid, other tissue, and placenta
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Maternal%20Distribution%20of%20Fluid%20-%20Diagram.webp" width="420" alt="Maternal Distribution of Fluid - Diagram">
 
 *Lecture Slides Photos, R33 · Maternal distribution of fluid, fetus 29 percent, blood 19 percent, RLS p. 10*
 
@@ -131,7 +131,7 @@
     - Replacing carbohydrate with fat raises free fatty acids, worsens insulin resistance, and may promote fetal overgrowth
     - Low glycemic index foods help prevent large-for-gestational-age neonates and reduced insulin use in gestational diabetes, and whole foods are best
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Low%20and%20High%20Glycemic%20Index%20Foods%20Curve%20-%20Diagram.webp" width="460" alt="Low and High Glycemic Index Foods Curve - Diagram">
 
 *Lecture Slides Photos, R33 · High versus low glycemic index foods and blood glucose over time, RLS p. 13*
 
@@ -142,7 +142,7 @@
     - Supplementation is linked to better neurodevelopmental outcomes, possibly a longer gestation and higher birth weight, lower preterm birth, and better maternal depression scores
     - The lecturer says the evidence on supplements is mixed, so the consensus is to focus on maternal diet
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Omega-3%20Supplementation%20and%20Gestational%20Age%20Studies%20Table%20-%20Diagram.webp" width="520" alt="Omega-3 Supplementation and Gestational Age Studies Table - Diagram">
 
 *Lecture Slides Photos, R33 · Omega-3 studies and gestational age at delivery, RLS p. 14*
 
@@ -155,7 +155,7 @@
     - Whole-food folate sources are black-eyed peas, spinach, asparagus, broccoli, mango, avocado, lentils, and lettuce
     - Dietary folate does not replace the supplement, because it is needed before pregnancy is recognized
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Top%20Folate%20Foods%20with%20caption%20-%20Diagram.webp" width="520" alt="Top Folate Foods with caption - Diagram">
 
 *Lecture Slides Photos, R33 · Top folate foods and the supplement-before-pregnancy message, RLS p. 16*
 
@@ -164,7 +164,7 @@
     - Iron-rich foods are spinach, dates, egg yolk, raisins, broccoli, beans, finger millet, soy beans, and pumpkin seeds
     - Pea protein has poor bioavailability and is not iron-rich, so a non-dairy protein supplement is advised only for dairy intolerance
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Iron%20Rich%20Foods%20-%20Diagram.webp" width="380" alt="Iron Rich Foods - Diagram">
 
 *Lecture Slides Photos, R33 · Iron rich foods, RLS p. 17*
 
@@ -181,7 +181,7 @@
     - Pregnant women need 600 IU a day, and vegetarians are at highest risk so 1,000–2,000 IU may be considered
     - Fish, mushrooms, tofu, and eggs are good sources, and fortified foods often pair calcium and vitamin D
 
-*(figure not included in the shared copy: 230)* *(figure not included in the shared copy: 230)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Top%2010%20Calcium%20Foods%20-%20Diagram.webp" width="230" alt="Top 10 Calcium Foods - Diagram"> <img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Foods%20High%20in%20Vitamin%20D%20-%20Diagram.webp" width="230" alt="Foods High in Vitamin D - Diagram">
 
 *Lecture Slides Photos, R33 · Top 10 calcium foods (left) and foods high in vitamin D (right), RLS p. 18*
 
@@ -191,11 +191,11 @@
     - Most do not contain enough calcium, but dietary sources add up quickly
     - The label example has vitamin D3 400 IU, folic acid 800 µg, calcium 150 mg, and iron 27 mg
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Prenatal%20Vitamin%20Minimum%20Calcium%20Iron%20Folate%20-%20Diagram.webp" width="420" alt="Prenatal Vitamin Minimum Calcium Iron Folate - Diagram">
 
 *Lecture Slides Photos, R33 · What to look for in a prenatal vitamin, RLS p. 19*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Typical%20Composition%20of%20Micronutrients%20in%20a%20Prenatal%20Vitamin%20-%20Diagram.webp" width="420" alt="Typical Composition of Micronutrients in a Prenatal Vitamin - Diagram">
 
 *Lecture Slides Photos, R33 · Typical prenatal vitamin composition with vitamin D, folic acid, and iron marked, RLS p. 19*
 
@@ -211,7 +211,7 @@
     - **Alcohol can cause fetal alcohol spectrum disorders with growth deficiency, facial abnormalities, and brain and learning problems**
         - No safe level of alcohol in pregnancy has been established
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Foods%20to%20Avoid%20During%20Pregnancy%20with%20illustration%20-%20Diagram.webp" width="520" alt="Foods to Avoid During Pregnancy with illustration - Diagram">
 
 *Lecture Slides Photos, R33 · Foods to avoid during pregnancy, RLS p. 20*
 
@@ -220,7 +220,7 @@
     - **Avoid king mackerel, marlin, orange roughy, shark, swordfish, tilefish, and bigeye tuna as the highest-mercury choices**
     - Sushi is off the table anyway for foodborne illness
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Fish%20Mercury%20Choices%20Best%20Good%20and%20Avoid%20-%20Diagram.webp" width="560" alt="Fish Mercury Choices Best Good and Avoid - Diagram">
 
 *Lecture Slides Photos, R33 · Best choices, good choices, and highest-mercury fish to avoid, RLS p. 22*
 
@@ -253,11 +253,11 @@
 - **Heartburn happens because progesterone relaxes the valve between stomach and esophagus, and it is most common in the third trimester because the uterus presses on the stomach**
     - Eat small frequent meals, take yogurt or milk, eat slowly, avoid spicy, rich, or caffeinated foods, avoid drinking during meals, and sit upright after eating
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Tips%20to%20Combat%20Morning%20Sickness%20Do%20and%20Dont%20-%20Diagram.webp" width="420" alt="Tips to Combat Morning Sickness Do and Dont - Diagram">
 
 *Lecture Slides Photos, R33 · Tips to combat morning sickness, DO and DON'T, RLS p. 26*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Heartburn%20Cause%20and%20Tips%20to%20Control%20-%20Diagram.webp" width="460" alt="Heartburn Cause and Tips to Control - Diagram">
 
 *Lecture Slides Photos, R33 · Heartburn cause and tips to control it, RLS p. 26*
 
@@ -288,7 +288,7 @@
     - **Normal-risk mothers are tested at 24–28 weeks with a glucose challenge test, and if it is failed a glucose tolerance test confirms the diagnosis**
     - The slide diagnostic table lists 95 mg/dL fasting and 180, 155, and 140 mg/dL at 1, 2, and 3 hours after the challenge
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Diagnosis%20of%20GDM%20Glucose%20Concentrations%20-%20Diagram.webp" width="420" alt="Diagnosis of GDM Glucose Concentrations - Diagram">
 
 *Lecture Slides Photos, R33 · Diagnosis of GDM glucose concentrations, RLS p. 29*
 
@@ -297,7 +297,7 @@
     - **The plate method puts half the plate as vegetables and a quarter each of protein and carbohydrate, which lowers carbohydrate load and adds fiber and micronutrients**
     - Refer the mother to an outpatient dietitian
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/MyPlate%209-Inch%20Plate%20for%20Gestational%20Diabetes%20-%20Diagram.webp" width="380" alt="MyPlate 9-Inch Plate for Gestational Diabetes - Diagram">
 
 *Lecture Slides Photos, R33 · MyPlate 9-inch plate for gestational diabetes, RLS p. 30*
 
@@ -312,7 +312,7 @@
     - Folic acid is 1,000 mcg a day, and since most prenatal vitamins have 400–600, extra supplement may be needed
 - Twin weight gain for a normal-weight mother is 37–54 lb, against 25–35 lb for a singleton
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R33/Goal%20Weight%20Gain%20for%20Twin%20Gestation%20-%20Diagram.webp" width="460" alt="Goal Weight Gain for Twin Gestation - Diagram">
 
 *Lecture Slides Photos, R33 · Goal weight gain for twin gestation by prepregnancy BMI, RLS p. 31*
 

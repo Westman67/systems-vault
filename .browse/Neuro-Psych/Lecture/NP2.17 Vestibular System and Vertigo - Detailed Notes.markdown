@@ -23,7 +23,7 @@
 
 Head motion comprises three translational axes (forward/backward $x$, left/right $y$, up/down $z$) and three rotational axes (roll around $x$, pitch around $y$, yaw around vertical $z$). Embedded in the petrous temporal bone, five end-organs per side provide complete 3D motion encoding via bipolar CN VIII afferents whose cell bodies lie in **Scarpa's (vestibular) ganglion** (distinct from the cochlear spiral ganglion). Sudden unilateral vestibular loss produces severe vertigo, postural collapse, and rolling, though visual and somatosensory compensation restores near-normal equilibrium over several weeks.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Sensory-region-of-membranous-labryinth.webp" width="740" alt="Sensory-region-of-membranous-labryinth">
 
 *Sensory epithelia of the membranous labyrinth: utricular and saccular maculae (gravity and linear acceleration) and the three cristae ampullares (angular acceleration).*
 
@@ -81,6 +81,13 @@ Caloric irrigation tests horizontal VOR integrity at the bedside or in comatose 
 *Clinical vertigo triage: separating central CNS signs (stroke/VBI) from peripheral timing patterns (seconds = BPPV; minutes–hours = Ménière; >1 day = vestibular neuritis/labyrinthitis).*
 
 - Clinical correlation (peripheral vs. central vertigo): *BPPV* (supplementary clinical correlate: dislodged utricular otoconia entering the posterior semicircular canal) causes **seconds** of positional vertigo without hearing loss (Dix-Hallpike → Epley). *Ménière disease* causes **minutes to hours** of episodic vertigo with tinnitus, aural fullness, and fluctuating low-frequency SNHL. *Vestibular neuritis* causes **>1 day** of acute continuous vertigo without hearing loss (vs. *labyrinthitis* with SNHL). On **HINTS** testing for acute continuous vertigo, peripheral lesions show an abnormal Head Impulse Test, unidirectional horizontal nystagmus suppressed by fixation, and no skew deviation, whereas a normal HIT, direction-changing nystagmus, or vertical skew signals a **central posterior-circulation stroke**.
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR)**
+>
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Dix-Hallpike positioning cue:** turn the seated patient's head 45 degrees to one side, lower them supine with the head extended ~20 degrees past the edge of the bed, and watch for brief (<1 min) positional vertigo with nystagmus toward the affected side, then treat with the Epley maneuver. *(FA CPR Neuro p.161, p.163)*
 
 ## Navigation
 

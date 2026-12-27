@@ -82,3 +82,23 @@
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB5/ID%26HD%2048%20-%20Mechanisms%20of%20Antimicrobial%20Resistance%20-%20p5.webp" width="720" alt="ID&HD 48 - Mechanisms of Antimicrobial Resistance - p5">
+> *ID&HD 48 - Mechanisms of Antimicrobial Resistance.pdf, PDF p. 5*
+>
+> <img src="../../../Microbiology/Other/Media/MB5/ID%26HD%2048%20-%20Mechanisms%20of%20Antimicrobial%20Resistance%20-%20p7.webp" width="720" alt="ID&HD 48 - Mechanisms of Antimicrobial Resistance - p7">
+> *ID&HD 48 - Mechanisms of Antimicrobial Resistance.pdf, PDF p. 7*
+>
+> <img src="../../../Microbiology/Other/Media/MB5/ID%26HD%2048%20-%20Mechanisms%20of%20Antimicrobial%20Resistance%20-%20p12.webp" width="720" alt="ID&HD 48 - Mechanisms of Antimicrobial Resistance - p12">
+> *ID&HD 48 - Mechanisms of Antimicrobial Resistance.pdf, PDF p. 12*
+>
+> <img src="../../../Microbiology/Other/Media/MB5/ID%26HD%2048%20-%20Mechanisms%20of%20Antimicrobial%20Resistance%20-%20p11.webp" width="720" alt="ID&HD 48 - Mechanisms of Antimicrobial Resistance - p11">
+> *ID&HD 48 - Mechanisms of Antimicrobial Resistance.pdf, PDF p. 11*
+>
+> <img src="../../../Microbiology/Other/Media/MB5/ID%26HD%2048%20-%20Mechanisms%20of%20Antimicrobial%20Resistance%20-%20p13.webp" width="720" alt="ID&HD 48 - Mechanisms of Antimicrobial Resistance - p13">
+> *ID&HD 48 - Mechanisms of Antimicrobial Resistance.pdf, PDF p. 13*

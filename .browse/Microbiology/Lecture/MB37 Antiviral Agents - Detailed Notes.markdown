@@ -125,3 +125,11 @@ Additional awareness-only agents included injectable six-monthly **lenacapavir**
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20p21.webp" width="720" alt="ID&HD 94 - Antivirals - p21">
+> *ID&HD 94 - Antivirals.pdf, PDF p. 21*

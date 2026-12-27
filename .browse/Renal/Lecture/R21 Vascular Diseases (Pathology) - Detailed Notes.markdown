@@ -93,6 +93,26 @@
 | Virus | hepatitis C virus / hepatitis C | broader group/common label | Comparator | Infection may indirectly stimulate vasculitis | RLS p. 28; Atlas p. 12 |
 | Virus | hepatitis B virus / hepatitis B | broader group/common label | Comparator | Atlas lists association with PAN | Atlas p. 14 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R21/R21%20Renal%20Pathology%20-%20Vascular%20Diseases%20%28Pathology%29%20RLS%20-%20p21.webp" width="720" alt="R21 Renal Pathology - Vascular Diseases (Pathology) RLS - p21">
+> *R21 Renal Pathology - Vascular Diseases (Pathology) RLS.pdf, PDF p. 21*
+>
+> <img src="../../../Renal/Other/Media/R21/R21%20Renal%20Pathology%20-%20Vascular%20Diseases%20%28Pathology%29%20RLS%20-%20p29.webp" width="720" alt="R21 Renal Pathology - Vascular Diseases (Pathology) RLS - p29">
+> *R21 Renal Pathology - Vascular Diseases (Pathology) RLS.pdf, PDF p. 29*
+>
+> <img src="../../../Renal/Other/Media/R21/R21%20Renal%20Pathology%20-%20Vascular%20Diseases%20%28Pathology%29%20RLS%20-%20p19.webp" width="720" alt="R21 Renal Pathology - Vascular Diseases (Pathology) RLS - p19">
+> *R21 Renal Pathology - Vascular Diseases (Pathology) RLS.pdf, PDF p. 19*
+>
+> <img src="../../../Renal/Other/Media/R21/R21%20Renal%20Pathology%20-%20Vascular%20Diseases%20%28Pathology%29%20RLS%20-%20p11.webp" width="720" alt="R21 Renal Pathology - Vascular Diseases (Pathology) RLS - p11">
+> *R21 Renal Pathology - Vascular Diseases (Pathology) RLS.pdf, PDF p. 11*
+>
+> <img src="../../../Renal/Other/Media/R21/R21%20Renal%20Pathology%20-%20Vascular%20Diseases%20%28Pathology%29%20RLS%20-%20p32.webp" width="720" alt="R21 Renal Pathology - Vascular Diseases (Pathology) RLS - p32">
+> *R21 Renal Pathology - Vascular Diseases (Pathology) RLS.pdf, PDF p. 32*
+
 ## Emphasized Exam Content
 
 - No explicit lecturer test-priority statement was present in the supplied RLS, user-authored slides, or transcript

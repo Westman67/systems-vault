@@ -28,7 +28,7 @@ more than one valve may be affected.
 
 **First Aid:** pp. 293, 319
 
-*(figure not included in the shared copy: Cardiac Pressure Curve-Aortic Stenosis.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20Pressure%20Curve-Aortic%20Stenosis.webp" alt="Cardiac Pressure Curve-Aortic Stenosis">
 *The LV-aortic systolic pressure gradient of aortic stenosis.*
 
 ## Appears in

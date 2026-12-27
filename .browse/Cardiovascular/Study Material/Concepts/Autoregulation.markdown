@@ -106,10 +106,10 @@ redistributed to working muscle. In the cerebral bed autoregulation is dominated
 rather than neural control (see [Cerebral Circulation](Cerebral%20Circulation.markdown)); the **lungs** keep the lowest vascular resistance
 at rest and in exercise. Contrast the metabolite-driven [Functional Hyperemia](Functional%20Hyperemia.markdown) of active muscle.
 
-*(figure not included in the shared copy: micro-autoregulation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/micro-autoregulation.webp" alt="micro-autoregulation">
 *Autoregulation — blood flow held relatively constant across a range of perfusion pressures.*
 
-*(figure not included in the shared copy: Coronary Autoregulation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Coronary%20Autoregulation.webp" alt="Coronary Autoregulation">
 *Coronary autoregulation — flow held constant across a pressure range via NO/adenosine, until stenosis limits it.*
 
 ## Retrieval prompts

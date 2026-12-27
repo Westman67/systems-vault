@@ -118,6 +118,26 @@
 - The precursor table's arrows refer to **urinary excretion**, not plasma concentration · the lecturer explicitly makes this distinction in R17
 - R16's RLS figure and the preview table are schematic class patterns, not guarantees for every treated patient. (Pre Lecture p. 3 · RLS p. 14 · R17 transcript pp. 1, 13)
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R16/R16%20Diuretics%20I%20%28Pharmacology%29%20RLS%20-%20p19.webp" width="720" alt="R16 Diuretics I (Pharmacology) RLS - p19">
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 19*
+>
+> <img src="../../../Renal/Other/Media/R16/R16%20Diuretics%20I%20%28Pharmacology%29%20RLS%20-%20p5.webp" width="720" alt="R16 Diuretics I (Pharmacology) RLS - p5">
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 5*
+>
+> <img src="../../../Renal/Other/Media/R16/R16%20Diuretics%20I%20%28Pharmacology%29%20RLS%20-%20p7.webp" width="720" alt="R16 Diuretics I (Pharmacology) RLS - p7">
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 7*
+>
+> <img src="../../../Renal/Other/Media/R16/R16%20Diuretics%20I%20%28Pharmacology%29%20RLS%20-%20p21.webp" width="720" alt="R16 Diuretics I (Pharmacology) RLS - p21">
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 21*
+>
+> <img src="../../../Renal/Other/Media/R16/R16%20Diuretics%20I%20%28Pharmacology%29%20RLS%20-%20p6.webp" width="720" alt="R16 Diuretics I (Pharmacology) RLS - p6">
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 6*
+
 ## Emphasized Exam Content
 
 - Know acetazolamide as the principal CA inhibitor discussed. (Transcript p. 3)

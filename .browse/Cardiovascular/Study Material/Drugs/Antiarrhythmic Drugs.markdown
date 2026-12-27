@@ -14,7 +14,7 @@ C32 teaches Vaughan Williams classes I–IV from the tissue action potential and
 Na⁺-channel block slows fast-tissue conduction; β blockade suppresses sympathetic nodal activity;
 K⁺-channel block prolongs repolarization; non-dihydropyridine Ca²⁺-channel block slows nodal conduction.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/cvpharm-c32-slide-02.webp" width="1400" alt="cvpharm-c32-slide-02">
 *Vaughan Williams classification in the professor source.*
 
 ## In Clinical Cardiology
@@ -25,31 +25,31 @@ a curable circuit dominates.
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20antiarrhythmic%20drug%20classes.webp" width="900" alt="Overview of antiarrhythmic drug classes">
 *Supplemental overview — Vaughan Williams classes aligned to ventricular and pacemaker action potentials.*
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94%20sodium%20channel%20blockers%20%28class%20I%29.webp" width="900" alt="Antiarrhythmics— sodium channel blockers (class I)">
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94%20sodium%20channel%20blockers%20%28class%20IA%29.webp" width="900" alt="Antiarrhythmics— sodium channel blockers (class IA)">
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94%20sodium%20channel%20blockers%20%28class%20IB%29.webp" width="900" alt="Antiarrhythmics— sodium channel blockers (class IB)">
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94%20sodium%20channel%20blockers%20%28class%20IC%29.webp" width="900" alt="Antiarrhythmics— sodium channel blockers (class IC)">
 *Supplemental Class I family and subclass comparison.*
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94B%20blockers%20%28class%20II%29.webp" width="900" alt="Antiarrhythmics—B blockers (class II)">
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94%20potassium%20channel%20blockers%20%28class%20III%29.webp" width="900" alt="Antiarrhythmics— potassium channel blockers (class III)">
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94%20calcium%20channel%20blockers%20%28class%20IV%29.webp" width="900" alt="Antiarrhythmics— calcium channel blockers (class IV)">
 *Supplemental Class II–IV mechanism, use and adverse-effect summaries.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Common%20indications%20for%20select%20antiarrhythmic%20drugs.webp" width="900" alt="Common indications for select antiarrhythmic drugs">
 *Common indications for select antiarrhythmic drugs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Class%20IB%20antiarrhythmic%20effects%20on%20action%20potential.webp" width="900" alt="Class IB antiarrhythmic effects on action potential">
 *Class IB antiarrhythmic effects on action potential.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmic%20drug%20Vaughan%20Williams%20classification.webp" width="900" alt="Antiarrhythmic drug Vaughan Williams classification">
 *Antiarrhythmic drug Vaughan Williams classification.*
 
 | Supplemental class/agent | PR | QRS | QT |
@@ -63,54 +63,54 @@ a curable circuit dominates.
 | Other III — dofetilide | — | — | ↑ |
 | IV — verapamil | ↑ | — | — |
 
-Source visual: *(figure not included in the shared copy: EKG effects of antiarrhythmic drugs.webp)*
+Source visual: [EKG effects of antiarrhythmic drugs.webp](../../../../Cardiovascular/Other/Media/EKG%20effects%20of%20antiarrhythmic%20drugs.webp)
 
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Class%20I%20antiarrhythmics%20%28Na%2A%20channel%20blockers%29.webp" width="900" alt="Class I antiarrhythmics (Na* channel blockers)">
 *Class I antiarrhythmics (Na* channel blockers).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20effects%20of%20antiarrhythmic%20drugs.webp" width="900" alt="ECG effects of antiarrhythmic drugs">
 *ECG effects of antiarrhythmic drugs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Class%20IA%20antiarrhythmic%20effects%20on%20action%20potential.webp" width="900" alt="Class IA antiarrhythmic effects on action potential">
 *Class IA antiarrhythmic effects on action potential.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Proarrhythmic%20adverse%20effects%20of%20antiarrhythmic%20drugs.webp" width="900" alt="Proarrhythmic adverse effects of antiarrhythmic drugs">
 *Proarrhythmic adverse effects of antiarrhythmic drugs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Management%20of%20adult%20tachycardia%20with%20a%20pulse%20%28ACLS%20guidelines%29.webp" width="900" alt="Management of adult tachycardia with a pulse (ACLS guidelines)">
 *Management of adult tachycardia with a pulse (ACLS guidelines).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Class%20IC%20antiarrhythmic%20effects%20on%20action%20potential.webp" width="900" alt="Class IC antiarrhythmic effects on action potential">
 *Class IC antiarrhythmic effects on action potential.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Class%20antiarrhythmic%20binding%20curve.webp" width="900" alt="Class antiarrhythmic binding curve">
 *Class antiarrhythmic binding curve.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics-sodium%20channel%20blockers%20%28class%20I%29.webp" width="900" alt="Antiarrhythmics-sodium channel blockers (class I)">
 *Class I sodium-channel blocker subclasses compared by action-potential effects, uses, and adverse effects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94B-blockers%20%28class%20II%29.webp" width="900" alt="Antiarrhythmics—B-blockers (class II)">
 *Class II beta-blocker mechanism, clinical uses, cautions, and nodal action-potential effect.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94calcium%20channel%20blockers%20%28class%20IV%29.webp" width="900" alt="Antiarrhythmics—calcium channel blockers (class IV)">
 *Class IV calcium-channel blocker mechanism, uses, adverse effects, and nodal action-potential effect.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmics%E2%80%94potassium%20channel%20blockers%20%28class%20III%29.webp" width="900" alt="Antiarrhythmics—potassium channel blockers (class III)">
 *Class III potassium-channel blocker overview with prolonged repolarization.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Other%20antiarrhythmics.webp" width="900" alt="Other antiarrhythmics">
 *Other antiarrhythmics summary for adenosine and magnesium.*
 
 ### Supplemental Class I and QT-risk mechanism cards
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20RAPID%20REVIEW%20One%20page.webp" width="900" alt="EKG RAPID REVIEW One page">
 *Class I subclass fingerprint: IA prolongs AP/ERP, IB shortens AP/ERP, and IC mainly slows conduction.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/K%20Channel%20Blockade%20Torsades%20EGK.webp" width="900" alt="K Channel Blockade Torsades EGK">
 *Potassium-channel block prolongs repolarization and QT, creating a torsades substrate.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Torsades%20AA%20QT%20elongation%20risk%20EKG.webp" width="900" alt="Torsades AA QT elongation risk EKG">
 *Optional redundant reinforcement of the IA/III → QT prolongation → torsades relationship; the C32 professor material and tables above remain controlling.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -121,7 +121,7 @@ Source visual: *(figure not included in the shared copy: EKG effects of antiarrh
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20RAPID%20REVIEW%20One%20page.webp" width="900" alt="EKG RAPID REVIEW One page">
 *Despite the filename, the visible panel compares class IA, IB, and IC effects on the ventricular action potential.*
 
 

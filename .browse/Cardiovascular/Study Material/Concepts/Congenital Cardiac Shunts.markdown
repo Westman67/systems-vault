@@ -12,10 +12,10 @@
 > Supplemental visual-library entry. Congenital heart disease has not yet been formally completed
 > in the lecture sequence, so these images remain supplemental rather than being assigned to C37.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/LEFT-TO-RIGHT%20SHUNTS%20Congenital.webp" width="900" alt="LEFT-TO-RIGHT SHUNTS Congenital">
 *Supplemental left-to-right shunt mnemonic (VSD, ASD and PDA).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/RIGHT-TO-LEFT%20SHUNTS%20Congential.webp" width="900" alt="RIGHT-TO-LEFT SHUNTS Congential">
 *Supplemental right-to-left shunt mnemonic.*
 
 ## C39 framework
@@ -25,7 +25,7 @@ postnatal survival depends on an open ductus or atrial communication. Left-to-ri
 acyanotic but can cause pulmonary overcirculation and eventually [Eisenmenger reversal](Eisenmenger%20Syndrome.markdown). Right-to-left or parallel lesions cause systemic desaturation when pulmonary flow or mixing is
 inadequate.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-020.webp" width="1400" alt="clinical-c39-slide-020">
 *C39 professor classification of congenital lesions.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -36,25 +36,25 @@ inadequate.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Approach%20to%20neonatal%20cyanosis.webp" width="900" alt="Approach to neonatal cyanosis">
 *Supplemental Cardio Picture: Approach to neonatal cyanosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20shunts%20%26%20the%20development%20of%20Eisenmenger%20syndrome.webp" width="900" alt="Cardiac shunts & the development of Eisenmenger syndrome">
 *Supplemental Cardio Picture: Cardiac shunts & the development of Eisenmenger syndrome.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Classically%20cyanotic%20%26%20acyanotic%20congenital%20heart%20defects.webp" width="900" alt="Classically cyanotic & acyanotic congenital heart defects">
 *Supplemental Cardio Picture: Classically cyanotic & acyanotic congenital heart defects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Comparison%20of%20common%20features%20of%20VSD%20and%20ASD.webp" width="900" alt="Comparison of common features of VSD and ASD">
 *Supplemental Cardio Picture: Comparison of common features of VSD and ASD.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cyanosis%20in%20children.webp" width="900" alt="Cyanosis in children">
 *Supplemental Cardio Picture: Cyanosis in children.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Ductal-dependent%20congenital%20heart%20defects%20copy.webp" width="900" alt="Ductal-dependent congenital heart defects copy">
 *Supplemental Cardio Picture: Ductal-dependent congenital heart defects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Ductal-dependent%20congenital%20heart%20defects.webp" width="900" alt="Ductal-dependent congenital heart defects">
 *Supplemental Cardio Picture: Ductal-dependent congenital heart defects.*
 
 | Supplemental lesion | Dominant overload | Ventricle primarily affected |
@@ -64,18 +64,18 @@ inadequate.
 | PDA | Volume | Left |
 | Aortic coarctation | Pressure | Left |
 
-Source visual: *(figure not included in the shared copy: Hemodynamic effects of common congenital heart defects.webp)*
+Source visual: [Hemodynamic effects of common congenital heart defects.webp](../../../../Cardiovascular/Other/Media/Hemodynamic%20effects%20of%20common%20congenital%20heart%20defects.webp)
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Left-to-right%20cardiac%20shunts%20%26%20Eisenmenger%20syndrome.webp" width="900" alt="Left-to-right cardiac shunts & Eisenmenger syndrome">
 *Supplemental Cardio Picture: Left-to-right cardiac shunts & Eisenmenger syndrome.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Left-to-right%20cardiac%20shunts%20%26%20volume%20overload%20copy.webp" width="900" alt="Left-to-right cardiac shunts & volume overload copy">
 *Supplemental Cardio Picture: Left-to-right cardiac shunts & volume overload.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Left-to-right%20cardiac%20shunts%20%26%20volume%20overload.webp" width="900" alt="Left-to-right cardiac shunts & volume overload">
 *Supplemental Cardio Picture: Left-to-right cardiac shunts & volume overload.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20acyanotic%20CHDs.webp" width="900" alt="Overview of acyanotic CHDs">
 *Supplemental Cardio Picture: Overview of acyanotic CHDs.*
 
 <!-- cardio-pictures-2026-08-12:end -->

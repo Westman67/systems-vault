@@ -69,7 +69,7 @@ Diagnostically, the cascade operates like two separate train lines (extrinsic an
   1. **Initiation:** Vascular injury exposes TF, activating **FVII $\rightarrow$ FVIIa**, which activates FX $\rightarrow$ FXa (+ FVa) to generate a **small catalytic thrombin spark**—insufficient on its own for a durable fibrin clot.
   2. **Propagation:** TF–VIIa also activates FIX $\rightarrow$ FIXa, and the initial thrombin spark activates cofactors **FVIII $\rightarrow$ FVIIIa** and **FV $\rightarrow$ FVa** (plus FXI). This drives a massive intrinsic amplification loop on activated platelets to produce the **thrombin burst** required to convert fibrinogen to fibrin, cross-linked by FXIIIa.
 
-*(figure not included in the shared copy: Coag-Pathway.webp)*
+<img src="../../../Heme-Onc/Other/Media/Coag-Pathway.webp" alt="Coag-Pathway">
 
 ## 5. Physiological, Metabolic & Pharmacological Regulation
 

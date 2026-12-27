@@ -13,7 +13,7 @@ Amyloid belongs to the restrictive/infiltrative cardiomyopathy differential. The
 supplies amyloid histology and Congo-red staining; this establishes the tissue pattern but does not
 substitute for the subtype-specific clinical workup below.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Amyloid%20histology%20.webp" width="900" alt="Amyloid histology ">
 *Supplemental Cardio Pictures visual — amyloid histology; professor lecture sources remain authoritative.*
 
 ## In Clinical Cardiology (C15 and C24)
@@ -32,7 +32,7 @@ substitute for the subtype-specific clinical workup below.
 > says “like 15%” of men over 80 and emphasizes a strong male predominance. The populations and
 > framing are not identical, so the estimates remain attributed rather than collapsed into one rate.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/c24-cardiac-amyloid-diagram.webp" width="1400" alt="c24-cardiac-amyloid-diagram">
 *C24 professor diagram — TTR tetramer destabilization, monomer misfolding and myocardial fibril deposition.*
 
 ## In Clinical Cardiology (C37)
@@ -47,7 +47,7 @@ failure/conduction block**. The supplied sequence is:
 5. treat congestion and conduction disease (permanent pacemaker in this case);
 6. consider the named TTR stabilizers tafamidis/acoramidis or silencer vutrisiran.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c37-slide-49.webp" width="1400" alt="clinical-c37-slide-49">
 *C37 professor slide — light-chain exclusion, positive PYP scan, genotype and ATTR-specific treatment categories.*
 
 **First Aid:** p. 315 (restrictive/infiltrative cardiomyopathy category; no direct ATTR workflow entry).

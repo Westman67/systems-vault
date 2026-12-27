@@ -15,7 +15,7 @@ It is rarely used in high palliative doses for advanced prostate or breast cance
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R20/Diethylstilbestrol%20Structure%20-%20Diagram.webp" width="560" alt="Diethylstilbestrol Structure - Diagram">
 
 *Lecture Slides Photos, R20 · Diethylstilbestrol, RLS p. 19*
 

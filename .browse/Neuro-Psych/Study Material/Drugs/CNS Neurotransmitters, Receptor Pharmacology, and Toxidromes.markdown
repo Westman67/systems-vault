@@ -14,7 +14,7 @@
 
 ## 1. Receptor signaling & GABA-A pharmacology (`NP1.4`)
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Neuro-Psych/Other/Media/GABA-A-Receptor-Modulators.webp" width="740" alt="GABA-A-Receptor-Modulators">
 
 - **Ionotropic vs. GPCR Second Messengers:** **`GABA-A`** (`Cl⁻` influx → hyperpolarization) & **`NMDA`/`AMPA`** (`Na⁺/Ca²⁺` influx → depolarization) act in milliseconds. **`Gs`** (`D1, β₁, β₂, H₂` → ↑cAMP), **`Gi`** (`D2, μ/κ/δ, α₂, M2` → ↓cAMP / ↑K⁺ efflux), **`Gq`** (`α₁, M1/M3, 5-HT2A, H1` → ↑IP₃/Ca²⁺ + DAG).
 - **Benzodiazepines vs. Barbiturates on `GABA-A` (`α-γ` vs transmembrane):**
@@ -24,9 +24,9 @@
 
 ## 2. Hyperthermic & autonomic toxidromes side-by-side (`NP1.4`, `NP2.22`, `NP2.33`)
 
-*(figure not included in the shared copy: 720)*
+<img src="../../../../Neuro-Psych/Other/Media/Serotonin-Syndrome.webp" width="720" alt="Serotonin-Syndrome">
 
-*(figure not included in the shared copy: 720)*
+<img src="../../../../Neuro-Psych/Other/Media/NMS.webp" width="720" alt="NMS">
 
 | Toxidrome | Culprit combination / drug | Key exam separator | Immediate antidote / treatment |
 |---|---|---|---|

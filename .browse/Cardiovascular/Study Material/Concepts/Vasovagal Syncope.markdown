@@ -21,9 +21,9 @@ $$\text{stress} \to \text{CNS} \to \text{sympathetic withdrawal (vasodilation)} 
 > The detailed mechanism is stated in the notes as **not required** for the CV exams; the examinable core is
 > the CBV → VR → BP logic.
 
-*(figure not included in the shared copy: bp-vasovagal-cushing.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-vasovagal-cushing.webp" alt="bp-vasovagal-cushing">
 
-*(figure not included in the shared copy: Reflex syncope.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Reflex%20syncope.webp" alt="Reflex syncope">
 *The broader reflex-syncope category — vasovagal, carotid-sinus, and situational triggers all converging on the same cardioregulatory-center pathway (↑parasympathetic/↓sympathetic → bradycardia + vasodilation → cerebral hypoperfusion).*
 *Vasovagal syncope — sympathetic withdrawal and vagal activation dropping BP and cerebral flow.*
 
@@ -35,13 +35,13 @@ brief nauseated recovery. Situational triggers include defecation, pain and emot
 events without a benign prodrome, or presentations with structural/electrical clues require broader
 evaluation for orthostatic, arrhythmic, structural cardiopulmonary and noncardiovascular causes.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c37-slide-14.webp" width="1400" alt="clinical-c37-slide-14">
 *C37 professor slide — the five-category syncope differential and vasovagal predominance.*
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Syncope%20All%20Flowchart.webp" width="900" alt="Syncope All Flowchart">
+<img src="../../../../Cardiovascular/Other/Media/Syncope%20Cardiac%20Flowchart.webp" width="900" alt="Syncope Cardiac Flowchart">
 *Supplemental sequence: begin with the broad syncope differential, then use structural, exertional, ECG and family-history clues to identify a potentially cardiac event. C37 remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -52,7 +52,7 @@ evaluation for orthostatic, arrhythmic, structural cardiopulmonary and noncardio
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Vasovagal%20%26%20situational%20syncope.webp" width="900" alt="Vasovagal & situational syncope">
 *Supplemental Cardio Picture: Vasovagal & situational syncope.*
 
 <!-- cardio-pictures-2026-08-12:end -->

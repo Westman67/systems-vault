@@ -76,10 +76,10 @@ rate plus equal SV means equal [CO](Cardiac%20Output.markdown). Enforced by
 [Starling's Law](Frank-Starling%20Law%20of%20the%20Heart.markdown). The exception: with an **incompetent valve**, total
 ejected volume exceeds *forward* output by the regurgitant fraction.
 
-*(figure not included in the shared copy: PV Loop Normal.webp)*
+<img src="../../../../Cardiovascular/Other/Media/PV%20Loop%20Normal.webp" alt="PV Loop Normal">
 *SV = EDV − ESV, read directly off the normal pressure-volume loop.*
 
-*(figure not included in the shared copy: SV and cO Determinants.webp)*
+<img src="../../../../Cardiovascular/Other/Media/SV%20and%20cO%20Determinants.webp" alt="SV and cO Determinants">
 *Preload, contractility and afterload converging on stroke volume, then cardiac output.*
 
 ## Cardio Pictures visual atlas
@@ -89,7 +89,7 @@ ejected volume exceeds *forward* output by the regurgitant fraction.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Stroke%20volume.webp" width="900" alt="Stroke volume">
 *Stroke volume organized by contractility, afterload, and preload.*
 
 ## Retrieval prompts

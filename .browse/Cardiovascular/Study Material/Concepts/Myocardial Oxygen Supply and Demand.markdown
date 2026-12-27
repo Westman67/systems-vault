@@ -17,7 +17,7 @@
 The framework for [Stable Angina](Stable%20Angina.markdown) (fixed supply limit) and the rationale for rate/afterload-lowering
 anti-anginal therapy. Reserve is quantified by [Coronary Flow Reserve](Coronary%20Flow%20Reserve.markdown).
 
-*(figure not included in the shared copy: path-o2-supply-demand.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-o2-supply-demand.webp" alt="path-o2-supply-demand">
 *The oxygen supply-demand balance — ischemia when demand tips the scale past supply.*
 
 ## In Cardiovascular Pharmacology (C18)
@@ -27,7 +27,7 @@ anti-anginal therapy. Reserve is quantified by [Coronary Flow Reserve](Coronary%
 increasing O₂ supply:** vasodilators, especially Ca²⁺ channel blockers (↑coronary/regional
 myocardial blood flow); also statins and antithrombotics.
 
-*(figure not included in the shared copy: pharm-mvo2-demand-supply-agents.webp)*
+<img src="../../../../Cardiovascular/Other/Media/pharm-mvo2-demand-supply-agents.webp" alt="pharm-mvo2-demand-supply-agents">
 *Anginal pain framework — decreasing demand vs. increasing supply.*
 
 **Detailed drug-class comparison across the individual determinants** (contractility, heart rate,
@@ -49,10 +49,10 @@ augments collateral flow — nitrates may do both.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antianginal%20therapy.webp" width="900" alt="Antianginal therapy">
 *Antianginal comparison of nitrates, beta blockers, and their combined effects on myocardial oxygen demand.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20oxygen%20demand.webp" width="900" alt="Cardiac oxygen demand">
 *Determinants of myocardial oxygen demand and the wall-tension relationship.*
 
 ## Retrieval prompts

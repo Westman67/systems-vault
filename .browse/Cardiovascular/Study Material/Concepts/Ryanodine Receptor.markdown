@@ -17,7 +17,7 @@ action potential and by how much Ca²⁺ the SR is holding.
 **Regulation:** PKA phosphorylation of RyR2 during [β-adrenergic stimulation](Beta-Adrenergic%20Receptor%20Signaling.markdown) increases SR Ca²⁺ release, enlarging the [Calcium Transient](Calcium%20Transient.markdown) and raising
 [contractility](Contractility.markdown).
 
-*(figure not included in the shared copy: muscle-ca-handling-proteins.webp)*
+<img src="../../../../Cardiovascular/Other/Media/muscle-ca-handling-proteins.webp" alt="muscle-ca-handling-proteins">
 *The key Ca²⁺-handling proteins, including the ryanodine receptor.*
 
 ## Appears in

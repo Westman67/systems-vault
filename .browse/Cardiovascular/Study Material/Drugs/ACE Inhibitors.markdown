@@ -49,13 +49,13 @@ since rising proteinuria predicts progression to chronic renal failure.
 **Contributes to hyperkalemia** by blocking angiotensin-II-driven aldosterone release — see
 [Renin-Angiotensin-Aldosterone System](../Concepts/Renin-Angiotensin-Aldosterone%20System.markdown) for the full mechanism shared across the drug class.
 
-*(figure not included in the shared copy: bp-raas.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-raas.webp" alt="bp-raas">
 
-*(figure not included in the shared copy: Pharmacodynamics of ACE inhibitors.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Pharmacodynamics%20of%20ACE%20inhibitors.webp" alt="Pharmacodynamics of ACE inhibitors">
 *The two-substrate mechanism in one diagram — ACE blockade lowers Angiotensin II formation while raising bradykinin, the shared root of both the therapeutic and cough/angioedema effects.*
 *The renin-angiotensin-aldosterone system — ACE inhibitors act at the angiotensin I → II step.*
 
-*(figure not included in the shared copy: c19-ace-inhibitor-adverse-effects.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c19-ace-inhibitor-adverse-effects.webp" alt="c19-ace-inhibitor-adverse-effects">
 *ACE inhibitors: therapeutic benefit, cough, angioedema, and ACE escape.*
 
 ## In Cardiovascular Pharmacology (C22)
@@ -66,9 +66,9 @@ remodeling. It improves symptoms/function and reduces mortality. A modest early 
 loss of Ang-II-dependent **efferent** arteriolar constriction; vigorous diuresis or low volume raises
 the risk of clinically important renal dysfunction.
 
-*(figure not included in the shared copy: c22-ace-arb-renal-hemodynamics.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c22-ace-arb-renal-hemodynamics.webp" alt="c22-ace-arb-renal-hemodynamics">
 
-*(figure not included in the shared copy: Glomerular effect of angiotensin II blockade.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Glomerular%20effect%20of%20angiotensin%20II%20blockade.webp" alt="Glomerular effect of angiotensin II blockade">
 *Afferent/efferent detail — blocking Angiotensin II preferentially dilates the efferent arteriole, lowering glomerular hydrostatic pressure (the renoprotective mechanism, at the cost of a small GFR dip acutely).*
 *C22's renal-hemodynamic explanation for ACEI/ARB-associated GFR decline.*
 
@@ -79,7 +79,7 @@ the risk of clinically important renal dysfunction.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ACE%20Inhibitors%20and%20ARBs%20Hemodynamic%20Effects.webp" width="900" alt="ACE Inhibitors and ARBs Hemodynamic Effects">
 *ACE-inhibitor/ARB hemodynamic summary: lower pressure, TPR, and LVEDP with a small rise in cardiac output.*
 
 ## Retrieval prompts

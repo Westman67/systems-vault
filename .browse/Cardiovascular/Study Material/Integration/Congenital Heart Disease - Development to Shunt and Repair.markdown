@@ -9,7 +9,7 @@
 **Developmental interruption → altered connection/obstruction → pressure or volume load → pulmonary-flow
 pattern → postnatal transition → bedside clue → mixing/ductal decision → repair endpoint**
 
-*(figure not included in the shared copy: 1200)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-017.webp" width="1200" alt="clinical-c39-slide-017">
 *C39 professor comparison: fetal shunts can sustain normal circulation and selected congenital lesions before birth.*
 
 ## Birth is the stress test
@@ -31,7 +31,7 @@ prostaglandin less effectively, so persistent ductal patency is more likely.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Transition%20from%20fetal%20to%20neonatal%20circulation.webp" width="900" alt="Transition from fetal to neonatal circulation">
 *Supplemental Cardio Picture — Transition from fetal to neonatal circulation.*
 
 ## Map each lesion by the overloaded chamber
@@ -49,10 +49,10 @@ prostaglandin less effectively, so persistent ductal patency is more likely.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hemodynamic%20effects%20of%20common%20congenital%20heart%20defects.webp" width="900" alt="Hemodynamic effects of common congenital heart defects">
 *Supplemental Cardio Picture — Hemodynamic effects of common congenital heart defects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20shunts%20%26%20the%20development%20of%20Eisenmenger%20syndrome.webp" width="900" alt="Cardiac shunts & the development of Eisenmenger syndrome">
 *Supplemental Cardio Picture — Cardiac shunts & the development of Eisenmenger syndrome.*
 
 ## Treatment is a circuit intervention
@@ -63,7 +63,7 @@ prostaglandin less effectively, so persistent ductal patency is more likely.
 - **TOF repair:** close the VSD and relieve RVOT obstruction.
 - **Arterial switch:** restore serial D-TGA connections and reimplant coronary arteries.
 
-*(figure not included in the shared copy: 1200)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-100.webp" width="1200" alt="clinical-c39-slide-100">
 *C39 professor arterial-switch endpoint: restore a serial circulation.*
 
 > [!NOTE]
@@ -71,10 +71,10 @@ prostaglandin less effectively, so persistent ductal patency is more likely.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Tet%20spell%20in%20TOF%20-%20Knee-to-chest%20positioning.webp" width="900" alt="Tet spell in TOF - Knee-to-chest positioning">
 *Supplemental Cardio Picture — Tet spell in TOF - Knee-to-chest positioning.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Parallel%20circulation%20in%20transposition%20of%20the%20great%20arteries.webp" width="900" alt="Parallel circulation in transposition of the great arteries">
 *Supplemental Cardio Picture — Parallel circulation in transposition of the great arteries.*
 
 ## Cyanosis is not saturation alone

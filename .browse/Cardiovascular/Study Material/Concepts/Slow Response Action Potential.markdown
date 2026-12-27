@@ -26,7 +26,7 @@ Two functional consequences: slow APs also **propagate slowly** (see [Conduction
 their prolonged refractoriness lets the AV node act as a **frequency filter** — but it is also a
 potential source of the slow conduction that permits [Reentry](Reentry.markdown).
 
-*(figure not included in the shared copy: Pacemaker Action Potential.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Pacemaker%20Action%20Potential.webp" alt="Pacemaker Action Potential">
 *The SA/AV nodal (slow-response) action potential.*
 
 ## Appears in

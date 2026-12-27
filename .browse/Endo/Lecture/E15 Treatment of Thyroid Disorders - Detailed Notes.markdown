@@ -38,7 +38,7 @@
     - Endemic goiter and cretinism have largely been eliminated from the developed world by iodized table salt and routine newborn screening, and salt without iodine can still be bought
     - Hypothyroidism from iodine deficiency can still arise in isolated communities with low iodine availability
 
-*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Endemic%20Goiter%20Patient%20-%20Clinical%20Photo.webp" width="300" alt="Endemic Goiter Patient - Clinical Photo"> <img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Cretinism%20Infant%20-%20Clinical%20Photo.webp" width="300" alt="Cretinism Infant - Clinical Photo">
 
 *Lecture Slides Photos, E15 · Endemic goiter, Cretinism in an infant, RLS p. 3*
 
@@ -63,7 +63,7 @@
     - **The effect is slow because the large store of previously iodinated thyroglobulin in the colloid has to be depleted first, so inhibiting new synthesis does not resolve hyperthyroidism immediately**
     - Perchlorate and thiocyanate inhibit iodide transport but are not used clinically for this purpose
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Thyroid%20Hormone%20Synthesis%20in%20the%20Follicular%20Cell%20-%20Diagram.webp" width="560" alt="Thyroid Hormone Synthesis in the Follicular Cell - Diagram">
 
 *Lecture Slides Photos, E15 · Thyroid hormone synthesis in the follicular cell with the metabolic steps A to F and their inhibitors, RLS p. 6*
 
@@ -118,7 +118,7 @@
     - Histone acetyltransferases (HATs) open DNA for transcription and histone deacetylases (HDACs) promote repression, and unlike receptors that bind DNA only after ligand activation, TRs are bound and silent beforehand
     - The lecturer says he does not want many exam questions on this and wants the focus on basic physiology and the pharmacology of the agents and their clinical use
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Thyroid%20Hormone%20Receptor%20Gene%20Regulation%20Model%20-%20Diagram.webp" width="520" alt="Thyroid Hormone Receptor Gene Regulation Model - Diagram">
 
 *Lecture Slides Photos, E15 · A model for gene regulation by the thyroid hormone receptor with and without T3, RLS p. 8*
 
@@ -160,7 +160,7 @@
 | **Impaired T4 to T3 conversion** | **Amiodarone** |
 | **Mechanism uncertain or multifactorial** | Estrogen and pregnancy, ethionamide, tyrosine kinase inhibitors (imatinib, sunitinib), lovastatin, simvastatin |
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Factors%20That%20Alter%20Binding%20of%20Thyroxine%20to%20TBG%20Table%20-%20Diagram.webp" width="440" alt="Factors That Alter Binding of Thyroxine to TBG Table - Diagram">
 
 *Lecture Slides Photos, E15 · Factors that alter binding of thyroxine to thyroxine-binding globulin, with lithium noted, RLS p. 10*
 
@@ -180,11 +180,11 @@
     - Rare symptoms are deafness from a defect in auditory function, psychosis, and other CNS dysfunctions
     - Reduced stimulation of thermogenesis, lipid metabolism, CNS activity, and growth explains the cold intolerance, weight gain, lethargy, and impaired childhood development
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Hypothyroidism%20Common%20and%20Rare%20Symptoms%20-%20Diagram.webp" width="520" alt="Hypothyroidism Common and Rare Symptoms - Diagram">
 
 *Lecture Slides Photos, E15 · Symptoms of hypothyroidism from Hashimoto thyroiditis and iodine deficiency, RLS p. 11*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Etiology%20and%20Pathogenesis%20of%20Hypothyroidism%20Table%20-%20Diagram.webp" width="560" alt="Etiology and Pathogenesis of Hypothyroidism Table - Diagram">
 
 *Lecture Slides Photos, E15 · Etiology and pathogenesis of hypothyroidism with goiter and degree of hypothyroidism, RLS p. 11*
 
@@ -242,7 +242,7 @@
     - Symptoms are weight loss, lack of energy, heat intolerance, anxiety, sweating, increased thirst and appetite, and palpitations
     - Excess thyroid hormone enhances sympathetic responsiveness, which explains the tachycardia, tremor, palpitations, and anxiety, and increased thermogenesis explains heat intolerance and sweating
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Hyperthyroidism%20Signs%20and%20Symptoms%20-%20Diagram.webp" width="520" alt="Hyperthyroidism Signs and Symptoms - Diagram">
 
 *Lecture Slides Photos, E15 · Signs and symptoms of hyperthyroidism from Graves disease, toxic nodular goiter, and postpartum thyroiditis, RLS p. 15*
 
@@ -279,11 +279,11 @@
     - The lecturer calls methimazole the clear favorite, and PTU has been losing popularity but is still fairly widely used
     - Some studies suggest methimazole may increase the risk of a rare birth defect while other studies do not support it
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Thioamide%20Drug%20Structures%20-%20Diagram.webp" width="420" alt="Thioamide Drug Structures - Diagram">
 
 *Lecture Slides Photos, E15 · Structures of propylthiouracil, methimazole, and carbimazole, RLS p. 17*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Selected%20Pharmacokinetic%20Features%20of%20Antithyroid%20Drugs%20Table%20-%20Diagram.webp" width="420" alt="Selected Pharmacokinetic Features of Antithyroid Drugs Table - Diagram">
 
 *Lecture Slides Photos, E15 · Selected pharmacokinetic features of propylthiouracil and methimazole, RLS p. 17*
 
@@ -371,7 +371,7 @@
     - The same figure shows an autoimmune regulator driving thyroglobulin, TPO, NIS, and TSH receptor expression in the CD34-positive cells, with CD34-negative fibroblasts opposing it
     - Graves disease thus produces two distinct processes through TSH receptor antibodies, one in thyroid follicular cells raising hormone synthesis and one in orbital fibroblasts causing structural change, so treating the hyperthyroidism does not necessarily resolve the orbitopathy
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E15%20-%20Treatment%20of%20Thyroid%20Disorders/Graves%20Orbitopathy%20Bulging%20Eyes%20-%20Diagram.webp" width="440" alt="Graves Orbitopathy Bulging Eyes - Diagram">
 
 *Lecture Slides Photos, E15 · Bulging eyes with eyelid retraction and redness in Graves orbitopathy, RLS p. 24*
 

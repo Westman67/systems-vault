@@ -123,6 +123,65 @@ The separate 28-page final review broadens the image-recognition set. Its distin
 | Bacterium | *Streptococcus pneumoniae* | species | Core organism | Most common cause of pediatric round pneumonia and classic lobar consolidation. | RLS pp. 12, 17; supplementary review p. 8 |
 | Virus | respiratory syncytial virus (RSV) | broader group/common label | Comparator | Included in the diffuse-pneumonia organism differential. | RLS p. 12; transcript p. 3 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Lobar%20localization%20by%20silhouette%20sign%20-%20RLS%20p9.webp" width="720" alt="Lobar localization by silhouette sign - RLS p9">
+> *P27 RLS, PDF p. 9 · Lobar localization by silhouette sign*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Lobar%20consolidation%20-%20RLS%20p10.webp" width="720" alt="Lobar consolidation - RLS p10">
+> *P27 RLS, PDF p. 10 · Lobar consolidation*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Air%20bronchogram%20-%20RLS%20p15.webp" width="720" alt="Air bronchogram - RLS p15">
+> *P27 RLS, PDF p. 15 · Air bronchogram*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Round%20pneumonia%20-%20RLS%20p17.webp" width="720" alt="Round pneumonia - RLS p17">
+> *P27 RLS, PDF p. 17 · Round pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Rounded%20atelectasis%20-%20RLS%20p19.webp" width="720" alt="Rounded atelectasis - RLS p19">
+> *P27 RLS, PDF p. 19 · Rounded atelectasis*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Compressive%20atelectasis%20from%20pleural%20effusion%20-%20RLS%20p22.webp" width="720" alt="Compressive atelectasis from pleural effusion - RLS p22">
+> *P27 RLS, PDF p. 22 · Compressive atelectasis from pleural effusion*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Pleural%20effusion%20on%20ultrasound%20-%20RLS%20p23.webp" width="720" alt="Pleural effusion on ultrasound - RLS p23">
+> *P27 RLS, PDF p. 23 · Pleural effusion on ultrasound*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Empyema%20-%20RLS%20p25.webp" width="720" alt="Empyema - RLS p25">
+> *P27 RLS, PDF p. 25 · Empyema*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Empyema%20on%20ultrasound%20-%20RLS%20p26.webp" width="720" alt="Empyema on ultrasound - RLS p26">
+> *P27 RLS, PDF p. 26 · Empyema on ultrasound*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Necrotizing%20pneumonia%20-%20RLS%20p29.webp" width="720" alt="Necrotizing pneumonia - RLS p29">
+> *P27 RLS, PDF p. 29 · Necrotizing pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Pulmonary%20abscess%20-%20RLS%20p30.webp" width="720" alt="Pulmonary abscess - RLS p30">
+> *P27 RLS, PDF p. 30 · Pulmonary abscess*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Septic%20pulmonary%20emboli%20-%20RLS%20p33.webp" width="720" alt="Septic pulmonary emboli - RLS p33">
+> *P27 RLS, PDF p. 33 · Septic pulmonary emboli*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Pulmonary%20metastases%20-%20RLS%20p36.webp" width="720" alt="Pulmonary metastases - RLS p36">
+> *P27 RLS, PDF p. 36 · Pulmonary metastases*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Post-obstructive%20atelectasis%20-%20RLS%20p41.webp" width="720" alt="Post-obstructive atelectasis - RLS p41">
+> *P27 RLS, PDF p. 41 · Post-obstructive atelectasis*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Central%20versus%20peripheral%20lung%20cancer%20-%20RLS%20p43.webp" width="720" alt="Central versus peripheral lung cancer - RLS p43">
+> *P27 RLS, PDF p. 43 · Central versus peripheral lung cancer*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Lung%20cancer%20staging%20-%20RLS%20p44.webp" width="720" alt="Lung cancer staging - RLS p44">
+> *P27 RLS, PDF p. 44 · Lung cancer staging*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/Metabolically%20active%20lung%20mass%20-%20RLS%20p45.webp" width="720" alt="Metabolically active lung mass - RLS p45">
+> *P27 RLS, PDF p. 45 · Metabolically active lung mass*
+>
+> <img src="../../../Pulmonary/Other/Media/P27/CT-guided%20lung%20biopsy%20-%20RLS%20p46.webp" width="720" alt="CT-guided lung biopsy - RLS p46">
+> *P27 RLS, PDF p. 46 · CT-guided lung biopsy*
+
 ## Emphasized Exam Content
 No P27 statement met the strict threshold for lecturer-declared exam emphasis. The annotations contain high-value corrections and localization rules, preserved above, but formatting or repetition alone was not promoted.
 

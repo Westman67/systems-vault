@@ -103,6 +103,59 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 | Fungus | *Aspergillus* | genus | Core organism | Can colonize a pre-existing bulla or cavity to form an aspergilloma/fungus ball. | annotated slides p. 5; transcript p. 4 |
 | Fungus | *Histoplasma* | genus | Comparator | Named fungal infection to exclude when evaluating non-necrotizing granulomas. | transcript p. 17 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Restrictive%20flow-volume%20loop%20-%20RLS%20p3.webp" width="720" alt="Restrictive flow-volume loop - RLS p3">
+> *P24 RLS, PDF p. 3 · Restrictive flow-volume loop*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Organizing%20pneumonia%20%28BOOP%20and%20COP%29%20-%20RLS%20p15.webp" width="720" alt="Organizing pneumonia (BOOP and COP) - RLS p15">
+> *P24 RLS, PDF p. 15 · Organizing pneumonia (BOOP and COP)*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Organizing%20pneumonia%20-%20RLS%20p16.webp" width="720" alt="Organizing pneumonia - RLS p16">
+> *P24 RLS, PDF p. 16 · Organizing pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Interstitial%20lung%20disease%20-%20RLS%20p20.webp" width="720" alt="Interstitial lung disease - RLS p20">
+> *P24 RLS, PDF p. 20 · Interstitial lung disease*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Hypersensitivity%20pneumonitis%20-%20RLS%20p28.webp" width="720" alt="Hypersensitivity pneumonitis - RLS p28">
+> *P24 RLS, PDF p. 28 · Hypersensitivity pneumonitis*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Asbestos%20exposure%20-%20RLS%20p35.webp" width="720" alt="Asbestos exposure - RLS p35">
+> *P24 RLS, PDF p. 35 · Asbestos exposure*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Asbestos%20bodies%20-%20RLS%20p37.webp" width="720" alt="Asbestos bodies - RLS p37">
+> *P24 RLS, PDF p. 37 · Asbestos bodies*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Silicosis%20-%20RLS%20p39.webp" width="720" alt="Silicosis - RLS p39">
+> *P24 RLS, PDF p. 39 · Silicosis*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Sarcoidosis%20-%20RLS%20p43.webp" width="720" alt="Sarcoidosis - RLS p43">
+> *P24 RLS, PDF p. 43 · Sarcoidosis*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Asteroid%20body%20-%20RLS%20p44.webp" width="720" alt="Asteroid body - RLS p44">
+> *P24 RLS, PDF p. 44 · Asteroid body*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Thoracic%20sarcoidosis%20-%20RLS%20p49.webp" width="720" alt="Thoracic sarcoidosis - RLS p49">
+> *P24 RLS, PDF p. 49 · Thoracic sarcoidosis*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Erythema%20nodosum%20-%20RLS%20p52.webp" width="720" alt="Erythema nodosum - RLS p52">
+> *P24 RLS, PDF p. 52 · Erythema nodosum*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Usual%20interstitial%20pneumonia%20%28UIP%29%20-%20RLS%20p62.webp" width="720" alt="Usual interstitial pneumonia (UIP) - RLS p62">
+> *P24 RLS, PDF p. 62 · Usual interstitial pneumonia (UIP)*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Fibroblastic%20focus%20in%20UIP%20-%20RLS%20p63.webp" width="720" alt="Fibroblastic focus in UIP - RLS p63">
+> *P24 RLS, PDF p. 63 · Fibroblastic focus in UIP*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/End-stage%20pulmonary%20fibrosis%20-%20RLS%20p64.webp" width="720" alt="End-stage pulmonary fibrosis - RLS p64">
+> *P24 RLS, PDF p. 64 · End-stage pulmonary fibrosis*
+>
+> <img src="../../../Pulmonary/Other/Media/P24/Idiopathic%20pulmonary%20fibrosis%20%28UIP%20pattern%29%20-%20RLS%20p65.webp" width="720" alt="Idiopathic pulmonary fibrosis (UIP pattern) - RLS p65">
+> *P24 RLS, PDF p. 65 · Idiopathic pulmonary fibrosis (UIP pattern)*
+
 ## Emphasized Exam Content
 - General ILD concepts and the prototypes HP, asbestos-related disease, sarcoidosis, and IPF/UIP are the intended scope.
 - Farmer's lung and bird breeder's lung are the HP exposures to prioritize.
@@ -120,6 +173,13 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 - [Intrinsic versus extrinsic restriction](../Study%20Material/Concepts/How%20intrinsic%20and%20extrinsic%20restrictive%20lung%20disease%20differ.markdown)
 - [Organizing pneumonia versus UIP](../Study%20Material/Concepts/How%20organizing%20pneumonia%20differs%20from%20UIP.markdown)
 - [Major ILD discriminators](../Study%20Material/Concepts/How%20exposure%20and%20pathology%20separate%20major%20interstitial%20lung%20diseases.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**
+>
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Pneumoconiosis zone discriminator:** asbestosis uniquely favors the lower lung zones (with calcified pleural plaques), whereas silicosis (small upper-zone nodules, hilar eggshell calcifications, increased TB and Caplan rheumatoid pneumoconiosis risk), coal workers' pneumoconiosis (dense upper-zone fibrosis, distinct from asymptomatic urban anthracosis), and berylliosis (upper-zone granulomas) favor the upper zones. *(FA CPR Pulm p.28-29, FA Cases Pulm p.34-35)*
 
 ## Mnemonics
 

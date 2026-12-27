@@ -38,7 +38,7 @@
 | Simple cyst | Anechoic ultrasound, thin wall, posterior acoustic enhancement<br>nonenhancing CT. Fluid is dark on T1 and bright on T2 MRI | Distinguish from complex cystic malignancy before labeling it harmless | RLS pp. 16–18<br>annotated slides pp. 16–18<br>transcript pp. 5–6 |
 | Clear-cell RCC | Most common adult malignant renal tumor in this lecture<br>proximal-convoluted-tubule origin, vascular enhancement, often painless hematuria. RLS lists smoking, obesity and male predominance | Partial or total nephrectomy may be considered according to extent. These risk-factor statements are course claims, not a current guideline | RLS p. 11<br>annotated slides p. 11<br>transcript pp. 3–4 |
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R29/R29%20RLS%20p04.webp" width="680" alt="R29 RLS p04">
 
 - RLS p. 4 compares AML fat appearances across CT, ultrasound, and MRI
 - The central scar and sestamibi illustrations on RLS pp. 5–6 are suggestive, not absolute tests
@@ -63,7 +63,7 @@
 - The relevant inference is whether a lesion has macroscopic fat and true postcontrast enhancement
 - The slide's decision tree points toward AML with fat, a cyst without enhancement, and different RCC patterns with low or high enhancement · equivocal 10–20-HU change needs further assessment rather than forced classification. (RLS pp. 14–15 · annotated slides pp. 14–15 · transcript p. 5)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R29/R29%20RLS%20p13.webp" width="680" alt="R29 RLS p13">
 
 - RLS p. 13 shows the multiphase renal protocol and an enhancing lesion
 - The **Bosniak** scheme organizes cystic lesions by enhancement, wall, septa, calcification and nodules
@@ -71,7 +71,7 @@
 - Ultrasound detects the cyst, but contrast CT assesses enhancement and staging
 - The slide's treatment boxes should not replace individualized management. (RLS pp. 16–18 · annotated slides pp. 16–18 · transcript pp. 5–6)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R29/R29%20RLS%20p18.webp" width="680" alt="R29 RLS p18">
 
 ## Stage malignant renal disease and recognize mimics
 
@@ -79,7 +79,7 @@
 - R28 gives more precise T-category teaching · do not equate a radiology slide's “stage 4A/4B” shorthand with a formal current stage group. RCC tumor thrombus may enter renal vein, IVC and right atrium, changing operative complexity
 - The lecture illustrates venous levels I–IV and lung/liver/lytic bone metastases · lung spread follows the venous route and lytic bone lesions can be destructive. (RLS pp. 19–22 · annotated slides pp. 19–22 · transcript pp. 6–7)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R29/R29%20RLS%20p20.webp" width="680" alt="R29 RLS p20">
 
 - **Wilms tumor/nephroblastoma** is the common childhood renal cancer here, especially at ages 3–4, from persistent nephrogenic/metanephric tissue and sometimes bilateral/multiple · the slides name WAGR and Beckwith–Wiedemann syndromes
 - The comparison with **neuroblastoma** is a Step 1-style pattern
@@ -94,7 +94,7 @@
 - A typical adolescent/young-adult left varicocele differs from a new presentation in a child or older man · the latter deserves a search for obstructing pathology
 - Dilated scrotal veins can impair fertility through testicular temperature effects in the lecturer's explanation. (RLS pp. 23–24 · annotated slides pp. 23–24 · transcript pp. 7–8)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R29/R29%20RLS%20p26.webp" width="680" alt="R29 RLS p26">
 
 - Renal **lymphoma** is usually secondary extranodal involvement, commonly multiple bilateral poorly enhancing masses and PET-avid disease · primary renal lymphoma is rare
 - Renal metastases may also be multiple/bilateral, including from lung, breast or melanoma
@@ -112,7 +112,7 @@
 - These are anatomy/treatment illustrations, not a stage-specific management algorithm
 - Patent urachus can drain at the umbilicus · a vesicourachal diverticulum is a superior-bladder outpouching on CT. (Annotated slides pp. 31–32)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R29/R29%20RLS%20p33.webp" width="680" alt="R29 RLS p33">
 
 - Hydronephrosis severity progresses from pelvicalyceal dilation to cortical thinning. **Where the blockage sits** predicts unilateral versus bilateral dilation
 - Causes illustrated include duplication anomaly, posterior urethral valves, ureteropelvic-junction obstruction, vesicoureteral reflux, urothelial tumor, prostate enlargement/cancer, cervical cancer and stones
@@ -125,7 +125,7 @@
 - Advanced cervical disease can reach the pelvic sidewall/ureter and may require **percutaneous nephrostomy** drainage if urine cannot reach the bladder
 - Gardasil is mentioned as protection against selected, not all, HPV types. (Annotated slides pp. 36–39)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R29/R29%20RLS%20p34.webp" width="680" alt="R29 RLS p34">
 
 ## Stones and diffuse calcification
 
@@ -147,7 +147,7 @@
 - The annotated explanation adds **premature infants receiving furosemide** as an example of reversible medullary nephrocalcinosis, while cortical nephrocalcinosis is presented as much rarer
 - For ureteric stones, ultrasound may show hydroureter, hydronephrosis, twinkle artifact and asymmetric/absent ureteral jets · the lecturer favors avoiding routine radiation when ultrasound answers the immediate question, with CT retained when it does not. (Annotated slides pp. 41, 43 · transcript pp. 13–15)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R29/R29%20RLS%20p42.webp" width="680" alt="R29 RLS p42">
 
 ## Conditions Mentioned
 

@@ -101,6 +101,14 @@
 > 3. 64-year-old woman with DM/HTN, Hb 6.8, MCV 83, low retics, **Cr 3.4**, ferritin 62, **EPO 2** -> **Anemia of chronic renal failure**.
 
 
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**
+>
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Bedside cues:** pagophagia (craving and chewing ice), koilonychia (spoon nails), cheilosis, and esophageal webs (Plummer-Vinson syndrome) point to iron deficiency anemia. *(FA CPR HO p.6, FA Cases HO p.16)*
+> - **Workup rule:** newly diagnosed iron deficiency anemia in men or postmenopausal women requires evaluating for occult GI blood loss (especially colon cancer) unless another cause is obvious. Hookworm is the leading cause worldwide. *(FA Cases HO p.17)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
@@ -115,3 +123,11 @@
 - [Heme-Onc - Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown)
 - [Heme-Onc - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Condition Comparator: Anemias & BMF](../Study%20Material/Conditions/Comparator/Anemias%20and%20Bone%20Marrow%20Failure%20Syndromes.markdown)
+
+## Lecture visuals
+
+<img src="../../../Heme-Onc/Other/Media/H3/Iron%20handling%20and%20iron%20deficiency%20-%20Lecture%20Source.webp" width="720" alt="Iron handling and iron deficiency - Lecture Source">
+*!3:4 Anemia I:II .pdf, PDF p. 9 · Iron handling and iron deficiency*
+
+<img src="../../../Heme-Onc/Other/Media/H3/Microcytic%20anemia%20lecture%20examples%20-%20Lecture%20Source.webp" width="720" alt="Microcytic anemia lecture examples - Lecture Source">
+*!3:4 Anemia I:II .pdf, PDF p. 26 · Microcytic anemia lecture examples*

@@ -27,7 +27,7 @@ volume is wasted moving backwards — as distinct from the increased **pressure*
 
 **First Aid:** p. 293
 
-*(figure not included in the shared copy: cycle-valve-stenosis-vs-regurgitation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/cycle-valve-stenosis-vs-regurgitation.webp" alt="cycle-valve-stenosis-vs-regurgitation">
 *The phonocardiogram spectrum across valve lesions, and stenosis vs. regurgitation defined.*
 
 ## Appears in

@@ -13,10 +13,10 @@ For irregular rhythms (e.g. [atrial fibrillation](Supraventricular%20Rhythms%20a
 over a fixed strip and multiply. RR interval sets the rate; anything acting on the SA node changes it. See
 [EKG Waves and Intervals](EKG%20Waves%20and%20Intervals.markdown).
 
-*(figure not included in the shared copy: ekg-rate-method.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ekg-rate-method.webp" alt="ekg-rate-method">
 *The big-box rate method: 300-150-100-75-60-50 per large square between R waves.*
 
-*(figure not included in the shared copy: Estimating Ventricular Rate on EKG 1.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Estimating%20Ventricular%20Rate%20on%20EKG%201.webp" alt="Estimating Ventricular Rate on EKG 1">
 *A second rate method — count QRS complexes across a 10-second strip and multiply by 6; only the big-box method above requires a regular rhythm.*
 
 ## Cardio Pictures visual atlas
@@ -26,7 +26,7 @@ over a fixed strip and multiply. RR interval sets the rate; anything acting on t
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Brady%20vs%20Tachycardia%20EKG.webp" width="900" alt="Brady vs Tachycardia EKG">
 *Supplemental reference — Brady vs Tachycardia EKG.*
 
 

@@ -47,7 +47,7 @@
 - The pre-lecture explicitly warns that diarrhea-associated acidosis does not necessarily give the same simple hyperkalemic shift
 - Alkalosis and β₂ agonism favor lower extracellular K⁺. (Pre Lecture pp. 2–3 · RLS pp. 5–7 · Lecture Slides pp. 5–6 · transcript pp. 1, 8–9)
 
-*(figure not included in the shared copy: 720)*
+<img src="../../../Renal/Other/Media/R32/R32%20RLS%20p008.webp" width="720" alt="R32 RLS p008">
 
 ## Renal handling by segment
 
@@ -62,8 +62,8 @@
 - The RLS comparison shows final urinary K⁺ around **20–150%** of filtered load with normal/high K⁺ intake versus about **2%** on low intake or depletion
 - This is a teaching range, not a fixed percentage. (RLS pp. 10–18 · Lecture Slides pp. 10–19 · transcript pp. 3–5)
 
-*(figure not included in the shared copy: 720)*
-*(figure not included in the shared copy: 720)*
+<img src="../../../Renal/Other/Media/R32/R32%20RLS%20p014.webp" width="720" alt="R32 RLS p014">
+<img src="../../../Renal/Other/Media/R32/R32%20RLS%20p015.webp" width="720" alt="R32 RLS p015">
 
 - Loop diuretics such as furosemide block NKCC2, so the TAL lumen-positive reabsorptive system is interrupted
 - The lecturer contrasts Bartter's loop-like loss of urinary calcium with Gitelman's thiazide-like tendency toward lower urinary calcium
@@ -85,8 +85,8 @@
 - The key distinction is **aldosterone together with distal salt/water delivery**, not the hormone concentration in isolation
 - The proposed gut-to-kidney anticipatory signal after a high-K⁺ meal is presented as experimental and unidentified, not an established named hormone. (Transcript pp. 6, 14 · Lecture Slides pp. 20–23)
 
-*(figure not included in the shared copy: 720)*
-*(figure not included in the shared copy: 720)*
+<img src="../../../Renal/Other/Media/R32/R32%20RLS%20p017.webp" width="720" alt="R32 RLS p017">
+<img src="../../../Renal/Other/Media/R32/R32%20RLS%20p019.webp" width="720" alt="R32 RLS p019">
 
 ## Clinical patterns and the five cases
 

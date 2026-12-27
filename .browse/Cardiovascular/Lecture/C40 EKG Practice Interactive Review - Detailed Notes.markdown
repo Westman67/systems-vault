@@ -36,9 +36,9 @@
 - Use [EKG Rate Determination](../Study%20Material/Concepts/EKG%20Rate%20Determination.markdown), [EKG Waves and Intervals](../Study%20Material/Concepts/EKG%20Waves%20and%20Intervals.markdown), and [EKG Leads and Electrical Axis](../Study%20Material/Concepts/EKG%20Leads%20and%20Electrical%20Axis.markdown)
   as the reference notes; C40 applies rather than replaces them.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-002.webp" width="1400" alt="ekg-c40-slide-002">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-003.webp" width="1400" alt="ekg-c40-slide-003">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-004.webp" width="1400" alt="ekg-c40-slide-004">
 *Professor slides — axis, quick rate determination, and interval/time distances.*
 
 ### 2. Rate, rhythm, and the origin of the impulse
@@ -53,10 +53,10 @@
 | Idioventricular rhythm | Ventricular escape pacemaker; slower lower-pacemaker rate | Wide |
 | Ventricular tachycardia / fibrillation | Ventricular origin; VF has no functional ventricular contraction | Wide VT; chaotic VF |
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-005.webp" width="1400" alt="ekg-c40-slide-005">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-006.webp" width="1400" alt="ekg-c40-slide-006">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-007.webp" width="1400" alt="ekg-c40-slide-007">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-008.webp" width="1400" alt="ekg-c40-slide-008">
 *Professor slides — sinus, supraventricular, junctional, and ventricular rhythms.*
 
 ### 3. Premature beats and AV block
@@ -72,9 +72,9 @@
   but slower than the regular atrial rhythm. On the neck examination, intermittent atrial contraction
   against a closed tricuspid valve can produce **cannon a waves**.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-009.webp" width="1400" alt="ekg-c40-slide-009">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-010.webp" width="1400" alt="ekg-c40-slide-010">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-011.webp" width="1400" alt="ekg-c40-slide-011">
 *Professor slides — premature beats and the three degrees of AV block.*
 
 ### 4. Ventricular depolarization, LVH, and bundle block
@@ -90,11 +90,11 @@ in V1 transitions toward a tall R in V6. C40 then applies three wide-QRS rules:
 A wide QRS means the ventricular impulse is originating below the AV node or reaching ventricular
 muscle abnormally: bundle block/aberrancy, PVC, idioventricular rhythm/VT, or an artificial pacemaker.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-012.webp" width="1400" alt="ekg-c40-slide-012">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-013.webp" width="1400" alt="ekg-c40-slide-013">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-014.webp" width="1400" alt="ekg-c40-slide-014">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-015.webp" width="1400" alt="ekg-c40-slide-015">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-016.webp" width="1400" alt="ekg-c40-slide-016">
 *Professor slides — normal ventricular activation, LVH, RBBB, LBBB, and the wide-QRS differential.*
 
 ### 5. Ischemia and infarction
@@ -108,9 +108,9 @@ Within the course framework:
 - **Temporal evolution:** normal → hyperacute T waves → ST elevation → Q-wave development → ST
   recovery/T-wave inversion → later T-wave recovery while the Q wave may remain.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-017.webp" width="1400" alt="ekg-c40-slide-017">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-018.webp" width="1400" alt="ekg-c40-slide-018">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-019.webp" width="1400" alt="ekg-c40-slide-019">
 *Professor slides — NSTEMI, STEMI, and the time evolution of a STEMI.*
 
 ---
@@ -127,11 +127,11 @@ The clicker discriminator is that complete AV block and fixed-ratio flutter are 
 premature beats and flutter with variable conduction can be irregular. On this tracing, the lack of
 organized P/flutter waves and the irregularly irregular RR intervals support AF.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-021.webp" width="1400" alt="ekg-c40-slide-021">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-022.webp" width="1400" alt="ekg-c40-slide-022">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-023.webp" width="1400" alt="ekg-c40-slide-023">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-024.webp" width="1400" alt="ekg-c40-slide-024">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-025.webp" width="1400" alt="ekg-c40-slide-025">
 *Professor slides — Case 1 stem, rhythm discrimination, tracing, and atrial-fibrillation answer.*
 
 ## Case 2 — aortic stenosis predicts LVH
@@ -142,10 +142,10 @@ syndrome is **aortic stenosis**. The EKG then confirms the expected pressure-loa
 **LVH** with high voltage, left axis deviation, and lateral ST-depression/T-wave-inversion “strain,”
 while QRS duration remains below the bundle-block threshold.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-026.webp" width="1400" alt="ekg-c40-slide-026">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-027.webp" width="1400" alt="ekg-c40-slide-027">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-028.webp" width="1400" alt="ekg-c40-slide-028">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-029.webp" width="1400" alt="ekg-c40-slide-029">
 *Professor slides — Case 2 bedside diagnosis and the LVH tracing/answer.*
 
 ## Case 3 — marked bradycardia with AV dissociation
@@ -155,9 +155,9 @@ atrial PP interval is regular, the ventricular RR interval is regular but slower
 P-to-QRS relationship. Cannon a waves on the jugular venous examination can distinguish this from a
 simple regular sinus or junctional bradycardia.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-030.webp" width="1400" alt="ekg-c40-slide-030">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-031.webp" width="1400" alt="ekg-c40-slide-031">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-032.webp" width="1400" alt="ekg-c40-slide-032">
 *Professor slides — Case 3 complete heart block and the cannon-a-wave bedside clue.*
 
 ## Case 4 — epigastric symptoms, inferior ischemia, then high-grade block
@@ -172,12 +172,12 @@ supplies both the inferior wall and the AV node. The lecturer also asks learners
 contribution, ischemia/infarction, and underlying AV-node disease rather than assigning one cause from
 the strip alone.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-033.webp" width="1400" alt="ekg-c40-slide-033">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-034.webp" width="1400" alt="ekg-c40-slide-034">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-035.webp" width="1400" alt="ekg-c40-slide-035">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-036.webp" width="1400" alt="ekg-c40-slide-036">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-037.webp" width="1400" alt="ekg-c40-slide-037">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-038.webp" width="1400" alt="ekg-c40-slide-038">
 *Professor slides — Case 4 inferior ischemia, subsequent bradycardia, and the AV-block differential.*
 
 ## Case 5 — asymptomatic wide QRS
@@ -186,8 +186,8 @@ The tracing shows sinus conduction with a wide QRS and the classic **RBBB** patt
 wide terminal S in V6. It is not idioventricular because P waves still drive the QRS, not LBBB because
 the left-lead pattern differs, and not LVH because the defining bundle morphology explains the width.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-039.webp" width="1400" alt="ekg-c40-slide-039">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-040.webp" width="1400" alt="ekg-c40-slide-040">
 *Professor slides — Case 5 baseline tracing and right-bundle-branch-block answer.*
 
 ## Case 6 — collapse after an ischemic event
@@ -198,8 +198,8 @@ SVT with aberrant conduction can also be wide if an underlying bundle block wide
 QRS. The lecture mentions vagal maneuvers or adenosine as ways that AV-nodal slowing may reveal an
 underlying supraventricular mechanism, but places detailed treatment beyond this session.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-041.webp" width="1400" alt="ekg-c40-slide-041">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-042.webp" width="1400" alt="ekg-c40-slide-042">
 *Professor slides — Case 6 unstable wide-complex tachycardia and the VT answer.*
 
 ## Case 7 — silent old inferior STEMI, then a new LBBB
@@ -213,13 +213,13 @@ Dr. Moshman frames a new LBBB in this symptomatic patient with established coron
 viable myocardium, while explicitly calling the exact pathway debatable and institution/patient
 dependent. Preserve that as the lecture's case-specific reasoning, not a universal guideline.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-043.webp" width="1400" alt="ekg-c40-slide-043">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-044.webp" width="1400" alt="ekg-c40-slide-044">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-045.webp" width="1400" alt="ekg-c40-slide-045">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-046.webp" width="1400" alt="ekg-c40-slide-046">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-047.webp" width="1400" alt="ekg-c40-slide-047">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-048.webp" width="1400" alt="ekg-c40-slide-048">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-049.webp" width="1400" alt="ekg-c40-slide-049">
 *Professor slides — Case 7 old inferior scar, new LBBB, mechanism discussion, and catheterization choice.*
 
 ## Case 8 — anterior plus lateral STEMI territory
@@ -228,9 +228,9 @@ ST elevation extends through anterior and lateral leads (I/aVL and V2–V6). Bec
 circumflex-facing territories are involved, the clicker answer is **left main coronary obstruction**,
 proximal to the LAD/left-circumflex bifurcation.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-050.webp" width="1400" alt="ekg-c40-slide-050">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-051.webp" width="1400" alt="ekg-c40-slide-051">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-052.webp" width="1400" alt="ekg-c40-slide-052">
 *Professor slides — Case 8 anterolateral STEMI pattern and left-main localization.*
 
 ---
@@ -247,13 +247,13 @@ proximal to the LAD/left-circumflex bifurcation.
 | 58 | Inferolateral STEMI | Labeled by the RLS as not discussed; possible LCx lesion in a left-dominant circulation |
 | 59 | Electrical alternans | Labeled by the RLS as not discussed; retained visually without adding an unsupported C40 explanation |
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-053.webp" width="1400" alt="ekg-c40-slide-053">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-054.webp" width="1400" alt="ekg-c40-slide-054">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-055.webp" width="1400" alt="ekg-c40-slide-055">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-056.webp" width="1400" alt="ekg-c40-slide-056">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-057.webp" width="1400" alt="ekg-c40-slide-057">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-058.webp" width="1400" alt="ekg-c40-slide-058">
+<img src="../../../Cardiovascular/Other/Media/ekg-c40-slide-059.webp" width="1400" alt="ekg-c40-slide-059">
 *Professor slides — the seven closing pattern-recognition strips.*
 
 > [!NOTE]
@@ -262,13 +262,13 @@ proximal to the LAD/left-circumflex bifurcation.
 > These optional visual summaries reinforce the professor-controlled framework. Use the C40 tracings
 > above first; the supplemental library does not add new C40 diagnoses.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Types%20of%20Arrhythmia%20Flowchart.webp" width="900" alt="Types of Arrhythmia Flowchart">
 *Supplemental rhythm-classification map: start with rate, regularity, P-wave relationship, and QRS width.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Wide%20complex%20tachycardias%20EKG.webp" width="900" alt="Wide complex tachycardias EKG">
 *Supplemental comparison of wide-complex rhythms; C40's unstable Case 6 remains VT-first while preserving SVT with aberrancy as a differential.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/T%20Wave%20variations%20EKG.webp" width="900" alt="T Wave variations EKG">
 *Supplemental T-wave morphology comparison; interpret the peaked-T pattern in the patient's clinical context.*
 
 ## High-yield retrieval table

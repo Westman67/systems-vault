@@ -9,7 +9,7 @@ dissection in a younger patient.
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Coarctation%20of%20the%20aorta.webp" width="900" alt="Coarctation of the aorta">
 *Supplemental visual — narrowed aortic segment with the listed pressure, pulse, collateral and complication clues.*
 
 ## In Clinical Cardiology (C39)
@@ -18,7 +18,7 @@ C39 connects a proximal thoracic/juxtaductal narrowing to upper-extremity hypert
 pulses with lower-extremity hypotension, weak/delayed femoral pulses, and brachial–femoral delay.
 Turner syndrome and bicuspid aortic valve are highlighted associations.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-055.webp" width="1400" alt="clinical-c39-slide-055">
 *C39 professor examination and management sequence.*
 
 A critical newborn can enter shock as the ductus closes: give PGE₁/Prostin to restore ductal systemic
@@ -32,31 +32,31 @@ flow and proceed to repair. Older anatomy may be treated surgically or by balloo
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Aortic%20coarctation%20%282%29.webp" width="900" alt="Aortic coarctation (2)">
 *Supplemental Cardio Picture: Aortic coarctation (2).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Aortic%20coarctation.webp" width="900" alt="Aortic coarctation">
 *Supplemental Cardio Picture: Aortic coarctation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Coarctation%20of%20the%20aorta%20%282%29%20copy.webp" width="900" alt="Coarctation of the aorta (2) copy">
 *Supplemental Cardio Picture: Coarctation of the aorta (2).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Coarctation%20of%20the%20aorta%20%282%29.webp" width="900" alt="Coarctation of the aorta (2)">
 *Supplemental Cardio Picture: Coarctation of the aorta (2).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Coarctation%20of%20the%20aorta%20copy%202.webp" width="900" alt="Coarctation of the aorta copy 2">
 *Supplemental Cardio Picture: Coarctation of the aorta.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Coarctation%20of%20the%20aorta%20copy.webp" width="900" alt="Coarctation of the aorta copy">
 *Supplemental Cardio Picture: Coarctation of the aorta.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Collateral%20circulation%20in%20aortic%20coarctation.webp" width="900" alt="Collateral circulation in aortic coarctation">
 *Supplemental Cardio Picture: Collateral circulation in aortic coarctation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Congenital%20coarctation%20of%20the%20aorta.webp" width="900" alt="Congenital coarctation of the aorta">
 *Supplemental Cardio Picture: Congenital coarctation of the aorta.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Differential%20cyanosis%20in%20the%20newborn.webp" width="900" alt="Differential cyanosis in the newborn">
 *Supplemental Cardio Picture: Differential cyanosis in the newborn.*
 
 <!-- cardio-pictures-2026-08-12:end -->

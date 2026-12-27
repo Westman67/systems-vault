@@ -119,7 +119,7 @@ The lecturer specifically distinguishes spermiogenesis from spermatogenesis, hig
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R2/Spermatogonium%20and%20spermatozoon%20mnemonic%20-%20Pearl.webp" width="520" alt="Spermatogonium and spermatozoon mnemonic - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Timing%20of%20oocyte%20vs%20sperm%20production%20-%20Pearl.webp" width="520" alt="Timing of oocyte vs sperm production - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R2/Timing%20of%20oocyte%20vs%20sperm%20production%20-%20Pearl.webp" width="520" alt="Timing of oocyte vs sperm production - Pearl">
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R2/Ejaculatory%20pathway%20mnemonic%20%28SEVEN%20UP%29%20-%20Pearl.webp" width="520" alt="Ejaculatory pathway mnemonic (SEVEN UP) - Pearl">
 
@@ -139,9 +139,9 @@ The lecturer specifically distinguishes spermiogenesis from spermatogenesis, hig
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R2/Androstenedione%20and%20testosterone%20sources%20-%20Pearl.webp" width="520" alt="Androstenedione and testosterone sources - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Testosterone%20and%20estrogen%20precursor%20synthesis%20-%20Pearl.webp" width="520" alt="Testosterone and estrogen precursor synthesis - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R2/Testosterone%20and%20estrogen%20precursor%20synthesis%20-%20Pearl.webp" width="520" alt="Testosterone and estrogen precursor synthesis - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Basophil%20hormones%20%28B-FLAT%29%20-%20Pearl.webp" width="520" alt="Basophil hormones (B-FLAT) - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R2/Basophil%20hormones%20%28B-FLAT%29%20-%20Pearl.webp" width="520" alt="Basophil hormones (B-FLAT) - Pearl">
 
 <!-- lecture:R2:end -->
 
@@ -216,13 +216,13 @@ The lecturer asks students to become familiar with the menstrual disorders and t
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Smoking%20and%20menopause%20onset%20-%20Pearl.webp" width="520" alt="Smoking and menopause onset - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Primary%20oocytes%20as%20ovarian%20reserve%20-%20Pearl.webp" width="520" alt="Primary oocytes as ovarian reserve - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Primary%20oocytes%20as%20ovarian%20reserve%20-%20Pearl.webp" width="520" alt="Primary oocytes as ovarian reserve - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Timing%20of%20oocyte%20vs%20sperm%20production%20-%20Pearl.webp" width="520" alt="Timing of oocyte vs sperm production - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Timing%20of%20oocyte%20vs%20sperm%20production%20-%20Pearl.webp" width="520" alt="Timing of oocyte vs sperm production - Pearl">
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Menopausal%20symptoms%20mnemonic%20%28HAVOCS%29%20-%20Pearl.webp" width="520" alt="Menopausal symptoms mnemonic (HAVOCS) - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Estrogen%20and%20thrombosis%20risk%20-%20Pearl.webp" width="520" alt="Estrogen and thrombosis risk - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Estrogen%20and%20thrombosis%20risk%20-%20Pearl.webp" width="520" alt="Estrogen and thrombosis risk - Pearl">
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Estrogen%20and%20colon%20cancer%20risk%20-%20Pearl.webp" width="520" alt="Estrogen and colon cancer risk - Pearl">
 
@@ -264,7 +264,7 @@ The lecturer says students need to know the umbilical flow direction and how car
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Default%20sex%20in%20sexual%20development%20-%20Pearl.webp" width="520" alt="Default sex in sexual development - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R2/Leydig%20and%20Sertoli%20cell%20roles%20-%20Pearl.webp" width="520" alt="Leydig and Sertoli cell roles - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Leydig%20and%20Sertoli%20cell%20roles%20-%20Pearl.webp" width="520" alt="Leydig and Sertoli cell roles - Pearl">
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Cytotrophoblast%20vs%20syncytiotrophoblast%20mnemonic%20-%20Pearl.webp" width="520" alt="Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl">
 
@@ -353,9 +353,9 @@ The lecturer says to focus on circulation and its transition and on the lung and
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R7/Right%20vs%20left%20heart%20pressure%20in%20fetal%20circulation%20-%20Pearl.webp" width="520" alt="Right vs left heart pressure in fetal circulation - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Umbilical%20vein%20and%20artery%20blood%20flow%20direction%20-%20Pearl.webp" width="520" alt="Umbilical vein and artery blood flow direction - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R7/Umbilical%20vein%20and%20artery%20blood%20flow%20direction%20-%20Pearl.webp" width="520" alt="Umbilical vein and artery blood flow direction - Pearl">
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Umbilical%20artery%20vs%20vein%20oxygenation%20-%20Pearl.webp" width="520" alt="Umbilical artery vs vein oxygenation - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R7/Umbilical%20artery%20vs%20vein%20oxygenation%20-%20Pearl.webp" width="520" alt="Umbilical artery vs vein oxygenation - Pearl">
 
 <img src="../../../../../Repro/Other/Media/3rd%20Party/R7/Antenatal%20glucocorticoids%20for%20fetal%20lung%20maturity%20-%20Pearl.webp" width="520" alt="Antenatal glucocorticoids for fetal lung maturity - Pearl">
 

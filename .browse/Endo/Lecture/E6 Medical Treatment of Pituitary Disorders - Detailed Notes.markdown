@@ -36,7 +36,7 @@
     - The PVN mainly makes oxytocin for uterine contraction and milk letdown
     - The SON mainly makes ADH, which conserves free water in the kidney, covered in the renal module
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/Hypothalamic%20and%20Pituitary%20Hormones%20Overview%20-%20Diagram.webp" width="520" alt="Hypothalamic and Pituitary Hormones Overview - Diagram">
 
 *Lecture Slides Photos, E6 · Hypothalamic and pituitary hormones with DT and D markers, RLS p. 2*
 
@@ -267,7 +267,7 @@
 |---|---|
 | Leukocyte accumulation<br>Decreased leukocyte function<br>Monocytopenia and eosinopenia<br>Decreased complement components<br>Decreased histamine-mediated reactions | Decreased lymphocyte and monocyte function<br>Lymphocytopenia and monocytopenia<br>Decreased complement levels |
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/Corticosteroid%20Anti-inflammatory%20and%20Immunosuppressive%20Effects%20-%20Diagram.webp" width="520" alt="Corticosteroid Anti-inflammatory and Immunosuppressive Effects - Diagram">
 
 *Lecture Slides Photos, E6 · Anti-inflammatory and immunosuppressive effects of corticosteroids, RLS p. 14*
 
@@ -287,7 +287,7 @@
     - FSH has 203 amino acids in both subunits and hCG has 237
     - The colored regions of the structure illustrations mark the alpha and beta subunits
 
-*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/FSH%20Protein%20Structure%20-%20Diagram.webp" width="300" alt="FSH Protein Structure - Diagram"> <img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/hCG%20Protein%20Structure%20-%20Diagram.webp" width="300" alt="hCG Protein Structure - Diagram">
 
 *Lecture Slides Photos, E6 · FSH and hCG ribbon structures, the subunit label text above them is not included, RLS p. 16*
 
@@ -469,14 +469,14 @@ flowchart TD
     - The slide caption says the luteal phase is supported with progesterone injections
         - *Sources RLS p. 25, Lecture Slides p. 26*
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/Controlled%20Ovarian%20Stimulation%20IVF%20Protocol%20Timeline%20-%20Diagram.webp" width="520" alt="Controlled Ovarian Stimulation IVF Protocol Timeline - Diagram">
 
 *Lecture Slides Photos, E6 · Controlled ovarian stimulation timeline across luteal, follicular, and luteal phases, RLS p. 25*
 
 - **Gonadotropin injections, an FSH analog, begin about 2 days after menses and stimulate follicle development, and the poll question used 3 days after the onset of menses**
     - Follicular maturation is monitored by blood estrogen (estradiol) and ultrasound measurement of follicle size
     - Estradiol rises across the days of stimulation, reaching about 3,000 pg/mL by day 10 when hCG is given
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/Estradiol%20Rise%20During%20IVF%20Stimulation%20-%20Diagram.webp" width="420" alt="Estradiol Rise During IVF Stimulation - Diagram">
 
 *Lecture Slides Photos, E6 · Blood estradiol by day of stimulation, RLS p. 26*
 
@@ -485,7 +485,7 @@ flowchart TD
     - Oocytes are retrieved by ultrasound-guided aspiration before spontaneous follicular rupture
     - Each dark fluid-filled compartment on the transvaginal ultrasound is a follicle, and an aspiration needle on the probe punctures follicles and suctions out the oocytes
     - About 15 follicles may be mature in one cycle
-*(figure not included in the shared copy: 400)* *(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/Transvaginal%20Oocyte%20Retrieval%20Illustration%20-%20Diagram.webp" width="400" alt="Transvaginal Oocyte Retrieval Illustration - Diagram"> <img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/Ovarian%20Follicles%20Transvaginal%20Ultrasound%20-%20Echo.webp" width="400" alt="Ovarian Follicles Transvaginal Ultrasound - Echo">
 
 *Lecture Slides Photos, E6 · Transvaginal oocyte retrieval and ovarian follicles on ultrasound, the device readout text is part of the source image, RLS p. 26*
 
@@ -497,7 +497,7 @@ flowchart TD
     - Hormones from the resulting uteroplacental unit suffice for normal embryonic and fetal development, and exogenous support can then stop
     - The lecturer's aim was to show which options exist and not to give a course on IVF
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Endo/Other/Media/E6%20-%20Medical%20Treatment%20of%20Pituitary%20Disorders/In%20Vitro%20Fertilization%20Steps%20and%20Embryo%20Transfer%20-%20Diagram.webp" width="480" alt="In Vitro Fertilization Steps and Embryo Transfer - Diagram">
 
 *Lecture Slides Photos, E6 · IVF steps from oocyte retrieval to embryo transfer, RLS p. 27*
 

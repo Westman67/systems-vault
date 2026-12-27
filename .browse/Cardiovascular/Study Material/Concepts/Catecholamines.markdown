@@ -70,9 +70,9 @@ assay). **EPI** (α=β) is the anaphylaxis/arrest drug; **NE** (α₁≫β₂) r
 [reflex bradycardia](Baroreceptor%20Reflex.markdown). Excess catecholamines (pheochromocytoma) are controlled with
 [phenoxybenzamine](Alpha-Adrenergic%20Antagonists.markdown).
 
-*(figure not included in the shared copy: pharm-epinephrine-actions.webp)*
+<img src="../../../../Cardiovascular/Other/Media/pharm-epinephrine-actions.webp" alt="pharm-epinephrine-actions">
 
-*(figure not included in the shared copy: Catecholamine synthesis.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Catecholamine%20synthesis.webp" alt="Catecholamine synthesis">
 *The biosynthetic pathway all three endogenous catecholamines share — tyrosine through dopamine to norepinephrine, with cortisol-boosted PNMT making the final step to epinephrine in the adrenal medulla.*
 *Epinephrine's major cardiovascular actions (β₁, α₁, β₂, renin).*
 

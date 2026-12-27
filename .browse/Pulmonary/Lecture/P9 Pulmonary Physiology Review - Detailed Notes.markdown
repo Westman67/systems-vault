@@ -64,6 +64,26 @@ Every concept below is reviewed in this lecture; none are new to P9.
 * [Cross-lecture integration (P1–P8)](../Study%20Material/Integration/How%20structure%2C%20surfactant%2C%20resistance%2C%20and%20mechanics%20keep%20alveoli%20ventilated.markdown)
 
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Pulmonary/Other/Media/P9/P9%20Pulmonary%20Physiology%20Lecture%20Review%20%28Physiology%29%20RLS%20-%20p28.webp" width="720" alt="P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p28">
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 28*
+>
+> <img src="../../../Pulmonary/Other/Media/P9/P9%20Pulmonary%20Physiology%20Lecture%20Review%20%28Physiology%29%20RLS%20-%20p14.webp" width="720" alt="P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p14">
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 14*
+>
+> <img src="../../../Pulmonary/Other/Media/P9/P9%20Pulmonary%20Physiology%20Lecture%20Review%20%28Physiology%29%20RLS%20-%20p5.webp" width="720" alt="P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p5">
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 5*
+>
+> <img src="../../../Pulmonary/Other/Media/P9/P9%20Pulmonary%20Physiology%20Lecture%20Review%20%28Physiology%29%20RLS%20-%20p30.webp" width="720" alt="P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p30">
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 30*
+>
+> <img src="../../../Pulmonary/Other/Media/P9/P9%20Pulmonary%20Physiology%20Lecture%20Review%20%28Physiology%29%20RLS%20-%20p33.webp" width="720" alt="P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p33">
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 33*
+
 ## Emphasized Exam Content
 
 No explicit exam-testability or lecturer-emphasis statement was identified in the supplied sources. Do not infer emphasis from formatting or clinical importance alone.

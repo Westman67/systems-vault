@@ -104,10 +104,10 @@ A cough begins when a stimulus activates cough receptors, passes through afferen
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/physical-exam-findings-in-lung-disease.webp" width="1000" alt="physical-exam-findings-in-lung-disease">
 *Summary table connects common pulmonary diseases with inspection, palpation, percussion, auscultation, and tracheal findings.*
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P15%20-%20Approach%20to%20the%20Patient%20with%20Respiratory%20Disease%20and%20Pulmonary%20Preventative%20Care/P289_Tracheal_Deviation_02.webp" width="1000" alt="P289_Tracheal_Deviation_02">
 *Diagram demonstrates contralateral tracheal shift caused by tension pneumothorax.*
 
 ## Organisms Mentioned

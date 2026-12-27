@@ -81,7 +81,7 @@ stiffening and ↑wall stress ([Law of Laplace](Law%20of%20Laplace.markdown) —
 > responsiveness** (↑orthostasis, ↓HR and contractility response to stress). *A soft S4 can be a
 > normal finding in the elderly.* See [Baroreceptor Reflex](Baroreceptor%20Reflex.markdown) and [Autonomic Control of Heart Rate](Autonomic%20Control%20of%20Heart%20Rate.markdown).
 
-*(figure not included in the shared copy: Age Related CV Changes.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Age%20Related%20CV%20Changes.webp" alt="Age Related CV Changes">
 *Physiologic age-related cardiovascular changes — aortic stiffening, mild concentric LVH,
 conduction-cell degeneration, and reduced baroreceptor/adrenergic responsiveness.*
 
@@ -91,15 +91,15 @@ Beyond MABP, **pulse pressure independently increases baroreceptor firing** — 
 produces a greater [Baroreceptor Reflex](Baroreceptor%20Reflex.markdown) response. Clinically, PP provides a bedside **estimate of stroke
 volume** in the autonomic tests (Valsalva, tilt), and a **widened PP** is part of **[Cushing's triad](Cushing%20Reflex.markdown)**.
 
-*(figure not included in the shared copy: hemo-compliance-pulse-pressure.webp)*
+<img src="../../../../Cardiovascular/Other/Media/hemo-compliance-pulse-pressure.webp" alt="hemo-compliance-pulse-pressure">
 *Low aortic compliance widens pulse pressure for the same stroke volume.*
 
-*(figure not included in the shared copy: Physiologic age CV changes.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Physiologic%20age%20CV%20changes.webp" alt="Physiologic age CV changes">
 *Aortic stiffening with age — collagen replacement, ↓compliance, isolated systolic hypertension.*
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pulse%20abnormalities%20Flowchart.webp" width="900" alt="Pulse abnormalities Flowchart">
 *Supplemental bedside pulse organizer. Confirm waveform, pulse-pressure and lesion associations against C13, C31 and C38.*
 
 ## Retrieval prompts

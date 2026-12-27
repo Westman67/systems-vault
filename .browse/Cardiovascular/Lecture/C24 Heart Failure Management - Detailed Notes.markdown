@@ -47,7 +47,7 @@ Valsalva square wave.
 somnolence/obtundation, ACE-inhibitor–related symptomatic hypotension, declining serum sodium,
 worsening renal function.
 
-*(figure not included in the shared copy: c24-cold-warm-wet-dry-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-cold-warm-wet-dry-table.webp" alt="c24-cold-warm-wet-dry-table">
 *The four hemodynamic profiles (A/B/L/C) and the exam findings that establish congestion vs.
 perfusion status, with 18-month event-free survival by profile — Profile A has the best
 prognosis, Profile C the worst.*
@@ -61,7 +61,7 @@ ones for whom escalation to mechanical support is considered.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Shock.webp" width="900" alt="Shock">
 *Supplemental Cardio Pictures — Hemodynamic profiles across major shock states.*
 
 ### Acute treatment — "LMNOP"
@@ -86,7 +86,7 @@ of EF.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Initial%20management%20of%20acute%20decompensated%20heart%20failure.webp" width="900" alt="Initial management of acute decompensated heart failure">
 *Supplemental Cardio Pictures — Initial management framework for acute decompensated heart failure.*
 
 ### Pressors and inotropes
@@ -103,10 +103,10 @@ ranking and the acute-shock decision to reach for pressor support rather than a 
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Management%20of%20cardiogenic%20shock.webp" width="900" alt="Management of cardiogenic shock">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Management of cardiogenic shock.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Mechanism%20of%20action-%20inotropic%20drugs.webp" width="900" alt="Mechanism of action- inotropic drugs">
 *Supplemental Cardio Pictures — Mechanisms of commonly used inotropic drugs.*
 
 > [!NOTE]
@@ -114,7 +114,7 @@ ranking and the acute-shock decision to reach for pressor support rather than a 
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Vicious%20cycle%20of%20decompensated%20heart%20failure.webp" width="900" alt="Vicious cycle of decompensated heart failure">
 *Supplemental Cardio Pictures — Self-reinforcing cycle of decompensated heart failure.*
 
 ## Mechanical circulatory support — escalation ladder
@@ -123,7 +123,7 @@ When medications alone cannot support the circulation, mechanical circulatory su
 "escalates" support in stages. **The lecture is explicit that memorizing every device is not
 required** — what matters is recognizing that this escalation pathway exists.
 
-*(figure not included in the shared copy: c24-mcs-devices-diagram.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-mcs-devices-diagram.webp" alt="c24-mcs-devices-diagram">
 *Right- and left-ventricular support devices, arranged by invasiveness: Impella RP, TandemHeart
 RA-PA, VA-ECMO (RV support); IABP, Impella (2.5/3.5/5.0/5.5), TandemHeart (LV support).*
 
@@ -136,7 +136,7 @@ A balloon in the descending aorta inflates during diastole and deflates just bef
    coronary flow occurs)
 3. **Augments cardiac output** by about **0.8 L/min**
 
-*(figure not included in the shared copy: c24-iabp-mechanism.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-iabp-mechanism.webp" alt="c24-iabp-mechanism">
 *IABP mechanism: diastolic augmentation (balloon inflates in diastole, raising diastolic
 pressure) and systolic unloading (balloon deflates just before systole, lowering the pressure
 the LV must eject against) — the dicrotic-notch timing reference is shown on the arterial
@@ -150,7 +150,7 @@ Impella CP plus standard care vs. standard care alone (no IABP), and found **dec
 (58.5% → 45.8%, HR 0.74, 95% CI 0.55–0.99, P = 0.04)** — but with a **high rate of dialysis (40%)
 and vascular complications**, i.e. a real mortality benefit purchased at a real complication cost.
 
-*(figure not included in the shared copy: c24-danger-shock-km-curve.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-danger-shock-km-curve.webp" alt="c24-danger-shock-km-curve">
 *DanGer Shock: Kaplan-Meier death-from-any-cause curves, standard care alone vs. Impella CP +
 standard care.*
 
@@ -205,7 +205,7 @@ patients. Bisoprolol is used less often in the US, more often in Europe. **Sever
 active wheezing, marked hypotension, and cardiogenic shock** are reasons *not* to initiate a beta
 blocker. Beta-blocker trials showed **about a 20–30% reduction in mortality**.
 
-*(figure not included in the shared copy: c24-beta-blocker-trials-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-beta-blocker-trials-table.webp" alt="c24-beta-blocker-trials-table">
 *Major beta-blockade trials in heart failure — CIBIS/CIBIS-II (bisoprolol), MDC, MERIT-HF
 (metoprolol), US Carvedilol Trials, and COPERNICUS — patients, follow-up, NYHA class, LVEF
 cutoff, and mortality/hospitalization effect for each.*
@@ -214,7 +214,7 @@ cutoff, and mortality/hospitalization effect for each.*
 
 **Recurrent hyperkalemia generally precludes MRA use**, since these drugs are potassium-sparing.
 
-*(figure not included in the shared copy: c24-rales-km-curve.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-rales-km-curve.webp" alt="c24-rales-km-curve">
 *RALES: spironolactone 25 mg + standard care vs. placebo + standard care in chronic HF with EF
 ≤35% and NYHA III–IV symptoms in the prior 2 months — HR 0.70 (95% CI 0.60–0.82), P < .001 for
 all-cause mortality.*
@@ -231,14 +231,14 @@ that the two potassium-sensitive strategies (MRA and, in practice, RAAS-class ag
 are managed together around a patient's potassium status, not that SGLT2 inhibitors themselves
 directly worsen hyperkalemia to the same degree as an MRA.
 
-*(figure not included in the shared copy: c24-sglt2-hf-trials-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-sglt2-hf-trials-table.webp" alt="c24-sglt2-hf-trials-table">
 *SGLT2-inhibitor HF outcome trials — DAPA-HF and EMPEROR-Reduced (HFrEF), EMPEROR-Preserved and
 (by extension) DELIVER (HFpEF/HFmrEF), SOLOIST-WHF — patient counts, LVEF, NT-proBNP, eGFR, and
 hazard ratios for the CV-death-or-HF-hospitalization and HF-hospitalization endpoints.*
 
 **PARADIGM-HF** (sacubitril-valsartan vs. enalapril) is the ARNI's landmark outcome trial:
 
-*(figure not included in the shared copy: c24-paradigm-hf-km-curve.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-paradigm-hf-km-curve.webp" alt="c24-paradigm-hf-km-curve">
 *PARADIGM-HF primary endpoint (CV death or HF hospitalization): HR 0.80 (95% CI 0.73–0.87),
 P = 0.0000002, NNT = 21, favoring valsartan/sacubitril over enalapril.*
 
@@ -255,10 +255,10 @@ base is not as strong as the four Class I drug groups above.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pharmacotherapy%20for%20chronic%20heart%20failure%20with%20reduced%20ejection%20fraction.webp" width="900" alt="Pharmacotherapy for chronic heart failure with reduced ejection fraction">
 *Supplemental Cardio Pictures — Pharmacotherapy for chronic heart failure with reduced ejection.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/New%20York%20Heart%20Association%20heart%20failure%20classification.webp" width="900" alt="New York Heart Association heart failure classification">
 *Supplemental Cardio Pictures — NYHA functional classification.*
 
 ## Chronic HFpEF (diastolic) heart failure
@@ -292,7 +292,7 @@ thyroxine and retinol (vitamin A) in the blood.
 **Pathogenesis:** unstable TTR tetramers break apart into monomers → monomers misfold and form
 insoluble amyloid fibrils → fibrils accumulate in heart tissue.
 
-*(figure not included in the shared copy: c24-cardiac-amyloid-diagram.webp)*
+<img src="../../../Cardiovascular/Other/Media/c24-cardiac-amyloid-diagram.webp" alt="c24-cardiac-amyloid-diagram">
 *ATTR-CM pathogenesis: destabilization of the TTR tetramer into monomers, misfolding into
 insoluble fibrils, and fibril accumulation in the myocardium.*
 
@@ -359,7 +359,7 @@ remains refractory to medical treatment.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Causes%20of%20nonvalvular%20heart%20failure.webp" width="900" alt="Causes of nonvalvular heart failure">
 *Supplemental Cardio Pictures — Causes of nonvalvular heart.*
 
 ## Advanced therapy

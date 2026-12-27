@@ -30,19 +30,19 @@ ischemia; non-selective β-blockers unmask **unopposed α₁** with epinephrine.
 C10-1 - Autonomic Pharmacology of the Cardiovascular System for delivery via central venous catheter and
 the full worked mechanism/use detail.
 
-*(figure not included in the shared copy: A1 Agonist.webp)*
+<img src="../../../../Cardiovascular/Other/Media/A1%20Agonist.webp" alt="A1 Agonist">
 *α₁-agonist action*
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Examples%20of%20direct%20sympathomimetic%20drugs%20.webp" width="900" alt="Examples of direct sympathomimetic drugs ">
 *Supplemental hemodynamic comparison of norepinephrine, epinephrine and isoproterenol.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pure%20vasoconstrictor%20drugs.webp" width="900" alt="Pure vasoconstrictor drugs">
 *Supplemental reference — Pure vasoconstrictor drugs.*
 
 

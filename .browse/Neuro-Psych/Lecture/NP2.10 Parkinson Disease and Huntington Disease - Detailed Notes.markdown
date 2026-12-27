@@ -33,13 +33,13 @@ Parkinson disease results from misfolding and intracellular aggregation of **α-
 
 ## 2. Parkinson Clinical Spectrum: Motor & Non-Motor Features
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Parkinsons.webp" width="740" alt="Parkinsons">
 
 *Parkinson disease overview integrating midbrain SN/locus coeruleus depigmentation, cardinal TRAP motor signs (tremor, rigidity, akinesia/bradykinesia, postural instability), shuffling gait, micrographia, hypomimia, neuropsychiatric features, and dysautonomia.*
 
 - Cardinal motor criteria: Diagnosis requires **bradykinesia** (slowed movement, reduced arm swing, shuffling steps, difficulty initiating steps or buttoning) plus ≥1 of: **resting tremor** (pill-rolling hand/jaw/leg tremor that disappears with voluntary movement as the cerebello-thalamo-cortical circuit overrides the basal ganglia tremor loop), **lead-pipe rigidity** (uniform non-velocity-dependent resistance throughout passive range of motion), or **postural instability** (typically emerges later, though fear of falling may appear early).
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Parkinsons-BG.webp" width="740" alt="Parkinsons-BG">
 
 *Hypokinetic basal ganglia loop in Parkinson disease: loss of SNpc D1/D2 input underdrives the direct pathway and overdrives the indirect STN → GPi brake on VA/VL thalamus.*
 
@@ -63,7 +63,7 @@ Comprehensive care pairs **exercise**—the **only disease-modifying interventio
 
 ## 4. Huntington Disease Genetics, Pathology & Clinical Course
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Huntingtons.webp" width="740" alt="Huntingtons">
 
 *Huntington disease summary: autosomal dominant chromosome 4 CAG repeat expansion (≥36 repeats) with anticipation, NMDA-mediated striatal GABAergic cell death, caudate atrophy with ex vacuo ventriculomegaly, motor triad/chorea, and 15–20 year average survival.*
 
@@ -71,7 +71,7 @@ Huntington disease stems from a **CAG trinucleotide repeat expansion** in the **
 
 - Pathophysiology: Mutant huntingtin drives selective loss of striatal (caudate) GABAergic neurons (especially the indirect pathway) and cortical neurons, yielding hallmark **caudate atrophy** and **ex vacuo lateral ventricular dilation** on MRI/CT. Loss of caudate braking disinhibits thalamus and leaves functional striatal dopamine unopposed—producing a hyperkinetic state.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Huntingtons-BG.webp" width="740" alt="Huntingtons-BG">
 
 *Hyperkinetic basal ganglia circuit in Huntington disease: striatal indirect-pathway loss decreases GPe inhibition, over-inhibits STN, lowers GPi braking, and disinhibits VA/VL thalamic drive to motor cortex.*
 

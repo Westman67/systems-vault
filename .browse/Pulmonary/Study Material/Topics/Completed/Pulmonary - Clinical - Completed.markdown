@@ -102,7 +102,7 @@ Classify CAP versus HAP/VAP, aspiration, structural-lung disease, immune status,
 
 Airway stability precedes diagnostic completeness. Toxic drooling/tripod posture demands controlled epiglottitis airway management; barking cough/viral prodrome favors croup. Feeding-related cyanosis/dysphagia suggests extrinsic tracheal compression; immediate cough with oral intake suggests TEF. In CDH, intubate and decompress the stomach rather than bag-mask ventilating.
 
-*(figure not included in the shared copy: 30 - Dyspnea Stabilization and Localization Flow.webp)*
+<img src="../../../../../Pulmonary/Study%20Material/All%20Diagrams/30%20-%20Dyspnea%20Stabilization%20and%20Localization%20Flow.webp" alt="30 - Dyspnea Stabilization and Localization Flow">
 
 ## Obstructive cases and cystic fibrosis
 

@@ -19,7 +19,7 @@ That property is the entire mechanism of **[Overdrive Suppression](Overdrive%20S
 pacemaker with Na⁺, the pump extrudes it, the resulting net outward current drives the cell further from
 threshold, and the subsidiary pacemaker falls silent.
 
-*(figure not included in the shared copy: Digoxin Summary.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Digoxin%20Summary.webp" alt="Digoxin Summary">
 *Digoxin's mechanism — inhibiting the Na⁺/K⁺-ATPase it targets.*
 
 ## Appears in

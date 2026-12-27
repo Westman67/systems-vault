@@ -108,6 +108,12 @@
 - Postinfectious GN is the lecture's leading diagnosis
 - The separate 10-year-old with hypertension, low C3, normal C4, protein/blood, and RBC casts likewise favors PIGN over minimal change, IgA nephropathy, or anti-GBM disease in the supplied question. (RLS pp. 17–18, 40–41 · Lecture Slides pp. 20, 43–44)
 
+### Hematuria microscopy
+
+| <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%2093.webp" width="330" alt="R15 - Guide photo 93"> | <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%2096.webp" width="330" alt="R15 - Guide photo 96"> |
+|:--:|:--:|
+| *R15 lecture slides · RBC cast (arrow)* | *R15 lecture slides · Eumorphic red cells in nonglomerular hematuria* |
+
 ## Casts localize sediment formation
 
 - Casts form in tubular lumina around uromodulin/Tamm–Horsfall protein · stasis, low pH, and concentration favor formation
@@ -123,6 +129,12 @@
 - The slide answer notes muscle injury and filtered myoglobin as a possible toxic contributor after trauma · this is an explanation of the case, not a measured myoglobin result
 - Renal contusion alone does not explain the cast. (RLS pp. 42–43 · Lecture Slides pp. 45–46)
 
+### Urinary cast examples
+
+| <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%2094.webp" width="330" alt="R15 - Guide photo 94"> | <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%2095.webp" width="330" alt="R15 - Guide photo 95"> |
+|:--:|:--:|
+| *R15 lecture slides · Fatty cast with oval fat body* | *R15 lecture slides · Coarsely granular casts* |
+
 ## Crystals and stones
 
 - Urinary salts precipitate according to pH, temperature, concentration, and inhibitors such as citrate
@@ -134,6 +146,20 @@
 
 - The 8-year-old with abdominal pain, intermittent dysuria, no fever, SG 1.025, pH 6, moderate blood, 10 eumorphic RBCs, five WBCs, negative nitrite, no casts/bacteria, and many envelope crystals has a calcium-oxalate stone high on the differential, but crystal presence alone does not diagnose hypercalciuria
 - In the 15-year-old flank-pain question, the same crystal prompts a 24-hour urine collection to assess long-term stone risk, including calcium, citrate, volume, sodium, and oxalate, rather than assuming an isolated serum calcium or spot calcium/creatinine answers the management question. (RLS pp. 29, 44–45 · Lecture Slides pp. 32, 47–48)
+
+### Urinary crystal examples
+
+| <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%2097.webp" width="330" alt="R15 - Guide photo 97"> | <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%2098.webp" width="330" alt="R15 - Guide photo 98"> |
+|:--:|:--:|
+| *R15 lecture slides · Calcium oxalate envelope crystals* | *R15 lecture slides · Struvite coffin-lid crystals* |
+
+| <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%2099.webp" width="330" alt="R15 - Guide photo 99"> | <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%20100.webp" width="330" alt="R15 - Guide photo 100"> |
+|:--:|:--:|
+| *R15 lecture slides · Hexagonal cystine crystals* | *R15 lecture slides · Rhomboid uric acid crystals* |
+
+| <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%20101.webp" width="330" alt="R15 - Guide photo 101"> | <img src="../../../Renal/Other/Media/Comprehensive%20Study%20Guide%20-%20Lecture%20Slides%20Photos/R15%20-%20Guide%20photo%20102.webp" width="330" alt="R15 - Guide photo 102"> |
+|:--:|:--:|
+| *R15 lecture slides · Indinavir and acyclovir crystals* | *R15 lecture slides · Sulfa crystal needle sheaves* |
 
 ## Remaining dipstick pads and microscopy technique
 

@@ -80,7 +80,7 @@ flowchart TD
 - **Inadequate insulin and acute illness are the major precipitants**
 - Nausea and vomiting are given as the most common presenting symptoms
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E35%20-%20General%20Management%20of%20Diabetes%20and%20Diabetic%20Ketoacidosis/Insulin%20Versus%20Counter-Regulatory%20Hormones%20-%20Diagram.webp" width="520" alt="Insulin Versus Counter-Regulatory Hormones - Diagram">
 *Lecture Slides Photos, E35 · Insulin outweighed by glucagon, growth hormone, cortisol, and epinephrine · RLS p. 4*
 
 *Sources Filled pp. 1, 3, RLS pp. 3–4*
@@ -184,7 +184,7 @@ flowchart TD
     - DKA triggers
 - **Prevention matters because high glucose damages vessels silently and damaged tissue does not recover**
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Endo/Other/Media/E35%20-%20General%20Management%20of%20Diabetes%20and%20Diabetic%20Ketoacidosis/Hypoglycemia%20Rescue%20Supplies%20and%20Medical%20ID%20-%20Diagram.webp" width="600" alt="Hypoglycemia Rescue Supplies and Medical ID - Diagram">
 *Lecture Slides Photos, E35 · Oral glucose sources, medical ID, continuous monitor, and glucagon products · RLS p. 6*
 
 *Sources Filled pp. 2–3, RLS p. 6*
@@ -282,7 +282,7 @@ $$
 - Exercise raises insulin-independent GLUT4 uptake and may lower insulin need
 - Illness or omitted insulin raises glucose and can bring on DKA
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E35%20-%20General%20Management%20of%20Diabetes%20and%20Diabetic%20Ketoacidosis/Physiologic%2024-Hour%20Insulin%20and%20Glucose%20Profile%20-%20Diagram.webp" width="560" alt="Physiologic 24-Hour Insulin and Glucose Profile - Diagram">
 *Lecture Slides Photos, E35 · Basal and mealtime insulin and glucose over 24 hours, Joslin Diabetes Center · RLS p. 11*
 
 *Sources Filled pp. 5–6, RLS pp. 11–12*
@@ -325,7 +325,7 @@ $$
     - Normal is given as 4.0–5.6%
     - Checking it weekly tells nothing new
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E35%20-%20General%20Management%20of%20Diabetes%20and%20Diabetic%20Ketoacidosis/ADA%20Glycemic%20Goals%20for%20Nonpregnant%20Adults%20-%20Diagram.webp" width="560" alt="ADA Glycemic Goals for Nonpregnant Adults - Diagram">
 *Lecture Slides Photos, E35 · ADA Table 6.3 glycemic goals · RLS p. 13*
 
 *Sources Filled p. 6, RLS p. 13*
@@ -384,7 +384,7 @@ $$
 - **Type 2 is insidious, so silent infarction, nephropathy, retinopathy, or neuropathy may already be present**
 - Check eGFR for kidney function and drug dosing, a baseline EKG, and liver tests for fatty liver and drug handling
 
-<img src="../../../Endo/Other/Media/E31%20-%20Diabetes%20from%20a%20Clinician%27s%20Perspective/Albuminuria%20Classification%20Table%20-%20Diagram.webp" width="560" alt="Albuminuria Classification Table - Diagram">
+<img src="../../../Endo/Other/Media/E35%20-%20General%20Management%20of%20Diabetes%20and%20Diabetic%20Ketoacidosis/Albuminuria%20Classification%20Table%20-%20Diagram.webp" width="560" alt="Albuminuria Classification Table - Diagram">
 *Lecture Slides Photos, E35 · Albuminuria categories by 24-hour excretion and spot ratio · RLS p. 15*
 
 *Sources Filled p. 7, RLS p. 15*
@@ -670,6 +670,14 @@ flowchart TD
 - [Diabetes Mellitus comparator](../Study%20Material/Conditions/Comparator/Diabetes%20Mellitus.markdown)
 - [Metformin](../Other/Study%20Material/Drugs/Metformin.markdown)
 - [Insulin](../Other/Study%20Material/Drugs/Insulin.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR)**
+>
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **HHS versus DKA pattern:** hyperosmolar hyperglycemic state typically occurs in T2DM with days of polyuria, polydipsia, altered mental status, and marked serum hyperosmolality without ketoacidosis, managed with aggressive normal saline, IV insulin drip, and potassium repletion. *(FA CPR Endo p.97-98)*
+> - **Exogenous insulin hypoglycemia signature:** elevated serum insulin paired with low proinsulin, low C-peptide, and a negative sulfonylurea/meglitinide screen confirms exogenous insulin administration. *(FA CPR Endo p.86)*
 
 ## Mnemonics
 

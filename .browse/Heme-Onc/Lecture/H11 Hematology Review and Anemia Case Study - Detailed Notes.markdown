@@ -100,3 +100,11 @@
 - [Heme-Onc - Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown)
 - [Heme-Onc - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Condition Comparator: Anemias & BMF](../Study%20Material/Conditions/Comparator/Anemias%20and%20Bone%20Marrow%20Failure%20Syndromes.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Heme-Onc/Other/Media/H11/11%20Hematology_Review_-_updated_3-2-2026%20-%20p9.webp" width="720" alt="11 Hematology_Review_-_updated_3-2-2026 - p9">
+> *11 Hematology_Review_-_updated_3-2-2026.pdf, PDF p. 9*

@@ -22,7 +22,7 @@ selective management — one point per criterion.
 weeks** (e.g., a score of 6 corresponds to roughly a 40% risk within two weeks in the source
 analysis).
 
-*(figure not included in the shared copy: clincard-timi-risk-score.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-timi-risk-score.webp" alt="clincard-timi-risk-score">
 *The TIMI risk score — seven criteria, one point each.*
 
 **Use:** helps decide between **early invasive** (routine catheterization) and **selective/

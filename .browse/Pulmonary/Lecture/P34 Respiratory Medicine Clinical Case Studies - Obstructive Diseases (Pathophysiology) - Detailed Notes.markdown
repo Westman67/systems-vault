@@ -202,6 +202,68 @@ Antibiotics are central in acute bacterial exacerbation but chronic antibiotics 
 | Virus | respiratory syncytial virus (RSV) | broader group/common label | Comparator | Named asthma-triggering respiratory infection and vaccination target in COPD prevention. | RLS pp. 8, 57 |
 | Fungus | mold | broader group/common label | Comparator | Environmental asthma trigger; no genus or species is identified. | RLS p. 8 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Hyperreactive%20airways%20-%20RLS%20p9.webp" width="720" alt="Hyperreactive airways - RLS p9">
+> *P34 RLS, PDF p. 9 · Hyperreactive airways*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Wheeze%20phase%20and%20intrathoracic%20obstruction%20severity%20-%20RLS%20p10.webp" width="720" alt="Wheeze phase and intrathoracic obstruction severity - RLS p10">
+> *P34 RLS, PDF p. 10 · Wheeze phase and intrathoracic obstruction severity*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Asthma%20airway%20inflammation%20and%20bronchoconstriction%20-%20RLS%20p11.webp" width="720" alt="Asthma airway inflammation and bronchoconstriction - RLS p11">
+> *P34 RLS, PDF p. 11 · Asthma airway inflammation and bronchoconstriction*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Reversible%20obstructive%20spirometry%20in%20asthma%20-%20RLS%20p12.webp" width="720" alt="Reversible obstructive spirometry in asthma - RLS p12">
+> *P34 RLS, PDF p. 12 · Reversible obstructive spirometry in asthma*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Corticosteroid%20effects%20in%20asthma%20-%20RLS%20p17.webp" width="720" alt="Corticosteroid effects in asthma - RLS p17">
+> *P34 RLS, PDF p. 17 · Corticosteroid effects in asthma*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Asthma%20biologic%20target%20selection%20-%20RLS%20p18.webp" width="720" alt="Asthma biologic target selection - RLS p18">
+> *P34 RLS, PDF p. 18 · Asthma biologic target selection*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Asthma%20pathogenesis%20and%20prevention%20opportunities%20-%20RLS%20p19.webp" width="720" alt="Asthma pathogenesis and prevention opportunities - RLS p19">
+> *P34 RLS, PDF p. 19 · Asthma pathogenesis and prevention opportunities*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/COPD%20and%20emphysema%20hyperinflation%20-%20RLS%20p22.webp" width="720" alt="COPD and emphysema hyperinflation - RLS p22">
+> *P34 RLS, PDF p. 22 · COPD and emphysema hyperinflation*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/COPD%20airway%20and%20alveolar%20pathology%20-%20RLS%20p27.webp" width="720" alt="COPD airway and alveolar pathology - RLS p27">
+> *P34 RLS, PDF p. 27 · COPD airway and alveolar pathology*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Chronic%20bronchitis%20histopathology%20-%20RLS%20p28.webp" width="720" alt="Chronic bronchitis histopathology - RLS p28">
+> *P34 RLS, PDF p. 28 · Chronic bronchitis histopathology*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Obstructive-airway%20remodeling%20-%20RLS%20p30.webp" width="720" alt="Obstructive-airway remodeling - RLS p30">
+> *P34 RLS, PDF p. 30 · Obstructive-airway remodeling*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Chronic%20bronchitis%20comparison%20-%20RLS%20p31.webp" width="720" alt="Chronic bronchitis comparison - RLS p31">
+> *P34 RLS, PDF p. 31 · Chronic bronchitis comparison*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Emphysema%20histopathology%20-%20RLS%20p34.webp" width="720" alt="Emphysema histopathology - RLS p34">
+> *P34 RLS, PDF p. 34 · Emphysema histopathology*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Emphysema%20versus%20normal%20lung%20-%20RLS%20p35.webp" width="720" alt="Emphysema versus normal lung - RLS p35">
+> *P34 RLS, PDF p. 35 · Emphysema versus normal lung*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/COPD%20mucus%20imbalance%20-%20RLS%20p37.webp" width="720" alt="COPD mucus imbalance - RLS p37">
+> *P34 RLS, PDF p. 37 · COPD mucus imbalance*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Emphysema%20acinar%20subtypes%20-%20RLS%20p39.webp" width="720" alt="Emphysema acinar subtypes - RLS p39">
+> *P34 RLS, PDF p. 39 · Emphysema acinar subtypes*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/COPD%20small-airway%20disease%20-%20RLS%20p43.webp" width="720" alt="COPD small-airway disease - RLS p43">
+> *P34 RLS, PDF p. 43 · COPD small-airway disease*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/COPD%20exacerbation%20risk%20factors%20-%20RLS%20p55.webp" width="720" alt="COPD exacerbation risk factors - RLS p55">
+> *P34 RLS, PDF p. 55 · COPD exacerbation risk factors*
+>
+> <img src="../../../Pulmonary/Other/Media/P34/Fletcher%E2%80%93Peto%20lung-function%20decline%20-%20RLS%20p56.webp" width="720" alt="Fletcher–Peto lung-function decline - RLS p56">
+> *P34 RLS, PDF p. 56 · Fletcher–Peto lung-function decline*
+
 ## Emphasized Exam Content
 No explicit lecturer exam cue was identified in the written RLS. Case-question structure and repeated figures were treated as educational organization, not as verified “this will be tested” language.
 
@@ -219,7 +281,7 @@ No explicit “not tested,” “do not memorize,” or “background only” in
 - [Asthma versus COPD case discrimination](../Study%20Material/Concepts/How%20asthma%20and%20COPD%20cases%20differ%20by%20reversibility%20DLCO%20volumes%20and%20phenotype.markdown)
 - [GOLD treatment axes](../Study%20Material/Concepts/How%20GOLD%20airflow%20grade%20ABE%20group%20and%20eosinophils%20guide%20COPD%20treatment.markdown)
 - [Obstructive pathology-to-therapy integration](../Study%20Material/Integration/How%20obstructive%20pathology%20determines%20asthma%20and%20COPD%20drug%20choice.markdown)
-- *(figure not included in the shared copy: Obstructive pathology-to-drug diagram)*
+- [Obstructive pathology-to-drug diagram](../../../Pulmonary/Study%20Material/Diagrams/Obstructive%20Disease%20Pathology%20to%20Drug%20Strategy%20Flow.webp)
 - [Albuterol](../Study%20Material/Drugs/Albuterol.markdown) · [Tiotropium](../Study%20Material/Drugs/Tiotropium.markdown) · [Omalizumab](../Study%20Material/Drugs/Omalizumab.markdown) · [Reslizumab](../Study%20Material/Drugs/Reslizumab.markdown) · [Tezepelumab](../Study%20Material/Drugs/Tezepelumab.markdown) · [Depemokimab](../Study%20Material/Drugs/Depemokimab.markdown) · [Ensifentrine](../Study%20Material/Drugs/Ensifentrine.markdown) · [Roflumilast](../Study%20Material/Drugs/Roflumilast.markdown) · [Azithromycin](../Study%20Material/Drugs/Azithromycin.markdown)
 - [Pulmonary - Physiology](../Other/Study%20Material/Topics/Pulmonary%20-%20Physiology.markdown) · [Pulmonary - Pathology](../Other/Study%20Material/Topics/Pulmonary%20-%20Pathology.markdown) · [Pulmonary - Diagnostics](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown) · [Pulmonary - Clinical](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown) · [Pulmonary - Pharmacology](../Other/Study%20Material/Topics/Pulmonary%20-%20Pharmacology.markdown)
 - [Pulmonary - Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)

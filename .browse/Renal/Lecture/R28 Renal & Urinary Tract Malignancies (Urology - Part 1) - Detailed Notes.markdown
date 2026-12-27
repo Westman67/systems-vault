@@ -42,7 +42,7 @@
 - Microscopic hematuria may coexist but not be caused by it and can persist after nephrectomy
 - A very large right-sided mass displacing but not invading the liver proved to be **benign oncocytoma**. (RLS pp. 6–9 · annotated slides pp. 5–8 · transcript pp. 2–3)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R28/R28%20RLS%20p09.webp" width="680" alt="R28 RLS p09">
 
 - RLS p. 9 shows the large mass later diagnosed as oncocytoma
 - Size is not histology
@@ -62,7 +62,7 @@
 | **Papillary RCC type 2 / FH-deficient setting** | Eosinophilic, more aggressive in this lecture<br>hereditary leiomyomatosis and RCC (HLRCC/Reed syndrome) involves fumarate hydratase (FH) | Cutaneous and uterine leiomyomas with a renal mass warrant caution<br>a small type-2 lesion may not be safe to watch like a conventional small mass | RLS pp. 21–23<br>annotated slides pp. 16–18<br>transcript pp. 5–6 |
 | **Chromophobe RCC** | Eosinophilic collecting-duct/intercalated-cell lineage, resembles oncocytoma<br>RLS lists PTEN/p53 and Birt–Hogg–Dubé association | Separate malignant chromophobe from benign oncocytoma despite overlap | RLS p. 24<br>annotated slides pp. 18–19<br>transcript p. 6 |
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R28/R28%20RLS%20p20.webp" width="680" alt="R28 RLS p20">
 
 - RLS p. 20 contrasts type-1 papillary morphology and its chromosome-gain diagram
 - RLS pp. 21–24 give the type-2, HLRCC, and chromophobe counterparts
@@ -73,7 +73,7 @@
 - FH loss in HLRCC connects fumarate to this pathway
 - Do not reduce the distinct syndromes to one mutation. (RLS pp. 16, 22–23 · annotated slides pp. 11, 17–18 · transcript pp. 4–6)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R28/R28%20RLS%20p16.webp" width="680" alt="R28 RLS p16">
 
 - RLS p. 16 is the source pathway diagram
 - In a patient with a renal mass and loss of an eye from a retinal lesion, the lecturer's explicit recall question points to VHL
@@ -87,7 +87,7 @@
 | **Angiomyolipoma (AML)** | Vessels, smooth muscle, and fat | Benign but can hemorrhage, including Wunderlich-type presentation. Observe or selectively embolize when appropriate rather than assuming every mass needs radical nephrectomy | RLS p. 33<br>annotated slides p. 25<br>transcript pp. 7–8 |
 | **Reninoma / juxtaglomerular-cell tumor** | Renin secretion raises aldosterone and causes hypertension plus hypokalemia | High renin distinguishes it from primary aldosteronism with feedback-suppressed renin. Deep location can complicate kidney-sparing resection | RLS pp. 34–35<br>annotated slides pp. 26–27<br>transcript p. 8 |
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R28/R28%20RLS%20p27.webp" width="680" alt="R28 RLS p27">
 
 - RLS p. 27 shows the oncocytoma microstructure. **Birt–Hogg–Dubé** combines fibrofolliculomas/trichodiscomas, pulmonary cysts or blebs with spontaneous pneumothorax, and renal oncocytic tumors
 - The RLS names the tumor-suppressor gene **FCLN**, but its standard letter order in this same slide is not verified against an outside source · the annotated slides render it inconsistently as “FLN.” Preserve the lecture's folliculin concept and 17p loss-of-heterozygosity/AKT–mTOR linkage rather than relying on the inconsistent abbreviation
@@ -127,7 +127,7 @@
 | **Percutaneous ablation** | Selected small renal masses, generally below 4 cm in this lecture | Radiofrequency, microwave, or cryoablation avoids nephrectomy but depends on safe targeting. A 5-cm teaching case was considered too large | RLS p. 50<br>annotated slides pp. 39–40, 43<br>transcript pp. 12, 14 |
 | **Focused ultrasound / histotripsy** | Emerging local technique shown visually | The lecturer describes thermal focused ultrasound, while annotated slide p. 40 distinguishes *mechanical* histotripsy<br>this conflict is unresolved in the course sources. Not presented as routine renal care | RLS p. 51<br>annotated slides p. 40<br>transcript p. 12 |
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R28/R28%20RLS%20p44.webp" width="680" alt="R28 RLS p44">
 
 - RLS p. 44 is a useful stage picture, but read it with the T-versus-stage qualification above
 
@@ -136,7 +136,7 @@
 - RLS p. 53 lists nivolumab–ipilimumab, pembrolizumab–axitinib, avelumab–axitinib, nivolumab–cabozantinib, pembrolizumab–lenvatinib, and VEGF-directed cabozantinib/sunitinib/pazopanib as course examples
 - These are **lecture-era options**, not a current treatment recommendation or a claim that each combination fits every risk group. The transcript's drug pronunciations are unreliable · the slide spellings control. (RLS pp. 52–53, 58 · annotated slides pp. 41–42 · transcript pp. 12–13)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R28/R28%20RLS%20p53.webp" width="680" alt="R28 RLS p53">
 
 - The closing case is a 75-year-old with an asymptomatic 5-cm mass, microscopic hematuria, and negative metastatic workup. The lecturer calls this clinical stage I/T1b, then argues that surveillance, partial nephrectomy, or radical nephrectomy may each be reasonable after individualized discussion, whereas percutaneous ablation is less suitable
 - This is an exercise in shared decision-making, not a single fixed answer. (Annotated slides p. 43 · transcript p. 14)
@@ -151,43 +151,43 @@
 >
 > - VHL manifestations
 > - RLS p. 15
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p15.webp" width="680" alt="R28 RLS p15">
 >
 > - Renal-vein/IVC tumor thrombus
 > - RLS p. 17
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p17.webp" width="680" alt="R28 RLS p17">
 >
 > - Eosinophilic papillary type 2
 > - RLS p. 21
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p21.webp" width="680" alt="R28 RLS p21">
 >
 > - FH/HLRCC skin, uterus, and renal tumor
 > - RLS p. 22
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p22.webp" width="680" alt="R28 RLS p22">
 >
 > - Chromophobe histology
 > - RLS p. 24
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p24.webp" width="680" alt="R28 RLS p24">
 >
 > - Birt–Hogg–Dubé renal masses
 > - RLS p. 31
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p31.webp" width="680" alt="R28 RLS p31">
 >
 > - Angiomyolipoma composition
 > - RLS p. 33
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p33.webp" width="680" alt="R28 RLS p33">
 >
 > - Reninoma anatomy
 > - RLS p. 34
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p34.webp" width="680" alt="R28 RLS p34">
 >
 > - Nephrometry anatomy
 > - RLS p. 41
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p41.webp" width="680" alt="R28 RLS p41">
 >
 > - TNM extension and node/metastasis notation
 > - RLS p. 45
-> - *(figure not included in the shared copy: 680)*
+> - <img src="../../../Renal/Other/Media/R28/R28%20RLS%20p45.webp" width="680" alt="R28 RLS p45">
 
 ## Conditions Mentioned
 

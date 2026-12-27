@@ -47,7 +47,7 @@ ventricular myocardium**.
 - Ventricular activation outside that system—PVC, idioventricular rhythm, VT, ventricular pacing, or
   delayed bundle conduction—produces a wide QRS.
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20conduction%20pathway%20and%20EKG.webp" width="1000" alt="Heart conduction pathway and EKG">
 *Supplemental orientation: conduction anatomy aligned with the surface tracing.*
 
 ### Mechanisms that create arrhythmia
@@ -71,7 +71,7 @@ ventricular myocardium**.
 | Frontal/limb | I, II, III, aVR, aVL, aVF | I = 0°; II = +60°; aVF = +90°; III = +120°; aVL = −30°; aVR = −150° |
 | Horizontal/precordial | V1–V6 | V1–V2 septal/rightward; V3–V4 anterior; V5–V6 lateral/leftward |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20leads%20%26%20corresponding%20cardiac%20anatomy.webp" width="900" alt="ECG leads & corresponding cardiac anatomy">
 *Supplemental lead-to-territory map; “ECG” in the filename is synonymous with the preferred term EKG.*
 
 ### Vector rule
@@ -94,7 +94,7 @@ ventricular myocardium**.
 If aVR is unexpectedly positive, consider an extreme axis **or lead misplacement** before inventing a
 diagnosis.
 
-*(figure not included in the shared copy: 850)*
+<img src="../../../../Cardiovascular/Other/Media/Electrical%20axis%20can%20be%20determined%20by%20how%20QRS%20deflections%20%28positive%20or%20negative%29%20in%20lead%20I%20overlap%20with%20QRS%20deflections%20in%20leads%20II%20or%20aVF%20EKG.webp" width="850" alt="Electrical axis can be determined by how QRS deflections (positive or negative) in lead I overlap with QRS deflections in leads II or aVF EKG">
 
 ---
 
@@ -124,13 +124,13 @@ At the course standard of **25 mm/s** and **10 mm/mV**:
 - The palpable peripheral pulse corresponds to ventricular output and therefore to conducted **QRS**
   complexes, not every atrial deflection.
 
-*(figure not included in the shared copy: 850)*
+<img src="../../../../Cardiovascular/Other/Media/Estimating%20Ventricular%20Rate%20on%20EKG%201.webp" width="850" alt="Estimating Ventricular Rate on EKG 1">
 
 ---
 
 ## 4. Establish the normal EKG
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Normal%20EKG.webp" width="950" alt="Normal EKG">
 
 | Component | Normal meaning | Course value / relationship | What an abnormality suggests |
 |---|---|---|---|
@@ -144,7 +144,7 @@ At the course standard of **25 mm/s** and **10 mm/mV**:
 | QT/QTc | Total ventricular depolarization + repolarization | Course screen: QT less than half the R–R interval | Prolongation raises torsades risk; drugs/electrolytes matter |
 | U wave | Small post-T deflection when visible | Not normally prominent | Prominent with hypokalemia or bradycardia in C2-4 |
 
-*(figure not included in the shared copy: 850)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20Intervals.webp" width="850" alt="EKG Intervals">
 
 ### Normal sinus rhythm checklist
 
@@ -187,7 +187,7 @@ diagnosis**; lead placement, chamber mass, conduction, and infarction must be co
 
 **Stable or unstable? → regular or irregular? → narrow or wide? → atrial activity and AV relation?**
 
-*(figure not included in the shared copy: 850)*
+<img src="../../../../Cardiovascular/Other/Media/Types%20of%20Arrhythmia%20Flowchart.webp" width="850" alt="Types of Arrhythmia Flowchart">
 *Supplemental organizer; the professor’s stability/narrow-wide/regular-irregular sequence remains first-line.*
 
 ---
@@ -206,7 +206,7 @@ diagnosis**; lead placement, chamber mass, conduction, and infarction must be co
 | PJC | Early absent/retrograde P with narrow QRS | Premature junctional focus |
 | PVC | Early absent P, bizarre wide QRS, often compensatory pause | May be multifocal; **R-on-T** can initiate VT/VF during relative refractoriness |
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Premature%20beats%20EKG.webp" width="950" alt="Premature beats EKG">
 
 ---
 
@@ -219,7 +219,7 @@ diagnosis**; lead placement, chamber mass, conduction, and infarction must be co
 - **Multifocal atrial tachycardia (MAT):** irregular narrow-complex tachycardia with at least three atrial
   source morphologies in the C30 discussion; unlike AF, discrete P waves remain visible.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Multifocal%20atrial%20tachycardia%20EKG.webp" width="950" alt="Multifocal atrial tachycardia EKG">
 
 ### AVNRT
 
@@ -229,7 +229,7 @@ diagnosis**; lead placement, chamber mass, conduction, and infarction must be co
 - Acute course sequence: vagal maneuver → adenosine (**6, 12, 18 mg** in the archived C30 slide) or an
   appropriate AV-nodal blocker. Recurrent well-documented disease can undergo slow-pathway ablation.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Atrioventricular%20nodal%20reentrant%20tachycardia%20%28AVNRT%29%20EKG.webp" width="950" alt="Atrioventricular nodal reentrant tachycardia (AVNRT) EKG">
 
 ### AVRT and Wolff–Parkinson–White
 
@@ -242,7 +242,7 @@ AVRT uses the AV node for one limb and an accessory pathway for the other.
 - Acute AV-node-dependent AVRT may respond to the same nodal interruption used for AVNRT; pathway
   ablation is the definitive recurrent-disease strategy in C30.
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../../Cardiovascular/Other/Media/Wolff-Parkinson-White%20%28WPW%29%20Delta%20Waves%20EKG.webp" width="1000" alt="Wolff-Parkinson-White (WPW) Delta Waves EKG">
 
 > [!CAUTION]
 > **🛑 Pre-excited AF is not ordinary narrow-complex AF**
@@ -257,10 +257,10 @@ AVRT uses the AV node for one limb and an accessory pathway for the other.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20patterns%20in%20Wolff-Parkinson-White%20syndrome.webp" width="900" alt="ECG patterns in Wolff-Parkinson-White syndrome">
 *Supplemental Cardio Picture — ECG patterns in Wolff-Parkinson-White syndrome.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Wolff-Parkinson-White%20triad.webp" width="900" alt="Wolff-Parkinson-White triad">
 *Supplemental Cardio Picture — Wolff-Parkinson-White triad.*
 
 ### Atrial flutter
@@ -272,14 +272,14 @@ AVRT uses the AV node for one limb and an accessory pathway for the other.
   antiarrhythmic for conversion; anticoagulation risk pathway parallels AF; typical flutter ablation targets
   the cavotricuspid isthmus.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Atrial%20flutter%20EKG%202.webp" width="950" alt="Atrial flutter EKG 2">
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Origin%20locations%20of%20common%20supraventricular%20arrhythmias.webp" width="900" alt="Origin locations of common supraventricular arrhythmias">
 *Supplemental Cardio Picture — Origin locations of common supraventricular arrhythmias.*
 
 ### Atrial fibrillation
@@ -293,7 +293,7 @@ AVRT uses the AV node for one limb and an accessory pathway for the other.
 - Pulmonary-vein isolation targets common triggers; LAA occlusion is a selected nonpharmacologic stroke-
   prevention option. Restoring sinus rhythm does not erase the need for thromboembolic-risk assessment.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Atrial%20fibrillation%20with%20rapid%20ventricular%20response%20EKG.webp" width="950" alt="Atrial fibrillation with rapid ventricular response EKG">
 
 ---
 
@@ -306,7 +306,7 @@ AVRT uses the AV node for one limb and an accessory pathway for the other.
 | Mobitz II | Constant PR among conducted beats → sudden nonconducted P | Higher progression risk; pacing is emphasized |
 | Third-degree/complete | P–P and R–R regular but independent; atrial rate > ventricular | AV dissociation with an escape rhythm; symptomatic/unstable disease requires pacing pathway |
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/AV%20Block%20Comp.webp" width="950" alt="AV Block Comp">
 
 > [!NOTE]
 > **📘 Preserved source discrepancy**
@@ -336,7 +336,7 @@ AVRT uses the AV node for one limb and an accessory pathway for the other.
 | RBBB | LV activates normally; RV depolarizes late cell-to-cell | RSR′/terminal R′ in V1; wide terminal S in I, aVL, V6 |
 | LBBB | RV activates first; LV depolarizes late through myocardium | Deep/broad terminal S in V1; broad/notched R in I, aVL, V5–V6; normal initial q may disappear |
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Right%20vs%20left%20bundle%20branch%20block%20EKG.webp" width="950" alt="Right vs left bundle branch block EKG">
 
 A wide QRS is a **localization clue, not a complete diagnosis**. BBB, PVC, idioventricular rhythm, VT,
 ventricular pacing, antidromic AVRT, pre-excited AF, and SVT with aberrancy can all be wide.
@@ -346,7 +346,7 @@ ventricular pacing, antidromic AVRT, pre-excited AF, and SVT with aberrancy can 
 A transvenous RV-apical stimulus produces a pacing spike followed by a wide QRS because activation spreads
 through ventricular myocardium rather than simultaneously through both bundle branches.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Paced%20ventricular%20rhythm%20EKG.webp" width="950" alt="Paced ventricular rhythm EKG">
 
 ### Wide-complex tachycardia
 
@@ -359,7 +359,7 @@ through ventricular myocardium rather than simultaneously through both bundle br
 - Correct ischemia, potassium/magnesium disturbance, and provoking drugs while applying the stability
   pathway.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Monomorphic%20ventricular%20tachycardia%20%28VT%29%20EKG.webp" width="950" alt="Monomorphic ventricular tachycardia (VT) EKG">
 
 ### Torsades and VF
 
@@ -369,11 +369,11 @@ through ventricular myocardium rather than simultaneously through both bundle br
 - **VF:** chaotic activation with no effective output; pulseless VT/VF requires defibrillation and
   resuscitation.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/K%20Channel%20Blockade%20Torsades%20EGK.webp" width="950" alt="K Channel Blockade Torsades EGK">
 *Supplemental mechanism bridge: K⁺-channel block prolongs repolarization/QT and creates the substrate from which torsades can emerge.*
 
-*(figure not included in the shared copy: 950)*
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Torsades%20de%20pointes%20EKG.webp" width="950" alt="Torsades de pointes EKG">
+<img src="../../../../Cardiovascular/Other/Media/Ventricular%20fibrillation%20EKG.webp" width="950" alt="Ventricular fibrillation EKG">
 
 ### Channelopathy patterns in the module cross-reference
 
@@ -395,7 +395,7 @@ through ventricular myocardium rather than simultaneously through both bundle br
 | Right atrium | Tall, peaked P in lead II: **P pulmonale** | Chronic lung disease/pulmonary hypertension |
 | Left atrium | Broad/notched P in II: **P mitrale**; biphasic P in V1 with a later negative component | Mitral valve disease and chronic LA pressure/volume load |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20findings%20in%20left%20atrial%20%26%20right%20atrial%20enlargement.webp" width="900" alt="ECG findings in left atrial & right atrial enlargement">
 
 ### Ventricular hypertrophy
 
@@ -407,8 +407,8 @@ through ventricular myocardium rather than simultaneously through both bundle br
 Voltage is not diagnosis by itself: youth/thin chest wall can raise voltage, while obesity, COPD,
 hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Left%20ventricular%20hypertrophy%20EKG.webp" width="900" alt="Left ventricular hypertrophy EKG">
+<img src="../../../../Cardiovascular/Other/Media/Right%20ventricular%20hypertrophy%20EKG.webp" width="900" alt="Right ventricular hypertrophy EKG">
 
 ### Structural patterns that feed the EKG
 
@@ -434,7 +434,7 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 | Lateral | I, aVL, V5–V6 | Circumflex |
 | Posterior | No direct indicative lead in the course; infer from reciprocal anterior change | Usually right-sided supply in the lecture table |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20localization%20of%20STEMI.webp" width="900" alt="ECG localization of STEMI">
 
 ### Injury patterns and evolution
 
@@ -449,8 +449,8 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 - A hyperacute T wave can resemble hyperkalemia; LVH strain and hypokalemia can resemble ischemic ST–T
   changes. Use distribution, clinical context, prior tracing, and biomarkers.
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ST-elevation%20myocardial%20infarction%20STEMI%20EKG.webp" width="900" alt="ST-elevation myocardial infarction STEMI EKG">
+<img src="../../../../Cardiovascular/Other/Media/NSTEMI%20EKG%20Features.webp" width="900" alt="NSTEMI EKG Features">
 
 ### Post-MI electrical complications
 
@@ -470,7 +470,7 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 - PR depression may occur.
 - Positional/pleuritic pain and rub support the diagnosis; overlap with MI remains possible.
 
-*(figure not included in the shared copy: 850)*
+<img src="../../../../Cardiovascular/Other/Media/Differentiating%20acute%20pericarditis%20from%20myocardial%20infarction%20EKG.webp" width="850" alt="Differentiating acute pericarditis from myocardial infarction EKG">
 
 ### Pericardial effusion/tamponade clue
 
@@ -478,13 +478,13 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 - **Electrical alternans:** beat-to-beat QRS-amplitude change from a swinging heart.
 - These are EKG clues; echocardiography is the diagnostic imaging modality emphasized in C38.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Electrical%20alternans%20EKG.webp" width="950" alt="Electrical alternans EKG">
 
 ---
 
 ## 13. Electrolyte, metabolic, and drug patterns
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20effects%20of%20common%20electrolyte%20abnormalities.webp" width="900" alt="ECG effects of common electrolyte abnormalities">
 
 | Disturbance | Course-first clue | Additional relationship visible in the supplied supplemental figure |
 |---|---|---|
@@ -504,7 +504,7 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 - Acute overdose may cause hyperkalemia; course treatment includes electrolyte correction and digoxin
   immune Fab.
 
-*(figure not included in the shared copy: 650)*
+<img src="../../../../Cardiovascular/Other/Media/Digoxin%20ECG%20effect.webp" width="650" alt="Digoxin ECG effect">
 
 ### Other drug-created EKG changes
 
@@ -521,7 +521,7 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 
 ## 14. Antiarrhythmic pharmacology integrated with the tracing
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/Antiarrhythmic%20drug%20Vaughan%20Williams%20classification.webp" width="950" alt="Antiarrhythmic drug Vaughan Williams classification">
 
 ### Master class table
 
@@ -536,17 +536,17 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 | III: dofetilide, ibutilide; dronedarone named | Predominantly repolarizing K⁺-current effects for the pure agents | QT ↑ | Atrial rhythm-control context | Torsades; C32 discusses monitored initiation for dofetilide/ibutilide; dronedarone is named as an amiodarone-related agent with less thyroid emphasis |
 | IV: verapamil, diltiazem | L-type Ca²⁺ block in nodal tissue → slower AV conduction and longer nodal refractoriness | PR ↑, rate ↓ | PSVT/AV-node-dependent SVT and AF/flutter rate control | Bradycardia, AV block, hypotension, constipation (verapamil), negative inotropy; avoid uncertain VT and markedly reduced EF |
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20RAPID%20REVIEW%20One%20page.webp" width="950" alt="EKG RAPID REVIEW One page">
 *Supplemental Class I fingerprint: IA prolongs AP/ERP and widens QRS/QT; IB tends to shorten AP/ERP; IC most strongly slows conduction/QRS with little consistent AP-duration change.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ECG%20effects%20of%20antiarrhythmic%20drugs.webp" width="900" alt="ECG effects of antiarrhythmic drugs">
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/EKG%20effects%20of%20antiarrhythmic%20drugs.webp" width="900" alt="EKG effects of antiarrhythmic drugs">
 *Supplemental Cardio Picture — EKG effects of antiarrhythmic drugs.*
 
 ### Rhythm-to-drug connection
@@ -568,7 +568,7 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 - A response can terminate AVNRT/AVRT or reveal ongoing flutter/atrial activity when the AV node was only
   obscuring it.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Intravenous%20adenosine%20for%20diagnosis%20of%20undifferentiated%20narrow-complex%20tachycardia%20EKG.webp" width="900" alt="Intravenous adenosine for diagnosis of undifferentiated narrow-complex tachycardia EKG">
 
 ---
 
@@ -604,7 +604,7 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 | CRT / biventricular pacing | Dyssynchronous ventricular activation worsening selected HFrEF | LBBB/wide QRS context; coronary-sinus LV lead plus RV pacing can narrow QRS and improve efficiency |
 | LAA occlusion | Stroke prevention in selected AF patients unable to remain on long-term anticoagulation | Does not treat the electrical rhythm itself |
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c30-slide-45.webp" width="1000" alt="clinical-c30-slide-45">
 *Professor device slide remains first-line.*
 
 > [!NOTE]
@@ -612,13 +612,13 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pacemaker%20types%20overview.webp" width="900" alt="Pacemaker types overview">
 *Supplemental Cardio Picture — Pacemaker types overview.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Indications%20for%20cardiac%20resynchronization%20therapy%20in%20patients%20with%20heart%20failure.webp" width="900" alt="Indications for cardiac resynchronization therapy in patients with heart failure">
 *Supplemental Cardio Picture — Indications for cardiac resynchronization therapy in patients with heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Indications%20for%20implantable%20cardioverter-defibrillator%20placement.webp" width="900" alt="Indications for implantable cardioverter-defibrillator placement">
 *Supplemental Cardio Picture — Indications for implantable cardioverter-defibrillator placement.*
 
 ### Device timing and substrate

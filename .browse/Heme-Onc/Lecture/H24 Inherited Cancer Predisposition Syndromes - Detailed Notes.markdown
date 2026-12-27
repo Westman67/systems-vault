@@ -96,3 +96,23 @@ Accounts for 10–15% of breast/ovarian cancers (85–90% are sporadic). Both **
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown) · [Principles of Neoplasia and Inherited Cancer Syndromes](../Study%20Material/Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown)
 - Related: [H13 Principles of Neoplasia I](H13%20Principles%20of%20Neoplasia%20I%20-%20Detailed%20Notes.markdown) · [H17 Principles of Neoplasia II](H17%20Principles%20of%20Neoplasia%20II%20-%20Detailed%20Notes.markdown) · [H26 Hematology and Oncology NBME Review and Neoplasia TBL](H26%20Hematology%20and%20Oncology%20NBME%20Review%20and%20Neoplasia%20TBL%20-%20Detailed%20Notes.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Heme-Onc/Other/Media/H24/24%20Inherited%20Cancer%20Predisposition%20Syndromes%20-%20p12.webp" width="720" alt="24 Inherited Cancer Predisposition Syndromes - p12">
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 12*
+>
+> <img src="../../../Heme-Onc/Other/Media/H24/24%20Inherited%20Cancer%20Predisposition%20Syndromes%20-%20p36.webp" width="720" alt="24 Inherited Cancer Predisposition Syndromes - p36">
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 36*
+>
+> <img src="../../../Heme-Onc/Other/Media/H24/24%20Inherited%20Cancer%20Predisposition%20Syndromes%20-%20p19.webp" width="720" alt="24 Inherited Cancer Predisposition Syndromes - p19">
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 19*
+>
+> <img src="../../../Heme-Onc/Other/Media/H24/24%20Inherited%20Cancer%20Predisposition%20Syndromes%20-%20p25.webp" width="720" alt="24 Inherited Cancer Predisposition Syndromes - p25">
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 25*
+>
+> <img src="../../../Heme-Onc/Other/Media/H24/24%20Inherited%20Cancer%20Predisposition%20Syndromes%20-%20p28.webp" width="720" alt="24 Inherited Cancer Predisposition Syndromes - p28">
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 28*

@@ -72,6 +72,35 @@ Fungi cannot fix CO₂; chitin/ergosterol distinguish fungal structures; systemi
 | Fungus | *Paracoccidioides brasiliensis* | species | Core organism | Dimorphic captain’s-wheel yeast causing pulmonary, mucosal, and skin granulomatous disease. | RLS pp. 8, 19; transcript p. 5; practice questions p. 2 |
 | Fungus | *Pneumocystis* | genus | Comparator | Named in the HIV-associated fungal-infection counseling material; species not specified. | RLS p. 35 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P30/Coccidioidomycosis%20endemic%20geography%20-%20RLS%20p10.webp" width="720" alt="Coccidioidomycosis endemic geography - RLS p10">
+> *P30 RLS, PDF p. 10 · Coccidioidomycosis endemic geography*
+>
+> <img src="../../../Pulmonary/Other/Media/P30/Histoplasma%20capsulatum%20-%20RLS%20p14.webp" width="720" alt="Histoplasma capsulatum - RLS p14">
+> *P30 RLS, PDF p. 14 · Histoplasma capsulatum*
+>
+> <img src="../../../Pulmonary/Other/Media/P30/Blastomyces%20dermatitidis%20-%20RLS%20p18.webp" width="720" alt="Blastomyces dermatitidis - RLS p18">
+> *P30 RLS, PDF p. 18 · Blastomyces dermatitidis*
+>
+> <img src="../../../Pulmonary/Other/Media/P30/Paracoccidioides%20-%20RLS%20p20.webp" width="720" alt="Paracoccidioides - RLS p20">
+> *P30 RLS, PDF p. 20 · Paracoccidioides*
+>
+> <img src="../../../Pulmonary/Other/Media/P30/Aspergillus%20fumigatus%20-%20RLS%20p25.webp" width="720" alt="Aspergillus fumigatus - RLS p25">
+> *P30 RLS, PDF p. 25 · Aspergillus fumigatus*
+>
+> <img src="../../../Pulmonary/Other/Media/P30/Aspergilloma%20-%20RLS%20p26.webp" width="720" alt="Aspergilloma - RLS p26">
+> *P30 RLS, PDF p. 26 · Aspergilloma*
+>
+> <img src="../../../Pulmonary/Other/Media/P30/Cryptococcus%20neoformans%20-%20RLS%20p32.webp" width="720" alt="Cryptococcus neoformans - RLS p32">
+> *P30 RLS, PDF p. 32 · Cryptococcus neoformans*
+>
+> <img src="../../../Pulmonary/Other/Media/P30/Disseminated%20cryptococcosis%20-%20RLS%20p34.webp" width="720" alt="Disseminated cryptococcosis - RLS p34">
+> *P30 RLS, PDF p. 34 · Disseminated cryptococcosis*
+
 ## Emphasized Exam Content
 - **P30-EMPH-01:** Chitin wall and ergosterol membrane are important selective targets.
 - **P30-EMPH-02:** Thermal dimorphism and geography/exposure are important endemic-mycosis discriminators.

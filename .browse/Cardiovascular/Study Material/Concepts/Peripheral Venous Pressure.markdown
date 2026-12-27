@@ -33,7 +33,7 @@ relaxation, which lowers venous-end capillary pressure and favours absorption an
 > (central, downstream ≈ 3 mmHg), and **[MSFP](Mean%20Circulatory%20Pressure.markdown)** ≈ 7 mmHg (the no-flow pressure
 > everywhere at once).
 
-*(figure not included in the shared copy: hemo-pressure-profile.webp)*
+<img src="../../../../Cardiovascular/Other/Media/hemo-pressure-profile.webp" alt="hemo-pressure-profile">
 *The pressure profile along the vascular tree, from arteries to the peripheral veins.*
 
 ## Appears in

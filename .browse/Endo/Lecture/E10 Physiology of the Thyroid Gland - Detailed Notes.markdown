@@ -41,11 +41,11 @@
     - The follicles contain homogeneous pink-staining colloid (the stored protein material) surrounded by follicular cells
     - Endothelial cells of adjacent blood vessels deliver the hormones into the circulation
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Thyroid%20Gland%20Anatomy%20-%20Diagram.webp" width="400" alt="Thyroid Gland Anatomy - Diagram">
 
 *Lecture Slides Photos, E10 · Thyroid gland relative to the trachea, laryngeal cartilages, and vessels, Figure 42.1, RLS p. 5*
 
-*(figure not included in the shared copy: 360)*
+<img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Thyroid%20Follicle%20and%20Colloid%20-%20Histology.webp" width="360" alt="Thyroid Follicle and Colloid - Histology">
 
 *Lecture Slides Photos, E10 · H&E thyroid at low and high magnification showing follicle and colloid, Figure 42.2, RLS p. 5*
 
@@ -63,11 +63,11 @@
 | **Hypothyroidism** | Enlarged | Too little hormone made |
 | **Hyperthyroidism** | Enlarged | Too much hormone made |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Hypothyroidism%20Patient%201%20-%20Clinical%20Photo.webp" width="330" alt="Hypothyroidism Patient 1 - Clinical Photo"> | <img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Hypothyroidism%20Patient%202%20-%20Clinical%20Photo.webp" width="330" alt="Hypothyroidism Patient 2 - Clinical Photo"> |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Hypothyroidism, treated example, RLS p. 6* | *Lecture Slides Photos, E10 · Hypothyroidism, untreated with goiter, RLS p. 6* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Hyperthyroidism%20Patient%201%20-%20Clinical%20Photo.webp" width="330" alt="Hyperthyroidism Patient 1 - Clinical Photo"> | <img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Hyperthyroidism%20Patient%202%20Neck%20-%20Clinical%20Photo.webp" width="330" alt="Hyperthyroidism Patient 2 Neck - Clinical Photo"> |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Hyperthyroidism, treated example, RLS p. 7* | *Lecture Slides Photos, E10 · Hyperthyroidism, untreated with goiter, RLS p. 7* |
 
@@ -101,7 +101,7 @@
 | **D2** | Heart, skeletal muscle, fat, pituitary, central nervous system | T3 from T4 |
 | **D3** | Location not given | Reverse T3, inactive |
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Structures%20of%20T4%20T3%20and%20Reverse%20T3%20-%20Diagram.webp" width="600" alt="Structures of T4 T3 and Reverse T3 - Diagram">
 
 *Lecture Slides Photos, E10 · Structures of T4, T3, and reverse T3 from the tyrosine backbone, Figure 42.3, RLS p. 8*
 
@@ -146,7 +146,7 @@ flowchart LR
     - Uncoupled MIT and DIT are deiodinated so the iodine can be recycled inside the cell
     - The main function of thyroglobulin is to help produce the hormones, and it also stores them in the gland
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Thyroid%20Hormone%20Synthesis%20in%20the%20Follicular%20Cell%20-%20Diagram.webp" width="600" alt="Thyroid Hormone Synthesis in the Follicular Cell - Diagram">
 
 *Lecture Slides Photos, E10 · Key steps of thyroid hormone synthesis in the follicular cell, Figure 42.5, RLS p. 12*
 
@@ -262,7 +262,7 @@ flowchart LR
     - Growth abnormalities may be partly reversible, while neurological impairment from prolonged early deficiency can be permanent
     - **The lecturer emphasizes measuring thyroid hormone in every newborn, because early treatment prevents irreversible intellectual disability**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Thyroid%20Deficient%20Child%20Developmental%20Age%20Graph%20-%20Diagram.webp" width="420" alt="Thyroid Deficient Child Developmental Age Graph - Diagram">
 
 *Lecture Slides Photos, E10 · Developmental age against chronologic age in a child with congenital hypothyroidism treated from 4.5 years, Figure 7, RLS p. 26*
 
@@ -271,7 +271,7 @@ flowchart LR
     - Compared with the right radiograph there is markedly reduced ossification of the carpal bones and epiphyses
     - **Thyroid hormone is essential for normal bone development**
 
-*(figure not included in the shared copy: 540)*
+<img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Hand%20Radiographs%20A%20and%20B%20-%20Radiograph.webp" width="540" alt="Hand Radiographs A and B - Radiograph">
 
 *Lecture Slides Photos, E10 · Hand radiographs, delayed skeletal maturation in a hypothyroid child on the left, Figure 8, RLS p. 27*
 
@@ -340,7 +340,7 @@ flowchart LR
 | **T3 and T4** | Low | **High** |
 | **Gland** | Painless goiter | Enlarged, with exophthalmos |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Graves%20Disease%20Exophthalmos%20Patient%201%20-%20Clinical%20Photo.webp" width="330" alt="Graves Disease Exophthalmos Patient 1 - Clinical Photo"> | <img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Graves%20Disease%20Exophthalmos%20Patient%202%20-%20Clinical%20Photo.webp" width="330" alt="Graves Disease Exophthalmos Patient 2 - Clinical Photo"> |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Graves disease exophthalmos, patient 1, RLS p. 35* | *Lecture Slides Photos, E10 · Graves disease exophthalmos, patient 2, RLS p. 35* |
 
@@ -394,7 +394,7 @@ flowchart LR
     - Reduced TSH lowers thyroidal T4 secretion, yet serum T4 stays unchanged because T4 degradation by D1 and D2 also decreases
     - **The inactive metabolite reverse T3 rises with age, which the lecturer attributes to increased type 3 deiodinase activity, although the diagram also shows reduced reverse T3 degradation**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Thyroid%20Hormone%20Deiodination%20in%20the%20Elderly%20-%20Diagram.webp" width="420" alt="Thyroid Hormone Deiodination in the Elderly - Diagram">
 
 *Lecture Slides Photos, E10 · Age-related changes in TRH, TSH, T4, and deiodinase activity, RLS p. 40*
 
@@ -405,7 +405,7 @@ flowchart LR
 - The closing slide is a table from the NIH website that integrates the multisystem consequences of abnormal thyroid hormone levels
     - **The lecturer emphasizes familiarity with the major clinical manifestations of hypothyroidism and hyperthyroidism covered throughout the lecture, but the whole table does not have to be memorized**
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../Endo/Other/Media/E10%20-%20Physiology%20of%20the%20Thyroid%20Gland/Clinical%20Manifestations%20of%20Thyroid%20Hormone%20Deficiency%20and%20Excess%20-%20Diagram.webp" width="640" alt="Clinical Manifestations of Thyroid Hormone Deficiency and Excess - Diagram">
 
 *Lecture Slides Photos, E10 · Manifestations of thyroid hormone deficiency and excess by organ system, RLS p. 41*
 
@@ -753,3 +753,4 @@ flowchart LR
 
 - **Tones down calcium;** **keeps in bones** (Calcitonin): Inhibits osteoclast-mediated resorption. *(First Aid p.358, Endocrine)*
 - **CalciTONin TONES down calcium** (Calcitonin): Opposes osteoclast-mediated resorption, lowers calcium. *(GuruPrep p.261, Endocrinology)*
+- **4Bs** (Thyroid hormone T3 actions): Brain maturation, Bone growth (synergy with GH), Beta-adrenergic upregulation (increased beta-1 receptors), Basal metabolic rate (increased Na+/K+ ATPase). *(FA Cases Endo p.23)*

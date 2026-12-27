@@ -9,7 +9,7 @@ blood passes through the ductus venosus to the IVC/right atrium. Preferential st
 foramen ovale supplies the left heart, coronary arteries, and brain. Because fetal PVR is high, most
 RV output bypasses the lungs through the ductus arteriosus.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-015.webp" width="1400" alt="clinical-c39-slide-015">
 *C39 professor figure: parallel fetal circulation and the three bypass pathways.*
 
 At birth, placental separation raises SVR and lung expansion lowers PVR. LA pressure then exceeds RA
@@ -18,7 +18,7 @@ therefore decompensate only after birth; PGE₁/Prostin preserves ductal flow un
 
 ## Cardio Pictures supplement
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Fetal%20circulation.webp" width="900" alt="Fetal circulation">
 *Supplemental fetal-circulation overview; the C39 professor slide above remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -29,28 +29,28 @@ therefore decompensate only after birth; PGE₁/Prostin preserves ductal flow un
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Aortic%20%28pharyngeal%29%20arch%20arteries%20%26%20derivatives.webp" width="900" alt="Aortic (pharyngeal) arch arteries & derivatives">
 *Supplemental Cardio Picture: Aortic (pharyngeal) arch arteries & derivatives.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Atrial%20septation.webp" width="900" alt="Atrial septation">
 *Supplemental Cardio Picture: Atrial septation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Fetal%20and%20postnatal%20circulation.webp" width="900" alt="Fetal and postnatal circulation">
 *Supplemental Cardio Picture: Fetal and postnatal circulation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Fetal%20circulation%20copy.webp" width="900" alt="Fetal circulation copy">
 *Supplemental Cardio Picture: Fetal circulation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Foramen%20ovale.webp" width="900" alt="Foramen ovale">
 *Supplemental Cardio Picture: Foramen ovale.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Formation%20of%20the%20aorta%20%26%20pulmonary%20trunk.webp" width="900" alt="Formation of the aorta & pulmonary trunk">
 *Supplemental Cardio Picture: Formation of the aorta & pulmonary trunk.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Primitive%20heart%20folding.webp" width="900" alt="Primitive heart folding">
 *Supplemental Cardio Picture: Primitive heart folding.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Transition%20from%20fetal%20to%20neonatal%20circulation.webp" width="900" alt="Transition from fetal to neonatal circulation">
 *Supplemental Cardio Picture: Transition from fetal to neonatal circulation.*
 
 <!-- cardio-pictures-2026-08-12:end -->

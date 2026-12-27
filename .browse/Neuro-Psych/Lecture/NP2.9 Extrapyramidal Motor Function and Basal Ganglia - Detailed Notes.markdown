@@ -23,7 +23,7 @@
 
 Skilled voluntary movement requires three collaborating motor systems: the corticospinal tract (primary voluntary wiring from Layer V precentral pyramidal neurons through the posterior limb of the internal capsule and inferior medullary pyramidal decussation), the **extrapyramidal system** (basal ganglia + STN/SN, thalamic motor loops, cerebellar circuits, and non-pyramidal brainstem-spinal tracts), and the cerebellum (coordination and timing). Because extrapyramidal axons never enter the medullary pyramids, lesions here cause **hypokinetic or hyperkinetic dysmodulation** rather than corticospinal paralysis.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Coronal-brain.webp" width="740" alt="Coronal-brain">
 
 *Coronal brain section showing basal ganglia topography relative to the internal capsule and lateral ventricles: caudate nucleus, putamen, GPe, and GPi.*
 
@@ -40,7 +40,7 @@ Skilled voluntary movement requires three collaborating motor systems: the corti
 
 The fundamental basal ganglia loop follows Motor cortex → Striatum → Basal ganglia (GPi/SNr) → Thalamus (VA/VL) → Motor cortex. Two structural rules anchor every circuit problem: (1) **GPi/SNr output to thalamus is tonically inhibitory (GABA)**, and (2) **thalamic output to cortex is always excitatory (glutamate)**. Increasing movement therefore requires suppressing GPi (**disinhibiting thalamus**), while halting movement requires exciting GPi (suppressing thalamus).
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Basal-Ganglia-Pathway.webp" width="740" alt="Basal-Ganglia-Pathway">
 
 *Direct (D1, pro-movement) versus indirect (D2, movement-suppressing) basal ganglia pathways showing glutamatergic (+), GABAergic (−), and nigrostriatal dopaminergic modulation.*
 

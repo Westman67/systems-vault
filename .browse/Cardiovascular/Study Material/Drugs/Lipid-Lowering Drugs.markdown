@@ -17,7 +17,7 @@ phenotype: reduce atherogenic LDL burden, severe triglyceride burden, or both.
 - Fibrates activate PPAR-α and promote triglyceride clearance.
 - Niacin reduces VLDL secretion.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/cvpharm-c29-slide-13.webp" width="1400" alt="cvpharm-c29-slide-13">
 *The LDL receptor is a convergence point for several different drug classes.*
 
 ## In Clinical Cardiology
@@ -27,25 +27,25 @@ the lecture's risk-based goals.
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20lipid%20metabolism%20and%20lipid-lowering%20agents%20.webp" width="900" alt="Overview of lipid metabolism and lipid-lowering agents ">
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20lipid-lowering%20agents.webp" width="900" alt="Overview of lipid-lowering agents">
+<img src="../../../../Cardiovascular/Other/Media/Lipid-lowering%20agents%20%28continued%29.webp" width="900" alt="Lipid-lowering agents (continued)">
 *Supplemental comparison set — lipid transport, drug targets and major class effects.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Indications%20for%20statin%20therapy%20in%20the%20prevention%20of%20ASCVD.webp" width="900" alt="Indications for statin therapy in the prevention of ASCVD">
 *Indications for statin therapy in the prevention of ASCVD.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Secondary%20prevention%20of%20cardiovascular%20events%20in%20patients%20with%20atherosclerotic%20cardiovascular%20disease.webp" width="900" alt="Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease">
 *Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertension%20medicine%20map.webp" width="900" alt="Hypertension medicine map">
 *Lipid-lowering drug targets across hepatic synthesis, circulating lipoproteins, and intestinal absorption.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Lipid-lowering%20agents.webp" width="900" alt="Lipid-lowering agents">
 *Lipid-lowering classes compared by lipid effects, mechanisms, and adverse effects.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -56,10 +56,10 @@ the lecture's risk-based goals.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Antihyperlipidemic%20agents.webp" width="900" alt="Antihyperlipidemic agents">
 *Supplemental Cardio Picture: Antihyperlipidemic agents.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Effects%20and%20indications%20of%20lipid-lowering%20treatments.webp" width="900" alt="Effects and indications of lipid-lowering treatments">
 *Supplemental Cardio Picture: Effects and indications of lipid-lowering treatments.*
 
 <!-- cardio-pictures-2026-08-12:end -->

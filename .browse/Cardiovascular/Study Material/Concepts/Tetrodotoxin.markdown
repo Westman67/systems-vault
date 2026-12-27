@@ -20,7 +20,7 @@ The companion experiment reaches the same conclusion by a different route — de
 potential with high [K⁺]ₒ. See [Voltage Inactivation of Sodium Channels](Voltage%20Inactivation%20of%20Sodium%20Channels.markdown) and
 [Ischemia and Hyperkalemia in the Myocardium](Ischemia%20and%20Hyperkalemia%20in%20the%20Myocardium.markdown).
 
-*(figure not included in the shared copy: elec-ionic-currents-ap.webp)*
+<img src="../../../../Cardiovascular/Other/Media/elec-ionic-currents-ap.webp" alt="elec-ionic-currents-ap">
 *The ionic currents TTX acts on — it selectively blocks INa.*
 
 ## Appears in

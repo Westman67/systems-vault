@@ -30,7 +30,7 @@
     - **Paracrine signaling reaches only the neighborhood and affects nearby cells**
     - **Autocrine signaling acts on the cell that secreted the molecule**
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/Modes%20of%20cell%20cell%20signaling%20-%20Diagram.webp" width="560" alt="Modes of cell cell signaling - Diagram">
 
 *Lecture Slides Photos, E3 · Direct, endocrine, paracrine, and autocrine signaling, RLS p. 2*
 
@@ -52,7 +52,7 @@
     - Cellular responsiveness depends on receptor expression, so even when a ligand reaches several tissues only cells with the right receptor respond, which allows selective regulation
     - **Errors in signaling underlie many diseases, such as cancer, autoimmune disorders, and diabetes**
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/General%20model%20of%20receptor%20signaling%20-%20Diagram.webp" width="560" alt="General model of receptor signaling - Diagram">
 
 *Lecture Slides Photos, E3 · Ligand, receptor with ligand-binding, transmembrane, and effector domains, and downstream effects, RLS p. 3*
 
@@ -80,7 +80,7 @@
 
 *Lecture Slides Photos, E3 · Classification of receptors by class, signaling route, time, and example, RLS p. 4*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/Receptor%20classes%20signal%20transduction%20overview%20-%20Diagram.webp" width="560" alt="Receptor classes signal transduction overview - Diagram">
 
 *Lecture Slides Photos, E3 · Overview of receptor classes and signal transduction, with NO and CO as neurotransmitters, RLS p. 15*
 
@@ -96,7 +96,7 @@
 - **Ligand-gated channels open from chemical messenger binding, whereas voltage-gated channels open from changes in membrane potential**
     - Voltage-gated channels matter for neuronal signaling and are different from this class
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/Ligand%20gated%20ion%20channel%20-%20Diagram.webp" width="440" alt="Ligand gated ion channel - Diagram">
 
 *Lecture Slides Photos, E3 · Closed and open ligand-gated channel with ions, RLS p. 5*
 
@@ -132,7 +132,7 @@
     - Inhibition of adenylyl cyclase decreases cAMP, reduces PKA activation, and so decreases PKA-mediated protein phosphorylation
     - The annotation corrects the final box of the Gαi diagram, which reads as increased protein phosphorylation
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/Major%20classes%20of%20GPCR%20effectors%20-%20Diagram.webp" width="560" alt="Major classes of GPCR effectors - Diagram">
 
 *Lecture Slides Photos, E3 · GPCR effector pathways for Gαs, Gαq, and Gαi, RLS p. 7*
 
@@ -177,7 +177,7 @@
 - **Feedback regulation by GNRP and GAP controls the strength and duration of RTK activation**
     - SOS promotes GDP release and then GTP binding, and GAP accelerates inactivation
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/Receptor%20tyrosine%20kinase%20signaling%20-%20Diagram.webp" width="440" alt="Receptor tyrosine kinase signaling - Diagram">
 
 *Lecture Slides Photos, E3 · RTK signaling through adaptor, GNRP, Ras, Raf, MEK, ERK, with GAP feedback, RLS p. 10*
 
@@ -245,7 +245,7 @@ flowchart TD
     - Activation involves cooperation between two different receptor types and not phosphorylation between identical monomers
     - The functional receptor complex contains two type I and two type II subunits, with type II phosphorylating and activating type I
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/Serine%20threonine%20kinase%20receptor%20signaling%20-%20Diagram.webp" width="520" alt="Serine threonine kinase receptor signaling - Diagram">
 
 *Lecture Slides Photos, E3 · TGF-β and activin or BMP receptor signaling through Smads, RLS p. 13*
 
@@ -263,7 +263,7 @@ flowchart TD
 - **Other major nuclear receptors are the estrogen receptor (ER), progesterone receptor (PR), and androgen receptor (AR), which have important developmental functions and are implicated in cancer when their signaling is dysregulated**
     - These receptors are frequently mutated in cancers
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/Intracellular%20glucocorticoid%20receptor%20model%20-%20Diagram.webp" width="560" alt="Intracellular glucocorticoid receptor model - Diagram">
 
 *Lecture Slides Photos, E3 · Model for the glucocorticoid receptor, RLS p. 14*
 
@@ -337,7 +337,7 @@ flowchart TD
     - The approaches separate inhibiting an existing signaling protein, reducing its production, and preventing its interaction with target DNA
     - The diagram shows potential strategies and does not say every approach is clinically approved
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E3%20-%20Hormones%2C%20Receptors%20and%20Cell%20Signaling/JAK%20STAT%20therapeutic%20targets%20-%20Diagram.webp" width="520" alt="JAK STAT therapeutic targets - Diagram">
 
 *Lecture Slides Photos, E3 · Therapeutic targets of the JAK-STAT pathway, Hu et al 2021, RLS p. 20*
 

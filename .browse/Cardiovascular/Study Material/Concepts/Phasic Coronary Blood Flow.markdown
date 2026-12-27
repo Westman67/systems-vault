@@ -20,7 +20,7 @@ pressure.** This is objective **C 116**.
 ## Why the two sides differ
 
 
-*(figure not included in the shared copy: Myocardial perfusion during the cardiac cycle.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Myocardial%20perfusion%20during%20the%20cardiac%20cycle.webp" alt="Myocardial perfusion during the cardiac cycle">
 *LV vs RV side by side — the LV's coronary perfusion dips sharply in systole (thick wall, high compressive force) while the thin-walled RV's perfusion stays comparatively steady throughout the cycle.*
 > [!IMPORTANT]
 > **⭐ It comes down to wall thickness**
@@ -85,10 +85,10 @@ resistance greatly affected by myocardial compression · highest during isovolum
 
 **First Aid:** p. **288** (*coronary blood supply*); p. **308** (*ischemic heart disease*).
 
-*(figure not included in the shared copy: micro-phasic-coronary-flow.webp)*
+<img src="../../../../Cardiovascular/Other/Media/micro-phasic-coronary-flow.webp" alt="micro-phasic-coronary-flow">
 *Phasic coronary flow — left-coronary flow occurs mainly in diastole.*
 
-*(figure not included in the shared copy: Left Ventricle Perfusion and HR.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Left%20Ventricle%20Perfusion%20and%20HR.webp" alt="Left Ventricle Perfusion and HR">
 *LV myocardial perfusion across the cycle — flow drops during systole, peaks in diastole.*
 
 ## Appears in

@@ -136,6 +136,47 @@
 |---|---|---|---|---|---|
 | Virus | HIV | broader group/common label | Comparator | HIV infection is listed as a primary adrenal insufficiency cause | RLS p. 17 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original lecture slides**
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p3%20-%20Adrenal%20Gland%20Anatomy%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p3 - Adrenal Gland Anatomy full slide - Diagram">
+> *E30 RLS, PDF p. 3 · Adrenal Gland Anatomy*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p4%20-%20Hypothalamic-Pituitary-Adrenal%20Axis%20Cortisol%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p4 - Hypothalamic-Pituitary-Adrenal Axis Cortisol full slide - Diagram">
+> *E30 RLS, PDF p. 4 · Hypothalamic-Pituitary-Adrenal Axis Cortisol*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p7%20-%20Most%20Features%20of%20Cushing%E2%80%99s%20Syndrome%20Are%20Nonspecific%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p7 - Most Features of Cushing’s Syndrome Are Nonspecific full slide - Diagram">
+> *E30 RLS, PDF p. 7 · Most Features of Cushing’s Syndrome Are Nonspecific*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p9%20-%20Features%20of%20Cushing%E2%80%99s%20Syndrome%20That%20are%20More%20Specific%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p9 - Features of Cushing’s Syndrome That are More Specific full slide - Diagram">
+> *E30 RLS, PDF p. 9 · Features of Cushing’s Syndrome That are More Specific*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p11%20-%20Tests%20for%20Cushing%E2%80%99s%20Syndrome%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p11 - Tests for Cushing’s Syndrome full slide - Diagram">
+> *E30 RLS, PDF p. 11 · Tests for Cushing’s Syndrome*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p13%20-%20Establishing%20the%20Etiology%20of%20Cushing%E2%80%99s%20Syndrome%20Measure%20Plasma%20ACTH%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p13 - Establishing the Etiology of Cushing’s Syndrome Measure Plasma ACTH full slide - Diagram">
+> *E30 RLS, PDF p. 13 · Establishing the Etiology of Cushing’s Syndrome Measure Plasma ACTH*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p14%20-%20Additional%20Tests%20for%20Patients%20With%20ACTH-Dependent%20Cushing%E2%80%99s%20Syndrome%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p14 - Additional Tests for Patients With ACTH-Dependent Cushing’s Syndrome full slide - Diagram">
+> *E30 RLS, PDF p. 14 · Additional Tests for Patients With ACTH-Dependent Cushing’s Syndrome*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p16%20-%20Adrenal%20Insufficiency%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p16 - Adrenal Insufficiency full slide - Diagram">
+> *E30 RLS, PDF p. 16 · Adrenal Insufficiency*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p20%20-%20Adrenal%20Insufficiency%20Clinical%20Presentation%20Hyperpigmentation%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p20 - Adrenal Insufficiency Clinical Presentation Hyperpigmentation full slide - Diagram">
+> *E30 RLS, PDF p. 20 · Hyperpigmentation*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p27%20-%20Adrenal%20Steroid%20Biosynthesis%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p27 - Adrenal Steroid Biosynthesis full slide - Diagram">
+> *E30 RLS, PDF p. 27 · Adrenal Steroid Biosynthesis*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p28%20-%2021-Hydroxylase%20Deficiency%20full%20slide%20-%20Diagram.webp" width="720" alt="E30 RLS p28 - 21-Hydroxylase Deficiency full slide - Diagram">
+> *E30 RLS, PDF p. 28 · 21-Hydroxylase Deficiency*
+>
+> <img src="../../../Endo/Other/Media/E30/E30%20RLS%20p34%20-%20Imaging%20characteristics%20of%20benign%20nonfunctioning%20adenomas%2C%20and%20benign%20cortisol-%20or%20aldosterone-secre.webp" width="720" alt="E30 RLS p34 - Imaging characteristics of benign nonfunctioning adenomas, and benign cortisol- or aldosterone-secre">
+> *E30 RLS, PDF p. 34 · *
+
 ## Emphasized Exam Content
 
 - The lecturer's take-home slide emphasizes exogenous steroids as the commonest hypercortisolism cause, ACTH for etiologic classification, primary-versus-central adrenal insufficiency, replacement differences, and the imaging-then-hormone sequence for incidentalomas (RLS p. 37)

@@ -91,3 +91,14 @@ Global **seroepidemiology** cohorts therefore identified a putative protective a
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20Discussion%20-%20p5.webp" width="720" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion - p5">
+> *ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion.pdf, PDF p. 5*
+>
+> <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20Discussion%20-%20p9.webp" width="720" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion - p9">
+> *ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion.pdf, PDF p. 9*

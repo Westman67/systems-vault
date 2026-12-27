@@ -31,7 +31,7 @@
 | QRS | C11 gives **80–120 ms** as normal; C2 example is narrower | Ventricular activation time |
 | QT | Rate-dependent; interpret with correction/context | Ventricular depolarization plus repolarization |
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/ekg-waves-intervals.webp" width="1050" alt="ekg-waves-intervals">
 *Professor-derived C11 visual: locate each wave, segment, and interval before applying a cutoff.*
 
 > [!IMPORTANT]
@@ -41,18 +41,18 @@
 > have a positive aVR; if it does, first consider lead reversal before invoking an extreme/retrograde
 > axis mechanism.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/ECG%20interpretation%20algorithm%20EKG.webp" width="900" alt="ECG interpretation algorithm EKG">
 *Supplemental visual; use the lecturer's systematic sequence as the authority.*
 
 ### Precordial R-wave progression and transition
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/ekg-r-wave-progression.webp" width="1050" alt="ekg-r-wave-progression">
 *Professor-derived C20 visual: the normal horizontal-plane sequence changes from a predominantly
 negative QRS in V1 toward a predominantly positive QRS in V6.*
 
 | Normal transition | Supplemental right-shift example |
 |---|---|
-| *(figure not included in the shared copy: 440)* | *(figure not included in the shared copy: 440)* |
+| <img src="../../../../../Cardiovascular/Other/Media/QRS%20Normal%20Transition%20Zone.webp" width="440" alt="QRS Normal Transition Zone"> | <img src="../../../../../Cardiovascular/Other/Media/QRS%20Right%20Shift%20Transition%20zone.webp" width="440" alt="QRS Right Shift Transition zone"> |
 
 *[SUPPLEMENTAL] Cardio Pictures transition-zone pair. Use it to orient the direction of precordial
 progression; do not diagnose infarction or hypertrophy from transition position alone—apply the full
@@ -63,7 +63,7 @@ C20 voltage, axis, QRS-morphology, ST/T, lead-placement, and clinical criteria.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/ECG%20leads%20%26%20corresponding%20cardiac%20anatomy.webp" width="900" alt="ECG leads & corresponding cardiac anatomy">
 *Supplemental Cardio Pictures — ECG leads paired with anatomic viewing territories.*
 
 ## Rhythm recognition
@@ -83,10 +83,10 @@ C20 voltage, axis, QRS-morphology, ST/T, lead-placement, and clinical criteria.*
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Origin%20locations%20of%20common%20supraventricular%20arrhythmias.webp" width="900" alt="Origin locations of common supraventricular arrhythmias">
 *Supplemental Cardio Picture — Origin locations of common supraventricular arrhythmias.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/ECG%20patterns%20in%20Wolff-Parkinson-White%20syndrome.webp" width="900" alt="ECG patterns in Wolff-Parkinson-White syndrome">
 *Supplemental Cardio Picture — ECG patterns in Wolff-Parkinson-White syndrome.*
 
 ### AV block
@@ -98,17 +98,17 @@ C20 voltage, axis, QRS-morphology, ST/T, lead-placement, and clinical criteria.*
 | Mobitz II | Fixed PR with intermittent dropped QRS | Infranodal concern and pacing risk |
 | Third degree | P waves and QRS independent | AV dissociation; escape rhythm; cannon a waves may occur |
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../../Cardiovascular/Other/Media/AV%20Blocks%20Degrees.webp" width="950" alt="AV Blocks Degrees">
 *[SUPPLEMENTAL] Cardio Pictures comparison of the surface patterns. Cover the labels and identify the
 PR behavior and dropped beats yourself.*
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../../Cardiovascular/Other/Media/AV%20Block%20Comp.webp" width="950" alt="AV Block Comp">
 *[SUPPLEMENTAL] One-table retrieval pass: distinguish the blocks by PR behavior, P-to-QRS coupling,
 and the likely escape-QRS pattern/site.*
 
 | Mobitz I | Mobitz II | Complete block |
 |---|---|---|
-| *(figure not included in the shared copy: 300)* | *(figure not included in the shared copy: 300)* | *(figure not included in the shared copy: 300)* |
+| <img src="../../../../../Cardiovascular/Other/Media/Mobitz%20type%20I%20second%20degree%20AV%20block%20%28Wenckebach%29%20EKG.webp" width="300" alt="Mobitz type I second degree AV block (Wenckebach) EKG"> | <img src="../../../../../Cardiovascular/Other/Media/Mobitz%20type%20II%20second-degree%20AV%20block%20EKG.webp" width="300" alt="Mobitz type II second-degree AV block EKG"> | <img src="../../../../../Cardiovascular/Other/Media/Third-degree%20%28complete%29%20atrioventricular%20block%20EKG.webp" width="300" alt="Third-degree (complete) atrioventricular block EKG"> |
 | Progressive PR change → drop | Fixed PR → intermittent drop | P and QRS march independently |
 
 *[SUPPLEMENTAL] Use these stripped-down tracings as a recognition drill; the table above supplies the
@@ -122,21 +122,21 @@ course-aligned discriminator and implication.*
 
 | Professor-derived C20 RBBB morphology | Professor-derived C20 LBBB morphology |
 |---|---|
-| *(figure not included in the shared copy: 450)* | *(figure not included in the shared copy: 450)* |
+| <img src="../../../../../Cardiovascular/Other/Media/ekg-rbbb.webp" width="450" alt="ekg-rbbb"> | <img src="../../../../../Cardiovascular/Other/Media/ekg-lbbb.webp" width="450" alt="ekg-lbbb"> |
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/LBBB%20vs%20RBBB%20EKG%20comp.webp" width="900" alt="LBBB vs RBBB EKG comp">
 *Supplemental Cardio Pictures — Side-by-side bundle-branch-block morphology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Left%20Bundle%20Branch%20Block%20EKG%20vs.%20Normal%20EKG.webp" width="900" alt="Left Bundle Branch Block EKG vs. Normal EKG">
 *[SUPPLEMENTAL] LBBB-versus-normal width comparison. Confirm the side using V1/V6 morphology rather
 than labeling every wide QRS as LBBB.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/RBBB%20vs%20Normal%20EKG.webp" width="900" alt="RBBB vs Normal EKG">
 *[SUPPLEMENTAL] RBBB-versus-normal V1 comparison. The widened QRS and terminal R′ reinforce the
 professor-derived morphology above; do not diagnose the blocked side from width alone.*
 
@@ -154,18 +154,18 @@ professor-derived morphology above; do not diagnose the blocked side from width 
 localize it**. In acute chest pain, ECG is the first branching test because it determines whether the
 patient enters an immediate STEMI pathway.
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/ekg-coronary-territories.webp" width="1050" alt="ekg-coronary-territories">
 *Professor-derived C20 coronary-territory map linking anatomic region to coronary branch.*
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../../../Cardiovascular/Other/Media/ECG%20localization%20of%20STEMI.webp" width="950" alt="ECG localization of STEMI">
 *[SUPPLEMENTAL] Cardio Pictures lead-to-territory retrieval map. Reconstruct the territorial and
 reciprocal pattern before revealing the labels.*
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/clinical-c38-slide-26.webp" width="1050" alt="clinical-c38-slide-26">
 *Professor-derived C38 comparison: diffuse pericarditis ST/PR changes versus territorial MI. Use the
 pain pattern and ECG distribution together rather than treating concavity alone as diagnostic.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Acute%20Pericarditis%20EKG.webp" width="900" alt="Acute Pericarditis EKG">
 *[SUPPLEMENTAL] Cardio Pictures tracing summary; the professor C38 comparison above is first-line.*
 
 > [!NOTE]
@@ -173,7 +173,7 @@ pain pattern and ECG distribution together rather than treating concavity alone 
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/ST%20Elevations%20EKG.webp" width="900" alt="ST Elevations EKG">
 *Supplemental Cardio Pictures — Visual differential for ST-segment elevation.*
 
 ## JVP and invasive waveforms
@@ -186,7 +186,7 @@ pain pattern and ECG distribution together rather than treating concavity alone 
 | v | RA filling against closed tricuspid valve | Large cv wave in TR |
 | y | Tricuspid opening/rapid RV filling | Filling descent |
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/clincard-jvp-waveform-labeled.webp" width="1050" alt="clincard-jvp-waveform-labeled">
 *Professor-derived clinical visual aligning a/c/v waves and x/y descents with right-heart events.*
 
 | Catheter position | Typical C15 range | Key clue |
@@ -196,7 +196,7 @@ pain pattern and ECG distribution together rather than treating concavity alone 
 | PA | **15–30/8–15 mmHg** | Pulmonic closure creates dicrotic notch |
 | PCWP | Approximately **6–12 mmHg** | LA filling-pressure surrogate; large V wave supports severe MR |
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/Pulmonary%20artery%20Catheter%20Waveform.webp" width="1050" alt="Pulmonary artery Catheter Waveform">
 *[SUPPLEMENTAL] Cardio Pictures catheter-position sequence. Identify the chamber from waveform shape
 first, then use the course pressure ranges above as confirmation.*
 
@@ -207,7 +207,7 @@ Do not treat a pressure number without its waveform, volume state, output, and r
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Normal%20JVP%20waveform.webp" width="900" alt="Normal JVP waveform">
 *Supplemental Cardio Pictures — Normal JVP waveform and its components.*
 
 ## Echocardiography
@@ -236,7 +236,7 @@ For suspected pericardial fluid, C38 uses **echocardiography as the modality of 
 an effusion and assess hemodynamic effect. A water-bottle cardiac silhouette is nonspecific; low
 voltage and electrical alternans may suggest a large effusion but do not replace echo.
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/clinical-c38-slide-29.webp" width="1050" alt="clinical-c38-slide-29">
 *Professor-derived C38 imaging comparison: chest radiography can suggest enlargement, while echo
 shows the pericardial fluid directly.*
 
@@ -267,10 +267,10 @@ shows the pericardial fluid directly.*
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/EKG%20effects%20of%20antiarrhythmic%20drugs.webp" width="900" alt="EKG effects of antiarrhythmic drugs">
 *Supplemental Cardio Picture — EKG effects of antiarrhythmic drugs.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Pacemaker%20types%20overview.webp" width="900" alt="Pacemaker types overview">
 *Supplemental Cardio Picture — Pacemaker types overview.*
 
 ## Retrieval prompts

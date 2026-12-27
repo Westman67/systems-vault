@@ -90,7 +90,7 @@
 - Do not substitute the renal vein for this urinary drainage route
 - S5 p. 2, S6 p. 3
 
-*(figure not included in the shared copy: 650)*
+<img src="../../../Renal/Other/Media/R1%20-%20Kidney%20Anatomy%20-%20Diagram.webp" width="650" alt="R1 - Kidney Anatomy - Diagram">
 
 - Kidney regions and collecting route
 - Existing master-library image, used only to anchor the anatomy taught in S6 pp. 2–3
@@ -264,7 +264,7 @@
 - The sources refer detailed regulation to other teaching rather than supply a full feedback or RAAS mechanism here
 - S4 pp. 3–4, S7 p. 7, S8 p. 8
 
-*(figure not included in the shared copy: 650)*
+<img src="../../../Renal/Other/Media/R1%20-%20Juxtaglomerular%20Apparatus%20-%20Diagram%20%282%29.webp" width="650" alt="R1 - Juxtaglomerular Apparatus - Diagram (2)">
 
 - Vascular-pole relationships of macula densa, juxtaglomerular cells, and extraglomerular mesangium
 - Existing UWorld-labeled library image, aligned to S8 pp. 1 and 6–8

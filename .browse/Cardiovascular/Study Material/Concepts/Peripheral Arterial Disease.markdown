@@ -25,9 +25,9 @@ along the same disease spectrum — see **[Intermittent Claudication](Intermitte
 side of claudication (why exercise itself provokes the pain, and why regular exercise training is
 paradoxically a treatment).
 
-*(figure not included in the shared copy: clincard-pad-signs-feet.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-pad-signs-feet.webp" alt="clincard-pad-signs-feet">
 
-*(figure not included in the shared copy: Peripheral arterial vs venous insufficiency.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Peripheral%20arterial%20vs%20venous%20insufficiency.webp" alt="Peripheral arterial vs venous insufficiency">
 *Arterial vs venous insufficiency side by side — opposite exam findings (cool/pale/dry vs warm/pigmented/edematous) from opposite mechanisms (atherosclerotic obstruction vs valve incompetence).*
 *Signs of peripheral arterial disease — dependent rubor, pallor on elevation, ischemic ulceration
 and gangrene.*
@@ -39,16 +39,16 @@ and gangrene.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Subclavian%20steal.webp" width="900" alt="Subclavian steal">
 *Subclavian steal.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Peripheral%20artery%20disease.webp" width="900" alt="Peripheral artery disease">
 *Peripheral artery disease.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Features%20of%20arterial%2C%20venous%2C%20and%20neuropathic%20ulcers.webp" width="900" alt="Features of arterial, venous, and neuropathic ulcers">
 *Course-aligned supplemental visual — Features of arterial, venous, and neuropathic ulcers.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Palpation%20of%20the%20arterial%20pulse.webp" width="900" alt="Palpation of the arterial pulse">
 *Course-aligned supplemental visual — Palpation of the arterial pulse.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -59,7 +59,7 @@ and gangrene.*
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Ankle-brachial%20index%20%28ABI%29.webp" width="900" alt="Ankle-brachial index (ABI)">
 *Supplemental Cardio Picture: Ankle-brachial index (ABI).*
 
 <!-- cardio-pictures-2026-08-12:end -->

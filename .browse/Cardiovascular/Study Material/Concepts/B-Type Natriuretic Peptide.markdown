@@ -30,7 +30,7 @@ natriuresis/diuresis, and suppression of aldosterone, endothelin and norepinephr
 uses this pathway to explain why [sacubitril](../Drugs/Sacubitril-Valsartan.markdown) prolongs endogenous
 natriuretic-peptide action.
 
-*(figure not included in the shared copy: Effects of the natriuretic peptides.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Effects%20of%20the%20natriuretic%20peptides.webp" alt="Effects of the natriuretic peptides">
 *Myocardial stretch → ANP/BNP → renal (↑GFR, diuresis, renin inhibition), adrenal (↓aldosterone), and vascular (vasodilation, ↑capillary permeability) effects.*
 
 ## Cardio Pictures visual atlas
@@ -40,10 +40,10 @@ natriuretic-peptide action.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/B-type%20%28brain%29%20natriuretic%20peptide.webp" width="900" alt="B-type (brain) natriuretic peptide">
 *BNP source, stimulus, physiologic relationship to ANP, and diagnostic role in heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20Failure%20BNP.webp" width="900" alt="Heart Failure BNP">
 *ANP/BNP response to volume or pressure overload and its counterbalance to RAAS.*
 
 ## Appears in

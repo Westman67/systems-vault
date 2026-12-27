@@ -99,6 +99,12 @@ In older DTP formulations, killed whole *Bordetella pertussis* naturally functio
 - **Passive RSV mAb vs. Maternal Vaccine:** Nirsevimab (Beyfortus) is a long-acting monoclonal antibody (~80% reduction in infant RSV hospitalizations) supplying immediate passive immunity, not active vaccination; Abrysvo immunizes pregnant mothers so transplacental IgG protects newborns.
 - **Special populations:** Egg allergy is no longer a contraindication to egg-grown influenza vaccines. Immunocompromised patients (prednisone ≥ 20 mg/day, alkylators, antimetabolites, TNF blockers, transplant recipients, DiGeorge/WAS, advanced HIV) required a 3rd primary mRNA COVID-19 dose and must avoid live attenuated vaccines. Under the CDC January 5, 2026 childhood framework, vaccines stratify into 10 universal consensus vaccines (plus varicella), high-risk indications, and shared clinical decision-making (including a 1-dose HPV option).
 
+## Mnemonics
+
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Immunology - Mnemonics](../Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown) and [Microbiology - Mnemonics](../../Microbiology/Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **RIP Always** (Killed/inactivated vaccines): Rabies, Influenza (injected), Polio (Salk), Hepatitis A. *(FA Cases Micro p.127)*
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

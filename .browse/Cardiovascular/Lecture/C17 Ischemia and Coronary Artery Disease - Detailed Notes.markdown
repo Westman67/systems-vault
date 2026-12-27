@@ -55,7 +55,7 @@
 | **Therapy** | Lifestyle (weight loss, low-fat diet, exercise); medications (high-dose statin, aspirin, BP control); interventions (drug-eluting stenting, CABG); advanced (transplant, LVAD, inotropy). |
 | **Natural history** | Ranges from asymptomatic to significant angina and heart failure/death. Acute STEMI causing shock: up to **50% in-hospital mortality**. **5-year survival in CAD: 70–90%.** |
 
-*(figure not included in the shared copy: clincard-cad-risk-factors-natural-history.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-cad-risk-factors-natural-history.webp" alt="clincard-cad-risk-factors-natural-history">
 *Traditional ASCVD risk factors and psychosocial risk factors converging on coronary disease —
 family history is the one risk factor that can't be modified.*
 
@@ -64,10 +64,10 @@ family history is the one risk factor that can't be modified.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/VINDICATE.webp" width="900" alt="VINDICATE">
 *Supplemental Cardio Pictures — VINDICATE.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Vindicate%20DDx%20for%20Chest%20Pain.webp" width="900" alt="Vindicate DDx for Chest Pain">
 *Supplemental Cardio Pictures — Vindicate DDx for Chest Pain.*
 
 ## CAD natural history
@@ -137,7 +137,7 @@ supply–demand mismatch itself.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20oxygen%20demand.webp" width="900" alt="Cardiac oxygen demand">
 *Supplemental Cardio Pictures — Supplemental myocardial oxygen-demand determinants.*
 
 > [!NOTE]
@@ -145,7 +145,7 @@ supply–demand mismatch itself.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Classic%20features%20of%20stable%20anginal%20chest%20pain.webp" width="900" alt="Classic features of stable anginal chest pain">
 *Supplemental Cardio Pictures — Classic symptom pattern of stable angina.*
 
 ## Diagnostic testing for CAD
@@ -165,7 +165,7 @@ supply–demand mismatch itself.
   treadmill score** (prognostic). Good first choice for a young patient wanting to avoid
   radiation, though women have a **higher false-positive rate** from non-specific ST changes.
 
-  *(figure not included in the shared copy: 1400)*
+  <img src="../../../Cardiovascular/Other/Media/clincard-c17-exercise-treadmill-test.webp" width="1400" alt="clincard-c17-exercise-treadmill-test">
   *Professor slide 13 — exercise treadmill testing provides physiologic stress without radiation.*
 
 - **Stress echocardiogram** — echo at rest, then on the treadmill or with dobutamine; a wall that
@@ -175,10 +175,10 @@ supply–demand mismatch itself.
   defect present **identically at both stress and rest = scar** (prior infarct, not active
   ischemia).
 
-  *(figure not included in the shared copy: 1400)*
+  <img src="../../../Cardiovascular/Other/Media/clincard-c17-nuclear-stress-camera.webp" width="1400" alt="clincard-c17-nuclear-stress-camera">
   *Professor slide 14 — gamma-camera acquisition during a technetium nuclear stress study.*
 
-  *(figure not included in the shared copy: clincard-nuclear-stress-polar-maps.webp)*
+  <img src="../../../Cardiovascular/Other/Media/clincard-nuclear-stress-polar-maps.webp" alt="clincard-nuclear-stress-polar-maps">
   *Nuclear perfusion polar maps — stress (top) vs. rest (bottom); reduced anterior/apical uptake on
   stress that improves at rest localizes ischemia to the LAD territory.*
 
@@ -193,7 +193,7 @@ supply–demand mismatch itself.
 > intermediate-risk patient**, where a stress test result meaningfully shifts management. This is a
 > general Bayesian principle, not unique to cardiology.
 
-*(figure not included in the shared copy: clincard-pretest-posttest-probability.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-pretest-posttest-probability.webp" alt="clincard-pretest-posttest-probability">
 *Pretest vs. post-test probability of CAD across low-, intermediate-, and high-risk patients — the
 intermediate-risk group is where a stress test result actually changes the diagnosis.*
 
@@ -206,7 +206,7 @@ intermediate-risk group is where a stress test result actually changes the diagn
   regurgitation).
 - Requires a **lower heart rate** (50s–60s, often needs a beta blocker) and iodinated contrast.
 
-  *(figure not included in the shared copy: 1400)*
+  <img src="../../../Cardiovascular/Other/Media/clincard-c17-cardiac-ct.webp" width="1400" alt="clincard-c17-cardiac-ct">
   *Professor slide 17 — coronary CT anatomy and the CT scanner used for acquisition.*
 
 - **Coronary artery calcium (Agatston) score:** a **score of zero** predicts a very low probability
@@ -216,7 +216,7 @@ intermediate-risk group is where a stress test result actually changes the diagn
   symptomatic patients found **negative predictive values of 96–100%**. A high score → statin +
   aspirin and consideration of further testing.
 
-  *(figure not included in the shared copy: clincard-cath-lad-stenosis.webp)*
+  <img src="../../../Cardiovascular/Other/Media/clincard-cath-lad-stenosis.webp" alt="clincard-cath-lad-stenosis">
   *A coronary CTA example — the arrow marks an LAD stenosis; contrast-enhanced coronary CTA is
   increasingly used to confirm or exclude significant coronary disease non-invasively.*
 
@@ -226,7 +226,7 @@ intermediate-risk group is where a stress test result actually changes the diagn
 — *"said three times, that's high yield."* CK-MB, CPK, and LDH are the older cardiac-panel markers;
 **clinically, only troponin is checked now.**
 
-*(figure not included in the shared copy: clincard-biomarker-kinetics-troponin.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-biomarker-kinetics-troponin.webp" alt="clincard-biomarker-kinetics-troponin">
 *Cardiac biomarker kinetics after acute MI — myoglobin rises and clears fastest, CK-MB intermediate,
 troponin rises later but stays elevated far longer, making it the most useful diagnostic window.*
 
@@ -252,14 +252,14 @@ gold standard for diagnosing CAD, with same-session intervention possible. **Phy
 a cutoff around **0.89–0.90** for a functionally significant lesion — and **intravascular ultrasound
 (IVUS)**.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-cath-lab.webp" width="1400" alt="clincard-c17-cath-lab">
 *Professor slide 24 — catheterization laboratory setup and fluoroscopic coronary angiography.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-lad-occlusion-cath.webp" width="1400" alt="clincard-c17-lad-occlusion-cath">
 *Professor slide 26 — abrupt LAD cutoff on angiography; downstream myocardium requires urgent
 reperfusion.*
 
-*(figure not included in the shared copy: clincard-bms-des-stents.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-bms-des-stents.webp" alt="clincard-bms-des-stents">
 *Bare-metal (left) and drug-eluting (right) coronary stents — metal scaffolds that hold the vessel
 open after balloon dilation.*
 
@@ -316,12 +316,12 @@ rate and is not used alone today.
 > [!NOTE]
 > **📘 Professor cine sequence — balloon angioplasty and stent deployment**
 >
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-elective-pci-step-1.webp" width="1400" alt="clincard-c17-elective-pci-step-1">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-elective-pci-step-2.webp" width="1400" alt="clincard-c17-elective-pci-step-2">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-elective-pci-step-3.webp" width="1400" alt="clincard-c17-elective-pci-step-3">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-elective-pci-step-4.webp" width="1400" alt="clincard-c17-elective-pci-step-4">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-elective-pci-step-5.webp" width="1400" alt="clincard-c17-elective-pci-step-5">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-elective-pci-step-6.webp" width="1400" alt="clincard-c17-elective-pci-step-6">
 >
 > *Professor slides 32–37 — sequential angiographic frames show wire passage, balloon treatment,
 > and stent deployment rather than reducing PCI to a text description.*
@@ -331,7 +331,7 @@ rate and is not used alone today.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Stent%20Types.webp" width="900" alt="Stent Types">
 *Supplemental Cardio Pictures — Comparison of coronary stent types.*
 
 ## Pathogenesis of acute coronary syndrome
@@ -341,7 +341,7 @@ rate and is not used alone today.
 **coronary thrombus** → **myocardial ischemia**, either **partial (NSTEMI)** or **complete
 (STEMI)**.
 
-*(figure not included in the shared copy: clincard-pathogenesis-acs.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-pathogenesis-acs.webp" alt="clincard-pathogenesis-acs">
 *Pathogenesis of ACS — inflammation destabilizes the cap (MMP-mediated thinning), platelets
 initiate thrombosis, thrombin stabilizes the clot with fibrin, and vasoconstriction/distal
 embolization worsen ischemia.*
@@ -374,15 +374,15 @@ embolizing to the LAD).
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/NSTEMI%20vs%20STEMI%20vs%20stable%20and%20unstable%20Angina.webp" width="900" alt="NSTEMI vs STEMI vs stable and unstable Angina">
 *Supplemental Cardio Pictures — Supplemental ischemic-syndrome comparison.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Overview%20of%20acute%20coronary%20syndrome%20%28ACS%29.webp" width="900" alt="Overview of acute coronary syndrome (ACS)">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Overview of acute coronary syndrome (ACS).*
 
 ## Acute NSTEMI management and risk stratification
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-antiplatelet-anticoagulant-targets.webp" width="1400" alt="clincard-c17-antiplatelet-anticoagulant-targets">
 *Professor slide 43 — platelet-activation and thrombin targets explain why ACS treatment combines
 antiplatelet and anticoagulant therapy.*
 
@@ -398,7 +398,7 @@ clopidogrel on ischemic endpoints and mortality) — **ticagrelor is now the def
 patients**. **Cangrelor** (IV) bridges patients who need to go to CABG or surgery soon, since it
 wears off within an hour or two.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-p2y12-comparison.webp" width="1400" alt="clincard-c17-p2y12-comparison">
 *Professor slide 69 — P2Y12 inhibitor comparison, contraindications, and aspirin backbone.*
 
 ### [TIMI Risk Score](../Study%20Material/Concepts/TIMI%20Risk%20Score.markdown)
@@ -408,7 +408,7 @@ wears off within an hour or two.
 higher chance of a true event or need for revascularization within two weeks** (e.g. a score of 6
 → ~40% risk within two weeks).
 
-*(figure not included in the shared copy: clincard-timi-risk-score.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-timi-risk-score.webp" alt="clincard-timi-risk-score">
 *The TIMI risk score — one point per criterion, used to stratify chest-pain patients toward
 early-invasive vs. selective/conservative management.*
 
@@ -428,7 +428,7 @@ if the presentation was an acute MI (DAPT = aspirin + clopidogrel/prasugrel/tica
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Acute%20management%20of%20acute%20coronary%20syndrome.webp" width="900" alt="Acute management of acute coronary syndrome">
 *Supplemental Cardio Pictures — Acute coronary-syndrome management overview.*
 
 ## STEMI
@@ -440,7 +440,7 @@ occluded: hyperacute tall T waves and ST elevation (very early) → ST elevation
 depression → Q waves develop → ST normalizes → T-wave inversion → late, only Q waves remain (a
 permanent scar marker).
 
-*(figure not included in the shared copy: clincard-stemi-ecg-evolution.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-stemi-ecg-evolution.webp" alt="clincard-stemi-ecg-evolution">
 *Evolution of a STEMI over time — from hyperacute changes through Q-wave formation to the chronic
 scar pattern.*
 
@@ -464,11 +464,11 @@ scar pattern.*
   vascular territory**, concave-up ("happy face") rather than concave-down ("unhappy face"), often
   in younger patients with severe, positional chest pain.
 
-*(figure not included in the shared copy: clincard-pericarditis-vs-stemi-ecg.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-pericarditis-vs-stemi-ecg.webp" alt="clincard-pericarditis-vs-stemi-ecg">
 *Pericarditis vs. STEMI — diffuse ST elevation not localized to any single coronary territory,
 distinct from a true STEMI's directional pattern.*
 
-*(figure not included in the shared copy: clincard-anterior-stemi-tombstone.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-anterior-stemi-tombstone.webp" alt="clincard-anterior-stemi-tombstone">
 *A classic anterior STEMI with a "tombstone" morphology and reciprocal inferior depressions —
 complete vessel occlusion.*
 
@@ -477,13 +477,13 @@ complete vessel occlusion.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/ECG%20localization%20of%20STEMI.webp" width="900" alt="ECG localization of STEMI">
 *Supplemental Cardio Pictures — Supplemental STEMI localization by leads and territory.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Anterolateral%20ST-elevation%20myocardial%20infarction%20EKG.webp" width="900" alt="Anterolateral ST-elevation myocardial infarction EKG">
 *Supplemental Cardio Pictures — Representative anterolateral STEMI localization.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Inferior%20ST-segment%20elevation%20myocardial%20infarction%20EKG.webp" width="900" alt="Inferior ST-segment elevation myocardial infarction EKG">
 *Supplemental Cardio Pictures — Representative inferior STEMI localization.*
 
 ### Time goals and reperfusion strategy
@@ -495,18 +495,18 @@ receive lytics fail and still need catheterization**. PCI is especially favored 
 presentation is late (> 3 hours) or the patient has shock, arrhythmia, or heart failure. *"Time is
 myocardium"* — repeated throughout, by direct analogy to "time is brain" in stroke.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-reperfusion-algorithm.webp" width="1400" alt="clincard-c17-stemi-reperfusion-algorithm">
 *Professor slide 67 — STEMI reperfusion pathway: immediate PCI when timely, otherwise lysis followed
 by urgent transfer to a PCI center.*
 
 > [!NOTE]
 > **📘 Professor cath sequence — acute STEMI reperfusion**
 >
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
-> *(figure not included in the shared copy: 1400)*
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-cath-step-1.webp" width="1400" alt="clincard-c17-stemi-cath-step-1">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-cath-step-2.webp" width="1400" alt="clincard-c17-stemi-cath-step-2">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-cath-step-3.webp" width="1400" alt="clincard-c17-stemi-cath-step-3">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-cath-step-4.webp" width="1400" alt="clincard-c17-stemi-cath-step-4">
+> <img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-cath-step-5.webp" width="1400" alt="clincard-c17-stemi-cath-step-5">
 >
 > *Professor slides 59–63 — acute angiographic sequence from occlusion through reperfusion.*
 
@@ -515,10 +515,10 @@ by urgent transfer to a PCI center.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Management%20of%20STEMI.webp" width="900" alt="Management of STEMI">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Management of STEMI.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Contraindications%20to%20fibrinolytic%20therapy%20for%20ST-segment%20elevation%20myocardial%20infarction.webp" width="900" alt="Contraindications to fibrinolytic therapy for ST-segment elevation myocardial infarction">
 *Supplemental Cardio Pictures — Visual checklist of fibrinolysis contraindications in STEMI.*
 
 ### Post-STEMI management
@@ -547,11 +547,11 @@ which is why **"patients almost never prefer CABG over stenting."**
   over medical therapy** in reduced-EF patients.
 - Need for **simultaneous valve surgery** (e.g. AVR).
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-cabg-revascularization-decision.webp" width="1400" alt="clincard-c17-cabg-revascularization-decision">
 *Professor slide 49 — the revascularization decision tree emphasizes left-main disease, multivessel
 disease, ventricular function, and LIMA-to-LAD bypass.*
 
-*(figure not included in the shared copy: clincard-syntax-score.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-syntax-score.webp" alt="clincard-syntax-score">
 *SYNTAX score — higher scores reflect more anatomically complex CAD; above ~22, CABG outperforms
 stenting on survival.*
 
@@ -562,7 +562,7 @@ increasingly blurring the old surgical/percutaneous divide.
 
 ## Type 1 vs. Type 2 myocardial infarction
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-type1-vs-type2-mi.webp" width="1400" alt="clincard-c17-type1-vs-type2-mi">
 *Professor slide 71 — plaque-mediated Type 1 MI contrasted with supply–demand Type 2 MI.*
 
 **Type 1 MI** — plaque rupture with thrombosis; the "real deal" STEMI/NSTEMI; the lecturer
@@ -612,7 +612,7 @@ rupture, ventricular aneurysm, Dressler syndrome) already lives in
 [Complications of Myocardial Infarction](../Study%20Material/Concepts/Complications%20of%20Myocardial%20Infarction.markdown) — this session adds the bedside differential-diagnosis
 reasoning above.
 
-*(figure not included in the shared copy: clincard-mechanical-complications-mi.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-mechanical-complications-mi.webp" alt="clincard-mechanical-complications-mi">
 *Mechanical complications of MI — free-wall rupture, papillary muscle rupture, and ventricular
 septal rupture, each with a distinct hemodynamic and auscultatory signature.*
 
@@ -624,7 +624,7 @@ inflammation; **pregnancy**; hormonal triggers. **Triggers:** severe stress, int
 Valsalva, cocaine. **Treatment:** usually **conservative** (beta blockers, aspirin); **stenting**
 only if there is ongoing ischemia or left-main involvement.
 
-*(figure not included in the shared copy: clincard-scad.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-scad.webp" alt="clincard-scad">
 *Spontaneous coronary artery dissection — risk factors, triggers, and the largely conservative
 treatment approach.*
 
@@ -635,7 +635,7 @@ Beyond the acute procedure and medications, patients need attention to **anxiety
 control, and **cardiac rehabilitation** — supervised, telemetry-monitored reconditioning that helps
 patients regain confidence to resume activity after the acute event.
 
-*(figure not included in the shared copy: clincard-post-mi-rehab.webp)*
+<img src="../../../Cardiovascular/Other/Media/clincard-post-mi-rehab.webp" alt="clincard-post-mi-rehab">
 *Core components of cardiac rehabilitation.*
 
 ## Worked EKG case — the whole pathway in one vignette
@@ -649,13 +649,13 @@ and a beta blocker if BP tolerates it — **then to the cath lab within the 90-m
 goal.** Stent placed; the patient later develops Q waves on the EKG (a settled scar). *"Time is
 myocardium"* — the session's closing line.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-case-ems-ecg.webp" width="1400" alt="clincard-c17-stemi-case-ems-ecg">
 *Professor slide 77 — prehospital ECG begins the acute-MI algorithm.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-case-pre-cath-ecg.webp" width="1400" alt="clincard-c17-stemi-case-pre-cath-ecg">
 *Professor slide 78 — ECG immediately before catheterization.*
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clincard-c17-stemi-case-post-cath-ecg.webp" width="1400" alt="clincard-c17-stemi-case-post-cath-ecg">
 *Professor slide 79 — ECG two hours after reperfusion, completing the case sequence.*
 
 > [!NOTE]
@@ -663,10 +663,10 @@ myocardium"* — the session's closing line.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Acute%20Pericarditis%20EKG.webp" width="900" alt="Acute Pericarditis EKG">
 *Supplemental Cardio Pictures — Acute Pericarditis EKG.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Acute%20pericarditis.webp" width="900" alt="Acute pericarditis">
 *Supplemental Cardio Pictures — Acute pericarditis.*
 
 ## First Aid cross-reference

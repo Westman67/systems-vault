@@ -29,7 +29,7 @@ Na⁺ to enter**, although Ca²⁺ influx is greater.
 
 Recovery of I<sub>Na</sub> from inactivation is the ionic basis of the [Refractory Period](Refractory%20Period.markdown).
 
-*(figure not included in the shared copy: elec-ionic-currents-ap.webp)*
+<img src="../../../../Cardiovascular/Other/Media/elec-ionic-currents-ap.webp" alt="elec-ionic-currents-ap">
 *The ionic currents that build each phase of the ventricular action potential, including INa.*
 
 ## Appears in

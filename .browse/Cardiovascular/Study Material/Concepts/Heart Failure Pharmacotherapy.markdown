@@ -18,9 +18,9 @@ provide selected **inotropic support**.
 | Rate/rhythm | Beta blockers, [Ivabradine](../Drugs/Ivabradine.markdown), low-dose [Digoxin](../Drugs/Digoxin.markdown), selected antiarrhythmics | Increase filling time and control tachyarrhythmia |
 | Contractility | [Digoxin](../Drugs/Digoxin.markdown), [Positive Inotropes in Heart Failure](../Drugs/Positive%20Inotropes%20in%20Heart%20Failure.markdown) | Selected symptom relief or short-term rescue; not routine disease modification |
 
-*(figure not included in the shared copy: c22-chronic-systolic-hf-treatment.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c22-chronic-systolic-hf-treatment.webp" alt="c22-chronic-systolic-hf-treatment">
 
-*(figure not included in the shared copy: Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Pharmacotherapy%20for%20chronic%20heart%20failure%20with%20reduced%20ejection%20fraction.webp" alt="Pharmacotherapy for chronic heart failure with reduced ejection fraction">
 *The same regimen restated as an initial-therapy/step-2/step-3/supplementary ladder, with each drug's mortality/hospitalization/symptom benefit called out individually.*
 *The C22 chronic systolic-HF combination organized by volume, remodeling, vascular load, and rhythm.*
 
@@ -29,13 +29,13 @@ provide selected **inotropic support**.
 The four-pillar regimen above is the *what*; this session adds the *when/next* — a staged pathway
 from diagnosis through device therapy to advanced/end-stage options.
 
-*(figure not included in the shared copy: c27-hfref-additional-therapies.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c27-hfref-additional-therapies.webp" alt="c27-hfref-additional-therapies">
 *Additional HFrEF therapies once GDMT is optimized: ivabradine (NYHA II–III, sinus rhythm, HR ≥ 70
 on a maximally-tolerated beta blocker), vericiguat (NYHA II–IV, EF < 45%, a recent HF
 hospitalization or IV diuretics, elevated natriuretic peptides), digoxin, PUFA, and potassium
 binders — each matched to the patient scenario that triggers it.*
 
-*(figure not included in the shared copy: c27-gdmt-staged-algorithm.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c27-gdmt-staged-algorithm.webp" alt="c27-gdmt-staged-algorithm">
 *The full staged pathway: Step 1 establishes the HFrEF diagnosis and starts GDMT (ARNi/ACEi/ARB,
 beta blocker, MRA, SGLT2i); Step 2 titrates to target; Step 3 checks for patient scenarios adding
 hydralazine-nitrates, an ICD, or CRT-D; Step 4 implements that therapy; Step 5 reassesses; Step 6
@@ -52,19 +52,19 @@ C27-1 - Clinical Cardiology - Cardiology Case Discussion 1 for the worked Stage-
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pharmacotherapy%20for%20chronic%20heart%20failure%20with%20reduced%20ejection%20fraction.webp" width="900" alt="Pharmacotherapy for chronic heart failure with reduced ejection fraction">
 *Pharmacotherapy for chronic heart failure with reduced ejection.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20Failure%20Treatment%20Pathway.webp" width="900" alt="Heart Failure Treatment Pathway">
 *Treatment pathway distinguishing acute therapy from chronic systolic and diastolic heart-failure management.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Additional%20pharmacotherapy%20for%20HErEF.webp" width="900" alt="Additional pharmacotherapy for HErEF">
 *Course-aligned supplemental visual — Additional pharmacotherapy for HErEF.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Initial%20pharmacotherapy%20for%20HErEF.webp" width="900" alt="Initial pharmacotherapy for HErEF">
 *Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanism%20of%20action-%20drugs%20used%20in%20heart%20failure%20.webp" width="900" alt="Mechanism of action- drugs used in heart failure ">
 *Course-aligned supplemental visual — Mechanism of action- drugs used in heart failure.*
 
 ## Appears in

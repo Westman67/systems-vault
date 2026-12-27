@@ -71,13 +71,13 @@ a ~50% one-year survival.**
 > only at the expense of elevated filling pressures.** Signs/symptoms: dyspnea, edema, fatigue, reduced
 > exercise tolerance. See [Heart Failure](../Study%20Material/Concepts/Heart%20Failure.markdown).
 
-*(figure not included in the shared copy: PV Loop Systolic Heart Failure.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Systolic%20Heart%20Failure.webp" alt="PV Loop Systolic Heart Failure">
 *Systolic failure (HFrEF): ↓ESPVR, ↑ESV/EDV*
 
-*(figure not included in the shared copy: PV Loop Diastolic Heart Failure.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Diastolic%20Heart%20Failure.webp" alt="PV Loop Diastolic Heart Failure">
 *Diastolic failure (HFpEF): stiff ventricle, ↑EDP*
 
-*(figure not included in the shared copy: Heart Failure CV Fucntion.webp)*
+<img src="../../../Cardiovascular/Other/Media/Heart%20Failure%20CV%20Fucntion.webp" alt="Heart Failure CV Fucntion">
 *Depressed cardiac function curve in HF*
 
 **Two axes to classify it:**
@@ -106,10 +106,10 @@ a ~50% one-year survival.**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Acute%20Heart%20Failure%20Effects.webp" width="900" alt="Acute Heart Failure Effects">
 *Supplemental Cardio Pictures — Supplemental acute heart-failure hemodynamic summary.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Heart%20Failure%20TPR.webp" width="900" alt="Heart Failure TPR">
 *Supplemental Cardio Pictures — Supplemental compensatory TPR summary.*
 
 ### Systolic failure (HFrEF)
@@ -187,10 +187,10 @@ hypertrophy below, where sarcomeres stack **in parallel**.
 > This is the mechanistic core of "preserved ejection fraction" — the EF number looks fine because
 > contractility is compensating for a filling problem, not because nothing is wrong.
 
-*(figure not included in the shared copy: Pathologic S2 Splitting.webp)*
+<img src="../../../Cardiovascular/Other/Media/Pathologic%20S2%20Splitting.webp" alt="Pathologic S2 Splitting">
 *Patterns of S2 splitting*
 
-*(figure not included in the shared copy: S3.webp)*
+<img src="../../../Cardiovascular/Other/Media/S3.webp" alt="S3">
 *The S3 gallop (early diastolic)*
 
 > [!IMPORTANT]
@@ -202,7 +202,7 @@ hypertrophy below, where sarcomeres stack **in parallel**.
 
 | | |
 |---|---|
-| *(figure not included in the shared copy: path-hf-systolic-pvloop.webp)* | *(figure not included in the shared copy: path-hf-diastolic-pvloop.webp)* |
+| <img src="../../../Cardiovascular/Other/Media/path-hf-systolic-pvloop.webp" alt="path-hf-systolic-pvloop"> | <img src="../../../Cardiovascular/Other/Media/path-hf-diastolic-pvloop.webp" alt="path-hf-diastolic-pvloop"> |
 | *Systolic failure (HFrEF): ↓ESPVR, ↑ESV & ↑EDV* | *Diastolic failure (HFpEF): stiff ventricle, ↑EDP* |
 
 > [!NOTE]
@@ -210,7 +210,7 @@ hypertrophy below, where sarcomeres stack **in parallel**.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Concentric%20Hypertrophy.webp" width="900" alt="Concentric Hypertrophy">
 *Supplemental Cardio Pictures — Supplemental pressure-overload hypertrophy schematic.*
 
 ### Compensatory mechanisms (and why they become maladaptive)
@@ -228,10 +228,10 @@ in an already-dilated ventricle, pushes the heart further past the optimum of it
 than toward it. See [C18](C18%20Calcium%20Channel%20Blockers%2C%20Nitrates%20and%20Antianginal%20Drugs%20-%20Detailed%20Notes.markdown) and
 [C19](C19%20Renin-Angiotensin%20Pharmacology%20-%20Detailed%20Notes.markdown) for the pharmacology that targets this system directly.
 
-*(figure not included in the shared copy: path-hf-concentric-lvh.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-hf-concentric-lvh.webp" alt="path-hf-concentric-lvh">
 *Concentric LVH (pressure-overload remodeling) beside a normal heart.*
 
-*(figure not included in the shared copy: path-hf-dyspnea-causes.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-hf-dyspnea-causes.webp" alt="path-hf-dyspnea-causes">
 *A conceptual approach to the acute vs. chronic cardiac causes of the heart-failure syndrome.*
 
 > [!NOTE]
@@ -239,7 +239,7 @@ than toward it. See [C18](C18%20Calcium%20Channel%20Blockers%2C%20Nitrates%20and
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Stress%20response.webp" width="900" alt="Stress response">
 *Supplemental Cardio Pictures — Supplemental neurohormonal compensation map.*
 
 ### First Aid cross-reference
@@ -257,7 +257,7 @@ than toward it. See [C18](C18%20Calcium%20Channel%20Blockers%2C%20Nitrates%20and
   [Frank-Starling Law of the Heart](../Study%20Material/Concepts/Frank-Starling%20Law%20of%20the%20Heart.markdown) · [Law of Laplace](../Study%20Material/Concepts/Law%20of%20Laplace.markdown) · [Ejection Fraction](../Study%20Material/Concepts/Ejection%20Fraction.markdown) · [Heart Sounds](../Study%20Material/Concepts/Heart%20Sounds.markdown) ·
   [Pulmonary Edema](../Study%20Material/Concepts/Pulmonary%20Edema.markdown) · [Renin-Angiotensin-Aldosterone System](../Study%20Material/Concepts/Renin-Angiotensin-Aldosterone%20System.markdown)
 
-*(figure not included in the shared copy: Athlete Heart Adaptation.webp)*
+<img src="../../../Cardiovascular/Other/Media/Athlete%20Heart%20Adaptation.webp" alt="Athlete Heart Adaptation">
 *Physiologic vs. pathologic cardiac remodeling*
 
 `C12 - Cardiovascular Pathology 1 (slides).pdf`
@@ -334,13 +334,13 @@ narrowing** → ischemia, wall damage, embolism (the plaque = **atheroma**).
 > symptoms **at rest**. Minor blockages < 50% rarely limit flow. Ties to [Coronary Flow Reserve](../Study%20Material/Concepts/Coronary%20Flow%20Reserve.markdown)
 > (**CFR > 2** is the lower reference limit; healthy young people reach 5–6).
 
-*(figure not included in the shared copy: path-atherosclerosis-pathogenesis.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-atherosclerosis-pathogenesis.webp" alt="path-atherosclerosis-pathogenesis">
 *Pathogenesis: endothelial injury → fatty streak → plaque progression → disruption.*
 
-*(figure not included in the shared copy: path-atherogenesis-timecourse.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-atherogenesis-timecourse.webp" alt="path-atherogenesis-timecourse">
 *The decades-long time course from lesion initiation (no symptoms) to symptomatic disease.*
 
-*(figure not included in the shared copy: path-cfr-stenosis.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-cfr-stenosis.webp" alt="path-cfr-stenosis">
 *Coronary flow reserve vs. stenosis: ~70% limits stress flow, ~90% limits resting flow.*
 
 > [!NOTE]
@@ -348,19 +348,19 @@ narrowing** → ischemia, wall damage, embolism (the plaque = **atheroma**).
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Atheroschlerosis%20mechanism.webp" width="900" alt="Atheroschlerosis mechanism">
 *Supplemental Cardio Pictures — Supplemental atherosclerotic plaque-development sequence.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Foam%20cells.webp" width="900" alt="Foam cells">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Foam cells.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pathogenesis%20of%20atherosclerosis.webp" width="900" alt="Pathogenesis of atherosclerosis">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Pathogenesis of atherosclerosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Formation%20of%20atheroma.webp" width="900" alt="Formation of atheroma">
 *Supplemental Cardio Pictures — Stepwise formation of an atheromatous plaque.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Foam%20cells.webp" width="900" alt="Foam cells">
 *Supplemental Cardio Pictures — Foam-cell formation in early atherosclerosis.*
 
 ### Myocardial oxygen supply and demand
@@ -415,15 +415,15 @@ See [Myocardial Oxygen Supply and Demand](../Study%20Material/Concepts/Myocardia
 > all-or-none event at the 30-minute mark). This is the pathophysiologic reason for urgent presentation
 > once chest pain has been ongoing that long.
 
-*(figure not included in the shared copy: path-o2-supply-demand.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-o2-supply-demand.webp" alt="path-o2-supply-demand">
 *The oxygen supply–demand balance: ischemia when demand tips the scale past supply.*
 
-*(figure not included in the shared copy: path-ischemic-spectrum.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-ischemic-spectrum.webp" alt="path-ischemic-spectrum">
 *Spectrum of ischemic syndromes: stable angina (fixed stenosis) → unstable angina (non-occlusive thrombus) → AMI/sudden death (occlusive thrombus).*
 
 See [Stable Angina](../Study%20Material/Concepts/Stable%20Angina.markdown) and [Acute Coronary Syndrome](../Study%20Material/Concepts/Acute%20Coronary%20Syndrome.markdown).
 
-*(figure not included in the shared copy: Nitroglycerin.webp)*
+<img src="../../../Cardiovascular/Other/Media/Nitroglycerin.webp" alt="Nitroglycerin">
 *Nitroglycerin — NO/cGMP-mediated relief of angina*
 
 > [!NOTE]
@@ -431,10 +431,10 @@ See [Stable Angina](../Study%20Material/Concepts/Stable%20Angina.markdown) and [
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/NSTEMI%20vs%20STEMI%20vs%20stable%20and%20unstable%20Angina.webp" width="900" alt="NSTEMI vs STEMI vs stable and unstable Angina">
 *Supplemental Cardio Pictures — Supplemental ischemic-syndrome comparison.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Subendocardial%20and%20transmural%20myocardial%20infarction.webp" width="900" alt="Subendocardial and transmural myocardial infarction">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Subendocardial and transmural myocardial infarction.*
 
 ### The vulnerable plaque
@@ -444,7 +444,7 @@ smooth-muscle **apoptosis**, ↓matrix with a **thin fibrous cap**, **matrix met
 plaque **angiogenesis** (independent rupture risk), and altered shear forces. A **mural thrombus** on a
 subtotal plaque worsens the occlusion. See [Vulnerable Plaque](../Study%20Material/Concepts/Vulnerable%20Plaque.markdown).
 
-*(figure not included in the shared copy: path-vulnerable-plaque.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-vulnerable-plaque.webp" alt="path-vulnerable-plaque">
 *The vulnerable plaque — large necrotic lipid core, thin fibrous cap, inflammation.*
 
 **Rupture site:** in imaging studies, plaque disruption tends to occur at the **proximal, most-stenotic
@@ -534,7 +534,7 @@ fate of the myocardium.
 > diastolic flow and most compressed in systole), which is exactly why it infarcts first and why coronary
 > flow is normally diastolic-dominant — see [Phasic Coronary Blood Flow](../Study%20Material/Concepts/Phasic%20Coronary%20Blood%20Flow.markdown).
 
-*(figure not included in the shared copy: path-mi-wavefront.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-mi-wavefront.webp" alt="path-mi-wavefront">
 *The wavefront of necrosis — subendocardium first, extending transmurally with time.*
 
 ### Histopathologic evolution (coagulative necrosis)
@@ -560,13 +560,13 @@ type-III-to-type-I sequence seen in wound healing generally.
 > permanent functional problem for the patient: a nidus for **arrhythmia** (scar-related re-entry circuits)
 > and a fixed contribution to reduced overall pump function, even though the acute injury is long over.
 
-*(figure not included in the shared copy: path-mi-histology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-mi-histology.webp" alt="path-mi-histology">
 *Histologic evolution: coagulative necrosis (1–3 days) → granulation tissue (7–10 days) → collagen scar (~1 month).*
 
-*(figure not included in the shared copy: path-mi-timeline-table.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-mi-timeline-table.webp" alt="path-mi-timeline-table">
 *The histopathology ↔ gross-pathology timeline of an evolving infarct.*
 
-*(figure not included in the shared copy: path-mi-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-mi-gross.webp" alt="path-mi-gross">
 *Large antero-septal AMI (gross).*
 
 See [Myocardial Infarction Pathology](../Study%20Material/Concepts/Myocardial%20Infarction%20Pathology.markdown).
@@ -576,24 +576,24 @@ See [Myocardial Infarction Pathology](../Study%20Material/Concepts/Myocardial%20
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Resolved%20myocardial%20infarcts%20histology.webp" width="900" alt="Resolved myocardial infarcts histology">
 *Supplemental Cardio Pictures — Resolved myocardial infarcts histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Evolution%20of%20myocardial%20infarction.webp" width="900" alt="Evolution of myocardial infarction">
 *Supplemental Cardio Pictures — Supplemental infarction-evolution timeline.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Acute%20myocardial%20infarction%20histology.webp" width="900" alt="Acute myocardial infarction histology">
 *Supplemental Cardio Pictures — Acute myocardial-infarction histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Healed%20myocardial%20infarction%20histology.webp" width="900" alt="Healed myocardial infarction histology">
 *Supplemental Cardio Pictures — Healed myocardial-infarction scar histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Morphologic%20Changes%20in%20Myocardial%20Infarction.webp" width="900" alt="Morphologic Changes in Myocardial Infarction">
 *Supplemental Cardio Pictures — Time-linked morphologic changes after myocardial infarction.*
 
 ### Transmural vs. subendocardial
 
-*(figure not included in the shared copy: path-mi-transmural-subendo.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-mi-transmural-subendo.webp" alt="path-mi-transmural-subendo">
 *Transmural (full-thickness, occlusive → STEMI, Q-wave) vs. subendocardial (circumferential, non-occlusive → NSTEMI).*
 
 | | Transmural | Subendocardial |
@@ -618,7 +618,7 @@ Localization ties to [Coronary Circulation](../Study%20Material/Concepts/Coronar
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Subendocardial%20%28NSTEMI%29%20vs%20transmural%20%28STEMI%29%20infarct.webp" width="900" alt="Subendocardial (NSTEMI) vs transmural (STEMI) infarct">
 *Supplemental Cardio Pictures — Subendocardial and transmural infarct distributions.*
 
 ### Clinical diagnosis
@@ -659,7 +659,7 @@ an elevated troponin, even with a falsely-reassuring normal EKG, as in the SCAD 
 > [C17](C17%20Ischemia%20and%20Coronary%20Artery%20Disease%20-%20Detailed%20Notes.markdown) for how this is distinguished
 > clinically from papillary muscle rupture and VSD.
 
-*(figure not included in the shared copy: Ventricular Septal Defect.webp)*
+<img src="../../../Cardiovascular/Other/Media/Ventricular%20Septal%20Defect.webp" alt="Ventricular Septal Defect">
 *Post-MI VSD is one mechanical complication of septal rupture — pathophysiology parallels the congenital form.*
 
 > [!IMPORTANT]
@@ -669,7 +669,7 @@ an elevated troponin, even with a falsely-reassuring normal EKG, as in the SCAD 
 > MI** → greatest **rupture** risk and **worse prognosis**; **inferior transmural MI** → conduction
 > abnormalities, RV involvement. See [Complications of Myocardial Infarction](../Study%20Material/Concepts/Complications%20of%20Myocardial%20Infarction.markdown).
 
-*(figure not included in the shared copy: path-mi-aneurysm.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-mi-aneurysm.webp" alt="path-mi-aneurysm">
 *Ventricular aneurysm — a late complication, often with persistent ST elevation on EKG.*
 
 > [!NOTE]
@@ -677,16 +677,16 @@ an elevated troponin, even with a falsely-reassuring normal EKG, as in the SCAD 
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Myocardial%20infarction%20complications.webp" width="900" alt="Myocardial infarction complications">
 *Supplemental Cardio Pictures — Supplemental post-infarction complication timeline.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20tamponade.webp" width="900" alt="Cardiac tamponade">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Cardiac tamponade.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/ECG%20findings%20in%20complications%20of%20acute%20myocardial%20infarction.webp" width="900" alt="ECG findings in complications of acute myocardial infarction">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — ECG findings in complications of acute myocardial infarction.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Timeline%20of%20most%20common%20post%20myocardial%20infarction%20complications.webp" width="900" alt="Timeline of most common post myocardial infarction complications">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Timeline of most common post myocardial infarction complications.*
 
 > [!NOTE]
@@ -694,7 +694,7 @@ an elevated troponin, even with a falsely-reassuring normal EKG, as in the SCAD 
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Mechanical%20complications%20of%20acute%20myocardial%20infarction.webp" width="900" alt="Mechanical complications of acute myocardial infarction">
 *Supplemental Cardio Picture — Mechanical complications of acute myocardial infarction.*
 
 ### Integration — MI ties the whole course together
@@ -723,6 +723,14 @@ Epicardial coronary **anatomy** → **atherosclerosis** (inflammation) → super
 
 ---
 
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Post-MI complication timeline:** 0-24 hours brings cardiogenic shock, heart failure, and ventricular arrhythmia. Days 1-3 bring postinfarction fibrinous pericarditis. Days 3-14 bring papillary muscle, septal, or free-wall rupture. Weeks to months bring Dressler syndrome and ventricular aneurysm with mural thrombus risk. *(FA Cases Cardio p.62-63)*
+> - **Atypical presentation trap:** diabetic neuropathy blunts cardiac pain signaling, causing silent or atypical MI presentations, and inferior MI can present primarily with abdominal discomfort. *(FA Cases Cardio p.62)*
 
 ## Mnemonics
 

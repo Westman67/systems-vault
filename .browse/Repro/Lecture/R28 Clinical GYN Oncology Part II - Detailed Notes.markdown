@@ -29,7 +29,7 @@
     - **A visible cervical lesion needs a biopsy and not just a Pap test, and the lecturer says a gross lesion should be biopsied**
     - Without a lesion she would just be due for a Pap smear
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Cervical%20Cancer%20Speculum%20View%20-%20Clinical%20Photo.webp" width="420" alt="Cervical Cancer Speculum View - Clinical Photo">
 
 *Lecture Slides Photos, R28 · Cervical cancer seen through a speculum, RLS p. 3*
 
@@ -68,7 +68,7 @@
     - **E7 binds Rb, which releases E2F transcription factors and drives unchecked proliferation**
     - The lecturer calls these the key molecular events
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/HPV%20E6%20E7%20Oncogene%20Mechanism%20-%20Diagram.webp" width="460" alt="HPV E6 E7 Oncogene Mechanism - Diagram">
 
 *Lecture Slides Photos, R28 · E6 and E7 oncogene mechanism, RLS p. 8*
 
@@ -86,7 +86,7 @@
     - **Two doses are given if started before age 15, and 3 doses if started at 15 or older or if immunocompromised**
     - The younger age also allows the simpler two-dose schedule and is often before sexual activity
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/HPV%20Vaccine%20Dosage%20Schedule%20Table%20-%20Diagram.webp" width="460" alt="HPV Vaccine Dosage Schedule Table - Diagram">
 
 *Lecture Slides Photos, R28 · Nine-valent HPV vaccine dosage schedule, RLS p. 7*
 
@@ -102,7 +102,7 @@
     - CIN 2 and 3 are grouped as HSIL because they are less likely to regress and carry more malignant potential
     - Treatment is generally recommended, but a very young patient or one who strongly desires fertility may be managed conservatively with surveillance because excision has reproductive implications
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Cervical%20Dysplasia%20Progression%20-%20Diagram.webp" width="560" alt="Cervical Dysplasia Progression - Diagram">
 
 *Lecture Slides Photos, R28 · Normal, LSIL, HSIL, and cervical cancer, RLS p. 9*
 
@@ -112,7 +112,7 @@
     - Acetic acid is the office standard and Lugol is used more in the operating room
     - HSIL on biopsy may need LEEP or cold-knife cone, which removes the abnormal tissue, clears the virus (the slide notes excision does not necessarily eliminate HPV), and rules out occult cancer
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Colposcopy%20Lugol%20and%20Acetic%20Acid%20-%20Clinical%20Photo.webp" width="460" alt="Colposcopy Lugol and Acetic Acid - Clinical Photo">
 
 *Lecture Slides Photos, R28 · Lugol and acetic acid colposcopy findings, RLS p. 10*
 
@@ -128,14 +128,14 @@
 - **The lecturer says students do not need the staging details, only that stage I is confined to the cervix, II extends beyond the cervix to the upper vagina or parametria (tissue around the cervix) but not the sidewall, III involves the lower third of the vagina, the pelvic sidewall, or lymph nodes, and IV involves the bladder, rectum, or distant metastasis**
     - The slide shows an older FIGO schema, and FIGO 2018 adds stage IIIC for nodal disease
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Cervical%20Cancer%20FIGO%20Staging%20-%20Diagram.webp" width="560" alt="Cervical Cancer FIGO Staging - Diagram">
 
 *Lecture Slides Photos, R28 · Older FIGO cervical cancer staging with survival, RLS p. 11*
 
 - **Squamous cell carcinoma is the most common cervical cancer at about 70–80% (HPV 16), adenocarcinoma is about 20–25% with HPV 18 relatively more common and harder to detect on cytology, and adenosquamous, neuroendocrine (small cell is aggressive), and gastric-type are rare**
     - Adenocarcinoma arises from the endocervical glandular epithelium, so it is harder to find on cytology than squamous lesions near the transformation zone
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Cervical%20Cancer%20Histology%20-%20Histology.webp" width="420" alt="Cervical Cancer Histology - Histology">
 
 *Lecture Slides Photos, R28 · Cervical squamous cell carcinoma, RLS p. 12*
 
@@ -144,7 +144,7 @@
     - **Her PET lights up pelvic lymph nodes, so she is IIIC1r (FIGO 2018, pelvic node metastasis on imaging, where r is radiologic and p is pathologic confirmation), and para-aortic nodes would be IIIC2**
     - Regional nodal metastasis can set the final stage regardless of the primary tumor's local extent
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Cervical%20Cancer%20PET%20CT%20-%20CT.webp" width="420" alt="Cervical Cancer PET CT - CT">
 
 *Lecture Slides Photos, R28 · PET showing the primary cervical cancer and a metastatic pelvic node, RLS p. 13*
 
@@ -153,7 +153,7 @@
     - A large tumor risks positive margins and needs postoperative radiation, so surgery plus chemoradiation adds toxicity without better outcomes
     - Brachytherapy is intracavitary (tandem and ovoids)
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Cervical%20Cancer%20Brachytherapy%20Applicator%20-%20Diagram.webp" width="420" alt="Cervical Cancer Brachytherapy Applicator - Diagram">
 
 *Lecture Slides Photos, R28 · Intracavitary brachytherapy with tandem and applicator, RLS p. 14*
 
@@ -168,7 +168,7 @@
     - Her persistent irritation despite treatment shows why a new lesion needs a biopsy and not more empiric treatment
     - No palpable nodes does not exclude microscopic nodal metastasis, and 7 mm depth makes nodal evaluation necessary despite the small size
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Vulvar%20Squamous%20Cell%20Carcinoma%20Lesion%20-%20Clinical%20Photo.webp" width="420" alt="Vulvar Squamous Cell Carcinoma Lesion - Clinical Photo">
 
 *Lecture Slides Photos, R28 · Miranda's raised vulvar lesion, RLS p. 16*
 
@@ -178,7 +178,7 @@
     - Small lesions may be asymptomatic and hard for older patients to see, so routine GYN exams matter
     - **Biopsy any persistent vulvar lesion, or one that does not respond to treatment**
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Vulvar%20Squamous%20Cell%20Carcinoma%20Ulcerated%20Lesion%20-%20Clinical%20Photo.webp" width="380" alt="Vulvar Squamous Cell Carcinoma Ulcerated Lesion - Clinical Photo">
 
 *Lecture Slides Photos, R28 · Ulcerated vulvar squamous cell carcinoma, RLS p. 17, slide credits Berek and Hacker 2021*
 
@@ -213,11 +213,11 @@
     - Excision need not be deep because most cases are not invasive, topical imiquimod is an alternative but not first line, positive margins are common, and recurrence reaches about 60%
     - Perianal Paget disease means look for anorectal cancer, and mammary Paget disease usually has underlying breast carcinoma (over 90%)
 
-*(figure not included in the shared copy: 300)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Vulvar%20Paget%20Disease%20-%20Clinical%20Photo.webp" width="300" alt="Vulvar Paget Disease - Clinical Photo">
 
 *Lecture Slides Photos, R28 · Vulvar Paget disease, RLS p. 21*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Vulvar%20Paget%20Disease%20-%20Histology.webp" width="460" alt="Vulvar Paget Disease - Histology">
 
 *Lecture Slides Photos, R28 · Vulvar Paget disease histology, RLS p. 21*
 
@@ -231,7 +231,7 @@
     - She has a pelvic ultrasound given the concern for GTD
     - **GTN can follow an apparently normal term delivery and not only a molar pregnancy**
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Chest%20Radiograph%20Pulmonary%20Findings%20-%20Radiograph.webp" width="380" alt="Chest Radiograph Pulmonary Findings - Radiograph">
 
 *Lecture Slides Photos, R28 · Chest radiograph with an arrowed lung lesion, RLS p. 24*
 
@@ -240,7 +240,7 @@
     - GTN is rare and should be considered when β-hCG stays unexpectedly high after a recent pregnancy, especially with metastatic lesions
     - The ultrasound shows a heterogeneous uterus with numerous small cystic spaces, which alone does not establish the subtype
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Uterine%20Ultrasound%20Case%20-%20Echo.webp" width="420" alt="Uterine Ultrasound Case - Echo">
 
 *Lecture Slides Photos, R28 · Mary's uterine ultrasound, RLS p. 25*
 
@@ -261,7 +261,7 @@
 - Villous trophoblast has an inner cytotrophoblast and an outer syncytiotrophoblast that secretes hCG, and intermediate trophoblast is found at the implantation site and chorion
     - Moles and the other forms of GTN arise from the different layers
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R28/Chorionic%20Villi%20Cross-Section%20-%20Diagram.webp" width="420" alt="Chorionic Villi Cross-Section - Diagram">
 
 *Lecture Slides Photos, R28 · Chorionic villi with cytotrophoblast and syncytiotrophoblast, RLS p. 27*
 

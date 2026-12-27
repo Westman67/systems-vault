@@ -40,25 +40,25 @@
     - Grossly each gland is small (3 to 6 mm), brown, round to ovoid, and soft, so growth changes are hard to detect, although an enlarged gland can occasionally be palpated
     - **The function is to regulate calcium homeostasis**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Glands%20Anatomy%20-%20Diagram.webp" width="400" alt="Parathyroid Glands Anatomy - Diagram">
 
 *Lecture Slides Photos, E17 · Parathyroid glands behind the thyroid gland on the trachea, with the larynx, vessels, and laryngeal nerve, RLS p. 3*
 
 - A thin fibrous capsule surrounds the gland, and stromal fibroadipose tissue increases from puberty to middle age until it is about 30 to 50% of the gland volume
     - The parenchymal cells lie in interconnected cords with many intervening fenestrated capillaries, as in other endocrine organs
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Gland%20Low%20Power%20-%20Histology.webp" width="420" alt="Parathyroid Gland Low Power - Histology">
 
 *Lecture Slides Photos, E17 · Low-power parathyroid with capsule, stroma, and cords of cells, RLS p. 4*
 
 - **Chief (principal) cells are the predominant cell type and make PTH, and they are small and polygonal with central, round, uniform nuclei and little cytoplasm that holds secretory granules of PTH**
 - **Oxyphil cells are the minor cell type, found singly or in small clusters, larger than chief cells, with small dark nuclei and more extensive eosinophilic cytoplasm because of many mitochondria, and their function is unknown**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Chief%20and%20Oxyphil%20Cells%20Circled%20-%20Histology.webp" width="400" alt="Parathyroid Chief and Oxyphil Cells Circled - Histology">
 
 *Lecture Slides Photos, E17 · Chief cells circled in blue and oxyphil cells circled in green, RLS p. 4*
 
-*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Chief%20Cells%20-%20Histology.webp" width="300" alt="Parathyroid Chief Cells - Histology"> <img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Oxyphil%20Cells%20-%20Histology.webp" width="300" alt="Parathyroid Oxyphil Cells - Histology">
 
 *Lecture Slides Photos, E17 · Chief cells, Oxyphil cells, RLS p. 5*
 
@@ -71,7 +71,7 @@
     - Secondary hyperparathyroidism sits at high PTH and low calcium, caused by vitamin D deficiency, decreased calcium intake, chronic renal failure, or vitamin D-resistant rickets
     - Primary hypoparathyroidism sits at low PTH and low calcium from surgical resection or autoimmune disease, and PTH-independent hypercalcemia sits at low PTH and high calcium from excessive calcium or vitamin D intake or malignancy
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Diseases%20PTH%20and%20Calcium%20Graph%20-%20Diagram.webp" width="440" alt="Parathyroid Diseases PTH and Calcium Graph - Diagram">
 
 *Lecture Slides Photos, E17 · PTH against calcium with the primary hyperparathyroidism quadrant marked, RLS p. 6*
 
@@ -95,7 +95,7 @@
 - **Histology shows increased cellularity with decreased stromal fat, mostly chief cells, structural alteration of the normal cellular cords, negligible compression of surrounding parenchyma, and sometimes fibrosis, hemorrhage, or cystic change**
     - Decreased stromal fat is a clue to increased cellularity, because an older person should have about 30 to 50% stroma
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Hyperplasia%20-%20Histology.webp" width="400" alt="Parathyroid Hyperplasia - Histology">
 
 *Lecture Slides Photos, E17 · Hyperplastic parathyroid with increased cellularity and no stroma, RLS p. 8*
 
@@ -103,11 +103,11 @@
 
 *Lecture Slides Photos, E17 · Nodular (focal) hyperplasia with a changed pattern and color in one area, RLS p. 9*
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Diffuse%20Hyperplasia%20-%20Histology.webp" width="400" alt="Diffuse Hyperplasia - Histology">
 
 *Lecture Slides Photos, E17 · Diffuse hyperplasia with the whole gland enlarged beside the thyroid, RLS p. 9*
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Hyperplasia%20High%20Power%20-%20Histology.webp" width="400" alt="Parathyroid Hyperplasia High Power - Histology">
 
 *Lecture Slides Photos, E17 · High-power hyperplasia, mostly chief cells, RLS p. 9*
 
@@ -120,7 +120,7 @@
     - **About 10% are familial, with one or all glands affected in a synchronous or asynchronous manner over a lifetime, a younger age at diagnosis, and a tendency toward disease persistence or recurrence**
     - Several affected glands therefore point away from a sporadic case
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Adenomas%20on%20Thyroid%20Illustration%20-%20Diagram.webp" width="400" alt="Parathyroid Adenomas on Thyroid Illustration - Diagram">
 
 *Lecture Slides Photos, E17 · Adenomas shown on the thyroid, RLS p. 10*
 
@@ -130,7 +130,7 @@
     - The lecturer says this is a really important point in parathyroid tumor diagnosis
     - The slide table of reporting data elements shows how much is weighed, with core elements such as clinical information, operative procedure, tumor site, specimen weight, largest dimension, histologic type and grade, extent of invasion, lymphovascular and perineural invasion, necrosis, mitotic count, lymph node status, and confirmed distant metastases, and noncore elements such as preoperative biochemistry, operative findings, coexistent findings, and ancillary studies
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Neoplasm%20Reporting%20Data%20Elements%20Table%20-%20Diagram.webp" width="420" alt="Parathyroid Neoplasm Reporting Data Elements Table - Diagram">
 
 *Lecture Slides Photos, E17 · Core and noncore elements for reporting parathyroid neoplasms, RLS p. 11*
 
@@ -143,7 +143,7 @@
     - It usually involves one gland, and the other glands may be atrophic, which the lecturer explains as a compensatory response to the hypersecreting gland
     - **It is most often found during work-up of mild hypercalcemia in an asymptomatic person, and removal should lower PTH, normalize calcium, and give a long-term cure**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Adenoma%20Development%20Stages%20-%20Diagram.webp" width="400" alt="Parathyroid Adenoma Development Stages - Diagram">
 
 *Lecture Slides Photos, E17 · Stages of adenoma development from one abnormal cell to a tumor with a rim of normal gland, RLS p. 12*
 
@@ -156,7 +156,7 @@
 
 *Lecture Slides Photos, E17 · Adenoma with a capsule and compressed normal rim, RLS p. 13*
 
-*(figure not included in the shared copy: 250)* *(figure not included in the shared copy: 250)* *(figure not included in the shared copy: 250)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Chief%20Cell%20Type%20-%20Histology.webp" width="250" alt="Parathyroid Chief Cell Type - Histology"> <img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Enlarged%20Pleomorphic%20Nuclei%20-%20Histology.webp" width="250" alt="Parathyroid Enlarged Pleomorphic Nuclei - Histology"> <img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Oxyphil%20Cell%20Type%20-%20Histology.webp" width="250" alt="Parathyroid Oxyphil Cell Type - Histology">
 
 *Lecture Slides Photos, E17 · Chief cell type, Enlarged, pleomorphic nuclei, Oxyphil cell type, RLS p. 14*
 
@@ -174,7 +174,7 @@
     - **It presents from the effects of markedly high PTH and hypercalcemia and not as an incidental finding, and a palpable neck mass may be detected but is not reliable**
     - It shows invasion and/or metastasis
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Specimen%20-%20Gross.webp" width="400" alt="Parathyroid Carcinoma Specimen - Gross">
 
 *Lecture Slides Photos, E17 · Gross specimen of a parathyroid carcinoma, RLS p. 16*
 
@@ -183,7 +183,7 @@
     - Thick fibrous bands are typically seen only in carcinoma but are not exclusive and cannot be used to diagnose
     - Necrosis is common in fast-growing tumors that outgrow their blood supply
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Histopathology%20-%20Histology.webp" width="400" alt="Parathyroid Carcinoma Histopathology - Histology">
 
 *Lecture Slides Photos, E17 · Carcinoma with nodules divided by thick fibrous bands, RLS p. 17*
 
@@ -195,7 +195,7 @@
 
 *Lecture Slides Photos, E17 · Invasion into the thyroid gland, RLS p. 18*
 
-*(figure not included in the shared copy: 230)* *(figure not included in the shared copy: 270)* *(figure not included in the shared copy: 230)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Vessel%20Invasion%20-%20Histology.webp" width="230" alt="Parathyroid Carcinoma Vessel Invasion - Histology"> <img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Nerve%20Invasion%20-%20Histology.webp" width="270" alt="Parathyroid Carcinoma Nerve Invasion - Histology"> <img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Skeletal%20Muscle%20Invasion%20-%20Histology.webp" width="230" alt="Parathyroid Carcinoma Skeletal Muscle Invasion - Histology">
 
 *Lecture Slides Photos, E17 · Tumor in a vessel, Invasion of a nerve, Invasion of skeletal muscle, RLS p. 19*
 
@@ -207,7 +207,7 @@
     - **Lifelong follow-up is important, unlike an adenoma where the initial resection should cure**
     - Death is most often from the metabolic abnormalities, so control of the persistent hypercalcemia is the main goal, with aggressive, often repeated, resection of functional recurrences
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Lung%20Metastasis%20-%20Histology.webp" width="400" alt="Parathyroid Carcinoma Lung Metastasis - Histology">
 
 *Lecture Slides Photos, E17 · Metastasis in the lung, RLS p. 20*
 
@@ -218,7 +218,7 @@
     - It groups atypical morphology, an aberrant immunophenotype, and clinical findings suspicious for malignancy, and leads to a search for the unequivocal criteria of metastasis, invasion of surrounding fat, thyroid, or esophagus, angioinvasion, or perineural invasion
     - Examples on the figure are Ki-67 above 5%, loss of parafibromin, a palpable neck mass, a gland above 3 cm, calcium above 3 mmol/L or 12 mg/dL, and PTH more than 3 times the upper limit of normal
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Suspicion%20of%20Parathyroid%20Carcinoma%20Criteria%20-%20Diagram.webp" width="440" alt="Suspicion of Parathyroid Carcinoma Criteria - Diagram">
 
 *Lecture Slides Photos, E17 · Features that raise suspicion of carcinoma and the unequivocal criteria, RLS p. 22*
 
@@ -233,13 +233,13 @@
 - **Genetic testing confirms the clinical diagnosis, allows appropriate treatment, guides screening for associated tumors, identifies asymptomatic family members who carry the mutation for periodic clinical, biochemical, and radiologic screening and treatment, and identifies family members who do not carry it**
     - The lecturer says all of this comes with counseling and is an individual decision
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Autosomal%20Dominant%20Inheritance%20-%20Diagram.webp" width="400" alt="Autosomal Dominant Inheritance - Diagram">
 
 *Lecture Slides Photos, E17 · Autosomal dominant inheritance from an affected parent, RLS p. 24*
 
 - The slide table of main genetic alterations in sporadic and inherited parathyroid tumors gives the gene and molecular effect for each syndrome
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Genetic%20Alterations%20in%20Parathyroid%20Tumors%20Table%20-%20Diagram.webp" width="560" alt="Genetic Alterations in Parathyroid Tumors Table - Diagram">
 
 *Lecture Slides Photos, E17 · Genetic alterations and their molecular effects in MEN1, MEN2A, MEN4, and HPT-JT, RLS p. 25*
 
@@ -258,7 +258,7 @@
     - It is autosomal dominant with high penetrance, affects men and women equally, and peaks in the second to fourth decade, earlier than any sporadic condition
     - **It produces tumors in the parathyroid, the endocrine pancreas, and the anterior pituitary, with other organs sometimes, so remember parathyroid, pituitary, and pancreas**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN1%20Syndrome%20Illustration%20-%20Diagram.webp" width="400" alt="MEN1 Syndrome Illustration - Diagram">
 
 *Lecture Slides Photos, E17 · MEN1 organs, the pituitary, parathyroid glands, and pancreas, RLS p. 26*
 
@@ -266,7 +266,7 @@
     - More than 1100 mutations have been identified in exon and intron regions, missense, frameshift, and nonsense mutations are most common, and all lead to a nonfunctioning, inactive protein
     - **There is no genotype-phenotype correlation, so disease varies widely even in patients with the same mutation, and the exact mutation does not predict the course**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN1%20Gene%20Deletion%20and%20Point%20Mutation%20-%20Diagram.webp" width="400" alt="MEN1 Gene Deletion and Point Mutation - Diagram">
 
 *Lecture Slides Photos, E17 · Deletion or point mutation of MEN1 on chromosome 11 leaves a mutated copy, RLS p. 27*
 
@@ -275,7 +275,7 @@
     - **Involvement is multiglandular, so several glands with adenomas should put MEN1 at the top of the list, because sporadic adenomas rarely affect multiple glands**
     - Surveillance can include frequent serum calcium monitoring from childhood, and surveillance also covers the pancreas and pituitary
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN1%20Parathyroid%20Lesions%20-%20Histology.webp" width="400" alt="MEN1 Parathyroid Lesions - Histology">
 
 *Lecture Slides Photos, E17 · Multinodular parathyroid lesions in a patient with MEN1, RLS p. 28*
 
@@ -287,7 +287,7 @@
     - **It involves the thyroid with C-cell hyperplasia and medullary carcinoma, the adrenal with pheochromocytoma, and the parathyroid, which is a different set of three organs from MEN1**
     - MEN2B also exists but does not affect the parathyroid, so it is not covered, and it appears only on the closing summary charts
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN2%20Syndrome%20Illustration%20-%20Diagram.webp" width="400" alt="MEN2 Syndrome Illustration - Diagram">
 
 *Lecture Slides Photos, E17 · MEN2 organs, the thyroid, adrenal, and parathyroid glands, RLS p. 29*
 
@@ -296,7 +296,7 @@
     - **The mutations cause activation and gain of function, so the receptor signals continuously, which drives continuous cell division and tumor growth**
     - **Unlike MEN1, there is a genotype-phenotype correlation, because the mutation determines expressivity and penetrance and predicts the aggressiveness of medullary thyroid carcinoma and the other endocrinopathies**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/RET%20Mutation%20Signaling%20-%20Diagram.webp" width="400" alt="RET Mutation Signaling - Diagram">
 
 *Lecture Slides Photos, E17 · Mutated RET with ligand-independent dimerization, continuous activation, and growth signals, RLS p. 30*
 
@@ -304,7 +304,7 @@
     - **Involvement is multiglandular**
     - Surveillance can be a yearly serum calcium, less aggressive than MEN1, and thyroid and adrenal disease are the larger concern
 
-*(figure not included in the shared copy: 230)* *(figure not included in the shared copy: 330)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Asymmetric%20Multiglandular%20Involvement%20-%20Diagram.webp" width="230" alt="Asymmetric Multiglandular Involvement - Diagram"> <img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN2A%20Parathyroid%20Lesion%20-%20Histology.webp" width="330" alt="MEN2A Parathyroid Lesion - Histology">
 
 *Lecture Slides Photos, E17 · Asymmetric multiglandular involvement, Nodular hyperplasia in MEN2A, RLS p. 31*
 
@@ -315,7 +315,7 @@
 - **MEN4 is extremely rare, autosomal dominant, peaks in the fourth decade, and is clinically indistinguishable from MEN1, with tumors in the parathyroid, endocrine pancreas, and anterior pituitary**
     - It tends to present later and run a milder course, and it was long diagnosed as MEN1 until genetic analysis separated them
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN4%20Syndrome%20Illustration%20-%20Diagram.webp" width="400" alt="MEN4 Syndrome Illustration - Diagram">
 
 *Lecture Slides Photos, E17 · MEN4 organs, the pituitary, parathyroid glands, and pancreas, RLS p. 32*
 
@@ -323,7 +323,7 @@
     - Many mutations have been identified, missense and frameshift most commonly, and all give an inactive protein, so loss of cell cycle inhibition gives uncontrolled growth, which the lecturer calls a double negative
     - **There is no clear genotype-phenotype correlation**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/CDKN1B%20p27%20Cell%20Cycle%20Regulation%20-%20Diagram.webp" width="400" alt="CDKN1B p27 Cell Cycle Regulation - Diagram">
 
 *Lecture Slides Photos, E17 · p27 inhibits cyclin and CDK complexes in the cell cycle, RLS p. 33*
 
@@ -331,7 +331,7 @@
     - Hypercalcemia is usually mild and detected in asymptomatic people
     - Surveillance can be a serum calcium every 2 years starting at age 25, later and less aggressive than MEN1
 
-*(figure not included in the shared copy: 240)* *(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN4%20Parathyroid%20Lesion%20-%20Gross.webp" width="240" alt="MEN4 Parathyroid Lesion - Gross"> <img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN4%20Parathyroid%20Lesion%20-%20Histology.webp" width="300" alt="MEN4 Parathyroid Lesion - Histology">
 
 *Lecture Slides Photos, E17 · Gross MEN4 parathyroid adenomas, Histology of an MEN4 parathyroid adenoma, RLS p. 34*
 
@@ -343,7 +343,7 @@
     - **It produces parathyroid tumors and fibro-osseous lesions of the mandible and maxilla, and it can also give kidney lesions, neoplastic and not, and uterine tumors**
     - The jaw lesions can be the first and most prominent feature, as on the 3D CT volume rendering that shows lesions in the maxilla and a very large mandibular lesion
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/HPT-JT%20Skull%20Reconstruction%20-%20CT.webp" width="400" alt="HPT-JT Skull Reconstruction - CT">
 
 *Lecture Slides Photos, E17 · 3D CT reconstruction of jaw lesions in HPT-JT, RLS p. 35*
 
@@ -352,7 +352,7 @@
     - **Promoter methylation, an epigenetic change, can also inactivate the protein, which is unique to this syndrome among those taught**
     - There is no genotype-phenotype correlation
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/CDC73%20Parafibromin%20Signaling%20Pathway%20-%20Diagram.webp" width="400" alt="CDC73 Parafibromin Signaling Pathway - Diagram">
 
 *Lecture Slides Photos, E17 · Parafibromin in the cell cycle and mRNA processing, RLS p. 36*
 
@@ -361,7 +361,7 @@
     - **A carcinoma should put HPT-JT on the list, although it could be sporadic, and usually one gland is involved**
     - Surveillance is aggressive, with serum calcium twice yearly starting at age 5 to 10, to catch a carcinoma early
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/HPT-JT%20Parathyroid%20Histology%201%20-%20Histology.webp" width="400" alt="HPT-JT Parathyroid Histology 1 - Histology">
 
 *Lecture Slides Photos, E17 · HPT-JT parathyroid histology, RLS p. 37*
 
@@ -373,7 +373,7 @@
     - The gene testing algorithm asks whether the patient has young age, multiglandular disease, or carcinoma, obtains the family history, assesses for an MEN syndrome, HPT-JT, or FHH, and then runs mutation analysis in an order that begins with MEN1
     - The lecturer says there are genes and conditions on it that were not covered, such as CASR, AP2S1, and GNA11, and that they will not be asked
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Gene%20Testing%20Approach%20in%20Primary%20Hyperparathyroidism%20-%20Algorithm.webp" width="420" alt="Gene Testing Approach in Primary Hyperparathyroidism - Algorithm">
 
 *Lecture Slides Photos, E17 · Clinical approach to gene testing in a patient with primary hyperparathyroidism, RLS p. 39*
 
@@ -381,11 +381,11 @@
     - The type chart lists MEN1 with parathyroid adenomas, pancreatic tumors such as insulinomas, VIPomas, glucagonomas, and gastrinomas (Zollinger-Ellison syndrome), pituitary tumors secreting prolactin or growth hormone, and angiofibromas, collagenomas, and meningiomas
     - It lists MEN2A with pheochromocytoma, parathyroid hyperplasia, and medullary thyroid cancer, and MEN2B with pheochromocytoma, medullary thyroid cancer, and mucosal neuromas of the mouth and intestine
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN%20Syndromes%20Overlap%20-%20Diagram.webp" width="400" alt="MEN Syndromes Overlap - Diagram">
 
 *Lecture Slides Photos, E17 · Overlap of MEN1, MEN2A, and MEN2B organs, RLS p. 40*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN%20Types%201%202A%20and%202B%20Summary%20-%20Diagram.webp" width="420" alt="MEN Types 1 2A and 2B Summary - Diagram">
 
 *Lecture Slides Photos, E17 · MEN types 1, 2A, and 2B with their gene and tumors, RLS p. 41*
 

@@ -28,7 +28,7 @@ One cycle is ~**0.8 s**, giving **HR = 60/0.8 = 75 bpm**. **Ejection occupies ~2
 
 **First Aid:** p. 292
 
-*(figure not included in the shared copy: The Cardiac Cycle.webp)*
+<img src="../../../../Cardiovascular/Other/Media/The%20Cardiac%20Cycle.webp" alt="The Cardiac Cycle">
 *The integrated cycle — pressures, volumes, valves and sounds*
 
 ## Appears in

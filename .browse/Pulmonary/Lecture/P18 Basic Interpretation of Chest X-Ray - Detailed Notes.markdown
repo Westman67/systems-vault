@@ -91,10 +91,10 @@ Tension pneumothorax combines pleural air, absent peripheral markings, lung coll
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-<img src="../../../Pulmonary/Other/Media/Comprehensive%20Study%20Guide/Large-Volume-Atelectasis-with-Ipsilateral-Mediastinal-Shift-Frontal.webp" width="1000" alt="large-volume-atelectasis-with-ipsilateral-mediastinal-shift-frontal">
+<img src="../../../Pulmonary/Other/Media/P18%20-%20Basic%20Interpretation%20of%20Chest%20X-Ray/large-volume-atelectasis-with-ipsilateral-mediastinal-shift-frontal.webp" width="1000" alt="large-volume-atelectasis-with-ipsilateral-mediastinal-shift-frontal">
 *Shows complete hemithorax opacity with mediastinal shift toward volume loss.*
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P18%20-%20Basic%20Interpretation%20of%20Chest%20X-Ray/large-pleural-effusion-with-contralateral-mediastinal-shift.webp" width="1000" alt="large-pleural-effusion-with-contralateral-mediastinal-shift">
 *Shows a massive effusion pushing the trachea and mediastinum away.*
 
 ## Emphasized Exam Content

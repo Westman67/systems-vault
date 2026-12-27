@@ -33,7 +33,7 @@ Describe intracardiac conduction anatomy; **interpret a standard 12-lead EKG**; 
 - **Muscular conduction:** the myocardium's own alterations in current/voltage — **irritability,
   hypertrophy, ischemia/infarction** — which is what makes the EKG diagnostic beyond rhythm.
 
-*(figure not included in the shared copy: Conducting System of the Heart.webp)*
+<img src="../../../Cardiovascular/Other/Media/Conducting%20System%20of%20the%20Heart.webp" alt="Conducting System of the Heart">
 
 ### Leads and the electrical axis
 
@@ -51,10 +51,10 @@ maximally negative; one at 90° to it is roughly equiphasic (small/biphasic). Si
 six true frontal directions, intermediate angles (e.g. +30°) are estimated by combining adjacent
 leads.
 
-*(figure not included in the shared copy: ekg-electrical-axis.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-electrical-axis.webp" alt="ekg-electrical-axis">
 *The hexaxial reference and the normal-axis quadrant (toward I and aVF); left and right axis deviation.*
 
-*(figure not included in the shared copy: ekg-precordial-leads.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-precordial-leads.webp" alt="ekg-precordial-leads">
 *Horizontal-plane (precordial) lead placement, V1–V6.*
 
 > [!NOTE]
@@ -62,10 +62,10 @@ leads.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Deviation%20of%20the%20cardiac%20axis.webp" width="900" alt="Deviation of the cardiac axis">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Deviation of the cardiac axis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/ECG%20leads%20%26%20corresponding%20cardiac%20anatomy.webp" width="900" alt="ECG leads & corresponding cardiac anatomy">
 *Supplemental Cardio Pictures — ECG leads paired with their anatomic viewing territories.*
 
 ### The EKG paper and rate
@@ -75,7 +75,7 @@ leads.
 - **Rate (quick method):** 300 large squares = 1 min → count large squares between R waves:
   **300-150-100-75-60-50**. See [EKG Rate Determination](../Study%20Material/Concepts/EKG%20Rate%20Determination.markdown).
 
-*(figure not included in the shared copy: ekg-rate-method.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-rate-method.webp" alt="ekg-rate-method">
 *The big-box rate method: 300-150-100-75-60-50 per large square between R waves.*
 
 > [!NOTE]
@@ -83,7 +83,7 @@ leads.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Estimating%20Ventricular%20Rate%20on%20EKG%201.webp" width="900" alt="Estimating Ventricular Rate on EKG 1">
 *Supplemental Cardio Pictures — Visual methods for estimating ventricular rate.*
 
 ### Waves, segments and intervals
@@ -102,30 +102,30 @@ leads.
 See [EKG Waves and Intervals](../Study%20Material/Concepts/EKG%20Waves%20and%20Intervals.markdown). Repolarization runs **epicardium → endocardium** (opposite of
 depolarization), which is why the normal T wave is concordant with the QRS.
 
-*(figure not included in the shared copy: ekg-waves-intervals.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-waves-intervals.webp" alt="ekg-waves-intervals">
 *The waves, segments and intervals — P, PR, QRS, J point, ST, T, and the QT interval.*
 
-*(figure not included in the shared copy: Normal EKG.webp)*
+<img src="../../../Cardiovascular/Other/Media/Normal%20EKG.webp" alt="Normal EKG">
 
 How each EKG deflection lines up with the ventricular action potential:
 
-*(figure not included in the shared copy: Cardiac Action Potential vs EKG Graph.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Action%20Potential%20vs%20EKG%20Graph.webp" alt="Cardiac Action Potential vs EKG Graph">
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Abnormalities%20of%20the%20PR%20interval%20.webp" width="900" alt="Abnormalities of the PR interval ">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Abnormalities of the PR interval.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/ECG%20interpretation%20algorithm%20EKG.webp" width="900" alt="ECG interpretation algorithm EKG">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — ECG interpretation algorithm.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/EKG%20Intervals.webp" width="900" alt="EKG Intervals">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — EKG Intervals.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Causes%20of%20QT-interval%20prolongation.webp" width="900" alt="Causes of QT-interval prolongation">
 *Supplemental Cardio Pictures — Common contributors to QT-interval prolongation.*
 
 ### What moves the complexes
@@ -195,16 +195,16 @@ How each EKG deflection lines up with the ventricular action potential:
   which is immediately lethal.
 - **Junctional rhythm** — AV-junction pacemaker; **absent or inverted/retrograde P**, narrow QRS.
 
-*(figure not included in the shared copy: AFib JVP Waveform.webp)*
+<img src="../../../Cardiovascular/Other/Media/AFib%20JVP%20Waveform.webp" alt="AFib JVP Waveform">
 *Atrial fibrillation's JVP signature — loss of the A wave.*
 
-*(figure not included in the shared copy: ekg-rhythms-sinus.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-rhythms-sinus.webp" alt="ekg-rhythms-sinus">
 *Sinus rhythm, sinus bradycardia and sinus tachycardia (narrow QRS, P before every QRS).*
 
-*(figure not included in the shared copy: ekg-rhythms-supraventricular.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-rhythms-supraventricular.webp" alt="ekg-rhythms-supraventricular">
 *Supraventricular: SVT, atrial flutter (sawtooth), atrial fibrillation (irregularly irregular).*
 
-*(figure not included in the shared copy: ekg-rhythms-junctional.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-rhythms-junctional.webp" alt="ekg-rhythms-junctional">
 *Junctional rhythm — narrow QRS with absent/retrograde P.*
 
 See [Supraventricular Rhythms and Arrhythmias](../Study%20Material/Concepts/Supraventricular%20Rhythms%20and%20Arrhythmias.markdown).
@@ -217,10 +217,10 @@ See [Supraventricular Rhythms and Arrhythmias](../Study%20Material/Concepts/Supr
 - **Torsades de pointes** — polymorphic VT with a twisting axis, **associated with long QT** (congenital or
   drug-induced); may self-resolve or degenerate to VF. See [Ventricular Arrhythmias](../Study%20Material/Concepts/Ventricular%20Arrhythmias.markdown).
 
-*(figure not included in the shared copy: ekg-rhythms-ventricular.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-rhythms-ventricular.webp" alt="ekg-rhythms-ventricular">
 *Ventricular (wide QRS): idioventricular rhythm, ventricular tachycardia, ventricular fibrillation.*
 
-*(figure not included in the shared copy: ekg-torsades.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-torsades.webp" alt="ekg-torsades">
 *Torsades de pointes — polymorphic VT with a twisting axis, on a background of long QT.*
 
 ### Escape and premature beats
@@ -232,10 +232,10 @@ See [Supraventricular Rhythms and Arrhythmias](../Study%20Material/Concepts/Supr
   pause; may be multifocal. **R-on-T** (a PVC on the preceding T wave, during relative refractoriness) is the
   vulnerable-period risk. See [Premature and Escape Beats](../Study%20Material/Concepts/Premature%20and%20Escape%20Beats.markdown) and [Refractory Period](../Study%20Material/Concepts/Refractory%20Period.markdown).
 
-*(figure not included in the shared copy: ekg-escape-beats.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-escape-beats.webp" alt="ekg-escape-beats">
 *Escape beats — atrial, junctional and ventricular escape when a higher pacemaker fails.*
 
-*(figure not included in the shared copy: ekg-premature-beats.webp)*
+<img src="../../../Cardiovascular/Other/Media/ekg-premature-beats.webp" alt="ekg-premature-beats">
 *Premature beats — PAC/PJC (early, narrow) and PVC (early, absent P, bizarre wide QRS, compensatory pause).*
 
 > [!NOTE]
@@ -243,7 +243,7 @@ See [Supraventricular Rhythms and Arrhythmias](../Study%20Material/Concepts/Supr
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Premature%20beats%20EKG.webp" width="900" alt="Premature beats EKG">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Premature beats.*
 
 ### Atrioventricular (AV) block
@@ -255,23 +255,23 @@ See [Supraventricular Rhythms and Arrhythmias](../Study%20Material/Concepts/Supr
 | **Second, Type II** | Constant PR, sudden **non-conducted P** | AV node "bordering on not transmitting at all" |
 | **Third (complete)** | **AV dissociation** — P and QRS independent | Escape rhythm paces ventricles |
 
-*(figure not included in the shared copy: AV Blocks Degrees.webp)*
+<img src="../../../Cardiovascular/Other/Media/AV%20Blocks%20Degrees.webp" alt="AV Blocks Degrees">
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > The rapid comparison and three tracing cards below isolate visual discriminators; the professor table and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 950)*
+<img src="../../../Cardiovascular/Other/Media/AV%20Block%20Comp.webp" width="950" alt="AV Block Comp">
 *Rapid comparison: PR behavior, P-to-QRS relationship, and escape-QRS pattern across the four major AV blocks.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Mobitz%20type%20I%20second%20degree%20AV%20block%20%28Wenckebach%29%20EKG.webp" width="900" alt="Mobitz type I second degree AV block (Wenckebach) EKG">
 *Mobitz I: grouped beating/variable R–R accompanies progressive PR prolongation before a dropped QRS.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Mobitz%20type%20II%20second-degree%20AV%20block%20EKG.webp" width="900" alt="Mobitz type II second-degree AV block EKG">
 *Mobitz II: fixed PR among conducted beats with sudden non-conducted P waves.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Third-degree%20%28complete%29%20atrioventricular%20block%20EKG.webp" width="900" alt="Third-degree (complete) atrioventricular block EKG">
 *Complete block: independent atrial and ventricular rhythms; a regular escape R–R interval alone is not the diagnostic criterion.*
 
 > [!NOTE]

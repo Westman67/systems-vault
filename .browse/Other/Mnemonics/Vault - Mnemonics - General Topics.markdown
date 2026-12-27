@@ -11,7 +11,7 @@
 > Expansions are paraphrased and not independently fact-checked. Where a cue conflicts with your lecture notes, trust the lecture.
 > Reference files: `Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
 
-**687 entries.** These sections have no system folder in this vault (biochemistry, pharmacology, GI, musculoskeletal and skin, pathology, public health, biostatistics).
+**691 entries.** These sections have no system folder in this vault (biochemistry, pharmacology, GI, musculoskeletal and skin, pathology, public health, biostatistics).
 
 ## Biochemistry — First Aid 2023
 
@@ -749,5 +749,14 @@
 | Quality improvement | **PDSA** | Plan, Do, Study, Act. | (First Aid p.298, Public health sciences) |
 | Patient safety | **Holes in the cheese line up** | Swiss cheese model of adverse events. | (First Aid p.298, Public health sciences) |
 | Medical error analysis | **Root retrospective; Failure forward** | RCA postevent; FMEA prospective. | (First Aid p.299, Public health sciences) |
+
+## General Topics — First Aid CPR & Cases
+
+| Topic | Cue | Meaning | Source |
+|---|---|---|---|
+| Irritable bowel syndrome (low-FODMAP diet) | **FODMAP** | Fermentable Oligo-, Di-, Monosaccharides, And Polyols.<br>Short-chain carbohydrates reduced in IBS dietary management. | (FA CPR Gastro p.83) |
+| Esophageal cancer risk factors | **ABCDEF** | Achalasia/African-American male, Barrett esophagus, Corrosive esophagitis/Cigarettes, Diverticula (Zenker), Esophageal web/EtOH, Familial. | (FA Cases GI p.39) |
+| Osteoarthritis radiographic findings | **LOSS** | Loss of joint space, Osteophytes, Subchondral Sclerosis (plus subchondral cysts). | (FA Cases MSK p.38) |
+| Pharmacokinetics core processes | **ADME** | Absorption, Distribution, Metabolism, Excretion. | (FA Cases Pharm p.6) |
 
 System mnemonic notes: [Cardiovascular - Mnemonics](../../Cardiovascular/Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown) · [Endo - Mnemonics](../../Endo/Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown) · [Heme-Onc - Mnemonics](../../Heme-Onc/Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown) · [Immunology - Mnemonics](../../Immunology/Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown) · [Microbiology - Mnemonics](../../Microbiology/Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown) · [Neuro-Psych - Mnemonics](../../Neuro-Psych/Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown) · [Pulmonary - Mnemonics](../../Pulmonary/Study%20Material/Mnemonics/Pulmonary%20-%20Mnemonics.markdown) · [Renal - Mnemonics](../../Renal/Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown) · [Repro - Mnemonics](../../Repro/Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown)

@@ -21,7 +21,7 @@ atherosclerotic cap disrupting — but can present clinically identically to a p
 (chest pain, troponin rise, EKG changes), so it is kept on the differential especially in a young,
 peripartum, or connective-tissue-disease patient.
 
-*(figure not included in the shared copy: clincard-scad.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-scad.webp" alt="clincard-scad">
 *Spontaneous coronary artery dissection — risk factors, triggers, and the largely conservative
 treatment approach.*
 

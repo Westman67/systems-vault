@@ -40,7 +40,7 @@ tolerated than acute occlusion of the same vessel.
 ### In the coronary bed
 
 
-*(figure not included in the shared copy: Coronary collateral circulation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Coronary%20collateral%20circulation.webp" alt="Coronary collateral circulation">
 *Stable gradual occlusion gives collaterals time to develop and bypass the blockage; an unstable plaque's abrupt rupture and occlusion outpaces them, producing infarct.*
 Collateral circulation is **objective C 120**, paired with
 [coronary vascular reserve](Coronary%20Flow%20Reserve.markdown): *"Describe what is meant by coronary vascular reserve

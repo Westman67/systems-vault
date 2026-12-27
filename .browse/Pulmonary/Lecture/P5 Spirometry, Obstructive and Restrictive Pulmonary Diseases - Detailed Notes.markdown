@@ -129,10 +129,10 @@ The emphysema case links smoking, alveolar destruction, increased compliance, re
 >
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P5%20-%20Spirometry%2C%20Obstructive%20and%20Restrictive%20Pulmonary%20Diseases/Flow-volume%20loop%20in%20obstructive%20and%20restrictive%20lung%20diseases.webp" width="1000" alt="Flow-volume loop in obstructive and restrictive lung diseases">
 *Flow volume loop in obstructive and restrictive lung diseases.*
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P5%20-%20Spirometry%2C%20Obstructive%20and%20Restrictive%20Pulmonary%20Diseases/Pulmonary%20fibrosis.webp" width="1000" alt="Pulmonary fibrosis">
 *Pulmonary fibrosis.*
 
 ## Emphasized Exam Content

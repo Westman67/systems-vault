@@ -61,7 +61,7 @@ rather than escalating one mechanism indefinitely.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Laboratory%20evaluation%20of%20hypertension.webp" width="900" alt="Laboratory evaluation of hypertension">
 *Supplemental Cardio Picture — Laboratory evaluation of hypertension.*
 
 ## Source-framework differences to preserve
@@ -84,10 +84,10 @@ treat demographic labeling as a mechanism by itself.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hyaline%20arteriolosclerosis.webp" width="900" alt="Hyaline arteriolosclerosis">
 *Supplemental Cardio Picture — Hyaline arteriolosclerosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hyperplastic%20arteriolosclerosis.webp" width="900" alt="Hyperplastic arteriolosclerosis">
 *Supplemental Cardio Picture — Hyperplastic arteriolosclerosis.*
 
 ## Common confusions
@@ -109,34 +109,34 @@ treat demographic labeling as a mechanism by itself.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ACE%20Inhibitors%20and%20ARBs%20Hemodynamic%20Effects.webp" width="900" alt="ACE Inhibitors and ARBs Hemodynamic Effects">
 *ACE-inhibitor/ARB hemodynamic effects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Beta%20Blockers%20Hemodynamic%20Effects%20.webp" width="900" alt="Beta Blockers Hemodynamic Effects ">
 *Beta-blocker hemodynamic effects.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertension%20treatment.webp" width="900" alt="Hypertension treatment">
 *Comorbidity-based treatment matrix.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Hypertensive%20emergency.webp" width="900" alt="Hypertensive emergency">
 *Hypertensive-emergency drug summary.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Classification%20of%20hypertension%20in%20adults.webp" width="900" alt="Classification of hypertension in adults">
 *Supplemental reference — Classification of hypertension in adults.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/First-line%20antihypertensive%20medications.webp" width="900" alt="First-line antihypertensive medications">
 *Course-aligned supplemental visual — First-line antihypertensive medications.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Interpretation%20of%20blood%20pressure%20readings.webp" width="900" alt="Interpretation of blood pressure readings">
 *Course-aligned supplemental visual — Interpretation of blood pressure readings.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Lifestyle%20changes%20for%20managing%20hypertension.webp" width="900" alt="Lifestyle changes for managing hypertension">
 *Course-aligned supplemental visual — Lifestyle changes for managing hypertension.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Second-line%20antihypertensive%20medications%20.webp" width="900" alt="Second-line antihypertensive medications ">
 *Course-aligned supplemental visual — Second-line antihypertensive medications.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/String%20of%20beads%20sign%20in%20fibromuscular%20dysplasia.webp" width="900" alt="String of beads sign in fibromuscular dysplasia">
 *Course-aligned supplemental visual — String of beads sign in fibromuscular dysplasia.*
 
 ## Retrieval prompts

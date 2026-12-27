@@ -26,7 +26,7 @@ than the arterial side, it is the circulation's **capacitance reservoir** — an
 or filling reset [venous return](../Study%20Material/Concepts/Venous%20Return.markdown), and therefore [preload](../Study%20Material/Concepts/Preload.markdown) and
 [cardiac output](../Study%20Material/Concepts/Cardiac%20Output.markdown), for the whole heart. This lecture builds that case from four properties.
 
-*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreasing%20Venous%20Return.webp" alt="CV Function Curve Decreasing Venous Return">
 *A downward shift of the venous return curve — decreased venous return.*
 
 ### Objectives covered here
@@ -129,7 +129,7 @@ $$\boxed{VR = \frac{MSFP - RAP}{RVR}}$$
 - **[RVR](../Study%20Material/Concepts/Resistance%20to%20Venous%20Return.markdown)** — the effective resistance in the VR equation; dominated by
   (low, stable) venous resistance.
 
-*(figure not included in the shared copy: CV Function Curve Exercise or Upward-Shift.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Exercise%20or%20Upward-Shift.webp" alt="CV Function Curve Exercise or Upward-Shift">
 *Transfusion/venoconstriction raises MSFP, shifting the venous return curve upward in parallel.*
 
 #### Reading it off the vascular function curve
@@ -256,7 +256,7 @@ gradient:
   ESV moves left, SV rises. See [Ventricular Volumes and Reserves](../Study%20Material/Concepts/Ventricular%20Volumes%20and%20Reserves.markdown).)
 - **Right heart failure** → RV cannot empty → **↑RVESV → ↑RVEDV → ↑RVDP → ↑RAP** → gradient falls → **↓VR**.
 
-*(figure not included in the shared copy: PV Loop Normal.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Normal.webp" alt="PV Loop Normal">
 *EDV, ESV and the reserves read directly off the normal pressure-volume loop.*
 
 #### 2) Postural effect (hydrostatic pressure and venous pooling)
@@ -309,7 +309,7 @@ $$\text{Vasoconstriction} \rightarrow \downarrow PVP \rightarrow \downarrow VR \
 > equilibrium sits at **lower CO and lower VR**. The exam trap is to think only about afterload — you must
 > also account for the fall in PVP-driven venous return. See [Guyton Plot](../Study%20Material/Concepts/Guyton%20Plot.markdown).
 
-*(figure not included in the shared copy: CV Function Curve Increased Contractility.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Increased%20Contractility.webp" alt="CV Function Curve Increased Contractility">
 *Increased contractility shifts the cardiac function curve, moving the intersection with the venous return curve.*
 
 ### Jugular venous pressure (JVP) — background only
@@ -318,7 +318,7 @@ $$\text{Vasoconstriction} \rightarrow \downarrow PVP \rightarrow \downarrow VR \
 - The **internal jugular vein** lies over the right atrium, and the internal jugular venous pulse is the
   **gold-standard non-invasive bedside estimate of RAP**.
 
-*(figure not included in the shared copy: Tricupsid Regurgitation JVP Waveform.webp)*
+<img src="../../../Cardiovascular/Other/Media/Tricupsid%20Regurgitation%20JVP%20Waveform.webp" alt="Tricupsid Regurgitation JVP Waveform">
 *Tricuspid regurgitation — a giant fused CV wave.*
 
 > [!NOTE]
@@ -347,16 +347,16 @@ $$\text{Vasoconstriction} \rightarrow \downarrow PVP \rightarrow \downarrow VR \
   [Skeletal Muscle Pump](../Study%20Material/Concepts/Skeletal%20Muscle%20Pump.markdown) · [Respiratory Effects on Venous Return](../Study%20Material/Concepts/Respiratory%20Effects%20on%20Venous%20Return.markdown) · [Total Peripheral Resistance](../Study%20Material/Concepts/Total%20Peripheral%20Resistance.markdown) ·
   [Guyton Plot](../Study%20Material/Concepts/Guyton%20Plot.markdown) · [Vascular Function Curve](../Study%20Material/Concepts/Vascular%20Function%20Curve.markdown) · [Preload](../Study%20Material/Concepts/Preload.markdown) · [Ventricular Volumes and Reserves](../Study%20Material/Concepts/Ventricular%20Volumes%20and%20Reserves.markdown)
 
-*(figure not included in the shared copy: Estimating CVP.webp)*
+<img src="../../../Cardiovascular/Other/Media/Estimating%20CVP.webp" alt="Estimating CVP">
 *Bedside CVP estimation from the JVP.*
 
-*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreasing%20Venous%20Return.webp" alt="CV Function Curve Decreasing Venous Return">
 *A downward shift of the venous return curve — decreased venous return.*
 
-*(figure not included in the shared copy: CV Function Curve Exercise or Upward-Shift.webp)*
+<img src="../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Exercise%20or%20Upward-Shift.webp" alt="CV Function Curve Exercise or Upward-Shift">
 *Transfusion/venoconstriction raises MSFP, shifting the venous return curve upward in parallel.*
 
-*(figure not included in the shared copy: PV Loop Increased Preload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Preload.webp" alt="PV Loop Increased Preload">
 *Increased preload widens the loop (↑EDV, ↑SV)*
 
 `C8 - Venous System (slides).pdf`

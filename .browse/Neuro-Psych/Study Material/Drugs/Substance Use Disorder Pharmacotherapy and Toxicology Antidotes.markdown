@@ -14,7 +14,7 @@
 
 ## 1. Maintenance & cessation pharmacotherapy (`NP2.3`)
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Neuro-Psych/Other/Media/Amphetamines-MoA.webp" width="740" alt="Amphetamines-MoA">
 
 | Disorder & drug | Exact mechanism | Key clinical use & contraindication trap |
 |---|---|---|
@@ -27,7 +27,7 @@
 
 ## 2. Benzodiazepine kinetics & acute toxicology antidotes (`NP1.4`, `NP2.2`, `NP2.3`)
 
-*(figure not included in the shared copy: 720)*
+<img src="../../../../Neuro-Psych/Other/Media/Benzos.webp" width="720" alt="Benzos">
 
 - **`OTL` Cirrhosis Rule (`"Outside The Liver"`):** **Oxazepam, Temazepam, and Lorazepam** undergo **direct glucuronidation (`Phase II`)** without active hepatic `CYP450` metabolites — safest benzodiazepines in **alcoholic cirrhosis / elderly** (`Chlordiazepoxide` & `Diazepam` accumulate in liver failure!).
 - **High-yield Antidote Locks:**

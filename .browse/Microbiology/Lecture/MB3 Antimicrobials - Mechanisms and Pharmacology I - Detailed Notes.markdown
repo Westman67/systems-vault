@@ -79,6 +79,12 @@ Cephalosporins replace the 5-membered penicillin ring with a **6-membered sulfur
 - Meningococcal meningitis capstone case: A 19-year-old college student with fever (102 °F), tachycardia (112 bpm), hypotension (90/70 mmHg), headache, 1-day diarrhea, acute facial/limb rash over 4 h, and CSF PMNs filled with Gram-negative diplococci has *Neisseria meningitidis* meningitis (rising where vaccination drops). Selection requires a bactericidal, GNC-active agent crossing the BBB: piperacillin-tazobactam fails CNS entry, whereas IV **ceftriaxone** wins through superior **CSF penetration**, bactericidal activity, and longer half-life enabling twice-daily dosing.
 - Bridge to `MB4` cell-wall and membrane agents: When MRSA mutates PBP2a, **vancomycin** binds D-Ala-D-Ala directly (IV for MRSA; unabsorbed PO for *C. difficile*; risks nephrotoxicity, mast-cell infusion reaction, and VRE D-Ala-D-Lac escape), while **daptomycin** depolarizes Gram-positive membranes (MRSA/VRE) but is inactivated by **pulmonary surfactant** and contraindicated in pneumonia.
 
+## Mnemonics
+
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **CAMPFIRE** (Antipseudomonal drugs): Carbapenems, Aminoglycosides, Monobactams, Polymyxins, Fluoroquinolones, thIrd- and fouRth-generation cephalosporins, Extended-spectrum penicillins. *(FA Cases Immuno p.29-30)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)
@@ -86,3 +92,23 @@ Cephalosporins replace the 5-membered penicillin ring with a **6-membered sulfur
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%201%20Cut%20-%20p28.webp" width="720" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p28">
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 28*
+>
+> <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%201%20Cut%20-%20p20.webp" width="720" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p20">
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 20*
+>
+> <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%201%20Cut%20-%20p16.webp" width="720" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p16">
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 16*
+>
+> <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%201%20Cut%20-%20p13.webp" width="720" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p13">
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 13*
+>
+> <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%201%20Cut%20-%20p12.webp" width="720" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p12">
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 12*

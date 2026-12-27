@@ -124,7 +124,7 @@ This is the reflex basis of [Respiratory Sinus Arrhythmia](../Concepts/Respirato
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Barp%20and%20chemor.webp" width="900" alt="Barp and chemor">
 *Course-aligned supplemental visual — Barp and chemor.*
 
 

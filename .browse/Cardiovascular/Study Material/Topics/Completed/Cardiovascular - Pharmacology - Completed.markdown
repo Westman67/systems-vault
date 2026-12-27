@@ -42,7 +42,7 @@
 | DHP CCB | Arteriolar/coronary dilation | Afterload/vasospasm | Reflex tachycardia, flushing, **bilateral pedal edema** |
 | Ranolazine | Late Na⁺-current pathway in C18 | Later-line symptom control | Treat as a distinct cellular lever, not a substitute for risk/ACS care |
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/pharm-angina-types-and-treatment.webp" width="1050" alt="pharm-angina-types-and-treatment">
 *Professor-derived C18 visual: match angina phenotype to its dominant supply/demand problem and then
 to the drug lever.*
 
@@ -58,7 +58,7 @@ Nitroglycerin undergoes extensive first-pass destruction and is not used as an o
 | ARB (`-sartan`) | AT₁ receptor | Ang II remains but AT₁ action blocked; less cough | Hyperkalemia, creatinine change, fetal toxicity |
 | MR antagonist | Mineralocorticoid receptor | Spironolactone endocrine effects; eplerenone more selective | Hyperkalemia/renal monitoring |
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/c19-raas-drug-targets.webp" width="1050" alt="c19-raas-drug-targets">
 *Professor-derived C19 visual: renin, ACE, AT₁, and mineralocorticoid-receptor blockade placed on one
 RAAS pathway.*
 
@@ -70,7 +70,7 @@ Do not combine ACEI + ARB + direct renin inhibition reflexively.
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Renin-angiotensin-aldosterone%20system%20%26%20antihypertensives.webp" width="900" alt="Renin-angiotensin-aldosterone system & antihypertensives">
 *Supplemental Cardio Pictures — RAAS pathway with pharmacologic targets.*
 
 ## Heart failure pharmacology
@@ -97,7 +97,7 @@ Acute negative inotropy can worsen a low-output decompensated state. Chronic evi
 blockade reduces catecholamine toxicity, rate, remodeling, and mortality. The time scale and patient
 state resolve the apparent contradiction.
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/c22-beta-blockade-remodeling.webp" width="1050" alt="c22-beta-blockade-remodeling">
 *Professor-derived C22 mechanism: chronic evidence-based β-blockade interrupts sympathetic toxicity
 and adverse remodeling despite its immediate negative-inotropic effect.*
 
@@ -106,7 +106,7 @@ and adverse remodeling despite its immediate negative-inotropic effect.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Pharmacotherapy%20for%20chronic%20heart%20failure%20with%20reduced%20ejection%20fraction.webp" width="900" alt="Pharmacotherapy for chronic heart failure with reduced ejection fraction">
 *Supplemental Cardio Pictures — Integrated chronic HFrEF pharmacotherapy map.*
 
 ## Antihypertensive strategy
@@ -158,7 +158,7 @@ with potassium and creatinine monitoring.
 - HIT: immune PF4 complex activates/consumes platelets → thrombocytopenia **and thrombosis**. Stop heparin
   and use the lecture-specified nonheparin anticoagulant; do not begin warfarin during active HIT.
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/c23-professor-slide-06.webp" width="1050" alt="c23-professor-slide-06">
 *Professor slide C23-06: anticoagulant targets placed on the coagulation cascade. Retrieve each drug's
 monitoring and reversal from the course table above.*
 
@@ -167,7 +167,7 @@ monitoring and reversal from the course table above.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Anticoagulants%20mechanisms%20of%20action.webp" width="900" alt="Anticoagulants mechanisms of action">
 *Supplemental Cardio Pictures — Anticoagulant targets across the coagulation pathway.*
 
 ## Lipid-lowering drugs
@@ -185,7 +185,7 @@ monitoring and reversal from the course table above.*
 **[LECTURER]** C29 identifies the early HMG-CoA-reductase/LDL-receptor pathway slide as very important.
 C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/clinical-c31-slide-10.webp" width="1050" alt="clinical-c31-slide-10">
 *Professor slide C31-10: the course's high-intensity statin examples and dose ranges.*
 
 > [!NOTE]
@@ -193,7 +193,7 @@ C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Effects%20and%20indications%20of%20lipid-lowering%20treatments.webp" width="900" alt="Effects and indications of lipid-lowering treatments">
 *Supplemental Cardio Picture — Effects and indications of lipid-lowering treatments.*
 
 ## Antiarrhythmics
@@ -210,7 +210,7 @@ C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 **[LECTURER]** C32 says PR/QRS/QT effects can be exam questions. Before choosing a drug, predict which
 interval and which tissue the mechanism changes.
 
-*(figure not included in the shared copy: 1050)*
+<img src="../../../../../Cardiovascular/Other/Media/cvpharm-c32-slide-02.webp" width="1050" alt="cvpharm-c32-slide-02">
 *Professor slide C32-02: Vaughan Williams classes as a visual scaffold; the table above supplies the
 electrophysiologic and surface-ECG consequences.*
 
@@ -219,11 +219,11 @@ electrophysiologic and surface-ECG consequences.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Overview%20of%20antiarrhythmic%20drug%20classes.webp" width="900" alt="Overview of antiarrhythmic drug classes">
 *Supplemental Cardio Pictures — Vaughan Williams antiarrhythmic class overview.*
 
-*(figure not included in the shared copy: 900)*
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/Beta%20Blockers%20Pacemaker%20Graph%20Effect.webp" width="900" alt="Beta Blockers Pacemaker Graph Effect">
+<img src="../../../../../Cardiovascular/Other/Media/CCB%20Pacemaker%20Graph%20Effect.webp" width="900" alt="CCB Pacemaker Graph Effect">
 *[SUPPLEMENTAL] Nodal-action-potential comparison: class II reduces sympathetic phase-4 drive;
 class IV verapamil/diltiazem reduce calcium-dependent nodal firing and conduction. Do not apply the
 class IV graph to vascular-selective dihydropyridines.*
@@ -233,7 +233,7 @@ class IV graph to vascular-selective dihydropyridines.*
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../../Cardiovascular/Other/Media/EKG%20effects%20of%20antiarrhythmic%20drugs.webp" width="900" alt="EKG effects of antiarrhythmic drugs">
 *Supplemental Cardio Picture — EKG effects of antiarrhythmic drugs.*
 
 ## Retrieval prompts

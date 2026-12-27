@@ -37,11 +37,11 @@ This note preserves the supplied lecture's teaching. It has not been checked aga
 
 **3rd Party visuals**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Treatment%20of%20menopause%20-%20Algorithm.webp" width="420" alt="Treatment of menopause - Algorithm">
 
 *3rd Party, R4 · Algorithm · Treatment of menopause*
 
-<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Estrogen%20and%20thrombosis%20risk%20-%20Pearl.webp" width="560" alt="Estrogen and thrombosis risk - Pearl">
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Estrogen%20and%20thrombosis%20risk%20-%20Pearl.webp" width="560" alt="Estrogen and thrombosis risk - Pearl">
 
 *3rd Party, R4 · Pearl · Estrogen and thrombosis risk*
 

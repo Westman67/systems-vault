@@ -11,7 +11,7 @@
 > Expansions are paraphrased and not independently fact-checked. Where a cue conflicts with your lecture notes, trust the lecture.
 > Reference files: `Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
 
-**104 entries.**
+**107 entries.**
 
 ## Endocrine — First Aid 2023
 
@@ -126,6 +126,14 @@
 | Rapid-acting insulin | **NO LAG!** | Lispro, Aspart, Glulisine are rapid-acting. | (GuruPrep p.269, Endocrinology) |
 | Long-acting insulin | **DELAYED GLUCOSE** | Detemir, Glargine are long-acting basal insulin preparations. | (GuruPrep p.269, Endocrinology) |
 | Second-generation sulfonylureas | **HypoGLYCEMIA** | Gly-/gli- drug names; hypoglycemia is an important adverse effect. | (GuruPrep p.269, Endocrinology) |
+
+## Endocrinology — First Aid CPR & Cases
+
+| Topic | Cue | Meaning | Source |
+|---|---|---|---|
+| Thyroid hormone (T3) peripheral actions | **4Bs** | Brain maturation, Bone growth (synergy with GH), Beta-adrenergic effects (upregulated beta-1 receptors), Basal metabolic rate (increased Na+/K+ ATPase). | (FA Cases Endo p.23) |
+| Adrenal cortex zones and hormones | **The deeper you go, the sweeter it gets** | Outer to inner adrenal cortex: zona glomerulosa = Salt (aldosterone), zona fasciculata = Sugar (cortisol), zona reticularis = Sex (androgens/DHEAS). | (FA Cases Endo p.40) |
+| Sodium correction complications | **Low to high, pons will die / High to low, brain will blow** | Rapid hyponatremia correction risks osmotic demyelination (central pontine myelinolysis).<br>Rapid hypernatremia correction risks cerebral edema. | (FA Cases Endo p.45) |
 
 - See also
   - [Vault - Mnemonics - General Topics](../../../Other/Mnemonics/Vault%20-%20Mnemonics%20-%20General%20Topics.markdown) for biochemistry, pharmacology, GI, musculoskeletal, pathology and public-health mnemonics that

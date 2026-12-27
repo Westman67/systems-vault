@@ -27,7 +27,7 @@
 
 *Lecture Slides Photos, R30 · Proximal bicarbonate reclamation schematic*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R9%20Slide%20022%20-%20Renal%20Ammonia%20and%20Ammonium%20Generation.webp" width="620" alt="R9 Slide 022 - Renal Ammonia and Ammonium Generation">
 
 *Lecture Slides Photos, R9 · Renal ammonia and ammonium generation*
 

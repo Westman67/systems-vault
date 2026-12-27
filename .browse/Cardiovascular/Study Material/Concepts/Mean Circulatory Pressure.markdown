@@ -90,7 +90,7 @@ $$MSFP = \frac{\text{systemic blood volume (mainly CBV)}}{\text{systemic vascula
   MSFP = 7 and MSFP = 14).
 
 
-*(figure not included in the shared copy: CV Function Curve Exercise or Upward-Shift.webp)*
+<img src="../../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Exercise%20or%20Upward-Shift.webp" alt="CV Function Curve Exercise or Upward-Shift">
 *Transfusion/venoconstriction raises MSFP, shifting the venous return curve upward in parallel.*
 
 ## Retrieval prompts

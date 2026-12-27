@@ -38,7 +38,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
 - **Cells swell in extracellular hyponatremia (too much solvent outside) and shrink in hypernatremia or hyperglycemia (too much solute outside), because membranes are much more permeable to water than to NaCl**
     - Water moves toward the compartment with the higher effective solute concentration, tending to equalize osmolality
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E7%20-%20Posterior%20Pituitary%20Hormones/Water%20vs%20NaCl%20Permeability%20and%20Cell%20Volume%20-%20Diagram.webp" width="520" alt="Water vs NaCl Permeability and Cell Volume - Diagram">
 
 *Lecture Slides Photos, E7 · Cell volume in normal, hyponatremia, and hypernatremia or hyperglycemia, RLS p. 2*
 
@@ -56,7 +56,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - Parvocellular AVP enters the hypophyseal portal circulation and acts with CRH on anterior pituitary corticotrophs to stimulate ACTH, a separate role that uses a different receptor
 - AVP is released with another peptide, copeptin
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E7%20-%20Posterior%20Pituitary%20Hormones/AVP%20Synthesis%20and%20Secretion%20Hypothalamus%20-%20Diagram.webp" width="420" alt="AVP Synthesis and Secretion Hypothalamus - Diagram">
 
 *Lecture Slides Photos, E7 · Parvocellular and magnocellular AVP neurons with portal and posterior pituitary release, RLS p. 4*
 
@@ -66,7 +66,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - **Copeptin is released in equimolar amounts with AVP, is more stable for assay, and serves as a surrogate marker of circulating AVP**
     - The slide shows chromosome 20, transcription, splicing, translation to preprovasopressin, cleavage and glycosylation to provasopressin, enzymatic cleavage, AVP and neurophysin complexes, and secretion at the axon terminal
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Endo/Other/Media/E7%20-%20Posterior%20Pituitary%20Hormones/AVP%20Neuron%20Synthesis%20and%20Secretion%20-%20Diagram.webp" width="520" alt="AVP Neuron Synthesis and Secretion - Diagram">
 
 *Lecture Slides Photos, E7 · Steps of AVP synthesis from chromosome 20 to axon terminal release with copeptin, RLS p. 20*
 
@@ -102,7 +102,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
 - On the same nomogram, daily urine volume falls from about 24 L with AVP absent to about 1 L at maximal urine concentration
     - *Sources RLS p. 7*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E7%20-%20Posterior%20Pituitary%20Hormones/AVP%20and%20Thirst%20vs%20Serum%20Sodium%20-%20Diagram.webp" width="420" alt="AVP and Thirst vs Serum Sodium - Diagram">
 
 *Lecture Slides Photos, E7 · AVP and thirst versus serum sodium after Robertson, the citation is cut at the right edge of the source slide, RLS p. 6*
 
@@ -264,7 +264,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - With polyuria and polydipsia, exclude hypercalcemia, hypokalemia, and hyperglycemia before blaming a primary AVP disorder
     - The transcript captions say hypoglycemia, which the slides show is a caption error for hyperglycemia
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E7%20-%20Posterior%20Pituitary%20Hormones/V2%20Receptor%20Structure%20and%20Mutations%20-%20Diagram.webp" width="420" alt="V2 Receptor Structure and Mutations - Diagram">
 
 *Lecture Slides Photos, E7 · Vasopressin type 2 receptor structure with mutation sites, RLS p. 23*
 
@@ -755,3 +755,4 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
 
 - **Anti-OXYdant** (Posterior pituitary hormones): ANTIdiuretic hormone and OXYtocin. *(GuruPrep p.251, Endocrinology)*
+- **Low to high, pons will die / High to low, brain will blow** (Sodium correction): Rapid hyponatremia correction risks osmotic demyelination (central pontine myelinolysis). Rapid hypernatremia correction risks cerebral edema. *(FA Cases Endo p.45)*

@@ -16,18 +16,18 @@ anti-PNS cardiovascular drug.
 
 Acts on [Muscarinic Receptors](../Concepts/Muscarinic%20Receptors.markdown); the mirror image of the cholinergic toxidrome.
 
-*(figure not included in the shared copy: pharm-atropine.webp)*
+<img src="../../../../Cardiovascular/Other/Media/pharm-atropine.webp" alt="pharm-atropine">
 
-*(figure not included in the shared copy: Atropine.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Atropine.webp" alt="Atropine">
 *Atropine's two clinical uses at a glance.*
 *Atropine — competitive muscarinic antagonist; the anticholinergic-toxidrome overdose picture.*
 
 
-*(figure not included in the shared copy: Anticholinergic toxicity.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Anticholinergic%20toxicity.webp" alt="Anticholinergic toxicity">
 *Anticholinergic toxicity — etiology (overdose/combination), clinical features, and treatment
 (supportive, activated charcoal, benzodiazepines, physostigmine for severe cases).*
 
-*(figure not included in the shared copy: Anticholinergic toxicity chart.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Anticholinergic%20toxicity%20chart.webp" alt="Anticholinergic toxicity chart">
 *The toxidrome mnemonic restated with mechanism for each finding — "hot as a hare" (↓sweating),
 "dry as a bone" (↓secretions), "red as a beet" (vasodilation), "blind as a bat" (cycloplegia/mydriasis),
 "mad as a hatter" (CNS penetration), "full as a flask" (urinary retention/constipation), "fast as a
@@ -39,7 +39,7 @@ fiddle" (↓vagal tone).*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Organophosphate%20poisoning.webp" width="900" alt="Organophosphate poisoning">
 *Organophosphate poisoning.*
 
 ## Appears in

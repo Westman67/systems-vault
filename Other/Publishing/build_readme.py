@@ -118,13 +118,21 @@ def tracked_webp():
 
 def media_text(total_on_disk):
     n = tracked_webp()
-    if not media_ignored():
-        return MEDIA_TRACKED_TEXT
+    allowlist_path = os.path.join(ROOT, "Other", "Publishing", "media-allowlist.txt")
+    allowlist_n = 0
+    if os.path.exists(allowlist_path):
+        with open(allowlist_path, encoding="utf-8") as f:
+            allowlist_n = sum(1 for l in f if l.strip() and not l.startswith("#"))
+    if not media_ignored() or (allowlist_n > 0 and n >= allowlist_n):
+        return (
+            f"All embedded WebP figures ({n:,} compressed images) are tracked in Git so a private clone and the GitHub-readable `.browse/` copy render every figure. "
+            "Original PDFs, PNG/JPG exports, slide decks, and unreferenced media remain outside Git."
+        )
     if n > 100:
         return (
             f"A curated subset of figures ({n:,} of about {total_on_disk:,} WebP images) is tracked in Git so key diagrams and mnemonics render on a clone. "
-            "The remaining image libraries stay outside Git because they are large and may have separate usage restrictions, so some embedded figures will not display; the GitHub-readable `.browse/` copy shows a \"figure not included\" placeholder in their place. "
-            "Do not add the full media library to ordinary Git history without a deliberate decision; use a separately permissioned archive or a Git LFS migration if complete portable media becomes necessary."
+            "The remaining image libraries stay outside Git because they are large and may have separate usage restrictions, so some embedded figures will not display. "
+            "The GitHub-readable `.browse/` copy shows a \"figure not included\" placeholder in their place."
         )
     return MEDIA_IGNORED_TEXT
 

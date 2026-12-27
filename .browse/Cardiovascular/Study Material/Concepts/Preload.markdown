@@ -117,13 +117,13 @@ C 82). Everything C8 lists as a factor regulating VR is therefore a **preload le
 The bridge is $VR = (MSFP - RAP)/RVR$ feeding [Starling's law](Frank-Starling%20Law%20of%20the%20Heart.markdown).
 
 
-*(figure not included in the shared copy: PV Loop Increased Preload.webp)*
+<img src="../../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Preload.webp" alt="PV Loop Increased Preload">
 *Increased preload widens the loop (↑EDV, ↑SV)*
 
-*(figure not included in the shared copy: PV Loop Decreased Preload.webp)*
+<img src="../../../../Cardiovascular/Other/Media/PV%20Loop%20Decreased%20Preload.webp" alt="PV Loop Decreased Preload">
 *Decreased preload on the PV loop — ↓SV as the primary change.*
 
-*(figure not included in the shared copy: PV Loop Increased Preload copy.webp)*
+<img src="../../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Preload%20copy.webp" alt="PV Loop Increased Preload copy">
 *Increased preload on the PV loop, with primary vs. secondary changes labeled.*
 
 ## Retrieval prompts

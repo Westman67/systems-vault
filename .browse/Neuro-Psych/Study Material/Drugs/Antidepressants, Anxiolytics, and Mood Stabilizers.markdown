@@ -14,7 +14,7 @@
 
 ## 1. Antidepressants comparator (`NP1.10`, `NP2.25`, `NP2.27`)
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Neuro-Psych/Other/Media/Antidepressant-MoA.webp" width="740" alt="Antidepressant-MoA">
 
 | Class & drugs | Primary mechanism | Signature adverse effects & contraindications | High-yield clinical niche / pearl |
 |---|---|---|---|

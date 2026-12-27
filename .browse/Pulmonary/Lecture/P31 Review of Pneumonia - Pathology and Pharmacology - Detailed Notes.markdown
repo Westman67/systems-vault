@@ -144,6 +144,32 @@ flowchart TD
 | Fungus | endemic fungi | broader group/common label | Comparator | Broad atypical-pneumonia category. | RLS p. 40 |
 | Fungus | *Pneumocystis jirovecii* | species | Comparator | Opportunistic atypical/interstitial pneumonia. | RLS p. 40 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P31/Left-sided%20pneumonia%20with%20parapneumonic%20effusion%20-%20RLS%20p4.webp" width="720" alt="Left-sided pneumonia with parapneumonic effusion - RLS p4">
+> *P31 RLS, PDF p. 4 · Left-sided pneumonia with parapneumonic effusion*
+>
+> <img src="../../../Pulmonary/Other/Media/P31/Loculated%20parapneumonic%20effusion%20on%20CT%20-%20RLS%20p5.webp" width="720" alt="Loculated parapneumonic effusion on CT - RLS p5">
+> *P31 RLS, PDF p. 5 · Loculated parapneumonic effusion on CT*
+>
+> <img src="../../../Pulmonary/Other/Media/P31/Red%20hepatization%20of%20lobar%20pneumonia%20-%20RLS%20p18.webp" width="720" alt="Red hepatization of lobar pneumonia - RLS p18">
+> *P31 RLS, PDF p. 18 · Red hepatization of lobar pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P31/Atypical%20or%20viral%20interstitial%20pneumonia%20-%20RLS%20p21.webp" width="720" alt="Atypical or viral interstitial pneumonia - RLS p21">
+> *P31 RLS, PDF p. 21 · Atypical or viral interstitial pneumonia*
+>
+> <img src="../../../Pulmonary/Other/Media/P31/Air%20bronchograms%20within%20consolidation%20-%20RLS%20p50.webp" width="720" alt="Air bronchograms within consolidation - RLS p50">
+> *P31 RLS, PDF p. 50 · Air bronchograms within consolidation*
+>
+> <img src="../../../Pulmonary/Other/Media/P31/Pulmonary%20abscess%20with%20cavitation%20and%20air-fluid%20level%20-%20RLS%20p70.webp" width="720" alt="Pulmonary abscess with cavitation and air-fluid level - RLS p70">
+> *P31 RLS, PDF p. 70 · Pulmonary abscess with cavitation and air-fluid level*
+>
+> <img src="../../../Pulmonary/Other/Media/P31/Loculated%20parapneumonic%20effusion%20-%20RLS%20p80.webp" width="720" alt="Loculated parapneumonic effusion - RLS p80">
+> *P31 RLS, PDF p. 80 · Loculated parapneumonic effusion*
+
 ## Emphasized Exam Content
 - **P31-EMPH-01:** Diagnose pneumonia from a compatible clinical syndrome plus imaging; cultures and fever are not required.
 - **P31-EMPH-02:** The treatment “crux” is severity/site, pneumonia type, and patient-specific resistant-pathogen/immune risk.

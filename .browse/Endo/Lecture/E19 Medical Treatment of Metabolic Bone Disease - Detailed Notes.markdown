@@ -73,7 +73,7 @@
     - The phases are resting, activation, resorption, reversal, formation, mineralization, and rest, and the lecturer says memorizing the stages is not required and that no discussion question will use the diagram
     - Resorption is relatively quick and replacement is slow, so bone is a metabolically active tissue despite its rigid appearance
 
-<img src="../../../Endo/Other/Media/E14%20-%20Physiology%20of%20the%20Parathyroid%20Glands%2C%20Calcium%2C%20Vit.%20D/Bone%20Remodeling%20Cycle%20-%20Diagram.webp" width="520" alt="Bone Remodeling Cycle - Diagram">
+<img src="../../../Endo/Other/Media/E19%20-%20Medical%20Treatment%20of%20Metabolic%20Bone%20Disease/Bone%20Remodeling%20Cycle%20-%20Diagram.webp" width="520" alt="Bone Remodeling Cycle - Diagram">
 
 *Lecture Slides Photos, E19 · Bone remodeling cycle from resorption through reversal to formation and mineralization with RANKL, OPG, and denosumab sites, RLS p. 8*
 
@@ -127,7 +127,7 @@
     - Pamidronate and alendronate differ from etidronate by nitrogen-containing side chains, and alendronate was an important step because it could be given orally
     - Osteomalacia is defective mineralization of osteoid, while osteoporosis is reduced bone quantity
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E19%20-%20Medical%20Treatment%20of%20Metabolic%20Bone%20Disease/Bisphosphonate%20Structures%20-%20Diagram.webp" width="420" alt="Bisphosphonate Structures - Diagram">
 
 *Lecture Slides Photos, E19 · Structures of pyrophosphoric acid, etidronate, pamidronate, and alendronate, RLS p. 12*
 
@@ -185,11 +185,11 @@
 - The prevalence graph shows ONJ rising with duration of oral bisphosphonate use, especially after about 4 years
     - Read approximately from the graph, prevalence is near 0% at 1 to 1.9 years, about 0.05% at 2 to 3.9 years, and about 0.2% at 4 or more years
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E19%20-%20Medical%20Treatment%20of%20Metabolic%20Bone%20Disease/Osteonecrosis%20of%20the%20Jaw%20-%20Clinical%20Photo.webp" width="420" alt="Osteonecrosis of the Jaw - Clinical Photo">
 
 *Lecture Slides Photos, E19 · Osteonecrosis of the jaw near a tooth extraction site in a patient on a bisphosphonate, RLS p. 14*
 
-*(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E19%20-%20Medical%20Treatment%20of%20Metabolic%20Bone%20Disease/ONJ%20Prevalence%20by%20Oral%20Bisphosphonate%20Duration%20-%20Diagram.webp" width="300" alt="ONJ Prevalence by Oral Bisphosphonate Duration - Diagram">
 
 *Lecture Slides Photos, E19 · Prevalence of osteonecrosis of the jaw by duration of oral bisphosphonate use, RLS p. 22*
 

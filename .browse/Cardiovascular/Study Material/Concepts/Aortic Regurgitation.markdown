@@ -43,12 +43,12 @@ during diastole. Murmur: **diastolic**, decrescendo.
 
 **First Aid:** pp. 293, 296
 
-*(figure not included in the shared copy: cycle-aortic-regurgitation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/cycle-aortic-regurgitation.webp" alt="cycle-aortic-regurgitation">
 *Aortic regurgitation — the aortic and LV pressure traces, with the diastolic murmur.*
 
-*(figure not included in the shared copy: Aortic Regurgitation BP Time Graph.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Aortic%20Regurgitation%20BP%20Time%20Graph.webp" alt="Aortic Regurgitation BP Time Graph">
 
-*(figure not included in the shared copy: Aortic Regurgitation BP Time Graph vs Normal.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Aortic%20Regurgitation%20BP%20Time%20Graph%20vs%20Normal.webp" alt="Aortic Regurgitation BP Time Graph vs Normal">
 *Same tracing set beside the normal cycle — the diastolic aorta-to-LV pressure gap (the regurgitant driving pressure) is visible only in the comparison.*
 *Aortic regurgitation pressure trace — wide pulse pressure, low diastolic pressure.*
 
@@ -71,7 +71,7 @@ aortic regurgitation is louder on **expiration**, pulmonic regurgitation on **in
 ### The chronic time course, in one diagram
 
 
-*(figure not included in the shared copy: Coronary perfusion in severe aortic regurgitation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Coronary%20perfusion%20in%20severe%20aortic%20regurgitation.webp" alt="Coronary perfusion in severe aortic regurgitation">
 *Why severe AR causes angina despite normal coronaries — the low aortic diastolic pressure collapses the coronary perfusion pressure (aortic − LV diastolic pressure), worse still with bradycardia's longer diastole.*
 Chronic AR splits into an early **compensated** phase and a later **decompensated** phase: the
 regurgitant volume raises LV end-diastolic volume, driving **eccentric hypertrophy** — initially a
@@ -79,7 +79,7 @@ compensatory **↑stroke volume** (via Frank-Starling) that produces the widened
 hyperdynamic circulation, but which over time gives way to **LV dysfunction and heart failure** as
 the chronically volume-overloaded ventricle decompensates.
 
-*(figure not included in the shared copy: Pathophysiology of chronic aortic regurgitation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Pathophysiology%20of%20chronic%20aortic%20regurgitation.webp" alt="Pathophysiology of chronic aortic regurgitation">
 *Pathophysiology of chronic aortic regurgitation — from ↑LVEDV and eccentric hypertrophy through
 compensated widened pulse pressure to eventual LV dysfunction and heart failure.*
 
@@ -97,7 +97,7 @@ histologically often **myxoid/myxomatous degeneration** (glycosaminoglycan/prote
 the spongiosa, sometimes the fibrosa). Endocarditis-driven AR instead shows direct infectious tissue
 destruction, not myxomatous change.
 
-*(figure not included in the shared copy: path-c28-ar-dilated-root-gross.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-c28-ar-dilated-root-gross.webp" alt="path-c28-ar-dilated-root-gross">
 *A dilated aortic root — leaflets pulled apart, unable to coapt centrally.*
 
 **Acute vs. chronic timing is the key pathophysiologic split:** acute AR (e.g. sudden endocarditis-
@@ -105,7 +105,7 @@ driven leaflet destruction) gives the non-compliant LV no time to adapt — imme
 medical/surgical emergency. Chronic AR allows **eccentric LV hypertrophy** to compensate for the
 rising volume load.
 
-*(figure not included in the shared copy: path-c28-ar-pathophysiology-eccentric-lvh.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-c28-ar-pathophysiology-eccentric-lvh.webp" alt="path-c28-ar-pathophysiology-eccentric-lvh">
 *Chronic AR — eccentric LV hypertrophy and dilation compensating for chronic volume overload.*
 
 **Why wide pulse pressure threatens the coronaries specifically:** since coronary perfusion occurs
@@ -124,7 +124,7 @@ discussion and the Austin Flint murmur mechanism.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pathophysiology%20of%20chronic%20aortic%20regurgitation.webp" width="900" alt="Pathophysiology of chronic aortic regurgitation">
 *Pathophysiology of chronic aortic regurgitation.*
 
 ## Retrieval prompts

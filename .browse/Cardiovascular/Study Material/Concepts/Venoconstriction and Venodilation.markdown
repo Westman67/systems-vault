@@ -86,10 +86,10 @@ activity acts on venous capacitance far more strongly than on arterial — venom
 [MSFP](Mean%20Circulatory%20Pressure.markdown) much more than arteriolar tone does.
 
 
-*(figure not included in the shared copy: CV Function Curve Exercise or Upward-Shift.webp)*
+<img src="../../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Exercise%20or%20Upward-Shift.webp" alt="CV Function Curve Exercise or Upward-Shift">
 *Venoconstriction shifts the venous return curve up (↑MSFP).*
 
-*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
+<img src="../../../../Cardiovascular/Other/Media/CV%20Function%20Curve%20Decreasing%20Venous%20Return.webp" alt="CV Function Curve Decreasing Venous Return">
 *Venodilation shifts the venous return curve down (↓MSFP).*
 
 ## Appears in

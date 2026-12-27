@@ -79,10 +79,10 @@ The **internal jugular venous pulse** is the gold-standard bedside estimate of R
 [Jugular Venous Pulse](Jugular%20Venous%20Pulse.markdown) (off Dr. Sun's exam).
 
 
-*(figure not included in the shared copy: hemo-pressure-profile.webp)*
+<img src="../../../../Cardiovascular/Other/Media/hemo-pressure-profile.webp" alt="hemo-pressure-profile">
 *The pressure profile along the vascular tree, with CVP at the right-atrial end.*
 
-*(figure not included in the shared copy: Estimating CVP.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Estimating%20CVP.webp" alt="Estimating CVP">
 *Bedside CVP estimation from the JVP height above the sternal angle, plus 5 cm.*
 
 ## Retrieval prompts

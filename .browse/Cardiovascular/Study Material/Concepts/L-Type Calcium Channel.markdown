@@ -25,7 +25,7 @@ only one SR release channel**.
 > nifedipine and the rest of the dihydropyridine/non-dihydropyridine class) are covered
 > pharmacologically in [Calcium Channel Blockers](../Drugs/Calcium%20Channel%20Blockers.markdown).
 
-*(figure not included in the shared copy: Calcium Channel Blockers MoA.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Calcium%20Channel%20Blockers%20MoA.webp" alt="Calcium Channel Blockers MoA">
 *Calcium-channel-blocker mechanism of action*
 
 ## Appears in

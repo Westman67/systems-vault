@@ -30,7 +30,7 @@ The same compensation that temporarily maintains pressure and perfusion therefor
 failure when sustained. This explains why long-term treatment often blocks a response that was
 initially helpful.
 
-*(figure not included in the shared copy: Heart Failure CV Fucntion.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20Failure%20CV%20Fucntion.webp" alt="Heart Failure CV Fucntion">
 *As cardiac function declines, adequate output requires progressively higher filling pressure.*
 
 ## Master synthesis — identify the dominant problem before choosing the lever
@@ -57,10 +57,10 @@ initially helpful.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Left-sided%20heart%20failure.webp" width="900" alt="Left-sided heart failure">
 *Supplemental Cardio Picture — Left-sided heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Measurement%20of%20pulmonary%20capillary%20wedge%20pressure%20%28PCWP%29%20during%20right%20heart%20catheterization.webp" width="900" alt="Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization">
 *Supplemental Cardio Picture — Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.*
 
 ## From compensatory mechanism to therapeutic interruption
@@ -73,7 +73,7 @@ initially helpful.
 | **Hypertrophy/remodeling** | Initially normalizes wall stress or preserves ejection | Stiffness, fibrosis, ischemia, lusitropic failure or progressive dilation | RAAS/SNS blockade and the C22 disease-modifying regimen | Slower progression rather than immediate inotropic rescue |
 | **Natriuretic-peptide release** | Opposes volume/pressure overload through cGMP, vasodilation and natriuresis | Endogenous response may be insufficient; recombinant BNP lacked survival benefit in C22 | Neprilysin inhibition within ARNI prolongs endogenous peptide action | ↑natriuretic-peptide signaling plus AT₁ blockade |
 
-*(figure not included in the shared copy: c22-beta-blockade-remodeling.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c22-beta-blockade-remodeling.webp" alt="c22-beta-blockade-remodeling">
 *The chronic beta-blocker paradox: blocking excessive stimulation preserves rather than simply suppresses long-term function.*
 
 ## Drug effects by physiologic axis
@@ -113,10 +113,10 @@ dose, timing, or patient state.
 > HFmrEF **41–49%**, and HFpEF **≥50%**. These are different source frameworks, not numbers to
 > average or silently normalize.
 
-*(figure not included in the shared copy: path-hf-systolic-pvloop.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-hf-systolic-pvloop.webp" alt="path-hf-systolic-pvloop">
 *HFrEF: reduced contractility shifts the end-systolic relation and increases residual volume.*
 
-*(figure not included in the shared copy: path-hf-diastolic-pvloop.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-hf-diastolic-pvloop.webp" alt="path-hf-diastolic-pvloop">
 *HFpEF: reduced compliance raises diastolic pressure at a given volume.*
 
 > [!NOTE]
@@ -124,10 +124,10 @@ dose, timing, or patient state.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Indications%20for%20cardiac%20resynchronization%20therapy%20in%20patients%20with%20heart%20failure.webp" width="900" alt="Indications for cardiac resynchronization therapy in patients with heart failure">
 *Supplemental Cardio Picture — Indications for cardiac resynchronization therapy in patients with heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Indications%20for%20implantable%20cardioverter-defibrillator%20placement.webp" width="900" alt="Indications for implantable cardioverter-defibrillator placement">
 *Supplemental Cardio Picture — Indications for implantable cardioverter-defibrillator placement.*
 
 ## Common confusions and exceptions
@@ -155,34 +155,34 @@ dose, timing, or patient state.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20Failure%20Treatment%20Pathway.webp" width="900" alt="Heart Failure Treatment Pathway">
 *Acute-to-chronic heart-failure treatment pathway.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Heart%20Failure%20BNP.webp" width="900" alt="Heart Failure BNP">
 *Natriuretic peptides versus RAAS in heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Starling%20Curves.webp" width="900" alt="Starling Curves">
 *Starling-curve shifts with contractility and failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Stress%20response.webp" width="900" alt="Stress response">
 *Neurohormonal compensation and remodeling loop.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/ACC%3AAHA%20stages%20of%20heart%20failure.webp" width="900" alt="ACC:AHA stages of heart failure">
 *Course-aligned supplemental visual — ACC:AHA stages of heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Initial%20pharmacotherapy%20for%20HErEF.webp" width="900" alt="Initial pharmacotherapy for HErEF">
 *Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanism%20of%20action-%20drugs%20used%20in%20heart%20failure%20.webp" width="900" alt="Mechanism of action- drugs used in heart failure ">
 *Course-aligned supplemental visual — Mechanism of action- drugs used in heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/NYHA%20functional%20classification.webp" width="900" alt="NYHA functional classification">
 *Course-aligned supplemental visual — NYHA functional classification.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pathophysiology%20of%20heart%20failure.webp" width="900" alt="Pathophysiology of heart failure">
 *Course-aligned supplemental visual — Pathophysiology of heart failure.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pressure-volume%20loops%20of%20the%20left%20ventricle%20in%20systolic%20and%20diastolic%20dysfunction.webp" width="900" alt="Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction">
 *Course-aligned supplemental visual — Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.*
 
 ## Retrieval prompts

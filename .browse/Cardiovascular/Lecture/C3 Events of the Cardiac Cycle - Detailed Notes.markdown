@@ -102,12 +102,12 @@ and every phase below is a consequence of which side of a valve currently has th
   **electrical insulator between atria and ventricles**, so the impulse can only reach the ventricles
   through the AV node — the conduction pathway established in [C2-4](../Study%20Material/Concepts/Cardiac%20Conduction%20System.markdown).
 
-*(figure not included in the shared copy: Conducting System of the Heart.webp)*
+<img src="../../../Cardiovascular/Other/Media/Conducting%20System%20of%20the%20Heart.webp" alt="Conducting System of the Heart">
 *SA → AV → His → bundles → Purkinje*
 
 See [Cardiac Valves](../Study%20Material/Concepts/Cardiac%20Valves.markdown) and [Chordae Tendineae and Papillary Muscles](../Study%20Material/Concepts/Chordae%20Tendineae%20and%20Papillary%20Muscles.markdown).
 
-*(figure not included in the shared copy: Cardiac Auscultation.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Auscultation.webp" alt="Cardiac Auscultation">
 *Auscultation areas and murmur timing, mapped to the valves that produce them.*
 
 ---
@@ -159,10 +159,10 @@ From slide 8, worked on the ventricular-volume trace:
 - **[Cardiac output (CO)](../Study%20Material/Concepts/Cardiac%20Output.markdown)** — total volume ejected per minute.
   **CO = HR × SV** = 85 mL × 75 bpm = **6,375 mL/min**
 
-*(figure not included in the shared copy: Cardiac Output.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Output.webp" alt="Cardiac Output">
 *Determinants of cardiac output*
 
-*(figure not included in the shared copy: PV Loop Normal.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Normal.webp" alt="PV Loop Normal">
 *SV = EDV − ESV, read directly off the normal pressure-volume loop.*
 
 The handout works the same three quantities off the dog recording (**LVEDV ≈ 41 mL, LVESV ≈ 20 mL,
@@ -178,7 +178,7 @@ aortic pressure**; **aortic blood flow**; **LV volume**; **heart sounds**; the *
 the **ECG**. The lecturer's typed block under slide 6 gives the whole loop in one pass; what follows
 expands it.
 
-*(figure not included in the shared copy: Extra Heart Sounds.webp)*
+<img src="../../../Cardiovascular/Other/Media/Extra%20Heart%20Sounds.webp" alt="Extra Heart Sounds">
 *S3 and S4 — features and associated disorders.*
 
 #### Filling — mitral valve opens
@@ -210,7 +210,7 @@ expands it.
 - The volume held at this moment is the **[LV end-diastolic volume (LVEDV)](../Study%20Material/Concepts/Preload.markdown)** — the preload for
   this beat.
 
-*(figure not included in the shared copy: PV Loop Increased Preload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Preload.webp" alt="PV Loop Increased Preload">
 *Increased preload widens the loop (↑EDV, ↑SV)*
 
 #### Ejection — aortic valve opens
@@ -228,13 +228,13 @@ expands it.
 - **LAP rises during ejection** because blood keeps returning from the lungs into an atrium whose exit is
   shut — this is the **v wave**.
 
-*(figure not included in the shared copy: Aortic Stenosis BP Time Graph.webp)*
+<img src="../../../Cardiovascular/Other/Media/Aortic%20Stenosis%20BP%20Time%20Graph.webp" alt="Aortic Stenosis BP Time Graph">
 *Aortic stenosis — the LV-aortic systolic pressure gradient.*
 
-*(figure not included in the shared copy: PV Loop Aortic Stenosis.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Aortic%20Stenosis.webp" alt="PV Loop Aortic Stenosis">
 *Pressure-overload loop*
 
-*(figure not included in the shared copy: Cardiac Pressure Curve-Aortic Stenosis.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Pressure%20Curve-Aortic%20Stenosis.webp" alt="Cardiac Pressure Curve-Aortic Stenosis">
 *LV–aortic systolic pressure gradient*
 
 #### Isovolumic relaxation — aortic valve closes, S2
@@ -250,7 +250,7 @@ expands it.
   **elastic recoil** of the aorta and large elastic arteries props the pressure up.
 - When LVP finally drops below LAP, the mitral valve reopens and the cycle repeats.
 
-*(figure not included in the shared copy: Cardiac Pressure Curve-Normal.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Pressure%20Curve-Normal.webp" alt="Cardiac Pressure Curve-Normal">
 *The normal aortic pressure tracing, showing the dicrotic notch at aortic-valve closure.*
 
 ---
@@ -260,10 +260,10 @@ expands it.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Complete%20Wiggers.webp" width="900" alt="Complete Wiggers">
 *Supplemental Cardio Pictures — Complete supplemental Wiggers diagram integrating mechanical, electrical, and acoustic events.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20chamber%20pressures.webp" width="900" alt="Cardiac chamber pressures">
 *Supplemental Cardio Pictures — Relative chamber and great-vessel pressures across the cardiac cycle.*
 
 ### 6. Heart sounds
@@ -281,10 +281,10 @@ paper bag** — not the pop when it bursts.
 
 See [Heart Sounds](../Study%20Material/Concepts/Heart%20Sounds.markdown).
 
-*(figure not included in the shared copy: Pathologic S2 Splitting.webp)*
+<img src="../../../Cardiovascular/Other/Media/Pathologic%20S2%20Splitting.webp" alt="Pathologic S2 Splitting">
 *Patterns of S2 splitting*
 
-*(figure not included in the shared copy: S3.webp)*
+<img src="../../../Cardiovascular/Other/Media/S3.webp" alt="S3">
 *The S3 gallop (early diastolic)*
 
 ---
@@ -314,10 +314,10 @@ basal portions of the heart. Best thought of as **a marker of the onset of ventr
 > circulation, the pressure downstream of the wedged catheter tracks **LAP**. This is the
 > **[pulmonary wedge pressure](../Study%20Material/Concepts/Pulmonary%20Capillary%20Wedge%20Pressure.markdown)**.
 
-*(figure not included in the shared copy: Cardiac Pressure Curve-Mitral Stenosis.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Pressure%20Curve-Mitral%20Stenosis.webp" alt="Cardiac Pressure Curve-Mitral Stenosis">
 *The LA–LV diastolic pressure gradient — PCWP is a catheter estimate of left atrial pressure.*
 
-*(figure not included in the shared copy: Pulmonary artery Catheter Waveform.webp)*
+<img src="../../../Cardiovascular/Other/Media/Pulmonary%20artery%20Catheter%20Waveform.webp" alt="Pulmonary artery Catheter Waveform">
 *Right heart catheter waveforms, including the wedge (PCWP) tracing.*
 
 ---
@@ -377,7 +377,7 @@ Murmurs are turbulence made audible — see [Heart Murmurs](../Study%20Material/
 - **Primary physiological consequence: high ventricular [afterload](../Study%20Material/Concepts/Afterload.markdown)** from restriction of the
   outflow tract — an increased *pressure* workload on the LV.
 
-*(figure not included in the shared copy: PV Loop Decreased Afterload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Decreased%20Afterload.webp" alt="PV Loop Decreased Afterload">
 *Decreased afterload (↓ESV, ↑SV)*
 
 #### [Aortic regurgitation](../Study%20Material/Concepts/Aortic%20Regurgitation.markdown) (insufficiency) — diastolic murmur
@@ -394,7 +394,7 @@ Murmurs are turbulence made audible — see [Heart Murmurs](../Study%20Material/
 - **Consequences:** reduced forward flow to the tissues (if severe) and an increased **volume** workload
   on the LV.
 
-*(figure not included in the shared copy: Aortic Regurgitation BP Time Graph.webp)*
+<img src="../../../Cardiovascular/Other/Media/Aortic%20Regurgitation%20BP%20Time%20Graph.webp" alt="Aortic Regurgitation BP Time Graph">
 *Aortic regurgitation — wide pulse pressure, low diastolic pressure.*
 
 #### [Mitral stenosis](../Study%20Material/Concepts/Mitral%20Stenosis.markdown) — diastolic murmur
@@ -408,7 +408,7 @@ Murmurs are turbulence made audible — see [Heart Murmurs](../Study%20Material/
 - **Consequences:** elevated LA pressure is **reflected back into the pulmonary bed** → **pulmonary
   congestion and shortness of breath**; if high enough, **pulmonary edema** and impaired gas exchange.
 
-*(figure not included in the shared copy: Mitral Stenosis BP Time Graph.webp)*
+<img src="../../../Cardiovascular/Other/Media/Mitral%20Stenosis%20BP%20Time%20Graph.webp" alt="Mitral Stenosis BP Time Graph">
 *Mitral stenosis — the persistent LA-LV diastolic gradient.*
 
 #### [Mitral regurgitation](../Study%20Material/Concepts/Mitral%20Regurgitation.markdown) (insufficiency) — systolic murmur
@@ -422,7 +422,7 @@ Murmurs are turbulence made audible — see [Heart Murmurs](../Study%20Material/
   **volume** workload rises; the elevated LA pressure also produces **pulmonary effects with shortness of
   breath**.
 
-*(figure not included in the shared copy: Mitral Insufficency BP Time Graph.webp)*
+<img src="../../../Cardiovascular/Other/Media/Mitral%20Insufficency%20BP%20Time%20Graph.webp" alt="Mitral Insufficency BP Time Graph">
 *Mitral regurgitation — the systolic V wave.*
 
 > [!TIP]
@@ -616,10 +616,10 @@ For [MR/TR](../Study%20Material/Concepts/Mitral%20Regurgitation.markdown): **hol
   [Mitral Regurgitation](../Study%20Material/Concepts/Mitral%20Regurgitation.markdown) · [Mitral Valve Prolapse](../Study%20Material/Concepts/Mitral%20Valve%20Prolapse.markdown) · [Preload](../Study%20Material/Concepts/Preload.markdown) · [Afterload](../Study%20Material/Concepts/Afterload.markdown) ·
   [Electrocardiogram](../Study%20Material/Concepts/Electrocardiogram.markdown) · [Cardiac Conduction System](../Study%20Material/Concepts/Cardiac%20Conduction%20System.markdown) · [Ohms Law and Driving Force](../Study%20Material/Concepts/Ohms%20Law%20and%20Driving%20Force.markdown)
 
-*(figure not included in the shared copy: Normal EKG.webp)*
+<img src="../../../Cardiovascular/Other/Media/Normal%20EKG.webp" alt="Normal EKG">
 *A normal 12-lead EKG.*
 
-*(figure not included in the shared copy: The Cardiac Cycle.webp)*
+<img src="../../../Cardiovascular/Other/Media/The%20Cardiac%20Cycle.webp" alt="The Cardiac Cycle">
 *The integrated cardiac cycle — pressures, volumes, valves and sounds, including the isovolumic phases.*
 
 ---
@@ -627,19 +627,19 @@ For [MR/TR](../Study%20Material/Concepts/Mitral%20Regurgitation.markdown): **hol
 
 ---
 
-*(figure not included in the shared copy: PV Loop Increased Preload copy.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Preload%20copy.webp" alt="PV Loop Increased Preload copy">
 *Increased preload on the PV loop, primary vs. secondary changes.*
 
-*(figure not included in the shared copy: PV Loop Increased Contractibility.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Contractibility.webp" alt="PV Loop Increased Contractibility">
 *Increased contractility on the PV loop, primary vs. secondary changes.*
 
-*(figure not included in the shared copy: PV Loop Increased Afterload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Afterload.webp" alt="PV Loop Increased Afterload">
 *Increased afterload on the PV loop.*
 
-*(figure not included in the shared copy: PV Loop Decreased Preload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Decreased%20Preload.webp" alt="PV Loop Decreased Preload">
 *Decreased preload on the PV loop.*
 
-*(figure not included in the shared copy: PV Loop Decreased Contractility.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Decreased%20Contractility.webp" alt="PV Loop Decreased Contractility">
 *Decreased contractility on the PV loop.*
 
 ## Part 2 — Events of the Cardiac Cycle: the Pressure-Volume Loop
@@ -691,7 +691,7 @@ a loop.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pressure-volume%20loops%20and%20cardiac%20cycle.webp" width="900" alt="Pressure-volume loops and cardiac cycle">
 *Supplemental Cardio Pictures — Supplemental cardiac-cycle pressure-volume loop.*
 
 ### 2. Reading the corners
@@ -738,14 +738,14 @@ the loop: **LV end-diastolic volume (LVEDV)** and **LV end-diastolic pressure (L
 [length-tension relationship](../Study%20Material/Concepts/Length-Tension%20Relationship.markdown), **preload determines the force the LV will
 generate.**
 
-*(figure not included in the shared copy: PV Loop Increased Preload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Preload.webp" alt="PV Loop Increased Preload">
 *Increased preload widens the loop (↑EDV, ↑SV)*
 
 #### [Afterload](../Study%20Material/Concepts/Afterload.markdown) — segment DF
 Reflected in **the pressure the LV must develop during its ejection phase**, and **best measured as the
 average pressure during segment DF**.
 
-*(figure not included in the shared copy: PV Loop Decreased Afterload.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Decreased%20Afterload.webp" alt="PV Loop Decreased Afterload">
 *Decreased afterload (↓ESV, ↑SV)*
 
 The lecturer is precise about *when* the ventricle meets it: afterload is **first experienced at point D**,
@@ -765,7 +765,7 @@ open and end isovolumic contraction. The fibres may then shorten and ejection be
 **SV = end-diastolic volume − end-systolic volume** — the width of the loop. **EF = SV / LVEDV.**
 In the handout's example: LVEDV 140 mL, LVESV 70 mL, **SV = 70 mL, EF = 70/140 = 50%.**
 
-*(figure not included in the shared copy: PV Loop Normal.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Normal.webp" alt="PV Loop Normal">
 *SV = EDV − ESV, read directly off the normal pressure-volume loop.*
 
 > [!NOTE]
@@ -773,7 +773,7 @@ In the handout's example: LVEDV 140 mL, LVESV 70 mL, **SV = 70 mL, EF = 70/140 =
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Stroke%20volume%20%26%20ejection%20fraction.webp" width="900" alt="Stroke volume & ejection fraction">
 *Supplemental Cardio Pictures — How end-diastolic and end-systolic volumes determine stroke volume and ejection fraction.*
 
 #### [Stroke work](../Study%20Material/Concepts/Stroke%20Work.markdown) — the area inside the loop
@@ -843,7 +843,7 @@ As preload falls:
 >
 > This is exactly the figure the handout sets as "Question to Think About" #6.
 
-*(figure not included in the shared copy: PV Loop Increased Contractility .webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Increased%20Contractility%20.webp" alt="PV Loop Increased Contractility ">
 *Increased contractility steepens the ESPVR (↓ESV, ↑SV).*
 
 Conversely, raising preload (the handout's *Increased preload* panel, p. 12) → **↑SV, ↑SW**. The transcript
@@ -902,10 +902,10 @@ Worked examples given in the lecture:
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Systolic%20vs%20Diastolic.webp" width="900" alt="PV Systolic vs Diastolic">
 *Supplemental Cardio Pictures — Supplemental systolic-versus-diastolic pressure-volume comparison.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pressure-volume%20loops%20of%20the%20left%20ventricle%20in%20systolic%20and%20diastolic%20dysfunction.webp" width="900" alt="Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction">
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.*
 
 ### 8. Valve disease on the loop — aortic regurgitation
@@ -946,7 +946,7 @@ ejection. Consequently:
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Pressure-volume%20loops%20and%20valvular%20disease.webp" width="900" alt="Pressure-volume loops and valvular disease">
 *Supplemental Cardio Pictures — Supplemental valvular pressure-volume loop comparison.*
 
 ### Key numbers
@@ -1103,16 +1103,16 @@ See [Law of Laplace](../Study%20Material/Concepts/Law%20of%20Laplace.markdown) a
   [Isovolumic Contraction](../Study%20Material/Concepts/Isovolumic%20Contraction.markdown) · [Ventricular Ejection](../Study%20Material/Concepts/Ventricular%20Ejection.markdown) · [Isovolumic Relaxation](../Study%20Material/Concepts/Isovolumic%20Relaxation.markdown) ·
   [Aortic Regurgitation](../Study%20Material/Concepts/Aortic%20Regurgitation.markdown) · [Aortic Stenosis](../Study%20Material/Concepts/Aortic%20Stenosis.markdown)
 
-*(figure not included in the shared copy: Cardiac Output.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Output.webp" alt="Cardiac Output">
 *Determinants of cardiac output*
 
-*(figure not included in the shared copy: PV Loop Aortic Stenosis.webp)*
+<img src="../../../Cardiovascular/Other/Media/PV%20Loop%20Aortic%20Stenosis.webp" alt="PV Loop Aortic Stenosis">
 *Pressure-overload loop*
 
-*(figure not included in the shared copy: Cardiac Pressure Curve-Aortic Stenosis.webp)*
+<img src="../../../Cardiovascular/Other/Media/Cardiac%20Pressure%20Curve-Aortic%20Stenosis.webp" alt="Cardiac Pressure Curve-Aortic Stenosis">
 *LV–aortic systolic pressure gradient*
 
-*(figure not included in the shared copy: The Cardiac Cycle.webp)*
+<img src="../../../Cardiovascular/Other/Media/The%20Cardiac%20Cycle.webp" alt="The Cardiac Cycle">
 *The integrated cardiac cycle — pressures, volumes, valves and sounds, including the isovolumic phases.*
 
 ---

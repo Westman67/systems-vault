@@ -24,25 +24,25 @@ shortest RR during) quantifies **parasympathetic function** (e.g. diabetic auton
 
 Tests the [Baroreceptor Reflex](Baroreceptor%20Reflex.markdown); compare the tilt-table test for [Orthostatic Hypotension](Orthostatic%20Hypotension.markdown).
 
-*(figure not included in the shared copy: bp-valsalva-tilt.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-valsalva-tilt.webp" alt="bp-valsalva-tilt">
 *The Valsalva maneuver as a bedside probe of autonomic (parasympathetic) function.*
 
-*(figure not included in the shared copy: Valsalva 2.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Valsalva%202.webp" alt="Valsalva 2">
 *The four phases of the Valsalva maneuver and their physiological effects.*
 
-*(figure not included in the shared copy: Valsalva Actual.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Valsalva%20Actual.webp" alt="Valsalva Actual">
 *The Valsalva maneuver technique — breath-hold and strain against a closed glottis.*
 
-*(figure not included in the shared copy: Valsalva Key.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Valsalva%20Key.webp" alt="Valsalva Key">
 *MAP and HR across the maneuver — the overshoot and reflex bradycardia on release.*
 
-*(figure not included in the shared copy: Valsalva Manuever Hemodynamic.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Valsalva%20Manuever%20Hemodynamic.webp" alt="Valsalva Manuever Hemodynamic">
 *Blood pressure and heart rate hemodynamics staged across the four phases.*
 
-*(figure not included in the shared copy: Valsalva Recorded.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Valsalva%20Recorded.webp" alt="Valsalva Recorded">
 *The detailed mechanism: strain-phase pressor response, release-phase depressor response.*
 
-*(figure not included in the shared copy: Valvalva Phase 2.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Valvalva%20Phase%202.webp" alt="Valvalva Phase 2">
 *A concise phases I–IV summary of the aortic pressure and HR response.*
 
 ## In Clinical Cardiology (C13)

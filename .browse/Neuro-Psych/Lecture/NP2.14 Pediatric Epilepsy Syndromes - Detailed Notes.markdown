@@ -56,7 +56,7 @@ Pediatric epilepsy demonstrates both genetic heterogeneity (at least 7 genes—i
 
 ## 4. Pediatric ASM Mechanisms, Spectrum & Non-Drug Therapies
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Drug-MoA-at-synapses.webp" width="740" alt="Drug-MoA-at-synapses">
 
 *Presynaptic and postsynaptic ASM targets across excitatory glutamatergic and inhibitory GABAergic synapses.*
 

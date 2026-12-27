@@ -22,7 +22,7 @@ media directly.
 
 **First Aid:** p. 319 (syphilitic heart disease).
 
-*(figure not included in the shared copy: path-syphilitic-tree-bark.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-syphilitic-tree-bark.webp" alt="path-syphilitic-tree-bark">
 *Syphilitic aortitis — "tree-barking" of the intima from vasa vasorum obliteration and medial
 scarring.*
 

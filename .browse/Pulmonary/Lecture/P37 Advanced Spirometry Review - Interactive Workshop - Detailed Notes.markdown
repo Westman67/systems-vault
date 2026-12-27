@@ -128,7 +128,7 @@ flowchart LR
 
 <img src="../../../Pulmonary/Study%20Material/All%20Diagrams/34%20-%20P37%20Spirometry%20Quality%20and%20Pattern%20Interpretation%20Flow.webp" alt="34 - P37 Spirometry Quality and Pattern Interpretation Flow">
 
-*Rendered PNG: *(figure not included in the shared copy: Spirometry quality and pattern interpretation flow)**
+*Rendered PNG: [Spirometry quality and pattern interpretation flow](../../../Pulmonary/Study%20Material/Diagrams/Spirometry%20Quality%20and%20Pattern%20Interpretation%20Flow.webp)*
 
 ### Obstructive pattern
 

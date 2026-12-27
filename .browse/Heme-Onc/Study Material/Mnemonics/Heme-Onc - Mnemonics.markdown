@@ -11,7 +11,7 @@
 > Expansions are paraphrased and not independently fact-checked. Where a cue conflicts with your lecture notes, trust the lecture.
 > Reference files: `Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
 
-**119 entries.**
+**120 entries.**
 
 ## Hematology — GuruPrep
 
@@ -141,6 +141,12 @@
 | Bevacizumab | **Blood vessel** | VEGF inhibition. | (First Aid p.467, Hematology and oncology) |
 | Trastuzumab | **Trust HER** | HER2-targeted antibody. | (First Aid p.467, Hematology and oncology) |
 | Targeted inhibitors | **ALK, EGFR, som, RAF, cycl, PARP** | Drug target associations: alectinib/crizotinib, erlotinib, bortezomib, vemurafenib, palbociclib, olaparib. | (First Aid p.468, Hematology and oncology) |
+
+## Hematology — First Aid CPR & Cases
+
+| Topic | Cue | Meaning | Source |
+|---|---|---|---|
+| Warfarin coagulation monitoring | **WEPT** | Warfarin affects the Extrinsic pathway, increasing PT (monitored via PT/INR). | (FA Cases HO p.113) |
 
 - See also
   - [Vault - Mnemonics - General Topics](../../../Other/Mnemonics/Vault%20-%20Mnemonics%20-%20General%20Topics.markdown) for biochemistry, pharmacology, GI, musculoskeletal, pathology and public-health mnemonics that

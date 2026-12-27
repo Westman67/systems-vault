@@ -33,10 +33,10 @@
 
 Embryologically, the mesencephalon forms midbrain, metencephalon forms pons and cerebellum, and myelencephalon forms medulla. A plane through the cerebral aqueduct separates the dorsal **tectum** (pineal, superior [vision] and inferior [hearing] colliculi) from the **tegmentum**; ventrally, the crus cerebri -> basis pontis -> medullary pyramids carry the descending corticospinal tract (CST, decussating in caudal medulla). Dorsally run ascending medial lemniscus (decussates caudal medulla), spinothalamic tract (already crossed in cord), MLF, autonomic fibers, red nucleus, substantia nigra, and cranial nerve nuclei.
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/BC-Rule-of-4.webp" width="740" alt="BC-Rule-of-4">
 *Bootcamp Rule of 4s summary: cranial nerve levels, 4 medial "M" structures, 4 lateral "S" structures, medial vs lateral arterial territories, and CN V / CN VIII localization caveats.*
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Ventral-CN.webp" width="740" alt="Ventral-CN">
 *Inferior (ventral) view of cranial nerve exits across midbrain, pons, and medulla (Bootcamp.com).*
 
 - Rule of 4s & exceptions: CN I–II bypass brainstem; III–IV = midbrain; V–VIII = pons; IX–XII = medulla (CN XI spinal accessory originates in medulla). **Spinal trigeminal nucleus (CN V)** descends to upper C-spine, allowing medullary or C-spine lesions to cause ipsilateral facial pain/temp loss. **CN IV** is the sole dorsally decussating cranial nerve; CN XII lesions deviate the tongue ipsilaterally ("licks the wound").
@@ -47,10 +47,10 @@ Embryologically, the mesencephalon forms midbrain, metencephalon forms pons and 
 
 ### Midbrain, Pontine & Medullary Syndromes
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Anatomy-of-the-midbrain.webp" width="740" alt="Anatomy-of-the-midbrain">
 *Transverse midbrain sections at the superior colliculus (CN III, Edinger-Westphal, red nucleus, crus cerebri) and inferior colliculus (dorsal trochlear decussation, SCP decussation) (Bootcamp.com).*
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../Neuro-Psych/Other/Media/Brainstem-blood-supply.webp" width="740" alt="Brainstem-blood-supply">
 *Brainstem arterial territories: PCA (midbrain), basilar perforators (medial pons) vs AICA (lateral pons), and ASA (medial medulla) vs PICA (lateral medulla) (Bootcamp.com).*
 
 | Syndrome & Level | Artery / Etiology | Damaged Structures | Hallmark Clinical Triad / Deficit Pattern |
@@ -144,6 +144,7 @@ Visible light (300–800 nm) traverses cornea -> iris/pupil -> lens -> vitreous 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
 
 - **Rule of 4s;** **factors of 12 except 1 and 2** (Brainstem): 4 CN above pons (I–IV), 4 in pons region (V–VIII), 4 medulla region (IX–XII); medial nuclei III, IV, VI, XII. *(First Aid p.537, Neurology and special senses)*
+- **PAM** (Horner syndrome triad): Ptosis, Anhidrosis, Miosis (oculosympathetic pathway disruption). *(FA Cases Neuro p.41)*
 
 ## Navigation
 

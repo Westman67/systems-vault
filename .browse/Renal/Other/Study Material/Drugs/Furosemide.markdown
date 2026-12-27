@@ -42,7 +42,7 @@ flowchart LR
 
 *Schematic · consequences of NKCC2 blockade*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R16%20RLS%20p22.webp" width="560" alt="R16 RLS p22">
 
 *RLS p. 22, R16 · Ion transport across the thick ascending limb cell (Katzung)*
 

@@ -35,7 +35,7 @@
 - The kidney reclaims the much larger filtered bicarbonate load shown as **140 L/day × 24 mEq/L = 3,360 mEq/day**, then regenerates the roughly 1 mmol/kg/day consumed by fixed acid
 - Reclamation prevents loss of existing base · generation of **new** base requires net acid excretion. (RLS pp. 5–6 · annotated slides pp. 10–11 · transcript pp. 2–3)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R30/R30%20RLS%20p03.webp" width="680" alt="R30 RLS p03">
 
 ## From filtered bicarbonate to new bicarbonate
 
@@ -49,14 +49,14 @@
 
 *Lecture Slides Photos, R30 · Proximal bicarbonate reclamation schematic*
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R30/R30%20RLS%20p12.webp" width="680" alt="R30 RLS p12">
 
 - In distal α-intercalated cells, H⁺-ATPase and H⁺/K⁺-ATPase secrete H⁺ while basolateral Cl⁻/HCO₃⁻ exchange returns newly formed bicarbonate to blood
 - Unbuffered, “naked” H⁺ elimination is constrained by the urine's minimum pH, illustrated near **4.2**, and contributes **<15 mmol/day**
 - Binding secreted H⁺ to filtered phosphate produces **titratable acid**, roughly **20–30 mmol/day**, limited by phosphate delivery
 - HPO₄²⁻ takes H⁺ to become H₂PO₄⁻ in urine · the paired intracellular bicarbonate returns to blood. (RLS pp. 9–17 · annotated slides pp. 14–21 · transcript pp. 3–5)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R30/R30%20RLS%20p20.webp" width="680" alt="R30 RLS p20">
 
 - The most adjustable route is **NH₄⁺**
 - Proximal-tubule glutamine metabolism via glutaminase yields ammonium and new bicarbonate · the teaching diagram shows **two NH₄⁺ and two HCO₃⁻ per glutamine** through glutamate/α-ketoglutarate intermediates
@@ -69,7 +69,7 @@
 
 *Lecture Slides Photos, R30 · Proximal ammonium generation from glutamine*
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R30/R30%20RLS%20p18.webp" width="680" alt="R30 RLS p18">
 
 - The slide's **net acid excretion** equation is **titratable acid + urinary NH₄⁺ − urinary HCO₃⁻**
 - The small free-H⁺ term is conventionally omitted
@@ -77,7 +77,7 @@
 - Principal-cell ENaC-mediated Na⁺ uptake leaves a negative tubular lumen that favors distal K⁺ and H⁺ secretion · aldosterone promotes these processes
 - The lecturer's diagram labels “Principle Cell,” but the physiologic cell is the principal cell. (RLS pp. 23–27 · annotated slides pp. 28–32 · transcript pp. 7–9)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R30/R30%20RLS%20p22.webp" width="680" alt="R30 RLS p22">
 
 ## Interpret an acid–base panel in sequence
 
@@ -122,7 +122,7 @@
 | Type 1, distal | α-intercalated-cell pump defect or lumen-negative-voltage defect<br>classic pump failure often low K⁺, voltage variant may raise K⁺ | Cannot acidify urine appropriately despite systemic acidosis<br>RLS states persistently **>6.0**, workshop/annotated table **≥5.5**. UAG positive and NH₄⁺ reduced. ENaC blockade, poor distal Na⁺ delivery and toxins appear in voltage discussion | RLS pp. 39–40, 43<br>pre-lecture pp. 8–10<br>annotated slides pp. 44–49 |
 | Type 4 | Hyperkalemia with deficient renin/aldosterone effect<br>hyperK suppresses glutaminase/NH₃ | NH₄⁺ excretion falls, UAG positive<br>urine may still be **<5.5** because free H⁺ without NH₃ buffer can lower pH. Type 4 is not defined by alkaline urine | RLS pp. 41–43<br>pre-lecture pp. 10–11<br>annotated slides pp. 46–49 |
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R30/R30%20RLS%20p43.webp" width="680" alt="R30 RLS p43">
 
 - The slide discusses ENaC blockade by **amiloride** in the voltage-mediated setting · this is an example of a drug disrupting distal electrogenic sodium uptake, not synonymous with all classic distal pump defects
 - Hyporeninemic hypoaldosteronism, often in diabetes in this lecture, is the typical type-4 context. (RLS pp. 40–43 · annotated slides pp. 45–49 · transcript pp. 13–15)
@@ -142,7 +142,7 @@
 - Normally gastric HCl secretion is offset downstream by pancreatic HCO₃⁻ secretion
 - Vomiting removes H⁺ and interrupts that balance, retaining bicarbonate · early bicarbonaturia can drag Na⁺ into urine even while urinary Cl⁻ is low, and later volume depletion increases proximal HCO₃⁻ reabsorption. (RLS pp. 47–49 · annotated slides pp. 53–55 · transcript pp. 16–18)
 
-*(figure not included in the shared copy: 680)*
+<img src="../../../Renal/Other/Media/R30/R30%20RLS%20p47.webp" width="680" alt="R30 RLS p47">
 
 ## Conditions Mentioned
 
@@ -174,3 +174,18 @@
 ## Related
 
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**
+>
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **NAGMA workup cue:** in normal anion gap (hyperchloremic) metabolic acidosis, calculate the urinary anion gap (UAG) to estimate urinary NH4+ excretion and distinguish renal (RTA) from GI bicarbonate loss. *(FA CPR Renal p.101)*
+> - **Mixed acid-base trap:** if measured PaCO2 drops below the lower limit predicted by Winter's formula, an independent primary respiratory alkalosis is also present (classic in salicylate toxicity). *(FA Cases Renal p.45)*
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+
+- **MUDPILES** (High anion gap metabolic acidosis): Methanol, Uremia, Diabetic/alcoholic ketoacidosis, Propylene glycol/Paraldehyde (or Phenformin), Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates. *(FA CPR Renal p.100, FA Cases Renal p.45)*
+- **HARDASS** (Normal anion gap metabolic acidosis): Hyperalimentation, Addison disease, Renal tubular acidosis, Diarrhea, Acetazolamide, Spironolactone, Saline infusion. *(FA CPR Renal p.101, FA Cases Renal p.45)*

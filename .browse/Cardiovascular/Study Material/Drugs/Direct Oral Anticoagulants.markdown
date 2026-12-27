@@ -17,7 +17,7 @@ vitamin K-dependent factor maturation.
 The lecture emphasizes rapid direct action, no routine INR/aPTT titration, hemorrhage as the common
 toxicity, and renal/hepatic function as selection and dosing considerations.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/c23-professor-slide-17.webp" width="1400" alt="c23-professor-slide-17">
 *C23 — factor Xa inhibitors and reversal.*
 
 ## Retrieval prompts

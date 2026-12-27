@@ -165,15 +165,15 @@ flowchart TD
 
 *Lecture Slides Photos, R1 · Synthesis of ovarian progesterone in the luteal phase, RLS p. 25*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Estrogen%20synthesis%20-%20Diagram.webp" width="560" alt="Estrogen synthesis - Diagram">
 
 *3rd Party, R1 · Diagram · Estrogen synthesis*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Physiological%20effects%20of%20LH%20and%20FSH%20-%20Table.webp" width="620" alt="Physiological effects of LH and FSH - Table">
 
 *3rd Party, R1 · Table · Physiological effects of LH and FSH*
 
-*(figure not included in the shared copy: 600)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R1/Overview%20of%20female%20sex%20hormones%20-%20Table.webp" width="600" alt="Overview of female sex hormones - Table">
 
 *3rd Party, R1 · Table · Overview of female sex hormones*
 
@@ -225,7 +225,7 @@ flowchart TD
 
 *Lecture Slides Photos, R2 · Sertoli cells, Leydig cells, and seminiferous tubules, RLS p. 11*
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R2/Spermiogenesis%20-%20Diagram.webp" width="520" alt="Spermiogenesis - Diagram">
 
 *3rd Party, R2 · Diagram · Spermiogenesis*
 
@@ -374,7 +374,7 @@ flowchart TD
 
 *Lecture Slides Photos, R4 · Menopause leads to osteoporosis, RLS p. 17, source Cecil Essentials of Medicine ch. 75, the source slide clips some edge labels*
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Menopausal%20changes%20due%20to%20decreased%20estrogen%20-%20Diagram.webp" width="520" alt="Menopausal changes due to decreased estrogen - Diagram">
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
@@ -579,19 +579,19 @@ flowchart TD
 
 *3rd Party, R5 · Table · Maternal cardiopulmonary adaptations to pregnancy*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Pulmonary%20changes%20in%20pregnancy%20-%20Table.webp" width="560" alt="Pulmonary changes in pregnancy - Table">
 
 *3rd Party, R5 · Table · Pulmonary changes in pregnancy*
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Lung%20volume%20changes%20in%20pregnancy%20-%20Diagram.webp" width="520" alt="Lung volume changes in pregnancy - Diagram">
 
 *3rd Party, R5 · Diagram · Lung volume changes in pregnancy*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Renal%20adaptations%20during%20pregnancy%20-%20Diagram.webp" width="420" alt="Renal adaptations during pregnancy - Diagram">
 
 *3rd Party, R5 · Diagram · Renal adaptations during pregnancy*
 
-*(figure not included in the shared copy: 340)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R5/Hematologic%20changes%20of%20pregnancy%20-%20Table.webp" width="340" alt="Hematologic changes of pregnancy - Table">
 
 *3rd Party, R5 · Table · Hematologic changes of pregnancy*
 
@@ -670,7 +670,7 @@ flowchart TD
 
 *Lecture Slides Photos, R5 · Lactation is blocked in pregnancy and starts after delivery, RLS p. 32*
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R5/Mammary%20Gland%20Structure%20and%20Milk%20Ejection%20-%20Diagram.webp" width="700" alt="Mammary Gland Structure and Milk Ejection - Diagram">
 
 *Lecture Slides Photos, R5 · Mammary gland structure and milk ejection, RLS p. 33*
 
@@ -858,7 +858,7 @@ flowchart TD
 - Subnuclear secretory vacuoles with a piano-key pattern are an important recognition feature of early secretory endometrium. [R9 Lecture Slides p. 18] <!-- emphasis-id:R9-EMPH-05 -->
 <!-- exam-guidance:R9:emphasized:end -->
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R11/Normal%20Ovary%20Follicle%20Stages%20-%20Diagram.webp" width="560" alt="Normal Ovary Follicle Stages - Diagram">
 
 *Lecture Slides Photos, R11 · Follicle stages within the ovary, RLS p. 36*
 
@@ -887,7 +887,7 @@ flowchart TD
 - The menstrual cycle is heavily tested and will be taught in depth by others. [R11 Transcript p. 12] <!-- emphasis-id:R11-EMPH-02 -->
 <!-- exam-guidance:R11:emphasized:end -->
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R11/Menstrual%20Cycle%20Hormones%20and%20Endometrium%20-%20Diagram.webp" width="560" alt="Menstrual Cycle Hormones and Endometrium - Diagram">
 
 *Lecture Slides Photos, R11 · Hormones, follicle, and endometrium across the cycle, RLS p. 34*
 
@@ -925,7 +925,7 @@ flowchart TD
 - Expect a board question on how puberty starts, whose answer is pulsatile GnRH release overnight. [R14.2 Transcript p. 20] <!-- emphasis-id:R14.2-EMPH-06 -->
 <!-- exam-guidance:R14.2:emphasized:end -->
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R13/Adrenarche%20vs%20Gonadarche%20Hormonal%20Axes%20-%20Diagram.webp" width="560" alt="Adrenarche vs Gonadarche Hormonal Axes - Diagram">
 
 *Lecture Slides Photos, R13 · The two hormonal systems of puberty, RLS p. 3*
 

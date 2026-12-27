@@ -229,6 +229,50 @@ Explicitly framed by the lecturer as self-study/supplemental material meshing wi
 | Fungus | *Pneumocystis* | genus | Comparator | Named in the multifocal-infiltrate differential; no species was given. | supplementary RLS p. 3 |
 | Parasite | *Echinococcus* | genus | Comparator | Named in the cavitary-lesion/abscess differential; the slide spells it “Ecchinococcus.” | supplementary RLS p. 3 |
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Original RLS slides**
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Pulmonary%20hamartoma%20-%20RLS%20p7.webp" width="720" alt="Pulmonary hamartoma - RLS p7">
+> *P26 RLS, PDF p. 7 · Pulmonary hamartoma*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Pulmonary%20adenocarcinoma%20-%20RLS%20p18.webp" width="720" alt="Pulmonary adenocarcinoma - RLS p18">
+> *P26 RLS, PDF p. 18 · Pulmonary adenocarcinoma*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Squamous%20cell%20carcinoma%20-%20RLS%20p23.webp" width="720" alt="Squamous cell carcinoma - RLS p23">
+> *P26 RLS, PDF p. 23 · Squamous cell carcinoma*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Small%20cell%20lung%20carcinoma%20-%20RLS%20p32.webp" width="720" alt="Small cell lung carcinoma - RLS p32">
+> *P26 RLS, PDF p. 32 · Small cell lung carcinoma*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Pulmonary%20carcinoid%20tumor%20-%20RLS%20p37.webp" width="720" alt="Pulmonary carcinoid tumor - RLS p37">
+> *P26 RLS, PDF p. 37 · Pulmonary carcinoid tumor*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Malignant%20pleural%20mesothelioma%20-%20RLS%20p40.webp" width="720" alt="Malignant pleural mesothelioma - RLS p40">
+> *P26 RLS, PDF p. 40 · Malignant pleural mesothelioma*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Pulmonary%20thromboembolism%20-%20RLS%20p49.webp" width="720" alt="Pulmonary thromboembolism - RLS p49">
+> *P26 RLS, PDF p. 49 · Pulmonary thromboembolism*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Pulmonary%20infarction%20-%20RLS%20p53.webp" width="720" alt="Pulmonary infarction - RLS p53">
+> *P26 RLS, PDF p. 53 · Pulmonary infarction*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Plexiform%20lesion%20of%20pulmonary%20hypertension%20-%20RLS%20p64.webp" width="720" alt="Plexiform lesion of pulmonary hypertension - RLS p64">
+> *P26 RLS, PDF p. 64 · Plexiform lesion of pulmonary hypertension*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Goodpasture%20syndrome%20-%20RLS%20p69.webp" width="720" alt="Goodpasture syndrome - RLS p69">
+> *P26 RLS, PDF p. 69 · Goodpasture syndrome*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Granulomatosis%20with%20polyangiitis%20-%20RLS%20p70.webp" width="720" alt="Granulomatosis with polyangiitis - RLS p70">
+> *P26 RLS, PDF p. 70 · Granulomatosis with polyangiitis*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Diffuse%20alveolar%20damage%20-%20RLS%20p78.webp" width="720" alt="Diffuse alveolar damage - RLS p78">
+> *P26 RLS, PDF p. 78 · Diffuse alveolar damage*
+>
+> <img src="../../../Pulmonary/Other/Media/P26/Acute%20respiratory%20distress%20syndrome%20-%20RLS%20p82.webp" width="720" alt="Acute respiratory distress syndrome - RLS p82">
+> *P26 RLS, PDF p. 82 · Acute respiratory distress syndrome*
+
 ## Emphasized Exam Content
 - Boxed **Step I High-yield** tables mark: (1) adenocarcinoma pearls (most common overall and in non-smokers; TTF-1+; peripheral; variable oncogene drivers); (2) the five-tumor summary (smoking/location/marker/pearl across adenocarcinoma, squamous, small cell, carcinoid, mesothelioma); (3) small cell versus carcinoid (high-grade/aggressive/non-surgical/poor prognosis versus low-grade/local/surgical/very good prognosis); (4) the PHTN vascular-progression sequence (medial hypertrophy → intimal proliferation → intimal fibrosis → plexiform/irreversible lesions); (5) Goodpasture syndrome versus GPA (antibody, immunofluorescence, lung/kidney findings, pathology).
 - "N2 nodes" (ipsilateral mediastinal and subcarinal lymph nodes) is explicitly boxed as important to lung-cancer staging: N2 disease is locally advanced with significantly decreased 5-year survival versus early-stage disease.

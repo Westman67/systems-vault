@@ -13,15 +13,15 @@ vasodilation/natriuresis with RAAS blockade.
 The combination is marketed as **Entresto** and defines the ARNI class. The PARADIGM comparison in
 the lecture shows fewer cardiovascular deaths or HF hospitalizations than with enalapril.
 
-*(figure not included in the shared copy: c22-sacubitril-arni.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c22-sacubitril-arni.webp" alt="c22-sacubitril-arni">
 *Sacubitril/valsartan: neprilysin inhibition plus angiotensin-receptor blockade.*
 
 **First Aid:** p. 324
 
-*(figure not included in the shared copy: Mechanism of action of sacubitril-valsartan.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Mechanism%20of%20action%20of%20sacubitril-valsartan.webp" alt="Mechanism of action of sacubitril-valsartan">
 *The two arms — sacubitril blocks neprilysin (more active ANP/BNP), valsartan blocks the AT1 receptor; the same neprilysin blockade also spares bradykinin, explaining the cough/angioedema risk.*
 
-*(figure not included in the shared copy: Neprilysin inhibition and heart failure.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Neprilysin%20inhibition%20and%20heart%20failure.webp" alt="Neprilysin inhibition and heart failure">
 *Why the combination matters — sacubitril/valsartan boosts the natriuretic (vasodilating) side while suppressing the renin-angiotensin (vasoconstricting) side simultaneously.*
 
 ## Cardio Pictures visual atlas
@@ -31,10 +31,10 @@ the lecture shows fewer cardiovascular deaths or HF hospitalizations than with e
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Neprilysin%20Inhibitors.webp" width="900" alt="Neprilysin Inhibitors">
 *Neprilysin inhibition shifts the natriuretic-peptide/RAAS balance toward vasodilation and natriuresis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Sacubitril.webp" width="900" alt="Sacubitril">
 *Sacubitril/valsartan mechanism map and clinical/adverse-effect summary.*
 
 ## Retrieval prompts

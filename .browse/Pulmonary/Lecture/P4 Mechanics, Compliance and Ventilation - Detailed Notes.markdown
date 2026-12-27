@@ -104,10 +104,10 @@ A pneumothorax equilibrates pleural and atmospheric pressure, uncoupling lung fr
 >
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-<img src="../../../Pulmonary/Other/Media/Comprehensive%20Study%20Guide/Alveolar-and-Pleural-Pressures-Tidal-Breathing.webp" width="1000" alt="alveolar-and-pleural-pressures-tidal-breathing">
+<img src="../../../Pulmonary/Other/Media/P4%20-%20Mechanics%2C%20Compliance%20and%20Ventilation/alveolar-and-pleural-pressures-tidal-breathing.webp" width="1000" alt="alveolar-and-pleural-pressures-tidal-breathing">
 *Alveolar and pleural pressures tidal breathing.*
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P4%20-%20Mechanics%2C%20Compliance%20and%20Ventilation/chest-wall-lung-combined-compliance-curves.webp" width="1000" alt="chest-wall-lung-combined-compliance-curves">
 *Chest wall lung combined compliance curves.*
 
 ## Emphasized Exam Content

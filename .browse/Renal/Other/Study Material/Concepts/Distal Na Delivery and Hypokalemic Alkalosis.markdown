@@ -57,7 +57,7 @@ flowchart TD
     - This is the course's simplified electrical model
 - **Amiloride blocks ENaC directly, and spironolactone acts upstream through aldosterone antagonism**, as clarified by the annotated slides
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R7%20Slide%20019%20-%20Diuretic%20Effects%20on%20Potassium%20and%20Acid%20Base%20Balance.webp" width="700" alt="R7 Slide 019 - Diuretic Effects on Potassium and Acid Base Balance">
 
 *Lecture Slides Photos, R7 · Why loops, thiazides, and the Bartter, Gitelman, and Liddle syndromes cause hypokalemia and metabolic alkalosis*
 

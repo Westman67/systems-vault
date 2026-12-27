@@ -30,7 +30,7 @@ and [CVP](Central%20Venous%20Pressure.markdown).
 
 **First Aid:** cardiac & vascular function curves p. 291
 
-*(figure not included in the shared copy: hemo-pressure-profile.webp)*
+<img src="../../../../Cardiovascular/Other/Media/hemo-pressure-profile.webp" alt="hemo-pressure-profile">
 *The pressure profile along the vascular tree, including the low-pressure venous side.*
 
 ## Appears in

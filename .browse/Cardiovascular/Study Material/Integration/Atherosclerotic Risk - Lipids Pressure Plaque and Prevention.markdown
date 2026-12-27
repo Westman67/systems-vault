@@ -92,13 +92,13 @@ mechanism of the chosen drug.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Foam%20cells.webp" width="900" alt="Foam cells">
 *Course-aligned supplemental visual — Foam cells.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pathogenesis%20of%20atherosclerosis.webp" width="900" alt="Pathogenesis of atherosclerosis">
 *Course-aligned supplemental visual — Pathogenesis of atherosclerosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Secondary%20causes%20of%20dyslipidemia.webp" width="900" alt="Secondary causes of dyslipidemia">
 *Course-aligned supplemental visual — Secondary causes of dyslipidemia.*
 
 

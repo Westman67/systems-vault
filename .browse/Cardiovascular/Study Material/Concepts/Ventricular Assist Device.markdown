@@ -17,7 +17,7 @@ example device — a magnetically-levitated centrifugal-flow pump implanted at t
 outflow graft to the aorta, connected by a driveline to an external controller and battery packs
 worn on shoulder straps.
 
-*(figure not included in the shared copy: c27-heartmate3-lvad.webp)*
+<img src="../../../../Cardiovascular/Other/Media/c27-heartmate3-lvad.webp" alt="c27-heartmate3-lvad">
 *The Heart Mate 3 LVAD — pump, driveline, and the external wearable controller/battery system.*
 
 **MOMENTUM 3 trial, 2-year outcomes** (as cited in the deck): practically no LVAD thrombosis, and

@@ -72,7 +72,7 @@ The **respiratory (abdominal–thoracic) pump**: inspiration expands the thorax 
 expiration reverses it.
 
 
-*(figure not included in the shared copy: venous-respiratory-pump-jvp.webp)*
+<img src="../../../../Cardiovascular/Other/Media/venous-respiratory-pump-jvp.webp" alt="venous-respiratory-pump-jvp">
 *Inspiration lowers CVP and raises SVC flow — the respiratory pump.*
 
 ## Appears in

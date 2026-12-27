@@ -78,7 +78,7 @@ clinically to test flow reserve) reveals the hidden deficit — the stenotic sid
 **already maximally dilated**, so they cannot dilate further, and flow does not increase, unlike
 the normal side.
 
-*(figure not included in the shared copy: Coronary Occlusion with Adenosine.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Coronary%20Occlusion%20with%20Adenosine.webp" alt="Coronary Occlusion with Adenosine">
 *At rest, a flow-limiting stenosis is masked by arteriolar dilation (maintained flow to ischemic
 myocardium); with adenosine, the normal side increases flow further while the stenotic side's
 arterioles — already maximally dilated — cannot, exposing the exhausted reserve.*
@@ -88,7 +88,7 @@ different severity, a vasodilator (adenosine) dilates the *less* stenotic vessel
 effectively, diverting ("stealing") flow away from the more severely stenotic, already
 maximally-dilated territory — worsening ischemia in exactly the territory that needs flow most.
 
-*(figure not included in the shared copy: Coronary Steal with Adenosine.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Coronary%20Steal%20with%20Adenosine.webp" alt="Coronary Steal with Adenosine">
 *Coronary steal — adenosine increases flow through the less-stenotic vessel while flow through the
 more severely stenotic, maximally-dilated vessel is unchanged or "stolen" from.*
 
@@ -154,10 +154,10 @@ CAD consumes coronary flow reserve: **CFR > 2** is the lower reference limit (he
 5–6). A **~70% stenosis** exhausts reserve under stress (exertional [angina](Stable%20Angina.markdown)); **~90%** limits
 resting flow. Ties [Atherosclerosis](Atherosclerosis.markdown) severity to symptoms.
 
-*(figure not included in the shared copy: micro-coronary-flow-reserve.webp)*
+<img src="../../../../Cardiovascular/Other/Media/micro-coronary-flow-reserve.webp" alt="micro-coronary-flow-reserve">
 *Coronary flow reserve — the gap between resting and maximal flow, consumed by worsening stenosis.*
 
-*(figure not included in the shared copy: Coronary Autoregulation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Coronary%20Autoregulation.webp" alt="Coronary Autoregulation">
 *How autoregulatory reserve is consumed as a coronary stenosis worsens.*
 
 ## Cardio Pictures visual atlas
@@ -167,7 +167,7 @@ resting flow. Ties [Atherosclerosis](Atherosclerosis.markdown) severity to sympt
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Coronary%20Steal%20Syndrome.webp" width="900" alt="Coronary Steal Syndrome">
 *Coronary steal schematic contrasting collateral compensation before and after vasodilation.*
 
 ## Retrieval prompts

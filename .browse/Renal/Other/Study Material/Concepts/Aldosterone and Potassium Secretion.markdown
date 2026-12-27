@@ -39,7 +39,7 @@ flowchart LR
 
 *Schematic · aldosterone to ENaC survival and K⁺ secretion*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../../../Renal/Other/Media/Solute%20Handling/R8%20Slide%20006%20-%20Aldosterone%20Mechanism%20in%20Principal%20Cells.webp" width="620" alt="R8 Slide 006 - Aldosterone Mechanism in Principal Cells">
 
 *Lecture Slides Photos, R8 · Aldosterone mechanism in principal cells*
 

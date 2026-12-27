@@ -40,7 +40,7 @@
     - The slide diagram shows the right and left lobes, isthmus, a variable pyramidal lobe, the hyoid bone, thyroid and cricoid cartilages, the superior and inferior thyroid arteries, and the trachea
     - The slide places the bilobed gland and its central isthmus in the anterior neck from the C5 to T1 vertebrae, anterior to the trachea and below the larynx, supplied by the superior and inferior thyroid arteries
 
-*(figure not included in the shared copy: 340)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Thyroid%20Gland%20Anatomy%20-%20Diagram.webp" width="340" alt="Thyroid Gland Anatomy - Diagram">
 
 *Lecture Slides Photos, E12 · Thyroid lobes, isthmus, pyramidal lobe, and thyroid arteries, RLS p. 3*
 
@@ -52,7 +52,7 @@
     - **Follicular (principal) cells make T3 and T4, which raise carbohydrate and lipid catabolism and protein synthesis and so regulate basal metabolic rate, growth, and development, including brain growth**
     - **Parafollicular (C) cells lie outside the follicles and make calcitonin, which the slide says promotes calcium absorption by the skeleton and lowers blood calcium, and they give rise to medullary carcinoma, covered in another lecture**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Thyroid%20Histology%20Follicles%20-%20Histology.webp" width="400" alt="Thyroid Histology Follicles - Histology">
 
 *Lecture Slides Photos, E12 · Follicles with colloid, principal cells, and a C-cell labeled, RLS p. 4*
 
@@ -60,14 +60,14 @@
     - **Resting follicles have very low cuboidal epithelium and dense colloid that is not being resorbed and looks fractured, which is an artifact but shows the gland is not working at a normal rate**
     - **Hyperfunctioning follicles have lightly staining eosinophilic colloid with scalloping at the epithelial surface, and there is variation in follicle size and colloid among normal follicles**
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Normal%20Thyroid%20Histology%20-%20Histology.webp" width="440" alt="Normal Thyroid Histology - Histology">
 
 *Lecture Slides Photos, E12 · Follicles of varied size with colloid, low-power view, RLS p. 5*
 
 - **Feedback inhibition is important in every endocrine gland, because a very small amount of hormone has massive effects, and higher target gland activity inhibits the upstream glands**
     - **T3 and T4 inhibit both the hypothalamus (TRH) and the pituitary (TSH), and TSH acts through its receptor and G protein to raise cAMP and turn on gene expression**
 
-*(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Hypothalamic%20Pituitary%20Thyroid%20Axis%20-%20Diagram.webp" width="300" alt="Hypothalamic Pituitary Thyroid Axis - Diagram">
 
 *Lecture Slides Photos, E12 · TRH, TSH, TSH receptor with G protein and cAMP, and T3 and T4 feedback, RLS p. 6*
 
@@ -98,7 +98,7 @@
     - Tissue can be left behind along the tract, and aberrant thyroid tissue is usually of no consequence unless it forms a goiter, when the symptoms depend on the location, as with intratracheal or substernal tissue
     - The figure's sites are lingual, intralingual, and sublingual tissue, the thyroglossal tract and cyst, prelaryngeal, intratracheal, and substernal tissue, and the normal position
 
-*(figure not included in the shared copy: 340)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Aberrant%20and%20Normal%20Thyroid%20Tissue%20Locations%20-%20Diagram.webp" width="340" alt="Aberrant and Normal Thyroid Tissue Locations - Diagram">
 
 *Lecture Slides Photos, E12 · Lingual, thyroglossal tract, prelaryngeal, intratracheal, and substernal thyroid tissue locations, RLS p. 9*
 
@@ -120,7 +120,7 @@
     - **The common presentation is a local mass lesion, a goiter, which can be diffuse, multinodular, or asymmetric**
     - The slide notes that the neoplastic disease is covered separately
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Goiter%20Patient%20Illustrations%20-%20Diagram.webp" width="440" alt="Goiter Patient Illustrations - Diagram">
 
 *Lecture Slides Photos, E12 · Moderate and large diffuse goiter and nodular goiter, RLS p. 12*
 
@@ -164,7 +164,7 @@
 
 *Lecture Slides Photos, E12 · Infiltrative ophthalmopathy of Graves disease, RLS p. 16*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Graves%20Disease%20Ophthalmopathy%20Patient%202%20-%20Clinical%20Photo.webp" width="420" alt="Graves Disease Ophthalmopathy Patient 2 - Clinical Photo">
 
 *Lecture Slides Photos, E12 · Exophthalmos in a second patient with Graves disease, RLS p. 16*
 
@@ -219,7 +219,7 @@
     - It also enlarges the tongue, which can protrude in severe cases, and causes a hoarse voice and pericardial effusion
     - **Myxedema coma is the extreme, with hypothermia, hypoventilation, and altered mental status, and it is a medical emergency**
 
-*(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Hypothyroidism%20Clinical%20Presentation%20-%20Clinical%20Photo.webp" width="300" alt="Hypothyroidism Clinical Presentation - Clinical Photo">
 
 *Lecture Slides Photos, E12 · Non-pitting facial puffiness of myxedema, RLS p. 20*
 
@@ -356,7 +356,7 @@
     - **The course is a painless goiter, sometimes a transient hashitoxicosis as follicles rupture and release stored hormone, then gradual hypothyroidism**
     - Treatment is observation, and levothyroxine if there is symptomatic hypothyroidism, because most patients are euthyroid
 
-*(figure not included in the shared copy: 340)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Hashimoto%20Thyroiditis%20Neck%20-%20Clinical%20Photo.webp" width="340" alt="Hashimoto Thyroiditis Neck - Clinical Photo">
 
 *Lecture Slides Photos, E12 · Painless diffuse neck enlargement in Hashimoto thyroiditis, RLS p. 34*
 
@@ -371,7 +371,7 @@
     - **The key features are a dense lymphoplasmacytic infiltrate with well-formed germinal centers, destruction and atrophy of follicles, and variable fibrosis that gives a lobulated look**
     - **Germinal centers are a helpful clue, because they are generally absent in postpartum or painless lymphocytic thyroiditis**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Hashimoto%20Thyroiditis%20Microscopic%201%20-%20Histology.webp" width="400" alt="Hashimoto Thyroiditis Microscopic 1 - Histology">
 
 *Lecture Slides Photos, E12 · Dense lymphoid replacement with residual follicles, RLS p. 36*
 
@@ -387,7 +387,7 @@
 
 *Lecture Slides Photos, E12 · Hürthle cells with lymphocytes, arrow on a reactive atypical cell, RLS p. 38*
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Hashimoto%20Thyroiditis%20RAIU%20-%20Radiograph.webp" width="480" alt="Hashimoto Thyroiditis RAIU - Radiograph">
 
 *Lecture Slides Photos, E12 · Normal uptake against reduced uptake in thyroiditis, RLS p. 39*
 
@@ -450,7 +450,7 @@
     - **Hürthle cells are absent, which argues against Hashimoto thyroiditis, and obliterative phlebitis may be seen as in other IgG4-related disease**
     - **Key distinction from fibrosing Hashimoto thyroiditis is that in Riedel the fibrosis crosses the capsule, and the lecturer says the fibrosing Hashimoto variant is autoimmune, so look for other autoimmune disease in the patient and family**
 
-*(figure not included in the shared copy: 300)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Riedel%20Thyroiditis%20Gross%20-%20Gross.webp" width="300" alt="Riedel Thyroiditis Gross - Gross">
 
 *Lecture Slides Photos, E12 · Riedel thyroiditis with dense gray-white fibrosis, RLS p. 46*
 
@@ -486,7 +486,7 @@
 
 - **Microscopically the follicles are distended with abundant dense fractured colloid and lined by flattened inactive epithelium, which is the involution phase, and patients are mostly euthyroid**
 
-*(figure not included in the shared copy: 400)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Diffuse%20Colloid%20Goiter%20-%20Histology.webp" width="400" alt="Diffuse Colloid Goiter - Histology">
 
 *Lecture Slides Photos, E12 · Distended follicles with fractured colloid and flattened epithelium, RLS p. 51*
 
@@ -505,7 +505,7 @@
     - The lecturer names iodine deficiency as the commonest cause, with colloid goiter progressing to multinodular goiter
     - On examination it gives uneven fullness or several distinct bumps at the base of the front of the neck, just above the collarbone
 
-*(figure not included in the shared copy: 340)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Multinodular%20Goiter%20Neck%20-%20Clinical%20Photo.webp" width="340" alt="Multinodular Goiter Neck - Clinical Photo">
 
 *Lecture Slides Photos, E12 · Uneven fullness of the neck in multinodular goiter, RLS p. 52*
 
@@ -527,7 +527,7 @@
 
 *Lecture Slides Photos, E12 · Nodular gland with hemorrhage and cystic change, RLS p. 56*
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Multinodular%20Goiter%20Microscopic%20Labeled%20-%20Histology.webp" width="380" alt="Multinodular Goiter Microscopic Labeled - Histology">
 
 *Lecture Slides Photos, E12 · Cystic change, fibrosis, small follicles, and large follicles, RLS p. 57*
 

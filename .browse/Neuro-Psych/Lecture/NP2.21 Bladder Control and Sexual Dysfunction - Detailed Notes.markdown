@@ -71,3 +71,17 @@ Because patients rarely volunteer sexual complaints despite major quality-of-lif
 - [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes](../Study%20Material/Conditions/Comparator/Auditory%2C%20Vestibular%2C%20Neuro-Ophthalmology%2C%20and%20Autonomic-Bladder%20Syndromes.markdown)
 - [Neurodegenerative, Headache, and Sleep Pharmacotherapy](../Study%20Material/Drugs/Neurodegenerative%2C%20Headache%2C%20and%20Sleep%20Pharmacotherapy.markdown)
+
+## Lecture visuals
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.21/Bladder%20dysfunction%20after%20spinal%20cord%20injury%20-%20Lecture%20Source.webp" width="720" alt="Bladder dysfunction after spinal cord injury - Lecture Source">
+*LBB21 Bladder Control and Sexual Dysfunction.pdf, PDF p. 24 · Bladder dysfunction after spinal cord injury*
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.21/Supraspinal%20control%20of%20continence%20-%20Lecture%20Source.webp" width="720" alt="Supraspinal control of continence - Lecture Source">
+*LBB21 Bladder Control and Sexual Dysfunction.pdf, PDF p. 12 · Supraspinal control of continence*
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.21/Autonomic%20innervation%20of%20the%20urinary%20tract%20-%20Lecture%20Source.webp" width="720" alt="Autonomic innervation of the urinary tract - Lecture Source">
+*LBB21 Bladder Control and Sexual Dysfunction.pdf, PDF p. 9 · Autonomic innervation of the urinary tract*
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.21/Autonomic%20dysreflexia%20-%20Lecture%20Source.webp" width="720" alt="Autonomic dysreflexia - Lecture Source">
+*LBB21 Bladder Control and Sexual Dysfunction.pdf, PDF p. 25 · Autonomic dysreflexia*

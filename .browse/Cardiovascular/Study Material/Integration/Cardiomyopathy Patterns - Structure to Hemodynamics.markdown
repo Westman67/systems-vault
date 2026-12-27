@@ -12,7 +12,7 @@
 ## Master comparison
 
 
-*(figure not included in the shared copy: Causes of nonvalvular heart failure.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Causes%20of%20nonvalvular%20heart%20failure.webp" alt="Causes of nonvalvular heart failure">
 *The same three-way split restated as an etiology table — wall thickness, cavity size, contractile function, and diastolic function by cause, with ischemic/hypertensive disease added alongside the three primary cardiomyopathies.*
 | Axis | Dilated cardiomyopathy | Hypertrophic cardiomyopathy | Restrictive cardiomyopathy |
 |---|---|---|---|
@@ -60,10 +60,10 @@ because adequate filling requires abnormally high pressure.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20sarcoidosis.webp" width="900" alt="Cardiac sarcoidosis">
 *Supplemental Cardio Picture — Cardiac sarcoidosis.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Takotsubo%20cardiomyopathy%20%28text%20extract%29.webp" width="900" alt="Takotsubo cardiomyopathy (text extract)">
 *Supplemental Cardio Picture — Takotsubo cardiomyopathy (text extract).*
 
 ## HCM versus cardiac amyloid
@@ -91,10 +91,10 @@ because adequate filling requires abnormally high pressure.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Differential%20diagnosis%20of%20major%20cardiomyopathies.webp" width="900" alt="Differential diagnosis of major cardiomyopathies">
 *Supplemental reference — Differential diagnosis of major cardiomyopathies.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Overview%20of%20cardiomyopathies.webp" width="900" alt="Overview of cardiomyopathies">
 *Course-aligned supplemental visual — Overview of cardiomyopathies.*
 
 

@@ -45,11 +45,11 @@
 | **Infections** | Candida, Trichomonas vaginalis, HSV, HPV, lymphogranuloma venereum, gonorrhea, syphilis, granuloma inguinale |
 | **Placenta** | Ectopic pregnancy, twin placenta, infections (TORCH, a group of congenital infections), preeclampsia and eclampsia, gestational trophoblastic disease |
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Gynecologic%20Pathology%20Overview%20Map%20-%20Diagram.webp" width="700" alt="Gynecologic Pathology Overview Map - Diagram">
 
 *Lecture Slides Photos, R10 · Gynecological pathology map by organ, RLS p. 4*
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Female%20Genital%20Tract%20Frontal%20Section%20-%20Diagram.webp" width="560" alt="Female Genital Tract Frontal Section - Diagram">
 
 *Lecture Slides Photos, R10 · Female genital tract in frontal section, RLS p. 3*
 
@@ -101,7 +101,7 @@
     - The clinician should swab the vulva as well as the vagina
     - Species identification by yeast culture helps in recurrent vulvovaginitis, since there are many species including *Candida albicans* and *Candida glabrata*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Candida%20albicans%20Culture%20-%20Diagram.webp" width="420" alt="Candida albicans Culture - Diagram">
 
 *Lecture Slides Photos, R10 · Candida albicans colonies on culture, RLS p. 11*
 
@@ -109,11 +109,11 @@
     - Superficial microabscesses (tiny collections of inflammatory cells) within the surface keratinocytes are pale spaces with dark blue acute inflammatory cells on H&E
     - **Seeing such microabscesses should prompt a search for organisms**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Candida%20in%20Tissue%20Biopsy%20-%20Histology.webp" width="420" alt="Candida in Tissue Biopsy - Histology">
 
 *Lecture Slides Photos, R10 · Candida hyphae and yeast in keratin on PAS, RLS p. 12*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Candida%20Superficial%20Microabscess%20-%20Histology.webp" width="420" alt="Candida Superficial Microabscess - Histology">
 
 *Lecture Slides Photos, R10 · Superficial microabscess on H&E, RLS p. 12*
 
@@ -142,11 +142,11 @@
     - The Pap smear shows numerous tiny blue rods around the cells, and the isolated dark purple nuclei without cytoplasm are naked nuclei from cytolysis
     - This appearance is normal protective flora and not infection
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Normal%20Vaginal%20Flora%20Pap%20Smear%20-%20Histology.webp" width="420" alt="Normal Vaginal Flora Pap Smear - Histology">
 
 *Lecture Slides Photos, R10 · Normal vaginal flora on Pap smear, RLS p. 15*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Lactobacilli%20Pap%20Smear%20-%20Histology.webp" width="420" alt="Lactobacilli Pap Smear - Histology">
 
 *Lecture Slides Photos, R10 · Lactobacilli and naked nuclei, RLS p. 16*
 
@@ -157,7 +157,7 @@
 - Bacterial vaginosis (BV) has had many names
     - Nonspecific vaginitis, *Haemophilus* vaginitis, *Corynebacterium* vaginitis, *Gardnerella vaginalis* vaginitis, and anaerobic vaginosis
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Bacterial%20Vaginosis%20Clue%20Cells%20Pap%20Smear%20-%20Histology.webp" width="380" alt="Bacterial Vaginosis Clue Cells Pap Smear - Histology">
 
 *Lecture Slides Photos, R10 · Clue cells on Pap smear, RLS p. 20*
 
@@ -186,15 +186,15 @@
     - Normal vaginal cells have scattered lactobacilli, while clue cells are densely coated
     - On Gram stain normal cells keep visible borders, and a clue cell looks diffusely granular because bacteria cover its surface
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Pearls/R10/Recognize%20a%20clue%20cell%20-%20Lecture%20Pearl.webp" width="620" alt="Recognize a clue cell - Lecture Pearl">
 
 *Lecture-derived clinical pearl, R10 · Recognize a clue cell · RLS pp. 21–22*
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Clue%20Cell%20Gram%20Stain%20-%20Histology.webp" width="380" alt="Clue Cell Gram Stain - Histology">
 
 *Lecture Slides Photos, R10 · Clue cell on Gram stain, RLS p. 22*
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Normal%20Vaginal%20Epithelial%20Cells%20Gram%20Stain%20-%20Histology.webp" width="380" alt="Normal Vaginal Epithelial Cells Gram Stain - Histology">
 
 *Lecture Slides Photos, R10 · Normal vaginal epithelial cells with Lactobacillus on Gram stain, RLS p. 22*
 
@@ -204,11 +204,11 @@
 
 - *Trichomonas vaginalis* is a large flagellated (whip-tailed) ovoid protozoan seen in wet mounts of vaginal discharge, and infection may occur at any age
 
-*(figure not included in the shared copy: 320)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Trichomonas%20vaginalis%20Morphology%20-%20Histology.webp" width="320" alt="Trichomonas vaginalis Morphology - Histology">
 
 *Lecture Slides Photos, R10 · Trichomonas vaginalis morphology, RLS p. 25*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Trichomonas%20Wet%20Mount%20-%20Histology.webp" width="420" alt="Trichomonas Wet Mount - Histology">
 
 *Lecture Slides Photos, R10 · Trichomonas on wet mount, RLS p. 27*
 
@@ -223,7 +223,7 @@
     - It has a large nucleus in a broad anterior end, **4 anterior and 1 posterior flagella**, and a short, pointed, prominent axostyle (a rod-like supporting structure) that extends posteriorly
     - The lecturer explicitly highlights recognizing these morphologic features
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Parabasal%20Cell%20Size%20Reference%20-%20Diagram.webp" width="520" alt="Parabasal Cell Size Reference - Diagram">
 
 *Lecture Slides Photos, R10 · Parabasal cell size reference, RLS p. 25*
 
@@ -237,7 +237,7 @@
     - On a Pap smear it has an indistinct, ghostly look with a pale oval nucleus and faint red granules, which can trick the observer
     - **Culture is the most sensitive commercially available method**
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Trichomonas%20Pap%20Smear%20-%20Histology.webp" width="380" alt="Trichomonas Pap Smear - Histology">
 
 *Lecture Slides Photos, R10 · Trichomonas on Pap smear, RLS p. 27*
 
@@ -259,7 +259,7 @@
 - Infection can be asymptomatic, can cause painful ulcerating blisters in adults in about one third of infected people, or can cause life-threatening disease in neonates
     - **Recognizing genital herpes in a pregnant woman, especially near term, is very important**
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/HSV%20Genital%20Lesions%20-%20Clinical%20Photo.webp" width="420" alt="HSV Genital Lesions - Clinical Photo">
 
 *Lecture Slides Photos, R10 · Genital herpes lesions, RLS p. 30*
 
@@ -279,7 +279,7 @@
     - Direct immunofluorescence on smears of vesicles, the **Tzanck preparation** (smears of vesicles), which the lecturer tells students to remember, is reliable and rapid
     - PCR is the preferred test when infection has spread systemically
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/HSV%20Lip%20Lesion%20-%20Clinical%20Photo.webp" width="420" alt="HSV Lip Lesion - Clinical Photo">
 
 *Lecture Slides Photos, R10 · Herpes lip lesion, RLS p. 30*
 
@@ -288,11 +288,11 @@
     - Infected cells show the **triple M**, meaning multinucleation (many nuclei in one cell), molding of nuclei, and margination of chromatin (chromatin pushed to the nuclear edge)
     - Ground-glass nuclei and eosinophilic intranuclear inclusions are other features
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Herpes%20Blister%20Epidermal%20Destruction%20-%20Histology.webp" width="460" alt="Herpes Blister Epidermal Destruction - Histology">
 
 *Lecture Slides Photos, R10 · Epidermal destruction at the edge of a herpes blister, RLS p. 34*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Herpes%20Multinucleated%20Cells%20with%20Viral%20Inclusions%20-%20Histology.webp" width="460" alt="Herpes Multinucleated Cells with Viral Inclusions - Histology">
 
 *Lecture Slides Photos, R10 · Herpes with prominent viral inclusions, RLS p. 34*
 
@@ -300,7 +300,7 @@
 
 *Lecture Slides Photos, R10 · Multinucleation, molding, and margination, RLS p. 35*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/HSV%20Pap%20Smear%20Multinucleation%20-%20Histology.webp" width="460" alt="HSV Pap Smear Multinucleation - Histology">
 
 *Lecture Slides Photos, R10 · Herpes on Pap smear, RLS p. 35, NHS Cervical Cytopathology Atlas 2006*
 
@@ -339,7 +339,7 @@ flowchart LR
 
 - The lecture lists the vulvar entities as inflammatory lesions, cysts, lichen sclerosus and lichen simplex chronicus, condyloma acuminatum, VIN, squamous cell carcinoma, and glandular neoplastic lesions
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R10/Vulvar%20pathology%20table%20-%20Diagram.webp" width="640" alt="Vulvar pathology table - Diagram">
 
 *3rd Party, R10 · Table · Vulvar pathology, adds epidemiology and HPV type detail beyond R10*
 
@@ -350,15 +350,15 @@ flowchart LR
     - It is lined by squamous, transitional, or mucinous epithelium and may include part of the gland
     - Treatment is surgical excision with antibiotic therapy
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Bartholin%20Duct%20and%20Vulvar%20Anatomy%20-%20Diagram.webp" width="420" alt="Bartholin Duct and Vulvar Anatomy - Diagram">
 
 *Lecture Slides Photos, R10 · Vulvar anatomy with the Bartholin duct, RLS p. 39*
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Bartholin%20Cyst%20Wall%20Lining%20-%20Histology.webp" width="520" alt="Bartholin Cyst Wall Lining - Histology">
 
 *Lecture Slides Photos, R10 · Bartholin cyst wall lining, RLS p. 39*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R10/Bartholin%20cyst%20-%20Clinical%20Photo.webp" width="420" alt="Bartholin cyst - Clinical Photo">
 
 *3rd Party, R10 · Clinical photo · Bartholin cyst*
 
@@ -382,15 +382,15 @@ flowchart LR
     - Microscopically there is marked epidermal thinning, degeneration of basal cells, hyperkeratosis (excessive keratinization), sclerosis (scar-like hardening) of the superficial dermis as a pale pink scar-like band, and a band of lymphocytes, which are activated T cells
     - **It is not premalignant but confers a slightly increased chance of squamous cell carcinoma**, and in the penis it is linked to low-grade keratinizing squamous cell carcinoma
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Vulvar%20Lichen%20Sclerosus%20Histology%20-%20Histology.webp" width="460" alt="Vulvar Lichen Sclerosus Histology - Histology">
 
 *Lecture Slides Photos, R10 · Vulvar lichen sclerosus histology, RLS p. 42*
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Penile%20Lichen%20Sclerosus%20-%20Clinical%20Photo.webp" width="380" alt="Penile Lichen Sclerosus - Clinical Photo">
 
 *Lecture Slides Photos, R10 · Penile lichen sclerosus, balanitis xerotica obliterans, RLS p. 41*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Penile%20Lichen%20Sclerosus%20Histology%20-%20Histology.webp" width="460" alt="Penile Lichen Sclerosus Histology - Histology">
 
 *Lecture Slides Photos, R10 · Penile lichen sclerosus histology, RLS p. 41*
 
@@ -407,7 +407,7 @@ flowchart LR
 - The key microscopic distinction is dermal sclerosis with epidermal thinning in lichen sclerosus against epidermal hyperplasia with downward extensions in lichen simplex chronicus
     - The lecturer says the pink scar-like sclerosis marks lichen sclerosus
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Squamous%20Hyperplasia%20Hyperkeratosis%20-%20Histology.webp" width="460" alt="Squamous Hyperplasia Hyperkeratosis - Histology">
 
 *Lecture Slides Photos, R10 · Acanthosis with hyperkeratosis, RLS p. 43*
 
@@ -428,7 +428,7 @@ flowchart LR
 - Sexually transmitted causes are **condyloma acuminatum (HPV)** and **condyloma latum (syphilis, a flat, moist lesion)**
     - The lecturer says not to confuse them
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Condyloma%20Acuminatum%20Anogenital%20HPV%20-%20Clinical%20Photo.webp" width="380" alt="Condyloma Acuminatum Anogenital HPV - Clinical Photo">
 
 *Lecture Slides Photos, R10 · Anogenital condyloma acuminatum, RLS p. 46*
 
@@ -441,7 +441,7 @@ flowchart LR
     - Penile, urethral, and perianal condylomata occur in men
     - Lesions are usually multiple but may be solitary
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Condyloma%20Exophytic%20Papillary%20Architecture%20-%20Histology.webp" width="420" alt="Condyloma Exophytic Papillary Architecture - Histology">
 
 *Lecture Slides Photos, R10 · Exophytic papillary architecture, RLS p. 47*
 
@@ -457,7 +457,7 @@ flowchart LR
 - **Papillary means a finger-like exophytic growth of projections with a fibrovascular core of stroma and vessels that supports the overlying epithelium**
     - The lecturer says to know this definition because papillary growth appears in many entities
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Papillary%20Fibrovascular%20Core%20Definition%20-%20Diagram.webp" width="620" alt="Papillary Fibrovascular Core Definition - Diagram">
 
 *Lecture Slides Photos, R10 · Papillary definition with fibrovascular core, RLS p. 48*
 
@@ -480,7 +480,7 @@ flowchart LR
     - Microscopically there is a complex maze-like papillary glandular pattern with myoepithelium (contractile cells around glands) and brisk mitoses can occur, with no connection to the epidermis
     - Immunohistochemistry is EMA positive, calponin positive, and SMA positive, which helps when H&E is not enough
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Papillary%20Hidradenoma%20-%20Histology.webp" width="420" alt="Papillary Hidradenoma - Histology">
 
 *Lecture Slides Photos, R10 · Papillary hidradenoma, RLS p. 51*
 
@@ -494,11 +494,11 @@ flowchart LR
     - The disease is confined to the epidermis and may persist for years with rare invasion and metastasis
     - A mucin stain (a stain for mucus), mucicarmine or diastase-PAS, stains the cytoplasm and confirms the diagnosis
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Vulvar%20Paget%20Disease%20-%20Clinical%20Photo.webp" width="380" alt="Vulvar Paget Disease - Clinical Photo">
 
 *Lecture Slides Photos, R10 · Vulvar Paget disease, RLS p. 53*
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Vulvar%20Paget%20Cells%20-%20Histology.webp" width="460" alt="Vulvar Paget Cells - Histology">
 
 *Lecture Slides Photos, R10 · Paget cells in the epidermis, RLS p. 53*
 
@@ -528,7 +528,7 @@ flowchart LR
     - Maturation normally means nuclei shrink and cytoplasm grows more abundant and flatter from basal to superficial cells
     - Basaloid vulvar carcinoma has nests and cords of small immature cells that resemble the normal basal layer, with central necrosis (cell death)
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Classic%20VIN%20and%20Basaloid%20Vulvar%20Carcinoma%20-%20Diagram.webp" width="520" alt="Classic VIN and Basaloid Vulvar Carcinoma - Diagram">
 
 *Lecture Slides Photos, R10 · Classic VIN and basaloid vulvar carcinoma, RLS p. 55*
 
@@ -548,11 +548,11 @@ flowchart LR
     - Distant metastasis such as bone may occur but recurrence is usually local
     - Invasion shows islands of malignant squamous cells in the stroma with atypical cells even at low power
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Vulvar%20Squamous%20Carcinoma%20-%20Histology.webp" width="460" alt="Vulvar Squamous Carcinoma - Histology">
 
 *Lecture Slides Photos, R10 · Invasive vulvar squamous carcinoma, RLS p. 56*
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R10/Vulvar%20squamous%20cell%20carcinoma%20-%20Clinical%20Photo.webp" width="420" alt="Vulvar squamous cell carcinoma - Clinical Photo">
 
 *3rd Party, R10 · Clinical photo · Vulvar squamous cell carcinoma*
 
@@ -575,7 +575,7 @@ flowchart LR
     - Atrophy can make exfoliated cells on a Pap smear look concerning for neoplasia, so interpretation needs clinical context, especially age
     - **The lecturer stresses correlating with the clinician and not diagnosing malignancy from cytology appearance alone**
 
-*(figure not included in the shared copy: 520)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Premenopausal%20vs%20Postmenopausal%20Vaginal%20Mucosa%20-%20Histology.webp" width="520" alt="Premenopausal vs Postmenopausal Vaginal Mucosa - Histology">
 
 *Lecture Slides Photos, R10 · Premenopausal and postmenopausal vaginal mucosa, RLS p. 59*
 
@@ -585,7 +585,7 @@ flowchart LR
     - Parabasal cells are the first to acquire squamous features with dense cytoplasm and borders, and have a nucleus of 50 μm² and abundant thin, blue, transparent cytoplasm
     - Basal cells are small undifferentiated cells that resemble histiocytes (tissue macrophages) and are seldom seen on Paps, though sometimes with atrophy
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Normal%20Squamous%20Epithelium%20Maturation%20-%20Histology.webp" width="380" alt="Normal Squamous Epithelium Maturation - Histology">
 
 *Lecture Slides Photos, R10 · Squamous epithelium maturation, RLS p. 60, ASCP*
 
@@ -597,11 +597,11 @@ flowchart LR
     - **Clear cell carcinoma is a rare tumor usually from in utero exposure to diethylstilbestrol (DES, a synthetic estrogen)**
     - The lecturer says this association has a nasty habit of appearing in questions and must be remembered
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Vaginal%20Intraepithelial%20Neoplasia%20-%20Histology.webp" width="420" alt="Vaginal Intraepithelial Neoplasia - Histology">
 
 *Lecture Slides Photos, R10 · High-grade vaginal intraepithelial neoplasia, RLS p. 61*
 
-*(figure not included in the shared copy: 620)*
+<img src="../../../Repro/Other/Media/3rd%20Party/R10/Vaginal%20tumors%20table%20-%20Diagram.webp" width="620" alt="Vaginal tumors table - Diagram">
 
 *3rd Party, R10 · Table · Vaginal tumors, adds sarcoma botryoides features beyond R10*
 
@@ -622,7 +622,7 @@ flowchart LR
     - Grossly tumors range from microscopic to large and may be indurated (hardened), ulcerated, or exophytic
     - It may extend directly to the bladder or rectal mucosa and metastasize to inguinal or pelvic nodes, recurrence is usually local, and distant spread such as to the lung may occur
 
-*(figure not included in the shared copy: 460)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Vaginal%20Squamous%20Carcinoma%20-%20Histology.webp" width="460" alt="Vaginal Squamous Carcinoma - Histology">
 
 *Lecture Slides Photos, R10 · Vaginal squamous cell carcinoma, RLS p. 62*
 
@@ -630,7 +630,7 @@ flowchart LR
     - A vaginal leiomyoma is a smooth muscle tumor, well demarcated with a relatively smooth surface, and a solid, glistening yellow-tan to pink cut surface
     - A well-demarcated mass supports benign behavior
 
-*(figure not included in the shared copy: 380)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R10/Vaginal%20Leiomyoma%20-%20Gross.webp" width="380" alt="Vaginal Leiomyoma - Gross">
 
 *Lecture Slides Photos, R10 · Vaginal leiomyoma on cut section, RLS p. 63*
 
@@ -791,3 +791,10 @@ flowchart LR
 - [R9 Reproductive Histology](R9%20Reproductive%20Histology%20-%20Detailed%20Notes.markdown)
 - [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR)**
+>
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Postmenopausal bleeding and Lynch cues:** any postmenopausal vaginal bleeding warrants transvaginal ultrasound and/or endometrial biopsy, with endometrial thickness >=4 mm requiring tissue sampling to exclude hyperplasia or cancer. Patients with Lynch syndrome begin annual endometrial screening at age 35. *(FA CPR Repro p.55)*

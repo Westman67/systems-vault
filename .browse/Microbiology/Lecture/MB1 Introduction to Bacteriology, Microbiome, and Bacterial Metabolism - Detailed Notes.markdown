@@ -120,3 +120,23 @@ Bacteria cluster pathway genes into polycistronic **operons** (absent in eukaryo
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB1/ID%26HD%2040%20-%20Introduction%20to%20Bacteriology%20and%20the%20Microbiome%20-%20p9.webp" width="720" alt="ID&HD 40 - Introduction to Bacteriology and the Microbiome - p9">
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 9*
+>
+> <img src="../../../Microbiology/Other/Media/MB1/ID%26HD%2040%20-%20Introduction%20to%20Bacteriology%20and%20the%20Microbiome%20-%20p7.webp" width="720" alt="ID&HD 40 - Introduction to Bacteriology and the Microbiome - p7">
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 7*
+>
+> <img src="../../../Microbiology/Other/Media/MB1/ID%26HD%2040%20-%20Introduction%20to%20Bacteriology%20and%20the%20Microbiome%20-%20p10.webp" width="720" alt="ID&HD 40 - Introduction to Bacteriology and the Microbiome - p10">
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 10*
+>
+> <img src="../../../Microbiology/Other/Media/MB1/ID%26HD%2040%20-%20Introduction%20to%20Bacteriology%20and%20the%20Microbiome%20-%20p8.webp" width="720" alt="ID&HD 40 - Introduction to Bacteriology and the Microbiome - p8">
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 8*
+>
+> <img src="../../../Microbiology/Other/Media/MB1/ID%26HD%2040%20-%20Introduction%20to%20Bacteriology%20and%20the%20Microbiome%20-%20p4.webp" width="720" alt="ID&HD 40 - Introduction to Bacteriology and the Microbiome - p4">
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 4*

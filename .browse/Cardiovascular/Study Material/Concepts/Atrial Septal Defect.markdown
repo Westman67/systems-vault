@@ -18,7 +18,7 @@ with right-heart enlargement** → **cardiac cath + device closure**.
 
 **First Aid:** congenital heart disease pp. 303–304
 
-*(figure not included in the shared copy: echo-case-asd-color-flow.webp)*
+<img src="../../../../Cardiovascular/Other/Media/echo-case-asd-color-flow.webp" alt="echo-case-asd-color-flow">
 *Color flow demonstrating the interatrial shunt across an ASD.*
 
 See also [Ventricular Septal Defect](Ventricular%20Septal%20Defect.markdown), another congenital shunt lesion.
@@ -29,7 +29,7 @@ C39 identifies secundum ASD as the most common type. The auscultatory murmur is 
 ejection **flow murmur across the pulmonic valve**, not turbulent flow through the low-pressure ASD.
 Chronically increased RV volume delays pulmonic closure, producing the classic **wide fixed split S₂**.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c39-slide-037.webp" width="1400" alt="clinical-c39-slide-037">
 *C39 professor explanation of ASD flow murmur and fixed S₂ splitting.*
 
 The atrial septum develops from the **septum primum, septum secundum, and an inferior
@@ -51,28 +51,28 @@ Adequate-rim secundum defects may be closed by catheter device; surgery can clos
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Atrial%20septal%20defect%20copy.webp" width="900" alt="Atrial septal defect copy">
 *Supplemental Cardio Picture: Atrial septal defect.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Atrial%20septal%20defect.webp" width="900" alt="Atrial septal defect">
 *Supplemental Cardio Picture: Atrial septal defect.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20hemodynamics%20in%20atrial%20septal%20defect%20%282%29.webp" width="900" alt="Cardiac hemodynamics in atrial septal defect (2)">
 *Supplemental Cardio Picture: Cardiac hemodynamics in atrial septal defect (2).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20hemodynamics%20in%20atrial%20septal%20defect.webp" width="900" alt="Cardiac hemodynamics in atrial septal defect">
 *Supplemental Cardio Picture: Cardiac hemodynamics in atrial septal defect.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiac%20oxygenation%20in%20atrial%20septal%20defect.webp" width="900" alt="Cardiac oxygenation in atrial septal defect">
 *Supplemental Cardio Picture: Cardiac oxygenation in atrial septal defect.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Intermittent%20right-to-left%20shunting%20through%20a%20patent%20foramen%20ovale%20%28PFO%29%20copy.webp" width="900" alt="Intermittent right-to-left shunting through a patent foramen ovale (PFO) copy">
 *Supplemental Cardio Picture: Intermittent right-to-left shunting through a patent foramen ovale (PFO).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Intermittent%20right-to-left%20shunting%20through%20a%20patent%20foramen%20ovale%20%28PFO%29.webp" width="900" alt="Intermittent right-to-left shunting through a patent foramen ovale (PFO)">
 *Supplemental Cardio Picture: Intermittent right-to-left shunting through a patent foramen ovale (PFO).*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Patent%20foramen%20ovale.webp" width="900" alt="Patent foramen ovale">
 *Supplemental Cardio Picture: Patent foramen ovale.*
 
 <!-- cardio-pictures-2026-08-12:end -->

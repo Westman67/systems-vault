@@ -21,14 +21,14 @@ coronaries, cerebral vessels) that progressively narrows the lumen.
 The substrate for [plaque rupture](Vulnerable%20Plaque.markdown) and [IHD](Myocardial%20Ischemia%20and%20Infarction.markdown).
 **First Aid:** p. 305
 
-*(figure not included in the shared copy: path-atherosclerosis-pathogenesis.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-atherosclerosis-pathogenesis.webp" alt="path-atherosclerosis-pathogenesis">
 *Pathogenesis: endothelial injury → fatty streak → plaque progression → disruption.*
 
-*(figure not included in the shared copy: path-atherogenesis-timecourse.webp)*
-*(figure not included in the shared copy: Formation of atheroma.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-atherogenesis-timecourse.webp" alt="path-atherogenesis-timecourse">
+<img src="../../../../Cardiovascular/Other/Media/Formation%20of%20atheroma.webp" alt="Formation of atheroma">
 *Endothelial dysfunction → LDL entry/oxidation → macrophage foam-cell formation → smooth-muscle migration and collagen synthesis — the full plaque-building sequence in one figure.*
 
-*(figure not included in the shared copy: Foam cells.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Foam%20cells.webp" alt="Foam cells">
 *The histologic signature — macrophages with abundant foamy, lipid-laden cytoplasm within the intima.*
 *The decades-long time course from lesion initiation to symptomatic disease.*
 
@@ -44,10 +44,10 @@ fibrofatty plaque. The process is **reversible** while still a fatty streak/fibr
 (risk-factor removal + diet), but not once **complicated** (thrombosis, neovascularization,
 calcification, ulceration).
 
-*(figure not included in the shared copy: path-atherogenesis-injury-to-plaque.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-atherogenesis-injury-to-plaque.webp" alt="path-atherogenesis-injury-to-plaque">
 *The full response-to-injury sequence in one diagram — endothelial injury through fibrofatty plaque.*
 
-*(figure not included in the shared copy: path-macrophage-foam-cell-invasion.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-macrophage-foam-cell-invasion.webp" alt="path-macrophage-foam-cell-invasion">
 *Macrophage invasion in an arterial injury model — the cellular step that builds the foam-cell population.*
 
 **Risk factors, organized:** major non-modifiable (age, male sex, family history, genetic
@@ -67,13 +67,13 @@ mechanism that converts rupture into sudden coronary thrombosis.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Atheroschlerosis%20mechanism.webp" width="900" alt="Atheroschlerosis mechanism">
 *Progression from endothelial dysfunction through fatty streak to fibrous plaque formation.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Foam%20cells.webp" width="900" alt="Foam cells">
 *Course-aligned supplemental visual — Foam cells.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Pathogenesis%20of%20atherosclerosis.webp" width="900" alt="Pathogenesis of atherosclerosis">
 *Course-aligned supplemental visual — Pathogenesis of atherosclerosis.*
 
 ## Retrieval prompts

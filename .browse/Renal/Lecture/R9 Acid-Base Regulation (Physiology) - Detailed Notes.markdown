@@ -130,6 +130,26 @@
 - The user’s annotated slides qualify that the lower pCO₂ is **compensation for metabolic acidosis**, not a universal finding in respiratory acidosis, and give a broad urine-pH span about **4.5–9.0**, usually **6.0–7.0**, rather than treating plasma and urine pH ranges as equal
 - The same slides emphasize that possible serum hyperkalemia in DKA coexists with potential total-body K⁺ deficit. (Lecture Slides pp. 27–28)
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Renal/Other/Media/R9/R9%20Acid-Base%20Regulation%20%28Physiology%29%20RLS%20-%20p7.webp" width="720" alt="R9 Acid-Base Regulation (Physiology) RLS - p7">
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 7*
+>
+> <img src="../../../Renal/Other/Media/R9/R9%20Acid-Base%20Regulation%20%28Physiology%29%20RLS%20-%20p19.webp" width="720" alt="R9 Acid-Base Regulation (Physiology) RLS - p19">
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 19*
+>
+> <img src="../../../Renal/Other/Media/R9/R9%20Acid-Base%20Regulation%20%28Physiology%29%20RLS%20-%20p17.webp" width="720" alt="R9 Acid-Base Regulation (Physiology) RLS - p17">
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 17*
+>
+> <img src="../../../Renal/Other/Media/R9/R9%20Acid-Base%20Regulation%20%28Physiology%29%20RLS%20-%20p29.webp" width="720" alt="R9 Acid-Base Regulation (Physiology) RLS - p29">
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 29*
+>
+> <img src="../../../Renal/Other/Media/R9/R9%20Acid-Base%20Regulation%20%28Physiology%29%20RLS%20-%20p15.webp" width="720" alt="R9 Acid-Base Regulation (Physiology) RLS - p15">
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 15*
+
 ## Emphasized Exam Content
 
 - **Know the normal pH, pCO₂, and HCO₃⁻ target values and ranges**, and understand the reversible CO₂–carbonic acid–H⁺/HCO₃⁻ reaction. The lecturer explicitly says to memorize the values and understand the equation. (RLS p. 4 · transcript Part 1 p. 1)

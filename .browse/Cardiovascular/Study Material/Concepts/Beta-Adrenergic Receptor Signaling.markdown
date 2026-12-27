@@ -39,7 +39,7 @@ electrophysiology module under [Autonomic Control of Heart Rate](Autonomic%20Con
 Note that circulating epinephrine **does not normally reach a level sufficient to affect the heart**,
 except in pathophysiological situations such as **pheochromocytoma**.
 
-*(figure not included in the shared copy: muscle-beta-adrenergic-cascade.webp)*
+<img src="../../../../Cardiovascular/Other/Media/muscle-beta-adrenergic-cascade.webp" alt="muscle-beta-adrenergic-cascade">
 *β-adrenergic → Gs → cAMP → PKA phosphorylation of L-type channels, phospholamban and TnI.*
 
 ## Appears in

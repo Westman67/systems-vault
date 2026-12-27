@@ -26,21 +26,21 @@ occlusive thrombus → ischemia → necrosis. The **subendocardium infarcts firs
 Diagnosis: history + EKG + **troponin** (CK-MB/LDH older). Leads to
 [Complications of Myocardial Infarction](Complications%20of%20Myocardial%20Infarction.markdown).
 
-*(figure not included in the shared copy: path-mi-histology.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-mi-histology.webp" alt="path-mi-histology">
 *Histologic evolution: coagulative necrosis → granulation tissue → collagen scar.*
 
 
-*(figure not included in the shared copy: Acute myocardial infarction histology.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Acute%20myocardial%20infarction%20histology.webp" alt="Acute myocardial infarction histology">
 *Acute-phase histology (~24–72 h) — dense neutrophilic infiltrate around still-visible myocyte outlines.*
 
-*(figure not included in the shared copy: Healed myocardial infarction histology.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Healed%20myocardial%20infarction%20histology.webp" alt="Healed myocardial infarction histology">
 *Healed infarct (weeks later) — sharp border between viable myocardium and dense collagenous scar, with a surviving cardiomyocyte visible within the scar.*
 ## In Clinical Cardiology (C17) — biomarker detail
 
 **Myoglobin > CK-MB > troponin** in order of rise; **troponin is the most sensitive and
 specific** and is now the only one checked clinically (CK-MB/CPK/LDH are older, no longer used).
 
-*(figure not included in the shared copy: clincard-biomarker-kinetics-troponin.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-biomarker-kinetics-troponin.webp" alt="clincard-biomarker-kinetics-troponin">
 *Cardiac biomarker kinetics after acute MI — myoglobin rises and clears fastest, CK-MB
 intermediate, troponin rises later but stays elevated far longer.*
 
@@ -73,17 +73,17 @@ and the ACS biomarker/EKG algorithm.
 
 ## Cardio Pictures visual atlas
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Morphologic%20Changes%20in%20Myocardial%20Infarction.webp" width="900" alt="Morphologic Changes in Myocardial Infarction">
 *Supplemental morphology table aligning time from infarction with gross change, microscopy and complications.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Resolved%20myocardial%20infarcts%20histology.webp" width="900" alt="Resolved myocardial infarcts histology">
 *Resolved myocardial infarcts histology.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Evolution%20of%20myocardial%20infarction.webp" width="900" alt="Evolution of myocardial infarction">
 *Time course of myocardial-infarction gross, microscopic, and mechanical changes.*
 
 ## Retrieval prompts

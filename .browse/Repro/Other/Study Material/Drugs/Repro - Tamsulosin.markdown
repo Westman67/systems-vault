@@ -15,7 +15,7 @@ Alpha-1 receptors are abundant in the prostatic urethra and bladder neck, and bl
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../../../Repro/Other/Media/Lecture%20Slides%20Photos/R24/Finasteride%20and%20Dutasteride%20-%20Diagram.webp" width="480" alt="Finasteride and Dutasteride - Diagram">
 
 *Lecture Slides Photos, R24 · Finasteride and dutasteride with tamsulosin context, RLS p. 17*
 

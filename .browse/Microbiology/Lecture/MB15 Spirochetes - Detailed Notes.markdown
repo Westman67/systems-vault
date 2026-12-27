@@ -120,3 +120,23 @@ Lyme disease is the #1 reported arthropod-borne illness in the US, concentrated 
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20p12.webp" width="720" alt="ID&HD 64 - Spirochetes - p12">
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 12*
+>
+> <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20p11.webp" width="720" alt="ID&HD 64 - Spirochetes - p11">
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 11*
+>
+> <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20p4.webp" width="720" alt="ID&HD 64 - Spirochetes - p4">
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 4*
+>
+> <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20p13.webp" width="720" alt="ID&HD 64 - Spirochetes - p13">
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 13*
+>
+> <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20p8.webp" width="720" alt="ID&HD 64 - Spirochetes - p8">
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 8*

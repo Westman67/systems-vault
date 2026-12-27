@@ -47,7 +47,7 @@
     - Dorsal bud agenesis causes reduced insulin secretion and early-onset diabetes mellitus even without other risk factors
     - Failure of the dorsal and ventral buds to fuse causes pancreatic divisum, and abnormal rotation of the ventral bud causes annular pancreas
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../Endo/Other/Media/E13%20-%20Quiz%201%20Review/Dorsal%20and%20Ventral%20Pancreatic%20Bud%20Development%20-%20Diagram.webp" width="560" alt="Dorsal and Ventral Pancreatic Bud Development - Diagram">
 
 *Lecture Slides Photos, E13 · Dorsal and ventral pancreatic buds from the foregut and their fusion, with the clinical relevance caption of divisum, annular pancreas, and dorsal bud agenesis, RLS p. 3*
 
@@ -175,7 +175,7 @@
 - **Question 21 asks which characteristic goes with a peptide hormone, and the answer is water solubility and rapid onset of action**
     - The slide table gives solubility, receptor location, mechanism of action, and response time for peptide and steroid hormones
 
-*(figure not included in the shared copy: 440)*
+<img src="../../../Endo/Other/Media/E13%20-%20Quiz%201%20Review/Peptide%20and%20Steroid%20Hormone%20Comparison%20Table%20-%20Diagram.webp" width="440" alt="Peptide and Steroid Hormone Comparison Table - Diagram">
 
 *Lecture Slides Photos, E13 · Solubility, receptor location, mechanism, and response time of peptide and steroid hormones, RLS p. 24*
 
@@ -223,7 +223,7 @@
     - Because all curves reach the same maximal response, the four hormones have the same efficacy, and curves to the left are more potent
     - The printed graph does not match that stem sentence, because curve D plateaus near 0.8 and its half-maximal line is drawn at 0.40, so use this figure for potency and not for an efficacy comparison
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Endo/Other/Media/E13%20-%20Quiz%201%20Review/Dose-Response%20Curves%20for%20Four%20Hormones%20-%20Diagram.webp" width="420" alt="Dose-Response Curves for Four Hormones - Diagram">
 
 *Lecture Slides Photos, E13 · Curves A, B, C, and D with the 0.50 response line on a log concentration axis, RLS p. 21*
 

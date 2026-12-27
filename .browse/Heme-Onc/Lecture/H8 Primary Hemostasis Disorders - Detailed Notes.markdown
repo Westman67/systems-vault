@@ -28,7 +28,7 @@
      - $\alpha$-granules (*"large proteins"*, light microscopy): vWF, fibrinogen, PF4 (neutralizes heparin-like molecules), Factor V, PDGF, TGF-$\beta_1$, and P-selectin.
   3. Aggregation: Activated **GPIIb/IIIa** receptors cross-link via **fibrinogen** (or vWF) to build the temporary white thrombus scaffold for secondary fibrin deposition.
 
-*(figure not included in the shared copy: Platelet-Mechanisms.webp)*
+<img src="../../../Heme-Onc/Other/Media/Platelet-Mechanisms.webp" alt="Platelet-Mechanisms">
 
 ## 2. Secondary Hemostasis, Fibrinogen & Fibrinolysis Primer
 
@@ -101,6 +101,14 @@
   - Medications: Aspirin (irreversible COX-1), NSAIDs (reversible COX-1), valproic acid, antipsychotics, and penicillin.
   - **Uremia / renal failure:** Impairs adhesion and aggregation (decreased $\text{TXA}_2$, low serotonin/ADP, impaired granule release, vWF dysfunction).
   - Cardiac disease: Cyanotic congenital heart disease and extracorporeal circulation (ECMO).
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA Cases)**
+>
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Platelet vs coagulation lab split:** qualitative defects (Glanzmann thrombasthenia, Bernard-Soulier syndrome) and quantitative thrombocytopenia prolong bleeding time with normal PT and PTT, whereas coagulation factor deficiencies prolong PT and/or PTT with normal bleeding time. *(FA Cases HO p.92)*
+> - **vWD management cue:** desmopressin (DDAVP) stimulates release of vWF from endothelial stores in mild disease, while severe disease uses factor VIII concentrates containing high vWF antigen (avoiding cryoprecipitate due to viral inactivation limits). *(FA Cases HO p.113)*
 
 ## Navigation
 

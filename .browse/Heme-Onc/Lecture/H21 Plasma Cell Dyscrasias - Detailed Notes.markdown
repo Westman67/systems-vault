@@ -127,3 +127,8 @@
 - [Lymphomas and Plasma Cell Dyscrasias](../Study%20Material/Conditions/Comparator/Lymphomas%20and%20Plasma%20Cell%20Dyscrasias.markdown)
 - [Heme-Onc - Drug Comparator](../Study%20Material/Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown)
 - Sibling notes: [H14 — Pathology of Malignant Hematology](H14%20Pathology%20of%20Malignant%20Hematology%20-%20Detailed%20Notes.markdown) · [H20 — Leukemias and Lymphomas](H20%20Leukemias%20and%20Lymphomas%20-%20Detailed%20Notes.markdown) · [H22 — Myeloproliferative Neoplasms](H22%20Myeloproliferative%20Neoplasms%20-%20Detailed%20Notes.markdown)
+
+## Lecture visuals
+
+<img src="../../../Heme-Onc/Other/Media/H21/Autologous%20stem%20cell%20transplant%20-%20Lecture%20source.webp" width="680" alt="Autologous stem cell transplant - Lecture source">
+*21 PlasmaCell2026.pdf, PDF p. 26 · Autologous stem cell transplant*

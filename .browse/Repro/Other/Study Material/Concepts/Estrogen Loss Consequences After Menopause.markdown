@@ -23,7 +23,7 @@
 
 **3rd Party visuals**
 
-*(figure not included in the shared copy: 500)*
+<img src="../../../../../Repro/Other/Media/3rd%20Party/R4/Menopausal%20changes%20due%20to%20decreased%20estrogen%20-%20Diagram.webp" width="500" alt="Menopausal changes due to decreased estrogen - Diagram">
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 

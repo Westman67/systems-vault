@@ -33,7 +33,7 @@ cold extremities and altered mentation are the bedside correlates.
 > general HF, invasive hemodynamic assessment does appear to help specifically **in shock**. See
 > [Right Heart Catheterization](Right%20Heart%20Catheterization.markdown).
 
-*(figure not included in the shared copy: clincard-scai-shock-classification.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-scai-shock-classification.webp" alt="clincard-scai-shock-classification">
 *The SCAI shock classification, stages A (at risk) through E (extremis).*
 
 ### The hemodynamic signature, and how it differs from hypovolemic shock
@@ -42,7 +42,7 @@ cold extremities and altered mentation are the bedside correlates.
 the problem. This raises **CVP and PCWP** while **CO falls and SVR rises** (reflex
 vasoconstriction, compensating for the failing pump).
 
-*(figure not included in the shared copy: Cardiogenic Shock.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Cardiogenic%20Shock.webp" alt="Cardiogenic Shock">
 *Cardiogenic shock — primary disturbance (LV failure) raises CVP and PCWP while CO falls and SVR
 rises.*
 
@@ -50,7 +50,7 @@ rises.*
 high-SVR endpoint: the primary disturbance is **decreased blood volume**, so **CVP and PCWP fall**
 alongside CO, with SVR still rising reflexively.
 
-*(figure not included in the shared copy: Hypovolemic Shock.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Hypovolemic%20Shock.webp" alt="Hypovolemic Shock">
 *Hypovolemic shock — primary disturbance (decreased blood volume) lowers CVP, PCWP, and CO
 together, with reflex ↑SVR.*
 
@@ -70,19 +70,19 @@ together, with reflex ↑SVR.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Shock%20Flowchart.webp" width="900" alt="Shock Flowchart">
 *Supplemental bedside organizer using temperature and jugular venous pressure to narrow shock physiology. These findings are not perfectly specific; confirm with the hemodynamic pattern and clinical context.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Classification%20of%20shock.webp" width="900" alt="Classification of shock">
 *Course-aligned supplemental visual — Classification of shock.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Clinical%20features%20of%20shock.webp" width="900" alt="Clinical features of shock">
 *Course-aligned supplemental visual — Clinical features of shock.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Management%20of%20cardiogenic%20shock.webp" width="900" alt="Management of cardiogenic shock">
 *Course-aligned supplemental visual — Management of cardiogenic shock.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Typical%20hemodynamic%20parameters%20of%20types%20of%20shock.webp" width="900" alt="Typical hemodynamic parameters of types of shock">
 *Course-aligned supplemental visual — Typical hemodynamic parameters of types of shock.*
 
 

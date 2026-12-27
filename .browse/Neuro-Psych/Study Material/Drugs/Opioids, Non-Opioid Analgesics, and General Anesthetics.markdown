@@ -14,7 +14,7 @@
 
 ## 1. Opioid receptor classes, agonists & peripheral blockers (`NP2.33`)
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Neuro-Psych/Other/Media/Opioid-Receptor-Physiology.webp" width="740" alt="Opioid-Receptor-Physiology">
 
 | Drug | Mechanism & pharmacokinetics | Clinical niche & key side-effect trap |
 |---|---|---|

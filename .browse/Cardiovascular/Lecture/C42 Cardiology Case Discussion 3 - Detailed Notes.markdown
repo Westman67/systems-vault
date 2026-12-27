@@ -24,7 +24,7 @@ Apply cardiovascular pathophysiology to two presentations:
 1. **Dyspnea with fever** in a patient with known valvular disease.
 2. **Dyspnea with LV hypertrophy**, a dynamic systolic murmur, and outflow obstruction.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-002.webp" width="1400" alt="clinical-c42-slide-002">
 *Professor slide — the two case-based objectives.*
 
 ---
@@ -38,9 +38,9 @@ previous exercise limitation. One week after dental cleaning/tooth removal, he d
 fever, chills, and shortness of breath. He was febrile (38.4°C), tachypneic, and in moderate respiratory
 distress, with bilateral crackles, cool feet, and a 2/6 systolic murmur that became 3/6 with handgrip.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-003.webp" width="1400" alt="clinical-c42-slide-003">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-004.webp" width="1400" alt="clinical-c42-slide-004">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-005.webp" width="1400" alt="clinical-c42-slide-005">
 *History, examination, and initial laboratory pattern.*
 
 The RLS differential is deliberately broad before the imaging and cultures return:
@@ -53,8 +53,8 @@ The RLS differential is deliberately broad before the imaging and cultures retur
 The initial workup is chest radiography, TTE, TEE, and blood cultures, with RHC/LHC considered when
 the mechanism and hemodynamic state require clarification.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-006.webp" width="1400" alt="clinical-c42-slide-006">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-007.webp" width="1400" alt="clinical-c42-slide-007">
 *The differential and test-selection prompts.*
 
 ## TEE, deterioration, and infective endocarditis
@@ -63,11 +63,11 @@ The TEE sequence shows the professor-supplied valve images. Soon afterward, the 
 hypoxic and required intubation; blood pressure fell, heart rate and markers of hypoperfusion rose,
 and two of two blood-culture sets showed gram-positive cocci.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-008.webp" width="1400" alt="clinical-c42-slide-008">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-009.webp" width="1400" alt="clinical-c42-slide-009">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-010.webp" width="1400" alt="clinical-c42-slide-010">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-011.webp" width="1400" alt="clinical-c42-slide-011">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-012.webp" width="1400" alt="clinical-c42-slide-012">
 *TEE/echo sequence followed by the abrupt clinical deterioration.*
 
 ### Risk, recognition, and diagnosis
@@ -78,10 +78,10 @@ of bacteremia, and IV drug use as risk factors. Clinical findings are variable: 
 weight loss, headache, myalgias/arthralgias, abdominal or pleuritic pain, dyspnea, and a murmur.
 Janeway lesions, Osler nodes, Roth spots, and embolic phenomena are useful but uncommon clues.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-013.webp" width="1400" alt="clinical-c42-slide-013">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-014.webp" width="1400" alt="clinical-c42-slide-014">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-015.webp" width="1400" alt="clinical-c42-slide-015">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-016.webp" width="1400" alt="clinical-c42-slide-016">
 *Risk factors, clinical manifestations, and the supplied Duke-criteria framework.*
 
 > [!NOTE]
@@ -90,10 +90,10 @@ Janeway lesions, Osler nodes, Roth spots, and embolic phenomena are useful but u
 > These images reinforce the professor-controlled sequence above; they are supplemental rather than
 > an expansion of the C42 source set.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Clinical%20features%20of%20infective%20endocarditis.webp" width="900" alt="Clinical features of infective endocarditis">
 *Peripheral, cardiac, constitutional, embolic, and immunologic findings in one visual map.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Infective%20endocarditis.webp" width="900" alt="Infective endocarditis">
 *Valve colonization and vegetation—the structural lesion behind the case.*
 
 ### Treatment logic
@@ -103,7 +103,7 @@ directed treatment. It lists surgery for severe valve dysfunction, abscess or he
 fungal infection, persistent bacteremia despite antibiotics, mobile vegetation greater than 10 mm, or
 embolization.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-017.webp" width="1400" alt="clinical-c42-slide-017">
 *Professor slide — antimicrobial and surgical decision points.*
 
 ## Acute MR causing pulmonary edema and shock
@@ -116,8 +116,8 @@ The lecture's stabilization sequence is an [intra-aortic balloon pump](../Study%
 followed by early repair or replacement. Impella CP/5.5 is presented as an alternative, with VA-ECMO
 added for severe biventricular shock.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-018.webp" width="1400" alt="clinical-c42-slide-018">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-019.webp" width="1400" alt="clinical-c42-slide-019">
 *Mechanical stabilization and the case's invasive hemodynamics.*
 
 ### Read the catheterization as a mechanism
@@ -133,14 +133,14 @@ added for severe biventricular shock.
 | Thermodilution CO | 2.4 L/min | Even lower measured output; method matters |
 | CI | 1.6 L/min/m² | Cardiogenic-shock range in this case |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Measurement%20of%20pulmonary%20capillary%20wedge%20pressure%20%28PCWP%29%20during%20right%20heart%20catheterization.webp" width="900" alt="Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization">
 *Supplemental anatomy: balloon occlusion transmits the distal pulmonary-venous/LA pressure signal to the catheter.*
 
 ## Primary versus secondary MR
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-020.webp" width="1400" alt="clinical-c42-slide-020">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-021.webp" width="1400" alt="clinical-c42-slide-021">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-022.webp" width="1400" alt="clinical-c42-slide-022">
 *Professor sequence — causes, primary/secondary mechanism, and structural examples.*
 
 | Mechanism | Problem location | C42 examples | Treatment center of gravity |
@@ -149,13 +149,13 @@ added for severe biventricular shock.
 | **Secondary/functional MR** | LV remodeling or LA/annular dilation prevents coaptation | Ischemic or nonischemic cardiomyopathy; atrial functional MR | Treat ventricular disease/HFrEF first; TEER may be reasonable |
 | **Ischemic overlap** | Acute structural failure or chronic remodeling | Papillary-muscle rupture/infarction versus eccentric post-MI LV remodeling | Classify the actual mechanism before choosing therapy |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Causes%20of%20mitral%20regurgitation.webp" width="900" alt="Causes of mitral regurgitation">
 *Supplemental structural map of leaflet, annular, chordal, and papillary-muscle causes.*
 
 ## Acute versus chronic MR
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-023.webp" width="1400" alt="clinical-c42-slide-023">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-024.webp" width="1400" alt="clinical-c42-slide-024">
 *Professor slides — acute noncompliant-LA physiology versus chronic compensation.*
 
 | Acute MR | Chronic MR |
@@ -170,14 +170,14 @@ EF, new AF, or significant pulmonary hypertension. Repair is generally preferred
 the chordal apparatus and avoids long-term prosthetic-valve issues, but recurrence is possible. When
 replacement is required, the lecture contrasts mechanical and bioprosthetic valves.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-025.webp" width="1400" alt="clinical-c42-slide-025">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-026.webp" width="1400" alt="clinical-c42-slide-026">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-027.webp" width="1400" alt="clinical-c42-slide-027">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-028.webp" width="1400" alt="clinical-c42-slide-028">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-029.webp" width="1400" alt="clinical-c42-slide-029">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-030.webp" width="1400" alt="clinical-c42-slide-030">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-031.webp" width="1400" alt="clinical-c42-slide-031">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-032.webp" width="1400" alt="clinical-c42-slide-032">
 *Chronic-MR intervention logic, repair/replacement tradeoffs, and transcatheter edge-to-edge repair.*
 
 > [!WARNING]
@@ -202,12 +202,12 @@ dyspnea, now functional class III. His father died of heart failure at 67 and hi
 from an unknown cause. The 2/6 systolic murmur increased to 3/6 with Valsalva; lungs were clear and
 there was no JVD or edema.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-034.webp" width="1400" alt="clinical-c42-slide-034">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-035.webp" width="1400" alt="clinical-c42-slide-035">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-036.webp" width="1400" alt="clinical-c42-slide-036">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-037.webp" width="1400" alt="clinical-c42-slide-037">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-038.webp" width="1400" alt="clinical-c42-slide-038">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-039.webp" width="1400" alt="clinical-c42-slide-039">
 *History, examination, ECG, differential, and the professor's maneuver table.*
 
 | Murmur/mechanism | Valsalva or reduced preload | Handgrip | Respiratory clue |
@@ -217,7 +217,7 @@ there was no JVD or edema.
 | Mitral regurgitation | Usually softer with lower preload | **Louder** | Left-sided; expiration favors audibility |
 | TR / right-sided obstruction | Variable with loading | — | **Louder with inspiration** |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Variation%20in%20intensity%20of%20cardiac%20murmurs.webp" width="900" alt="Variation in intensity of cardiac murmurs">
 *Supplemental complete maneuver matrix; use the professor-derived C42 distinctions above first.*
 
 ## Echo establishes obstructive HCM
@@ -226,9 +226,9 @@ The case echo showed LVEF 70%, dilated LA, septal thickness 2.2 cm, an LVOT grad
 rest that rose to 125 mm Hg with Valsalva, moderate eccentric MR with systolic anterior motion (SAM),
 a normal RV, and estimated PASP 56 mm Hg.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-040.webp" width="1400" alt="clinical-c42-slide-040">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-041.webp" width="1400" alt="clinical-c42-slide-041">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-042.webp" width="1400" alt="clinical-c42-slide-042">
 *Case echo data, severe hypertrophy, and continuous-wave Doppler measurement of the provoked gradient.*
 
 ## HCM mental model
@@ -238,11 +238,11 @@ and variable penetrance. It produces LV hypertrophy with variable obstruction, d
 ischemia, SAM-related MR, and symptoms ranging from none to dyspnea, fatigue, chest pain,
 palpitations, presyncope, or syncope.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-043.webp" width="1400" alt="clinical-c42-slide-043">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-044.webp" width="1400" alt="clinical-c42-slide-044">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-045.webp" width="1400" alt="clinical-c42-slide-045">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-046.webp" width="1400" alt="clinical-c42-slide-046">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-047.webp" width="1400" alt="clinical-c42-slide-047">
 *Professor sequence — phenotype spectrum, hypertrophy patterns, sarcomeric inheritance, and gene testing.*
 
 > [!NOTE]
@@ -251,15 +251,15 @@ palpitations, presyncope, or syncope.
 > These pathology and tracing visuals reinforce the lecture; they do not replace the case echo or
 > professor-provided diagnostic sequence.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Hypertrophic%20cardiomyopathy%20vs%20normal%20histology.webp" width="900" alt="Hypertrophic cardiomyopathy vs normal histology">
 *Normal parallel myocytes versus disorganized myocyte architecture in HCM.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Hypertrophic%20cardiomyopathy%20EKG.webp" width="900" alt="Hypertrophic cardiomyopathy EKG">
 *Supplemental HCM EKG example with LVH/repolarization abnormalities.*
 
 ## Diagnostic map
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-048.webp" width="1400" alt="clinical-c42-slide-048">
 *Professor slide — multimodality testing in HCM.*
 
 - **ECG:** often shows hypertrophy; the RLS states it is normal in only 5–10% of patients.
@@ -277,11 +277,11 @@ Obstructive HCM means hypertrophy narrows the ventricle—usually the LVOT—cre
 gradient and often SAM-related MR. Avoid dehydration, alcohol, competitive athletics, caffeine, and
 stimulants; maintain hydration.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-049.webp" width="1400" alt="clinical-c42-slide-049">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-050.webp" width="1400" alt="clinical-c42-slide-050">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-051.webp" width="1400" alt="clinical-c42-slide-051">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-052.webp" width="1400" alt="clinical-c42-slide-052">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-053.webp" width="1400" alt="clinical-c42-slide-053">
 *Obstructive physiology, medical treatment, and SAM/MR echo sequence.*
 
 | Therapy | C42 role | Important lecture qualifier |
@@ -293,7 +293,7 @@ stimulants; maintain hydration.
 | Nitrates/PDE-5 inhibitors | Avoid | Vasodilation can aggravate dynamic obstruction |
 | [Mavacamten](../Study%20Material/Conditions/Comparator/Cardiomyopathies%20and%20Pericardial%20Disease.markdown) | Direct cardiac-myosin inhibitor for obstructive HCM | The annotated notes emphasize obstructive disease and discussion of septal reduction |
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Management%20of%20hypertrophic%20cardiomyopathy.webp" width="900" alt="Management of hypertrophic cardiomyopathy">
 *Supplemental overview from symptoms through drug, ICD, septal-reduction, and transplant decisions.*
 
 ## Sudden-death risk and ICD logic
@@ -303,9 +303,9 @@ recurrent unexplained syncope, septal thickness greater than 3 cm, NSVT, and a 2
 exercise testing. Additional factors shown are MRI LGE greater than 15%, LV apical aneurysm, age
 under 30, and LVOT gradient greater than 30 mm Hg.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-054.webp" width="1400" alt="clinical-c42-slide-054">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-055.webp" width="1400" alt="clinical-c42-slide-055">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-056.webp" width="1400" alt="clinical-c42-slide-056">
 *Sudden-death risk markers and the case's ICD decision prompt.*
 
 An [ICD](../Study%20Material/Integration/Arrhythmia%20-%20Tracing%20to%20Drug%20and%20Device.markdown) prevents sudden death from VT/VF in a high-risk
@@ -317,9 +317,9 @@ After metoprolol and mavacamten, the patient remained exercise-limited with a pr
 mm Hg. The lecture indicates [septal reduction](../Study%20Material/Conditions/Comparator/Cardiomyopathies%20and%20Pericardial%20Disease.markdown) for persistent symptoms
 with a gradient greater than 50 mm Hg.
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-057.webp" width="1400" alt="clinical-c42-slide-057">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-058.webp" width="1400" alt="clinical-c42-slide-058">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-059.webp" width="1400" alt="clinical-c42-slide-059">
 *The refractory case and comparison of surgical myectomy with alcohol septal ablation.*
 
 | Surgical myectomy | Alcohol septal ablation |
@@ -330,14 +330,14 @@ with a gradient greater than 50 mm Hg.
 | Baseline RBBB raises CHB risk | Baseline LBBB strongly predicts CHB |
 | Broadly favored when surgery is tolerated | Presented as useful in older patients who may not tolerate sternotomy |
 
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-060.webp" width="1400" alt="clinical-c42-slide-060">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-061.webp" width="1400" alt="clinical-c42-slide-061">
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-062.webp" width="1400" alt="clinical-c42-slide-062">
 *Professor fluoroscopy sequence — septal-branch selection, balloon occlusion/alcohol infusion, and post-ablation assessment.*
 
 ## Final synthesis
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../Cardiovascular/Other/Media/clinical-c42-slide-063.webp" width="1400" alt="clinical-c42-slide-063">
 
 | Stem | Highest-yield chain |
 |---|---|

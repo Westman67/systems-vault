@@ -118,10 +118,10 @@ Severe asthma traps air dynamically and can progress to respiratory failure. Chr
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P19%20-%20Obstructive%20Diseases%20and%20Airway%20Diseases/obstructive-lung-diseases.webp" width="1000" alt="obstructive-lung-diseases">
 *Compact pathology overview linking asthma, chronic bronchitis, emphysema, bronchiectasis, cystic fibrosis, and bronchiolitis to representative visuals.*
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P19%20-%20Obstructive%20Diseases%20and%20Airway%20Diseases/flow-volume-loop-for-small-airway-obstructive-lung-disease.webp" width="1000" alt="flow-volume-loop-for-small-airway-obstructive-lung-disease">
 *Shows the scooped expiratory limb, air trapping, increased residual volume, and reduced vital capacity emphasized in the lecture.*
 
 ## Organisms Mentioned
@@ -170,3 +170,11 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Pulmonary%20-%20Emphasized%20Exam%20Content.markdown)
 - [Cumulative Not Required](../Other/Study%20Material/Topics/Pulmonary%20-%20Not%20Required.markdown)
 - Completed Topics: [Pathology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Pathology%20-%20Completed.markdown) · [Physiology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Physiology%20-%20Completed.markdown) · [Diagnostics — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Diagnostics%20-%20Completed.markdown) · [Clinical — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Clinical%20-%20Completed.markdown)
+
+> [!TIP]
+> **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**
+>
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Asthma diagnostic and severity cues:** if baseline spirometry is normal, a methacholine challenge test showing >=20% drop in FEV1 confirms airway hyperresponsiveness. Severe acute exacerbations feature inability to speak in full sentences, tripod positioning, pulsus paradoxus (>=12 mm Hg SBP drop), and peak expiratory flow <200 L/min or <=50% predicted. *(FA CPR Pulm p.12)*
+> - **Bronchiectasis HRCT cue:** high-resolution CT classically shows a "tree-in-bud" pattern from small-airway mucus plugging and bronchiolar wall thickening. Pairing bronchiectasis with chronic rhinosinusitis and situs inversus defines Kartagener syndrome (dynein arm defect). *(FA Cases Pulm p.13)*

@@ -50,7 +50,7 @@ flowchart LR
 | **Xanthine Oxidase Drug Trap** | **`6-MP` / `Azathioprine` + `Allopurinol / Febuxostat`** | Inactivation of 6-MP requires XO → **cut `6-MP` dose ~75% or severe myelosuppression**; test **`TPMT`**! |
 | **Tumor Lysis Syndrome (`TLS`)** | Burkitt/ALL/AML/CLL (`venetoclax`) rapid cell kill | Fluids + **`Allopurinol`** (`prevents new UA`) or **`Rasburicase`** (`clears existing UA` — **CI in G6PD!**) |
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Heme-Onc/Other/Media/Cell-Cycle-Inhibitor-Locations.webp" width="740" alt="Cell-Cycle-Inhibitor-Locations">
 
 ## 2. Cell-cycle, targeted `-ibs`/`-mabs` & hematology drug class cards
 
@@ -64,7 +64,7 @@ flowchart LR
 
 ## 3. Antithrombotic & thrombolytic quick comparator (`H10`, `H12` ↔ Cardio Bridge)
 
-*(figure not included in the shared copy: 740)*
+<img src="../../../../Heme-Onc/Other/Media/Platelet-Mechanisms.webp" width="740" alt="Platelet-Mechanisms">
 
 - **Full Cardio–Heme antithrombotic integration:** **[Cardiovascular Drug Comparator](../../../Cardiovascular/Study%20Material/Drugs/Cardiovascular%20-%20Drug%20Comparator.markdown)** & **[Antithrombotic Integration](../../../Cardiovascular/Study%20Material/Integration/Antithrombotic%20Therapy%20-%20Clot%20Biology%20to%20Drug%20Target%20and%20Reversal.markdown)**.
 

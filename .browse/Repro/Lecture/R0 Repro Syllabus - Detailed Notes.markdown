@@ -63,7 +63,7 @@
     - Independent study covers GU, Gyn, and Breast anatomy and embryology review
     - Live in Cooke on Oct 30 are Reproductive Histology, Gyn Pathology 1, and GU/Gyn Anatomy and Physiology through Imaging
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R0/Week%201%20Schedule%20-%20Table.webp" width="700" alt="Week 1 Schedule - Table">
 
 *Lecture Slides Photos, R0 · Week 1 schedule, RLS p. 6*
 
@@ -74,7 +74,7 @@
     - Nov 5 has the graded physiology quiz, then clinical lectures on primary and secondary amenorrhea and on hypertension in pregnancy, and Sex Hormones pharmacology 1 and 2
     - Nov 6 has Clinical GU 1 and 2, Pharmacology Therapy for GU disorders, and the Mystery Illness introduction video
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R0/Week%202%20Schedule%20-%20Table.webp" width="700" alt="Week 2 Schedule - Table">
 
 *Lecture Slides Photos, R0 · Week 2 schedule, RLS p. 7*
 
@@ -85,7 +85,7 @@
     - Nov 12 has the ungraded NBME assessment, the optional GU/Gyn gross specimen review, and radiology on GU/Gyn pathology through imaging
     - Nov 13 has the mandatory OB/Gynecology clinical cases session
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R0/Week%203%20Schedule%20-%20Table.webp" width="700" alt="Week 3 Schedule - Table">
 
 *Lecture Slides Photos, R0 · Week 3 schedule with the Mystery Illness and gross specimen review arrows, RLS p. 8*
 
@@ -104,7 +104,7 @@
     - Later learning is framed around pathology and pathophysiology, presentation, assessment, and treatment
     - The actual session schedule and session-level objectives are in LEO rather than the syllabus PDF
 
-*(figure not included in the shared copy: 700)*
+<img src="../../../Repro/Other/Media/Lecture%20Slides%20Photos/R0/Week%204%20Schedule%20-%20Table.webp" width="700" alt="Week 4 Schedule - Table">
 
 *Lecture Slides Photos, R0 · Week 4 schedule, RLS p. 10*
 

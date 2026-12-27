@@ -30,7 +30,7 @@
 | **Autocrine** | Signal acts on the **same cell that secreted it** without leaving interstitial fluid (Q1, Q8) | — |
 | **Direct signaling** | Transfer of molecules (such as calcium) through **gap junctions** between neighboring cells (Q1) | **Not a form of hormone signaling** (Q1) |
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../Endo/Other/Media/EX.3%20-%20General%20Principles%20of%20Endocrinology%2C%20Receptors%20and%20Hormone%20Action/Hormone%20signaling%20types.webp" width="560" alt="Hormone signaling types">
 
 *Scholar Rx Brick, EX.3 · Endocrine, paracrine, and autocrine signaling modes*
 

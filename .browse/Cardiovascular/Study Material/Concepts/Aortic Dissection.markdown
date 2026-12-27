@@ -50,12 +50,12 @@ blood track between the medial layers, forming a false lumen.
   followed by a vasodilator if needed. Vasodilator monotherapy may produce reflex tachycardia and
   increase shear on the tear.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/clinical-c37-slide-07.webp" width="1400" alt="clinical-c37-slide-07">
 *C37 professor slide — Stanford and DeBakey anatomy; the lecture prioritizes A = ascending.*
 
-*(figure not included in the shared copy: path-aortic-dissection-double-barrel.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-aortic-dissection-double-barrel.webp" alt="path-aortic-dissection-double-barrel">
 
-*(figure not included in the shared copy: Effects of anti-impulse therapy for aortic dissection.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Effects%20of%20anti-impulse%20therapy%20for%20aortic%20dissection.webp" alt="Effects of anti-impulse therapy for aortic dissection">
 *Anti-impulse (beta-blocker) therapy's rationale — reducing both the magnitude and frequency of arterial shear stress on the weakened wall.*
 *Double-barrel aorta — true and false lumens after dissection.*
 
@@ -66,7 +66,7 @@ blood track between the medial layers, forming a false lumen.
 >
 > Supplemental visual; the C37 RLS and transcript remain authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Aortic%20dissection.webp" width="900" alt="Aortic dissection">
 *Stanford and DeBakey patterns shown beside a false-lumen CT example.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -77,7 +77,7 @@ blood track between the medial layers, forming a false lumen.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Aortic%20dissection%20copy.webp" width="900" alt="Aortic dissection copy">
 *Supplemental Cardio Picture: Aortic dissection.*
 
 <!-- cardio-pictures-2026-08-12:end -->

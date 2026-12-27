@@ -48,7 +48,7 @@ plaque rupture ([Vulnerable Plaque](Vulnerable%20Plaque.markdown)) → thrombosi
 ([Myocardial Infarction Pathology](Myocardial%20Infarction%20Pathology.markdown)) → **[complications](Complications%20of%20Myocardial%20Infarction.markdown)**.
 Transmural = STEMI (Q-wave, localizes); subendocardial = NSTEMI. Diagnosis adds **troponin**.
 
-*(figure not included in the shared copy: path-mi-transmural-subendo.webp)*
+<img src="../../../../Cardiovascular/Other/Media/path-mi-transmural-subendo.webp" alt="path-mi-transmural-subendo">
 *Transmural (STEMI, Q-wave) vs. subendocardial (NSTEMI) infarction.*
 
 ## In Clinical Cardiology (C17)
@@ -69,36 +69,36 @@ depression while every other lead is elevated). **Pericarditis mimics but is not
 diffuse ST elevation not confined to one vascular territory, concave-up ("happy face") rather
 than concave-down ("unhappy face"), often younger patients with severe positional pain.
 
-*(figure not included in the shared copy: clincard-stemi-ecg-evolution.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-stemi-ecg-evolution.webp" alt="clincard-stemi-ecg-evolution">
 *Evolution of a STEMI over time — hyperacute changes through Q-wave formation to the chronic scar.*
 
-*(figure not included in the shared copy: clincard-pericarditis-vs-stemi-ecg.webp)*
+<img src="../../../../Cardiovascular/Other/Media/clincard-pericarditis-vs-stemi-ecg.webp" alt="clincard-pericarditis-vs-stemi-ecg">
 *Pericarditis vs. STEMI — diffuse, non-territorial ST elevation distinguishes pericarditis.*
 
-*(figure not included in the shared copy: ST-elevation myocardial infarction STEMI EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ST-elevation%20myocardial%20infarction%20STEMI%20EKG.webp" alt="ST-elevation myocardial infarction STEMI EKG">
 *STEMI — ST elevation in ≥2 contiguous leads with reciprocal depression; the involved leads localize the infarct.*
 
-*(figure not included in the shared copy: Inferior ST-segment elevation myocardial infarction EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Inferior%20ST-segment%20elevation%20myocardial%20infarction%20EKG.webp" alt="Inferior ST-segment elevation myocardial infarction EKG">
 *Inferior STEMI — ST elevation in II, III, aVF (usually RCA), reciprocal depression in aVL.*
 
-*(figure not included in the shared copy: Anterolateral ST-elevation myocardial infarction EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Anterolateral%20ST-elevation%20myocardial%20infarction%20EKG.webp" alt="Anterolateral ST-elevation myocardial infarction EKG">
 *Anterolateral STEMI — ST elevation in I, aVL, V1–V5 (LAD), reciprocal depression in II, III, aVF.*
 
-*(figure not included in the shared copy: NSTEMI EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/NSTEMI%20EKG.webp" alt="NSTEMI EKG">
 *NSTEMI — a partially occluding thrombus produces subendocardial, non-transmural ischemia (ST depression, no Q wave), distinct from STEMI's fully-occlusive transmural picture.*
 
 
-*(figure not included in the shared copy: NSTEMI EKG Features.webp)*
+<img src="../../../../Cardiovascular/Other/Media/NSTEMI%20EKG%20Features.webp" alt="NSTEMI EKG Features">
 *A full 12-lead NSTEMI example — ST depressions across multiple leads that, unlike STEMI, don’t
 correlate with a single vascular territory.*
 
-*(figure not included in the shared copy: Subendocardial (NSTEMI) vs transmural (STEMI) infarct.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Subendocardial%20%28NSTEMI%29%20vs%20transmural%20%28STEMI%29%20infarct.webp" alt="Subendocardial (NSTEMI) vs transmural (STEMI) infarct">
 *Anatomic basis of the EKG distinction — partial thrombotic obstruction confines injury to the vulnerable subendocardium (NSTEMI); total obstruction produces a full-thickness transmural infarct (STEMI).*
 
-*(figure not included in the shared copy: ST Elevations EKG.webp)*
+<img src="../../../../Cardiovascular/Other/Media/ST%20Elevations%20EKG.webp" alt="ST Elevations EKG">
 *Distinguishing ischemic ST elevation (convex or straight) from benign non-ischemic elevation (concave) — relevant to the pericarditis-vs-STEMI distinction above.*
 
-*(figure not included in the shared copy: Comparison of left ventricular & right ventricular myocardial infarction.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Comparison%20of%20left%20ventricular%20%26%20right%20ventricular%20myocardial%20infarction.webp" alt="Comparison of left ventricular & right ventricular myocardial infarction">
 *LV vs RV infarct — RV infarct gives clear lungs with JVD and marked hypotension (preload-dependent), the opposite management logic from LV infarct's pulmonary edema.*
 
 ## Cardio Pictures visual atlas
@@ -108,7 +108,7 @@ correlate with a single vascular territory.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Subendocardial%20and%20transmural%20myocardial%20infarction.webp" width="900" alt="Subendocardial and transmural myocardial infarction">
 *Course-aligned supplemental visual — Subendocardial and transmural myocardial infarction.*
 
 
@@ -119,8 +119,8 @@ correlate with a single vascular territory.*
 >
 > Supplemental text cards from `Other/Cardio Pictures`; the module lectures and professor tracings remain first-line.
 
-*(figure not included in the shared copy: 500)*
-*(figure not included in the shared copy: 650)*
+<img src="../../../../Cardiovascular/Other/Media/Acute%20anterior%20ST-elevation%20myocardial%20infarction%20%28STEMI%29%20EKG%20description.webp" width="500" alt="Acute anterior ST-elevation myocardial infarction (STEMI) EKG description">
+<img src="../../../../Cardiovascular/Other/Media/Acute%20inferior%20ST-segment%20elevation%20myocardial%20infarction%20%28STEMI%29%20EKG%20description.webp" width="650" alt="Acute inferior ST-segment elevation myocardial infarction (STEMI) EKG description">
 *Focused descriptions of anterior and inferior STEMI examples; use the full course territory and reciprocal-change framework.*
 
 ## Retrieval prompts

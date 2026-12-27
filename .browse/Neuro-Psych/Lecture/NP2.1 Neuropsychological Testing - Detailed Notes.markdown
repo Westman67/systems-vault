@@ -74,3 +74,17 @@ Standardized test scores convert to **age- and education-matched percentiles**, 
 - [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
 - [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders](../Study%20Material/Conditions/Comparator/Mood%2C%20Anxiety%2C%20Trauma%2C%20Personality%2C%20and%20Neurodevelopmental%20Disorders.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Neuro-Psych/Other/Media/NP2.1/LBB1%20Neuropsychological%20Testing%20-%20p25.webp" width="720" alt="LBB1 Neuropsychological Testing - p25">
+> *LBB1 Neuropsychological Testing.pdf, PDF p. 25*
+>
+> <img src="../../../Neuro-Psych/Other/Media/NP2.1/LBB1%20Neuropsychological%20Testing%20-%20p19.webp" width="720" alt="LBB1 Neuropsychological Testing - p19">
+> *LBB1 Neuropsychological Testing.pdf, PDF p. 19*
+>
+> <img src="../../../Neuro-Psych/Other/Media/NP2.1/LBB1%20Neuropsychological%20Testing%20-%20p24.webp" width="720" alt="LBB1 Neuropsychological Testing - p24">
+> *LBB1 Neuropsychological Testing.pdf, PDF p. 24*

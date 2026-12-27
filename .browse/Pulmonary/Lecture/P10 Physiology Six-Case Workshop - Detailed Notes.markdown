@@ -83,6 +83,26 @@ A normal A-a gradient directs attention outside the gas-exchange surface, while 
 ### Mechanism guides immediate care
 Opioid overdose requires restoration of ventilation and monitoring after naloxone. Air travel planning in COPD accounts for lower cabin pressure, exertion, portable oxygen, and thrombosis risk. Pulmonary AVM clues include central cyanosis, clubbing, epistaxis, and telangiectasia. Bleomycin injury warrants diffusion-capacity surveillance. Foreign-body obstruction and pulmonary embolism require removal of the airway or vascular obstruction rather than oxygen alone.
 
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Pulmonary/Other/Media/P10/P10-11%20Interactive%20Workshop%20Physiologist%20%26%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p19.webp" width="720" alt="P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p19">
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 19*
+>
+> <img src="../../../Pulmonary/Other/Media/P10/P10-11%20Interactive%20Workshop%20Physiologist%20%26%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p16.webp" width="720" alt="P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p16">
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 16*
+>
+> <img src="../../../Pulmonary/Other/Media/P10/P10-11%20Interactive%20Workshop%20Physiologist%20%26%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p8.webp" width="720" alt="P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p8">
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 8*
+>
+> <img src="../../../Pulmonary/Other/Media/P10/P10-11%20Interactive%20Workshop%20Physiologist%20%26%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p39.webp" width="720" alt="P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p39">
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 39*
+>
+> <img src="../../../Pulmonary/Other/Media/P10/P10-11%20Interactive%20Workshop%20Physiologist%20%26%20Physician%20Mini-Case%20Study%20Review%20%28Physiology%29%20RLS%20-%20p27.webp" width="720" alt="P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p27">
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 27*
+
 ## Emphasized Exam Content
 
 - **Oxygen is transported dissolved in plasma and bound to hemoglobin; dissolved oxygen alone is insufficient for tissue demand.**

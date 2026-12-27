@@ -129,3 +129,23 @@ The innate immune system pre-exists at entry portals to eradicate or contain ~90
 - [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown)
 - [Emphasized Exam Content](../Study%20Material/Study%20Guide/Immunology%20-%20Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](../Study%20Material/Study%20Guide/Immunology%20-%20Lectures%20in%20One%20Minute.markdown)
+
+## Lecture visuals
+
+> [!NOTE]
+> **📘 Source lecture pages**
+>
+> <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20p13.webp" width="720" alt="ID&HD 3 - Innate Immunity - p13">
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 13*
+>
+> <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20p9.webp" width="720" alt="ID&HD 3 - Innate Immunity - p9">
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 9*
+>
+> <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20p5.webp" width="720" alt="ID&HD 3 - Innate Immunity - p5">
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 5*
+>
+> <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20p18.webp" width="720" alt="ID&HD 3 - Innate Immunity - p18">
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 18*
+>
+> <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20p4.webp" width="720" alt="ID&HD 3 - Innate Immunity - p4">
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 4*

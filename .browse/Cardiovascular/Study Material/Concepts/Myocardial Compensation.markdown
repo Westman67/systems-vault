@@ -70,7 +70,7 @@ chamber dilation) vs. **concentric** (pressure overload) hypertrophy, both norma
 [Law of Laplace](Law%20of%20Laplace.markdown) until fibrosis and diastolic dysfunction make it maladaptive — which is why HF therapy
 blocks the neurohormonal drivers of remodeling.
 
-*(figure not included in the shared copy: Athlete Heart Adaptation.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Athlete%20Heart%20Adaptation.webp" alt="Athlete Heart Adaptation">
 *Physiologic vs. pathologic cardiac remodeling*
 
 ## Cardio Pictures visual atlas
@@ -80,7 +80,7 @@ blocks the neurohormonal drivers of remodeling.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../../Cardiovascular/Other/Media/Concentric%20Hypertrophy.webp" width="900" alt="Concentric Hypertrophy">
 *Concentric hypertrophy as a pressure-overload response with increased wall thickness and reduced compliance.*
 
 ## Appears in

@@ -19,7 +19,7 @@ volume** — a rise in MABP makes the kidney excrete more Na⁺ and water, and v
 This is the core of **long-term BP regulation** — *"mainly by adjusting circulating blood volume."*
 Complements the [Renin-Angiotensin-Aldosterone System](Renin-Angiotensin-Aldosterone%20System.markdown) and is revisited in the renal course.
 
-*(figure not included in the shared copy: bp-pressure-natriuresis.webp)*
+<img src="../../../../Cardiovascular/Other/Media/bp-pressure-natriuresis.webp" alt="bp-pressure-natriuresis">
 *Pressure natriuresis — the steep renal output curve and the baroreflex-suppressed RAAS/ADH loop.*
 
 ## Appears in

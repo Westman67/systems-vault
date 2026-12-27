@@ -19,9 +19,9 @@ Warfarin indirectly reduces coagulation by inhibiting vitamin K epoxide reductas
   cases.
 - Avoid initiating it during HIT because early protein C/S impairment increases skin-necrosis risk.
 
-*(figure not included in the shared copy: 1400)*
+<img src="../../../../Cardiovascular/Other/Media/c23-professor-slide-10.webp" width="1400" alt="c23-professor-slide-10">
 
-*(figure not included in the shared copy: Vitamin K.webp)*
+<img src="../../../../Cardiovascular/Other/Media/Vitamin%20K.webp" alt="Vitamin K">
 *Where warfarin acts — blocking epoxide reductase prevents vitamin K recycling, which is what the liver needs to carboxylate (activate) factors II, VII, IX, and X.*
 *C23 — vitamin K recycling and warfarin's molecular target.*
 

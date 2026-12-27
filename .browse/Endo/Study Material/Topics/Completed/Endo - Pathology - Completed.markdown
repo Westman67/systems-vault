@@ -73,7 +73,7 @@ flowchart LR
     - Arrested thyroid descent from the foramen cecum leaves functional tissue at the base of the tongue
     - Incomplete obliteration of the thyroglossal duct forms a **midline cyst** that elevates on swallowing or tongue protrusion
 
-*(figure not included in the shared copy: 580)*
+<img src="../../../../../Endo/Other/Media/EX.1%20-%20Development%20of%20the%20Endocrine%20System/Thyroglossal%20duct%20cyst.webp" width="580" alt="Thyroglossal duct cyst">
 
 *Brick, EX.1 · Midline thyroglossal duct cyst moving on swallowing or tongue protrusion*
 
@@ -179,7 +179,7 @@ flowchart TD
 
 *Lecture Slides, E5 · Optic chiasm compression producing bitemporal hemianopia*
 
-| <img src="../../../../../Endo/Other/Media/E5%20-%20Pathology%20of%20Hypothalamus%20and%20Pituitary/Pituitary%20Adenoma%20Gross%20Brain%20-%20Gross.webp" width="330" alt="Pituitary Adenoma Gross Brain - Gross"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../../Endo/Other/Media/E5%20-%20Pathology%20of%20Hypothalamus%20and%20Pituitary/Pituitary%20Adenoma%20Gross%20Brain%20-%20Gross.webp" width="330" alt="Pituitary Adenoma Gross Brain - Gross"> | <img src="../../../../../Endo/Other/Media/E11%20-%20Pituitary%20Diseases/Large%20Sellar%20Mass%20Gadolinium%20MRI%20-%20MRI.webp" width="330" alt="Large Sellar Mass Gadolinium MRI - MRI"> |
 |:--|:--:|
 | *Lecture Slides, E5 · Large sellar pituitary adenoma at the skull base* | *Lecture Slides, E11 · Large sellar mass with chiasmal compression on MRI* |
 
@@ -201,11 +201,11 @@ flowchart TD
     - **Ventromedial hypothalamic injury (e.g., stroke)** causes **insatiable appetite and hyperphagia**
     - **Lateral hypothalamic injury** causes **anorexia**
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../../../Endo/Other/Media/E5%20-%20Pathology%20of%20Hypothalamus%20and%20Pituitary/Pituitary%20Aplasia%20Hypoplasia%20Stalk%20Interruption%20Types%20-%20Diagram.webp" width="480" alt="Pituitary Aplasia Hypoplasia Stalk Interruption Types - Diagram">
 
 *Lecture Slides, E5 · Congenital pituitary hypoplasia, ectopic posterior pituitary, and stalk interruption*
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../../Endo/Other/Media/E5%20-%20Pathology%20of%20Hypothalamus%20and%20Pituitary/Rathke%20Cleft%20Cyst%20MRI%20-%20Radiograph.webp" width="330" alt="Rathke Cleft Cyst MRI - Radiograph"> | <img src="../../../../../Endo/Other/Media/E5%20-%20Pathology%20of%20Hypothalamus%20and%20Pituitary/Rathke%20Cleft%20Cyst%20Histology%20-%20Histology.webp" width="330" alt="Rathke Cleft Cyst Histology - Histology"> |
 |:--|:--:|
 | *Lecture Slides, E5 · Cystic sellar Rathke cleft cyst on sagittal MRI* | *Lecture Slides, E5 · Rathke cleft cyst ciliated epithelium* |
 
@@ -244,7 +244,7 @@ flowchart TD
 
 *Lecture Slides, E5 · PitNET histology and immunohistochemistry lineage panels*
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E11%20-%20Pituitary%20Diseases/Lactotroph%20Macroadenoma%20Shrinkage%20with%20Cabergoline%20-%20MRI.webp" width="330" alt="Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI"> |
+| <img src="../../../../../Endo/Other/Media/E11%20-%20Pituitary%20Diseases/Facial%20Features%20of%20Acromegaly%20-%20Clinical%20Photo.webp" width="330" alt="Facial Features of Acromegaly - Clinical Photo"> | <img src="../../../../../Endo/Other/Media/E11%20-%20Pituitary%20Diseases/Lactotroph%20Macroadenoma%20Shrinkage%20with%20Cabergoline%20-%20MRI.webp" width="330" alt="Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI"> |
 |:--|:--:|
 | *Lecture Slides, E11 · Coarsened facial and jaw features of acromegaly* | *Lecture Slides, E11 · Lactotroph macroadenoma shrinkage on cabergoline* |
 
@@ -261,7 +261,7 @@ flowchart TD
 |:--|:--:|
 | *Lecture Slides, E5 · Adamantinomatous craniopharyngioma with wet keratin* | *Lecture Slides, E5 · Papillary craniopharyngioma squamous papillae* |
 
-*(figure not included in the shared copy: 560)*
+<img src="../../../../../Endo/Other/Media/E5%20-%20Pathology%20of%20Hypothalamus%20and%20Pituitary/Craniopharyngioma%20MRI%20and%20CT%20-%20Radiograph.webp" width="560" alt="Craniopharyngioma MRI and CT - Radiograph">
 
 *Lecture Slides, E5 · Calcified childhood adamantinomatous versus non-calcified adult papillary craniopharyngioma*
 
@@ -380,7 +380,7 @@ flowchart LR
 |:--|:--:|
 | *Lecture Slides, E12 · Hürthle cell metaplasia with lymphocytes* | *Lecture Slides, E12 · Granulomas with giant cells in de Quervain thyroiditis* |
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Riedel%20Thyroiditis%20Microscopic%20High%20Power%20-%20Histology.webp" width="330" alt="Riedel Thyroiditis Microscopic High Power - Histology"> |
+| <img src="../../../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Riedel%20Thyroiditis%20Gross%20-%20Gross.webp" width="330" alt="Riedel Thyroiditis Gross - Gross"> | <img src="../../../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Riedel%20Thyroiditis%20Microscopic%20High%20Power%20-%20Histology.webp" width="330" alt="Riedel Thyroiditis Microscopic High Power - Histology"> |
 |:--|:--:|
 | *Lecture Slides, E12 · Firm extracapsular fibrotic mass in Riedel thyroiditis* | *Lecture Slides, E12 · Dense hyalinized fibrosis without Hürthle cells* |
 
@@ -408,7 +408,7 @@ flowchart LR
     - Expanding nodules compress neighbors to cause **ischemia, hemorrhage, fibrosis, and calcification**
     - Autonomous nodules cause **toxic multinodular goiter (Plummer disease)**, and **coexisting cancer must be excluded** in asymmetric or dominant nodules
 
-| <img src="../../../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Colloid%20Goiter%20Iodine%20Deficiency%20-%20Clinical%20Photo.webp" width="330" alt="Colloid Goiter Iodine Deficiency - Clinical Photo"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Colloid%20Goiter%20Iodine%20Deficiency%20-%20Clinical%20Photo.webp" width="330" alt="Colloid Goiter Iodine Deficiency - Clinical Photo"> | <img src="../../../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Diffuse%20Colloid%20Goiter%20-%20Histology.webp" width="330" alt="Diffuse Colloid Goiter - Histology"> |
 |:--|:--:|
 | *Lecture Slides, E12 · Diffuse colloid goiter from iodine deficiency* | *Lecture Slides, E12 · Dilated colloid-filled follicles with flattened epithelium* |
 
@@ -416,7 +416,7 @@ flowchart LR
 |:--|:--:|
 | *Lecture Slides, E12 · Multinodular goiter gross cut surface* | *Lecture Slides, E10 · Untreated congenital hypothyroidism (cretinism)* |
 
-*(figure not included in the shared copy: 480)*
+<img src="../../../../../Endo/Other/Media/E12%20-%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter/Multinodular%20Goiter%20Microscopic%20Labeled%20-%20Histology.webp" width="480" alt="Multinodular Goiter Microscopic Labeled - Histology">
 
 *Lecture Slides, E12 · Multinodular goiter showing variable follicle sizes, fibrosis, and cystic change*
 
@@ -513,7 +513,7 @@ flowchart TD
 
 *Lecture Slides, E18 · Medullary thyroid carcinoma nests with extracellular amyloid and stippled chromatin*
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Anaplastic%20Thyroid%20Carcinoma%20Neck%20Swelling%20-%20Clinical%20Photo.webp" width="330" alt="Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo"> |
+| <img src="../../../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Anaplastic%20Thyroid%20Carcinoma%20Giant%20Cell%20-%20Histology.webp" width="330" alt="Anaplastic Thyroid Carcinoma Giant Cell - Histology"> | <img src="../../../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Anaplastic%20Thyroid%20Carcinoma%20Neck%20Swelling%20-%20Clinical%20Photo.webp" width="330" alt="Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo"> |
 |:--|:--:|
 | *Lecture Slides, E18 · Pleomorphic giant-cell anaplastic carcinoma* | *Lecture Slides, E18 · Rapidly enlarging hard neck mass in anaplastic carcinoma* |
 
@@ -657,11 +657,11 @@ flowchart TD
 |:--|:--:|
 | *Lecture Slides, E17 · Nodular parathyroid hyperplasia lacking peripheral compression* | *Lecture Slides, E17 · Parathyroid adenoma with capsule and compressed normal rim* |
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Invasion%20into%20Thyroid%20Gland%20-%20Histology.webp" width="330" alt="Parathyroid Carcinoma Invasion into Thyroid Gland - Histology"> |
+| <img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Specimen%20-%20Gross.webp" width="330" alt="Parathyroid Carcinoma Specimen - Gross"> | <img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Invasion%20into%20Thyroid%20Gland%20-%20Histology.webp" width="330" alt="Parathyroid Carcinoma Invasion into Thyroid Gland - Histology"> |
 |:--|:--:|
 | *Lecture Slides, E17 · Parathyroid carcinoma gross specimen* | *Lecture Slides, E17 · Parathyroid carcinoma invading thyroid parenchyma* |
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/Parathyroid%20Carcinoma%20Vessel%20Invasion%20-%20Histology.webp" width="330" alt="Parathyroid Carcinoma Vessel Invasion - Histology"> | <img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/HPT-JT%20Skull%20Reconstruction%20-%20CT.webp" width="330" alt="HPT-JT Skull Reconstruction - CT"> |
 |:--|:--:|
 | *Lecture Slides, E17 · Vascular invasion diagnostic of parathyroid carcinoma* | *Lecture Slides, E17 · Jaw ossifying fibroma and brown tumor pattern in HPT-JT* |
 
@@ -690,7 +690,7 @@ flowchart TD
 |:--|:--:|:--:|
 | *Lecture Slides, E16 · Looser zone pseudofracture* | *Lecture Slides, E16 · Cupping, fraying, and splaying in rickets* | *Lecture Slides, E16 · Bowed legs in rickets* |
 
-| <img src="../../../../../Endo/Other/Media/E19%20-%20Medical%20Treatment%20of%20Metabolic%20Bone%20Disease/Osteoporosis%20Normal%20Bone%20vs%20Osteoporotic%20Bone%20-%20Diagram.webp" width="440" alt="Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram"> | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../../Endo/Other/Media/E19%20-%20Medical%20Treatment%20of%20Metabolic%20Bone%20Disease/Osteoporosis%20Normal%20Bone%20vs%20Osteoporotic%20Bone%20-%20Diagram.webp" width="440" alt="Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram"> | <img src="../../../../../Endo/Other/Media/E19%20-%20Medical%20Treatment%20of%20Metabolic%20Bone%20Disease/Osteonecrosis%20of%20the%20Jaw%20-%20Clinical%20Photo.webp" width="330" alt="Osteonecrosis of the Jaw - Clinical Photo"> |
 |:--|:--:|
 | *Lecture Slides, E19 · Trabecular thinning in osteoporotic versus normal bone* | *Lecture Slides, E19 · Exposed necrotic bone in osteonecrosis of the jaw* |
 
@@ -807,7 +807,7 @@ flowchart TD
 
 *Brick, EX.8 · Adrenal steroidogenesis blocks and CAH enzyme table*
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Hyperplasia%20Gross%20Patterns%20Labeled%20-%20Diagram.webp" width="330" alt="Adrenal Hyperplasia Gross Patterns Labeled - Diagram"> |
+| <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Congenital%20Adrenal%20Hyperplasia%20-%20CT.webp" width="330" alt="Congenital Adrenal Hyperplasia - CT"> | <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Hyperplasia%20Gross%20Patterns%20Labeled%20-%20Diagram.webp" width="330" alt="Adrenal Hyperplasia Gross Patterns Labeled - Diagram"> |
 |:--|:--:|
 | *Lecture Slides, E25 · Bilateral cerebriform adrenal enlargement in CAH* | *Lecture Slides, E25 · Diffuse, macronodular, and pigmented micronodular hyperplasia* |
 
@@ -826,15 +826,15 @@ flowchart TD
     - **Tuberculosis causes caseating granulomas** and **metastases enlarge the gland** (most commonly from lung and breast)
 - **Waterhouse-Friderichsen syndrome** — **bilateral adrenal hemorrhage in meningococcemia** causing fulminant adrenal crisis, shock, DIC, and petechial rash
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Glands%20Cut%20Section%20in%20Addison%20Disease%20-%20Gross.webp" width="330" alt="Adrenal Glands Cut Section in Addison Disease - Gross"> |
+| <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Addison%20Disease%20Hand%20Hyperpigmentation%20-%20Clinical%20Photo.webp" width="330" alt="Addison Disease Hand Hyperpigmentation - Clinical Photo"> | <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Adrenal%20Glands%20Cut%20Section%20in%20Addison%20Disease%20-%20Gross.webp" width="330" alt="Adrenal Glands Cut Section in Addison Disease - Gross"> |
 |:--|:--:|
 | *Lecture Slides, E25 · Palmar crease hyperpigmentation in Addison disease* | *Lecture Slides, E25 · Atrophic adrenals in autoimmune Addison disease* |
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Waterhouse-Friderichsen%20Adrenal%20Hemorrhage%20-%20Gross.webp" width="330" alt="Waterhouse-Friderichsen Adrenal Hemorrhage - Gross"> |
+| <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Caseating%20Granuloma%20of%20Adrenal%20-%20Gross.webp" width="330" alt="Caseating Granuloma of Adrenal - Gross"> | <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Waterhouse-Friderichsen%20Adrenal%20Hemorrhage%20-%20Gross.webp" width="330" alt="Waterhouse-Friderichsen Adrenal Hemorrhage - Gross"> |
 |:--|:--:|
 | *Lecture Slides, E25 · Caseating granuloma destroying the adrenal gland* | *Lecture Slides, E25 · Bilateral hemorrhagic adrenal necrosis in Waterhouse-Friderichsen* |
 
-| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Meningococcemia%20Petechial%20Rash%20-%20Clinical%20Photo.webp" width="330" alt="Meningococcemia Petechial Rash - Clinical Photo"> |
+| <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Waterhouse-Friderichsen%20Syndrome%20Adrenal%20-%20Histology.webp" width="330" alt="Waterhouse-Friderichsen Syndrome Adrenal - Histology"> | <img src="../../../../../Endo/Other/Media/E25%20-%20Adrenal%20Pathology/Meningococcemia%20Petechial%20Rash%20-%20Clinical%20Photo.webp" width="330" alt="Meningococcemia Petechial Rash - Clinical Photo"> |
 |:--|:--:|
 | *Lecture Slides, E25 · Diffuse adrenal parenchymal hemorrhage on histology* | *Lecture Slides, E25 · Petechial purpura in meningococcemia* |
 
@@ -912,11 +912,11 @@ flowchart TD
 
 - **FMTC** carries an activating **RET** mutation presenting with familial medullary thyroid carcinoma alone
 
-*(figure not included in the shared copy: 640)*
+<img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN%20Types%201%202A%20and%202B%20Summary%20-%20Diagram.webp" width="640" alt="MEN Types 1 2A and 2B Summary - Diagram">
 
 *Lecture Slides, E17 · Classic endocrine and mucosal features of MEN 1, MEN 2A, and MEN 2B*
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN1%20Parathyroid%20Lesions%20-%20Histology.webp" width="330" alt="MEN1 Parathyroid Lesions - Histology"> | <img src="../../../../../Endo/Other/Media/E17%20-%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome/MEN4%20Parathyroid%20Lesion%20-%20Histology.webp" width="330" alt="MEN4 Parathyroid Lesion - Histology"> |
 |:--|:--:|
 | *Lecture Slides, E17 · Multiglandular nodular parathyroid lesion in MEN1* | *Lecture Slides, E17 · Parathyroid tumor in MEN4* |
 

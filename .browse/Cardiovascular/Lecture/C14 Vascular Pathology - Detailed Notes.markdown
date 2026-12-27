@@ -88,67 +88,67 @@ have to memorize these."* See [Vasculitis](../Study%20Material/Concepts/Vasculit
 | **Microscopic polyangiitis** | Arterioles, capillaries, post-capillary venules | Varies | Resembles PAN histologically (fibrinoid necrosis) but at a **smaller vessel caliber**; perivascular infiltrate is predominantly **neutrophils with nuclear fragmentation (leukocytoclasis)**. |
 | **Thromboangiitis obliterans (Buerger disease)** | Medium/small arteries **and their accompanying veins** (tibial, radial) | Men **< 40**, strong association with **smoking** (and, per the lecturer, a modern resurgence tied to **cocaine-adulterated tobacco/cocaine use**) | Occlusive inflammatory disease causing cold sensitivity, claudication, and gangrene of the digits; involves the **neurovascular bundle** (artery + vein + nerve together) — distinguishing it from other vasculitides that spare the vein. **Treatment: stop smoking/cocaine — the disease regresses.** |
 
-*(figure not included in the shared copy: path-temporal-arteritis-micro.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-temporal-arteritis-micro.webp" alt="path-temporal-arteritis-micro">
 *Giant cell (temporal) arteritis — granulomatous inflammation with destruction of the internal
 elastic lamina.*
 
-*(figure not included in the shared copy: path-giant-cell-aortitis.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-giant-cell-aortitis.webp" alt="path-giant-cell-aortitis">
 *Giant cell aortitis — when GCA involves the aorta itself, producing the aneurysm/aortic
 insufficiency risk described above.*
 
-*(figure not included in the shared copy: path-takayasu-arteritis-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-takayasu-arteritis-gross.webp" alt="path-takayasu-arteritis-gross">
 *Takayasu arteritis — thickened, fibrotic aortic arch vessel ("pulseless disease").*
 
-*(figure not included in the shared copy: path-takayasu-gross-angiogram.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-takayasu-gross-angiogram.webp" alt="path-takayasu-gross-angiogram">
 *Takayasu arteritis — gross cross-sections of the right carotid artery (marked intimal thickening
 with minimal residual lumen) alongside an aortic arch angiogram showing narrowing of the
 brachiocephalic, carotid, and subclavian arteries.*
 
-*(figure not included in the shared copy: path-pan-micro.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-pan-micro.webp" alt="path-pan-micro">
 *Polyarteritis nodosa — a thrombosed, fibrinoid-necrotic small artery (trichrome stain).*
 
-*(figure not included in the shared copy: path-kawasaki-coronary-aneurysms.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-kawasaki-coronary-aneurysms.webp" alt="path-kawasaki-coronary-aneurysms">
 *Kawasaki disease — large coronary artery aneurysms in an infant heart, a cause of sudden death.*
 
-*(figure not included in the shared copy: path-buerger-disease-micro.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-buerger-disease-micro.webp" alt="path-buerger-disease-micro">
 *Thromboangiitis obliterans (Buerger disease) — an inflamed artery with its accompanying vein
 both involved.*
 
-*(figure not included in the shared copy: Giant cell arteritis clinical manifestations.webp)*
+<img src="../../../Cardiovascular/Other/Media/Giant%20cell%20arteritis%20clinical%20manifestations.webp" alt="Giant cell arteritis clinical manifestations">
 *Giant cell arteritis — localized symptoms (jaw claudication is the most specific), visual
 symptoms (amaurosis fugax, AION), and the glucocorticoid-dose escalation for vision loss.*
 
-*(figure not included in the shared copy: Giant cell arteritis histology.webp)*
+<img src="../../../Cardiovascular/Other/Media/Giant%20cell%20arteritis%20histology.webp" alt="Giant cell arteritis histology">
 *Giant cell arteritis histology — transmural inflammation with multinucleated giant cells,
 lymphocytes, and macrophages destroying the vessel wall.*
 
-*(figure not included in the shared copy: Takayasu arteritis.webp)*
+<img src="../../../Cardiovascular/Other/Media/Takayasu%20arteritis.webp" alt="Takayasu arteritis">
 *Takayasu arteritis — risk factors, exam findings (BP discrepancies, pulse deficits, bruits), and
 imaging findings summarized.*
 
-*(figure not included in the shared copy: Takayasu arteritis imaging.webp)*
+<img src="../../../Cardiovascular/Other/Media/Takayasu%20arteritis%20imaging.webp" alt="Takayasu arteritis imaging">
 *Takayasu arteritis on CT — circumferential wall thickening causing descending-aortic stenosis.*
 
-*(figure not included in the shared copy: Polyarteritis nodosa.webp)*
+<img src="../../../Cardiovascular/Other/Media/Polyarteritis%20nodosa.webp" alt="Polyarteritis nodosa">
 *Polyarteritis nodosa — hepatitis B/C association, fibrinoid necrosis mechanism, and the organ-by-organ clinical picture.*
 
-*(figure not included in the shared copy: Polyarteritis nodosa echo.webp)*
+<img src="../../../Cardiovascular/Other/Media/Polyarteritis%20nodosa%20echo.webp" alt="Polyarteritis nodosa echo">
 *PAN's mechanism illustrated — transmural inflammation narrows the lumen (ischemia) or damages the elastic lamina (microaneurysm), giving the classic "beads on a string" angiographic pattern.*
 
-*(figure not included in the shared copy: Polyarteritis nodosa histo.webp)*
+<img src="../../../Cardiovascular/Other/Media/Polyarteritis%20nodosa%20histo.webp" alt="Polyarteritis nodosa histo">
 *PAN histology — fibrinoid necrosis of the vessel wall with a dense inflammatory infiltrate.*
 
-*(figure not included in the shared copy: Granulomatosis with polyangiitis.webp)*
+<img src="../../../Cardiovascular/Other/Media/Granulomatosis%20with%20polyangiitis.webp" alt="Granulomatosis with polyangiitis">
 *Granulomatosis with polyangiitis — the upper/lower respiratory and renal triad, PR3-ANCA
 (~70%), and the three biopsy sites used to confirm it.*
 
-*(figure not included in the shared copy: Kawasaki disease.webp)*
+<img src="../../../Cardiovascular/Other/Media/Kawasaki%20disease.webp" alt="Kawasaki disease">
 *Kawasaki disease — the fever-plus-four diagnostic criteria, lab findings, and IVIG/aspirin treatment.*
 
-*(figure not included in the shared copy: Thromboangiitis obliterans (Buerger disease).webp)*
+<img src="../../../Cardiovascular/Other/Media/Thromboangiitis%20obliterans%20%28Buerger%20disease%29.webp" alt="Thromboangiitis obliterans (Buerger disease)">
 *Thromboangiitis obliterans — ischemic digital ulcerations from nonatherosclerotic small/medium-vessel occlusion in a young smoker.*
 
-*(figure not included in the shared copy: Thromboangiitis obliterans (Buerger disease) chart.webp)*
+<img src="../../../Cardiovascular/Other/Media/Thromboangiitis%20obliterans%20%28Buerger%20disease%29%20chart.webp" alt="Thromboangiitis obliterans (Buerger disease) chart">
 *Buerger disease — clinical features, evaluation, and smoking cessation as definitive treatment.*
 
 > [!NOTE]
@@ -164,7 +164,7 @@ imaging findings summarized.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Giant%20cell%20arteritis.webp" width="900" alt="Giant cell arteritis">
 *Supplemental Cardio Pictures — Giant cell arteritis.*
 
 
@@ -177,8 +177,8 @@ imaging findings summarized.*
 
 | Large vessel | Medium vessel | Small vessel |
 |---|---|---|
-| *(figure not included in the shared copy: 380)*<br>Giant-cell inflammation | *(figure not included in the shared copy: 300)*<br>PAN angiographic example | *(figure not included in the shared copy: 520)*<br>ANCA comparison |
-| *(figure not included in the shared copy: 380)*<br>Takayasu branch-vessel narrowing | *(figure not included in the shared copy: 260)*<br>Kawasaki coronary involvement | *(figure not included in the shared copy: 420)*<br>EGPA histology example |
+| <img src="../../../Cardiovascular/Other/Media/c14-gca-aortitis-giant-cells-crop.webp" width="380" alt="c14-gca-aortitis-giant-cells-crop"><br>Giant-cell inflammation | <img src="../../../Cardiovascular/Other/Media/bootcamp-pan-angiogram-crop.webp" width="300" alt="bootcamp-pan-angiogram-crop"><br>PAN angiographic example | <img src="../../../Cardiovascular/Other/Media/anca-vasculitis-comparison-table.webp" width="520" alt="anca-vasculitis-comparison-table"><br>ANCA comparison |
+| <img src="../../../Cardiovascular/Other/Media/c14-takayasu-angiogram-crop.webp" width="380" alt="c14-takayasu-angiogram-crop"><br>Takayasu branch-vessel narrowing | <img src="../../../Cardiovascular/Other/Media/kawasaki-coronary-aneurysm-illustration-crop.webp" width="260" alt="kawasaki-coronary-aneurysm-illustration-crop"><br>Kawasaki coronary involvement | <img src="../../../Cardiovascular/Other/Media/bootcamp-egpa-histology-crop.webp" width="420" alt="bootcamp-egpa-histology-crop"><br>EGPA histology example |
 
 See [Vasculitis](../Study%20Material/Concepts/Vasculitis.markdown) for the complete supplemental set, including Buerger disease, GPA/MPA immunofluorescence, chest imaging, and high-resolution EGPA histology.
 
@@ -186,7 +186,7 @@ See [Vasculitis](../Study%20Material/Concepts/Vasculitis.markdown) for the compl
 
 | GPA granulomatous inflammation | MPA small-vessel injury | MPA cutaneous ischemic lesion |
 |---|---|---|
-| *(figure not included in the shared copy: 420)* | *(figure not included in the shared copy: 420)* | *(figure not included in the shared copy: 420)* |
+| <img src="../../../Cardiovascular/Other/Media/c14-gpa-histology-2-crop.webp" width="420" alt="c14-gpa-histology-2-crop"> | <img src="../../../Cardiovascular/Other/Media/c14-mpa-histology-2-crop.webp" width="420" alt="c14-mpa-histology-2-crop"> | <img src="../../../Cardiovascular/Other/Media/c14-mpa-cutaneous-gross-crop.webp" width="420" alt="c14-mpa-cutaneous-gross-crop"> |
 
 ## Atherosclerosis
 
@@ -209,7 +209,7 @@ still the **leading cause of death in women**, not breast cancer, despite public
    into **macrophages** → ingest oxidized LDL → become **foam cells**. Oxidized LDL is itself toxic
    to macrophages, driving apoptosis and further cytokine release.
 
-   *(figure not included in the shared copy: path-macrophage-foam-cell-invasion.webp)*
+   <img src="../../../Cardiovascular/Other/Media/path-macrophage-foam-cell-invasion.webp" alt="path-macrophage-foam-cell-invasion">
    *Macrophage invasion in an arterial injury model — the cellular step that builds the foam-cell population.*
 4. Macrophage-derived cytokines cause **medial smooth-muscle cells to dedifferentiate, proliferate,
    and migrate** into the intima, building the **fibrofatty plaque** — a fibrous cap over a necrotic
@@ -218,13 +218,13 @@ still the **leading cause of death in women**, not breast cancer, despite public
    ulceration ("the aorta looks like a pepperoni pizza") — the **complicated plaque**.
 
 
-*(figure not included in the shared copy: path-atherogenesis-injury-to-plaque.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-atherogenesis-injury-to-plaque.webp" alt="path-atherogenesis-injury-to-plaque">
 *The five steps in one diagram — endothelial injury through macrophage/foam-cell recruitment, smooth-muscle proliferation, and fibrofatty-plaque formation.*
 This process is **reversible early** (removing injurious agents and improving diet regresses fatty
 streaks and fibrofatty plaques, though they don't fully disappear), but **irreversible once
 complicated**.
 
-*(figure not included in the shared copy: path-atheroma-plaque-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-atheroma-plaque-gross.webp" alt="path-atheroma-plaque-gross">
 *Atheromatous plaques in the aorta — whitish-yellow, space-occupying intimal lesions with a soft
 "grumous" center; may ulcerate, exposing thrombogenic material.*
 
@@ -238,13 +238,13 @@ will rupture** — a modestly stenotic plaque can rupture and kill; a severely s
 never rupture. See [Vulnerable Plaque](../Study%20Material/Concepts/Vulnerable%20Plaque.markdown).
 
 
-*(figure not included in the shared copy: path-vulnerable-vs-stable-plaque.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-vulnerable-vs-stable-plaque.webp" alt="path-vulnerable-vs-stable-plaque">
 *Vulnerable plaque (thin fibrous cap over a large lipid core) vs stable plaque (thick fibrous cap) — the cap, not the lumen size, is what predicts rupture.*
 
-*(figure not included in the shared copy: path-plaque-rupture-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-plaque-rupture-gross.webp" alt="path-plaque-rupture-gross">
 *A ruptured plaque, cross-section — the fibrous cap has torn, exposing the necrotic lipid core.*
 
-*(figure not included in the shared copy: path-plaque-rupture-thrombosis-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-plaque-rupture-thrombosis-gross.webp" alt="path-plaque-rupture-thrombosis-gross">
 *Acute coronary thrombosis superimposed on a ruptured plaque with focal disruption of the fibrous cap — the direct substrate for sudden death.*
 ### Tissue factor and the coagulation cascade (the lecturer's simplified version)
 
@@ -288,10 +288,10 @@ surgery.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Subclavian%20steal.webp" width="900" alt="Subclavian steal">
 *Supplemental Cardio Pictures — Subclavian steal.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Peripheral%20artery%20disease.webp" width="900" alt="Peripheral artery disease">
 *Supplemental Cardio Pictures — Peripheral artery disease.*
 
 ## Aneurysms
@@ -308,10 +308,10 @@ atherosclerotic, syphilitic, dissecting, mycotic, or congenital. See [Aneurysm](
 type-by-location table — three of those types get their own worked example below; the other two
 (syphilitic, dissecting) get full sections of their own further down this note.
 
-*(figure not included in the shared copy: path-aneurysm-types-by-configuration.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-aneurysm-types-by-configuration.webp" alt="path-aneurysm-types-by-configuration">
 *True vs. false, fusiform vs. saccular, and dissection — the shapes underlying the classification.*
 
-*(figure not included in the shared copy: path-aneurysm-types-by-etiology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-aneurysm-types-by-etiology.webp" alt="path-aneurysm-types-by-etiology">
 *Where each etiology tends to strike: atherosclerotic (abdominal aorta/iliacs), syphilitic
 (ascending aorta), dissecting, mycotic, and congenital (berry, circle of Willis).*
 
@@ -326,7 +326,7 @@ peritoneal or retroperitoneal space, or obstruct the superior/inferior mesenteri
 can also **impinge on adjacent structures** — compressing a ureter, or eroding directly into a
 vertebra (significant back pain) — and its pulsatile abdominal mass can **simulate a tumor**.
 
-*(figure not included in the shared copy: path-aaa-gross-opened.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-aaa-gross-opened.webp" alt="path-aaa-gross-opened">
 *A ruptured abdominal aortic aneurysm, opened to show layer-upon-layer of mural thrombus filling
 the aneurysm cavity.*
 
@@ -339,10 +339,10 @@ aneurysms are seen in a substantial minority of cases, and rupture is most likel
 middle-aged adults, since an aneurysm takes years to develop even though the underlying weakness
 is present from birth.
 
-*(figure not included in the shared copy: path-berry-aneurysm-circle-of-willis.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-berry-aneurysm-circle-of-willis.webp" alt="path-berry-aneurysm-circle-of-willis">
 *Multiple berry aneurysms on the circle of Willis.*
 
-*(figure not included in the shared copy: path-berry-aneurysm-subarachnoid-hemorrhage.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-berry-aneurysm-subarachnoid-hemorrhage.webp" alt="path-berry-aneurysm-subarachnoid-hemorrhage">
 *Subarachnoid hemorrhage from a ruptured berry aneurysm — the arrow marks the rupture site; a
 second, unruptured aneurysm is visible on the adjacent artery.*
 
@@ -362,7 +362,7 @@ wall. (GI-source mycotic aneurysms are comparatively unusual.) Coronary artery a
 usually **fusiform** and are either congenital or a sequela of atherosclerotic disease — or, as
 covered above under vasculitis, **Kawasaki disease**.
 
-*(figure not included in the shared copy: path-mycotic-aneurysm-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-mycotic-aneurysm-gross.webp" alt="path-mycotic-aneurysm-gross">
 *A mycotic aneurysm of the splanchnic vasculature.*
 
 ## Aortic dissection and medial degeneration
@@ -373,7 +373,7 @@ and outer thirds of the media), forming a **false lumen**. The false lumen may t
 back into the true lumen at a second tear (**"double-barrel aorta"**), or expand until the aorta
 ruptures.
 
-*(figure not included in the shared copy: path-aortic-dissection-double-barrel.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-aortic-dissection-double-barrel.webp" alt="path-aortic-dissection-double-barrel">
 *Double-barrel aorta — cross-section showing true and false lumens after an aortic dissection.*
 
 **Underlying histopathology: cystic medial degeneration** (older term: cystic medial necrosis) —
@@ -405,7 +405,7 @@ when the dissection ruptures into the pericardium, pleura, or peritoneum. **Majo
 hypertension**; complications include rupture, vessel occlusion (including coronary/renal/spinal
 branches), and **aortic regurgitation** if the dissection extends to the valve annulus.
 
-*(figure not included in the shared copy: Effects of anti-impulse therapy for aortic dissection.webp)*
+<img src="../../../Cardiovascular/Other/Media/Effects%20of%20anti-impulse%20therapy%20for%20aortic%20dissection.webp" alt="Effects of anti-impulse therapy for aortic dissection">
 *Why beta blockers are first-line in dissection management — lowering BP and slowing the rate of
 BP rise both reduce shear stress magnitude, while lowering heart rate reduces its frequency.*
 
@@ -417,7 +417,7 @@ contraction of the scar wrinkles the intima, giving the classic **"tree-barking"
 appearance. Favors the **ascending aorta/aortic arch**; dilation can extend proximally to the
 **aortic valve annulus, causing aortic regurgitation**.
 
-*(figure not included in the shared copy: path-syphilitic-tree-bark.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-syphilitic-tree-bark.webp" alt="path-syphilitic-tree-bark">
 *Syphilitic aortitis — "tree-barking" of the intima from vasa vasorum obliteration and medial
 scarring.*
 
@@ -427,7 +427,7 @@ scarring.*
 resistance."* Treating hypertension means acting on **arteriolar resistance**, not primarily on
 blood volume or the heart itself.
 
-*(figure not included in the shared copy: path-bp-regulation-schematic.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-bp-regulation-schematic.webp" alt="path-bp-regulation-schematic">
 *Blood pressure as the product of cardiac output (blood volume, cardiac factors) and peripheral
 resistance (local and neural factors) — the two levers any antihypertensive ultimately works
 through.*
@@ -453,14 +453,14 @@ single definitive cause).
   rupture of small renal vessels gives a **"flea-bitten" cortical surface**. (Similar changes can be
   seen in **scleroderma** without accompanying hypertension.)
 
-*(figure not included in the shared copy: path-hyaline-arteriolosclerosis.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-hyaline-arteriolosclerosis.webp" alt="path-hyaline-arteriolosclerosis">
 *Hyaline arteriolosclerosis — homogeneous pink hyaline thickening of renal arterioles.*
 
-*(figure not included in the shared copy: path-hyperplastic-arteriolosclerosis.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-hyperplastic-arteriolosclerosis.webp" alt="path-hyperplastic-arteriolosclerosis">
 *Hyperplastic arteriolosclerosis — concentric "onion-skin" thickening of a renal arteriole,
 associated with malignant hypertension.*
 
-*(figure not included in the shared copy: path-malignant-hypertension-fibrinoid.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-malignant-hypertension-fibrinoid.webp" alt="path-malignant-hypertension-fibrinoid">
 *Malignant hypertension — labeled fibrinoid necrosis of a small renal vessel, the histologic finding
 that distinguishes malignant from benign hypertensive vascular change.*
 
@@ -514,7 +514,7 @@ the vessel wall** — a purely functional, reversible vasospastic disorder. See
   lung/stomach/breast; pregnancy/OCP use; lupus; myeloproliferative disease), and vascular damage
   (IV catheters, external injury).
 
-  *(figure not included in the shared copy: path-dvt-risk-factors-and-gross.webp)*
+  <img src="../../../Cardiovascular/Other/Media/path-dvt-risk-factors-and-gross.webp" alt="path-dvt-risk-factors-and-gross">
   *DVT risk factors by Virchow's-triad category, alongside a fatal saddle pulmonary embolus and a
   cross-section of an occlusive deep leg vein thrombus.*
 - **Esophageal varices** — submucosal esophageal veins near the gastroesophageal junction, tortuous
@@ -524,13 +524,13 @@ the vessel wall** — a purely functional, reversible vasospastic disorder. See
   carcinoma invading and thrombosing the vessel) → **extensive collateral venous circulation**,
   visible on external exam (accentuated on infrared photography).
 
-*(figure not included in the shared copy: path-varicose-veins-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-varicose-veins-gross.webp" alt="path-varicose-veins-gross">
 *Varicose veins — dilated, tortuous superficial veins.*
 
-*(figure not included in the shared copy: path-pulmonary-embolus-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-pulmonary-embolus-gross.webp" alt="path-pulmonary-embolus-gross">
 *A fatal pulmonary embolus, originating from a deep leg vein thrombus.*
 
-*(figure not included in the shared copy: path-svc-syndrome-photo.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-svc-syndrome-photo.webp" alt="path-svc-syndrome-photo">
 *Superior vena cava syndrome — extensive collateral venous circulation visible on the chest wall
 (infrared photograph).*
 
@@ -542,13 +542,13 @@ esophageal varices and ascites.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Chronic%20venous%20insufficiency.webp" width="900" alt="Chronic venous insufficiency">
 *Supplemental Cardio Pictures — Chronic venous insufficiency.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Deep%20venous%20thrombosis.webp" width="900" alt="Deep venous thrombosis">
 *Supplemental Cardio Pictures — Deep-venous thrombosis anatomy and clinical pattern.*
 
-*(figure not included in the shared copy: 900)*
+<img src="../../../Cardiovascular/Other/Media/Peripheral%20arterial%20vs%20venous%20insufficiency.webp" width="900" alt="Peripheral arterial vs venous insufficiency">
 *Supplemental Cardio Pictures — Bedside comparison of peripheral arterial and venous insufficiency.*
 
 ## Vascular tumors
@@ -568,7 +568,7 @@ A spectrum from benign to highly malignant:
   large, dilated vascular channels; less common than the capillary type. Large lesions can rarely
   cause a shunt-type physiologic effect on the heart.
 
-*(figure not included in the shared copy: path-hemangioma-photos.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-hemangioma-photos.webp" alt="path-hemangioma-photos">
 *Hemangiomas of the lip and skin, with the corresponding histology of ectatic, blood-filled
 vascular channels.*
 
@@ -579,11 +579,11 @@ vascular channels.*
   immunotherapy), and epidemic/AIDS-associated (in the homosexual male risk group, aggressive) —
   once an obscure tumor of unknown cause, now most often encountered in AIDS patients.
 
-*(figure not included in the shared copy: path-kaposi-sarcoma-skin.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-kaposi-sarcoma-skin.webp" alt="path-kaposi-sarcoma-skin">
 *Kaposi sarcoma — violaceous skin plaques/nodules, and the characteristic palatal lesion seen in
 AIDS.*
 
-*(figure not included in the shared copy: path-kaposi-sarcoma-histology.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-kaposi-sarcoma-histology.webp" alt="path-kaposi-sarcoma-histology">
 *Kaposi sarcoma histology — spindle-shaped tumor cells with extravasated red blood cells.*
 
 - **Angiosarcoma** — a hemorrhagic, nodular, high-grade malignancy of anastomosing vascular
@@ -591,7 +591,7 @@ AIDS.*
   **arsenic, Thorotrast (a radio-opaque contrast medium), and polyvinyl chloride (PVC)** exposure;
   prognosis is variable but can be aggressive.
 
-*(figure not included in the shared copy: path-angiosarcoma-gross.webp)*
+<img src="../../../Cardiovascular/Other/Media/path-angiosarcoma-gross.webp" alt="path-angiosarcoma-gross">
 *Angiosarcoma — a hemorrhagic, nodular vascular malignancy.*
 
 ## First Aid cross-reference

@@ -72,7 +72,7 @@ See [Measurement of Cardiac Output](Measurement%20of%20Cardiac%20Output.markdown
 
 **First Aid:** no direct Cardiovascular entry — follow the lecture.
 
-*(figure not included in the shared copy: co-fick-principle.webp)*
+<img src="../../../../Cardiovascular/Other/Media/co-fick-principle.webp" alt="co-fick-principle">
 *The Fick principle — CO = V̇O₂ / (pulmonary vein − pulmonary artery O₂ content).*
 
 ## Retrieval prompts

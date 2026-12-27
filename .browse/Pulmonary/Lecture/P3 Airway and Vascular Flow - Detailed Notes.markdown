@@ -98,10 +98,10 @@ Premature infants may lack sufficient surfactant, causing atelectasis and respir
 >
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-<img src="../../../Pulmonary/Other/Media/Comprehensive%20Study%20Guide/Alveolus-Size-Surfactant-Collapsing-Pressure.webp" width="1000" alt="alveolus-size-surfactant-collapsing-pressure">
+<img src="../../../Pulmonary/Other/Media/P3%20-%20Airway%20and%20Vascular%20Flow/alveolus-size-surfactant-collapsing-pressure.webp" width="1000" alt="alveolus-size-surfactant-collapsing-pressure">
 *Alveolus size surfactant collapsing pressure.*
 
-*(figure not included in the shared copy: 1000)*
+<img src="../../../Pulmonary/Other/Media/P3%20-%20Airway%20and%20Vascular%20Flow/pulmonary-blood-flow-zones.webp" width="1000" alt="pulmonary-blood-flow-zones">
 *Pulmonary blood flow zones.*
 
 ## Emphasized Exam Content

@@ -20,7 +20,7 @@ Distinct from the **[EF-based classification](Heart%20Failure.markdown)** (HFrEF
 NYHA class and EF category are reported separately, since symptom burden and pump function don't
 move in lockstep.
 
-*(figure not included in the shared copy: New York Heart Association heart failure classification.webp)*
+<img src="../../../../Cardiovascular/Other/Media/New%20York%20Heart%20Association%20heart%20failure%20classification.webp" alt="New York Heart Association heart failure classification">
 *NYHA Class I–IV, graded by physical-activity limitation.*
 
 ## Appears in
