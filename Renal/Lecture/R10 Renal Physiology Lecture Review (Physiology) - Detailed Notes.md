@@ -239,6 +239,24 @@ cssclasses:
 - An infrasacral lesion can interrupt stretch afferents/sacral reflex pathways, leaving a flaccid overfilled bladder and overflow
 - The slide asks for first-urge and fullness volumes but supplies none · that objective remains an explicit source gap. (RLS pp. 40–42 · Lecture Slides pp. 29–30 · transcript p. 22)
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R10/R10 Renal Physiology Lecture Review (Physiology) Rls - p17.webp|720]]
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 17*
+>
+> ![[Renal/Other/Media/R10/R10 Renal Physiology Lecture Review (Physiology) Rls - p8.webp|720]]
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 8*
+>
+> ![[Renal/Other/Media/R10/R10 Renal Physiology Lecture Review (Physiology) Rls - p20.webp|720]]
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 20*
+>
+> ![[Renal/Other/Media/R10/R10 Renal Physiology Lecture Review (Physiology) Rls - p35.webp|720]]
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 35*
+>
+> ![[Renal/Other/Media/R10/R10 Renal Physiology Lecture Review (Physiology) Rls - p7.webp|720]]
+> *R10 Renal Physiology Lecture Review (Physiology) Rls.pdf, PDF p. 7*
+
 ## Emphasized Exam Content
 
 - Understand size- and charge-selective filtration, what layer injury permits RBCs versus protein to pass, and the fluid-compartment/EABV consequences of hypotonic versus isotonic loss. (Transcript pp. 2, 4–6)

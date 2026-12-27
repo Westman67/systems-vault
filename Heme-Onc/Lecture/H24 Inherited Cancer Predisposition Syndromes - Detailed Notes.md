@@ -101,3 +101,21 @@ Accounts for 10–15% of breast/ovarian cancers (85–90% are sporadic). Both **
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
 - [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Lectures in One Minute]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Heme-Onc/Study Material/Conditions/Comparator/Principles of Neoplasia and Inherited Cancer Syndromes|Principles of Neoplasia and Inherited Cancer Syndromes]]
 - Related: [[Heme-Onc/Lecture/H13 Principles of Neoplasia I - Detailed Notes|H13 Principles of Neoplasia I]] · [[Heme-Onc/Lecture/H17 Principles of Neoplasia II - Detailed Notes|H17 Principles of Neoplasia II]] · [[Heme-Onc/Lecture/H26 Hematology and Oncology NBME Review and Neoplasia TBL - Detailed Notes|H26 Hematology and Oncology NBME Review and Neoplasia TBL]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p12.webp|720]]
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 12*
+>
+> ![[Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p36.webp|720]]
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 36*
+>
+> ![[Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p19.webp|720]]
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 19*
+>
+> ![[Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p25.webp|720]]
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 25*
+>
+> ![[Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p28.webp|720]]
+> *24 Inherited Cancer Predisposition Syndromes.pdf, PDF p. 28*

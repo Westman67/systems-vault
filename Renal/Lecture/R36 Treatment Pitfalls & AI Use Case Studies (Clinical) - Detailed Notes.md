@@ -190,6 +190,21 @@ cssclasses:
 | Virus | cytomegalovirus | broader group/common label | Comparator | AIN infectious differential | RLS p. 30; Lecture Slides p. 24 |
 | Virus | Epstein–Barr virus | broader group/common label | Comparator | AIN infectious differential | RLS p. 30; Lecture Slides p. 24 |
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R36/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS - p23.webp|720]]
+> *R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS.pdf, PDF p. 23*
+>
+> ![[Renal/Other/Media/R36/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS - p36.webp|720]]
+> *R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS.pdf, PDF p. 36*
+>
+> ![[Renal/Other/Media/R36/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS - p3.webp|720]]
+> *R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS.pdf, PDF p. 3*
+>
+> ![[Renal/Other/Media/R36/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS - p31.webp|720]]
+> *R36 Treatment Pitfalls & AI Use Case Studies (Clinical) RLS.pdf, PDF p. 31*
+
 ## Emphasized Exam Content
 - Loop-diuretic adverse effects in case 5 are a lecturer-labelled high-yield question · distinguish the full possible profile from the more common overdiuresis profile. (Transcript pp. 10–12)
 - For the test, **lithium use** is the main association with nephrogenic DI in case 9 · loss of access to drinking water explains when it becomes apparent. (Transcript p. 29 · Lecture Slides p. 28)

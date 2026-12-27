@@ -107,3 +107,9 @@ cssclasses:
 - [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Heme-Onc - Lectures in One Minute]]
 - [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Heme-Onc - Comprehensive Study Guide]]
 - [[Heme-Onc/Study Material/Conditions/Comparator/Anemias and Bone Marrow Failure Syndromes|Condition Comparator: Anemias & BMF]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Heme-Onc/Other/Media/H11/11 Hematology_Review_-_updated_3-2-2026 - p9.webp|720]]
+> *11 Hematology_Review_-_updated_3-2-2026.pdf, PDF p. 9*

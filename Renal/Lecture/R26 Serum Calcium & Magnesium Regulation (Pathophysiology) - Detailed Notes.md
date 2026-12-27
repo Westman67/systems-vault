@@ -213,6 +213,24 @@ cssclasses:
 | Type 2 diabetes / metabolic syndrome / migraine / colon cancer | conditions | Incidental | Magnesium slide associations only | RLS p. 47 |
 | Hypothyroidism / Addison disease / rhabdomyolysis / tumor lysis syndrome | conditions | Incidental | Hypermagnesemia handout/RLS etiologies | RLS p. 48<br>Magnesium Notes p. 1 |
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R26/R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p11.webp|720]]
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 11*
+>
+> ![[Renal/Other/Media/R26/R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p5.webp|720]]
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 5*
+>
+> ![[Renal/Other/Media/R26/R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p2.webp|720]]
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 2*
+>
+> ![[Renal/Other/Media/R26/R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p8.webp|720]]
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 8*
+>
+> ![[Renal/Other/Media/R26/R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS - p4.webp|720]]
+> *R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf, PDF p. 4*
+
 ## Emphasized Exam Content
 
 - The lecturer says TRPV5 regulators are asked on board examinations and names estrogen, vitamin D, PTH, alkalosis and the slide's klotho/kallikrein entries (RLS p. 12 · transcript p. 7)

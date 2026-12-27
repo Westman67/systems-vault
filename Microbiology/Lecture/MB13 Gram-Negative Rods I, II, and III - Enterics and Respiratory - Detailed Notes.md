@@ -92,3 +92,21 @@ Lab 4 pairs qualitative Kirby–Bauer disk diffusion (`≤24 h` rapid growers on
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - p15.webp|720]]
+> *ID&HD 60 - Gram Negative Rods II Case Based CB.pdf, PDF p. 15*
+>
+> ![[Microbiology/Other/Media/MB13/ID&HD 59 - Gram Negative Rods I - p7.webp|720]]
+> *ID&HD 59 - Gram Negative Rods I.pdf, PDF p. 7*
+>
+> ![[Microbiology/Other/Media/MB13/ID&HD 59 - Gram Negative Rods I - p10.webp|720]]
+> *ID&HD 59 - Gram Negative Rods I.pdf, PDF p. 10*
+>
+> ![[Microbiology/Other/Media/MB13/ID&HD 59 - Gram Negative Rods I - p14.webp|720]]
+> *ID&HD 59 - Gram Negative Rods I.pdf, PDF p. 14*
+>
+> ![[Microbiology/Other/Media/MB13/ID&HD 59 - Gram Negative Rods I - p11.webp|720]]
+> *ID&HD 59 - Gram Negative Rods I.pdf, PDF p. 11*

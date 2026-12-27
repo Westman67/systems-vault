@@ -93,6 +93,24 @@ P16 models disciplined uncertainty rather than diagnostic failure. The interview
 
 The examination proceeds systematically through HEENT and lymph nodes, posterior chest percussion and auscultation, cardiac and abdominal examination, and inspection of fingers and toes. The key lesson is sequential: construct a strong problem representation, recognize that the original label does not explain the trajectory, retrieve objective data, and then close the diagnostic loop.
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Pulmonary/Other/Media/P16/P38 Mystery Illness Review Session - Interactive Workshop RLS - p35.webp|720]]
+> *P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf, PDF p. 35*
+>
+> ![[Pulmonary/Other/Media/P16/P38 Mystery Illness Review Session - Interactive Workshop RLS - p33.webp|720]]
+> *P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf, PDF p. 33*
+>
+> ![[Pulmonary/Other/Media/P16/P38 Mystery Illness Review Session - Interactive Workshop RLS - p22.webp|720]]
+> *P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf, PDF p. 22*
+>
+> ![[Pulmonary/Other/Media/P16/P38 Mystery Illness Review Session - Interactive Workshop RLS - p16.webp|720]]
+> *P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf, PDF p. 16*
+>
+> ![[Pulmonary/Other/Media/P16/P38 Mystery Illness Review Session - Interactive Workshop RLS - p7.webp|720]]
+> *P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf, PDF p. 7*
+
 ## Emphasized Exam Content
 
 The P16 transcript contains no explicit testability statements. The later P38 workshop emphasizes sweat chloride interpretation, autosomal-recessive risk, hypoxemia mechanisms and A–a reasoning, and the connection between CFTR mutation class and modulator therapy. Those items remain indexed under P38 rather than being falsely attributed to the initial video.

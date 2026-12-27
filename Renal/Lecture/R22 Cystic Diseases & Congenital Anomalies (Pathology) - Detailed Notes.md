@@ -154,6 +154,24 @@ cssclasses:
 - It recommends postnatal ultrasound in 24–48 hours, with targeted VCUG for reflux/PUV or diuretic renography for UPJ concern · bilateral disease, ureter/bladder dilatation, renal impairment, infection, or oligohydramnios escalate evaluation
 - Again, use these as lecture teaching rather than current management directions. (RLS pp. 39–40 · congenital transcript p. 8 · Atlas p. 19)
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R22/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p33.webp|720]]
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 33*
+>
+> ![[Renal/Other/Media/R22/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p2.webp|720]]
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 2*
+>
+> ![[Renal/Other/Media/R22/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p30.webp|720]]
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 30*
+>
+> ![[Renal/Other/Media/R22/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p5.webp|720]]
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 5*
+>
+> ![[Renal/Other/Media/R22/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS - p4.webp|720]]
+> *R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf, PDF p. 4*
+
 ## Emphasized Exam Content
 
 - The congenital lecturer explicitly calls the 30–50% childhood replacement-therapy CAKUT contribution important to know, particularly for longitudinal pediatric-to-adult care. (Congenital transcript p. 1) <!-- emphasis-id:R22-EMPH-01 -->

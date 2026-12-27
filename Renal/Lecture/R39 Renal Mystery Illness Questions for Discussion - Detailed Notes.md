@@ -183,6 +183,12 @@ cssclasses:
 |---|---|---|---|---|---|
 | Virus | HIV | broader group/common label | Vaccine/diagnostic reference | History reports negative HIV/STI tests for patient and partner; no infection is diagnosed. | RLS p. 3; Lecture Slides p. 2; transcript p. 2 |
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R39/R39 Renal Mystery Illness Questions for Discussion RLS - p28.webp|720]]
+> *R39 Renal Mystery Illness Questions for Discussion RLS.pdf, PDF p. 28*
+
 ## Emphasized Exam Content
 
 - Use mechanisms, especially the high-aldosterone/low-renin pattern, rather than memorizing a disease name without explaining Na⁺, K⁺, and BP. (Transcript pp. 1, 7–9)

@@ -105,3 +105,21 @@ All core antihelminthics are given **orally** (`ID&HD 71`):
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - p3.webp|720]]
+> *ID&HD 73 - Protozoa & Helminths Case Based Review.pdf, PDF p. 3*
+>
+> ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - p15.webp|720]]
+> *ID&HD 71 - Introduction to Helminths.pdf, PDF p. 15*
+>
+> ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - p6.webp|720]]
+> *ID&HD 71 - Introduction to Helminths.pdf, PDF p. 6*
+>
+> ![[Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - p7.webp|720]]
+> *ID&HD 73 - Protozoa & Helminths Case Based Review.pdf, PDF p. 7*
+>
+> ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - p11.webp|720]]
+> *ID&HD 71 - Introduction to Helminths.pdf, PDF p. 11*

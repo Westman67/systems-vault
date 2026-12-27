@@ -79,3 +79,21 @@ cssclasses: [study-guide]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p14.webp|720]]
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 14*
+>
+> ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p3.webp|720]]
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 3*
+>
+> ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p5.webp|720]]
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 5*
+>
+> ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p7.webp|720]]
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 7*
+>
+> ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p15.webp|720]]
+> *ID&HD 49 - Gram Positive Rods.pdf, PDF p. 15*

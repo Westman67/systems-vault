@@ -202,6 +202,24 @@ cssclasses:
 |---|---|---|---|---|---|
 | Virus | retroviruses | broader group/common label | Incidental mention | Unspecified endogenous viruses in pig genetic material are raised as a xenotransplant safety concern; no species named. | Transcript p. 23 |
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R13/R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p4.webp|720]]
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 4*
+>
+> ![[Renal/Other/Media/R13/R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p10.webp|720]]
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 10*
+>
+> ![[Renal/Other/Media/R13/R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p8.webp|720]]
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 8*
+>
+> ![[Renal/Other/Media/R13/R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p21.webp|720]]
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 21*
+>
+> ![[Renal/Other/Media/R13/R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS - p20.webp|720]]
+> *R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 20*
+
 ## Emphasized Exam Content
 
 - The lecturer explicitly says **micturition content will be on the Thursday physiology quiz** · the supplied ten-item quiz previews the kinds of questions. (Transcript p. 1 · Quiz pp. 2–5)

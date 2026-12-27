@@ -125,6 +125,24 @@ cssclasses:
 - The precursor table's arrows refer to **urinary excretion**, not plasma concentration · the lecturer explicitly makes this distinction in R17
 - R16's RLS figure and the preview table are schematic class patterns, not guarantees for every treated patient. (Pre Lecture p. 3 · RLS p. 14 · R17 transcript pp. 1, 13)
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R16/R16 Diuretics I (Pharmacology) RLS - p19.webp|720]]
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 19*
+>
+> ![[Renal/Other/Media/R16/R16 Diuretics I (Pharmacology) RLS - p5.webp|720]]
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 5*
+>
+> ![[Renal/Other/Media/R16/R16 Diuretics I (Pharmacology) RLS - p7.webp|720]]
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 7*
+>
+> ![[Renal/Other/Media/R16/R16 Diuretics I (Pharmacology) RLS - p21.webp|720]]
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 21*
+>
+> ![[Renal/Other/Media/R16/R16 Diuretics I (Pharmacology) RLS - p6.webp|720]]
+> *R16 Diuretics I (Pharmacology) RLS.pdf, PDF p. 6*
+
 ## Emphasized Exam Content
 
 - Know acetazolamide as the principal CA inhibitor discussed. (Transcript p. 3)

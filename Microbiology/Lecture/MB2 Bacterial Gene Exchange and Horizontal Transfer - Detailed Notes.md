@@ -118,3 +118,21 @@ Called **jumping genes**, transposable elements relocate within DNA using **tran
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p4.webp|720]]
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 4*
+>
+> ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p3.webp|720]]
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 3*
+>
+> ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p2.webp|720]]
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 2*
+>
+> ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p6.webp|720]]
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 6*
+>
+> ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p5.webp|720]]
+> *ID&HD 42 - Bacterial Gene Exchange.pdf, PDF p. 5*

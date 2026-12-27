@@ -90,3 +90,21 @@ Cephalosporins replace the 5-membered penicillin ring with a **6-membered sulfur
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p28.webp|720]]
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 28*
+>
+> ![[Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p20.webp|720]]
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 20*
+>
+> ![[Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p16.webp|720]]
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 16*
+>
+> ![[Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p13.webp|720]]
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 13*
+>
+> ![[Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p12.webp|720]]
+> *ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf, PDF p. 12*

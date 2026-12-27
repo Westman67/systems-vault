@@ -137,6 +137,24 @@ cssclasses:
 |---|---|---|---|---|---|
 | Bacterium | staph | broader group/common label | Comparator | P. 16 postinfectious-GN flowchart says IgA deposits may follow “staph infection”; no species named | RLS p. 16 |
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R37/R37 Clinical Nephrology Case Studies SEA Session RLS - p6.webp|720]]
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 6*
+>
+> ![[Renal/Other/Media/R37/R37 Clinical Nephrology Case Studies SEA Session RLS - p15.webp|720]]
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 15*
+>
+> ![[Renal/Other/Media/R37/R37 Clinical Nephrology Case Studies SEA Session RLS - p29.webp|720]]
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 29*
+>
+> ![[Renal/Other/Media/R37/R37 Clinical Nephrology Case Studies SEA Session RLS - p22.webp|720]]
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 22*
+>
+> ![[Renal/Other/Media/R37/R37 Clinical Nephrology Case Studies SEA Session RLS - p34.webp|720]]
+> *R37 Clinical Nephrology Case Studies SEA Session RLS.pdf, PDF p. 34*
+
 ## Emphasized Exam Content
 - No explicit lecturer exam-priority statement appears in the supplied RLS
 - The cases and answer reveals are educational but are not, by themselves, verified lecturer emphasis cues

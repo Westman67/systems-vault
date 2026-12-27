@@ -79,6 +79,24 @@ The review reinforces pressure-flow-volume sequence, FEV1 over FVC, oxygen-conte
 ### Graph-reading discipline
 For spirograms, forced expiratory curves, oxygen transport plots, and V-Q diagrams, read the axes before interpreting the shape. Calculate FEV1 over FVC directly when the values must be estimated from graph blocks, and do not infer an unmeasured residual volume from where a tracing sits on the page.
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Pulmonary/Other/Media/P11/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS - p6.webp|720]]
+> *P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS.pdf, PDF p. 6*
+>
+> ![[Pulmonary/Other/Media/P11/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS - p4.webp|720]]
+> *P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS.pdf, PDF p. 4*
+>
+> ![[Pulmonary/Other/Media/P11/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS - p10.webp|720]]
+> *P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS.pdf, PDF p. 10*
+>
+> ![[Pulmonary/Other/Media/P11/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS - p40.webp|720]]
+> *P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS.pdf, PDF p. 40*
+>
+> ![[Pulmonary/Other/Media/P11/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS - p37.webp|720]]
+> *P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) RLS.pdf, PDF p. 37*
+
 ## Emphasized Exam Content
 
 - **Be able to calculate and interpret FEV1/FVC from a spirogram, including by counting graph blocks.**

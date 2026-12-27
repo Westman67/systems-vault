@@ -128,6 +128,21 @@ cssclasses:
   - **HGNS eligibility criteria (`p. 49`):** **`AHI 15–100`**, **`BMI <32`** (recommended optimal cutoff; FDA limit 40), **central/mixed apneas `<25%`**, and **absence of complete concentric collapse of the soft palate** on drug-induced sleep endoscopy.
 - **Preventive & behavioral measures (`p. 50`):** **Weight loss**, **lateral sleep position ("sleep on your side")**, **avoid alcohol and sedative sleeping pills before bed**, exercise, smoking cessation, regular sleep schedule, and treat nasal obstruction/rhinitis.
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Pulmonary/Other/Media/P40/P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS - p36.webp|720]]
+> *P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS.pdf, PDF p. 36*
+>
+> ![[Pulmonary/Other/Media/P40/P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS - p14.webp|720]]
+> *P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS.pdf, PDF p. 14*
+>
+> ![[Pulmonary/Other/Media/P40/P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS - p47.webp|720]]
+> *P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS.pdf, PDF p. 47*
+>
+> ![[Pulmonary/Other/Media/P40/P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS - p49.webp|720]]
+> *P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) RLS.pdf, PDF p. 49*
+
 ## Related
 
 - [[Pulmonary/Study Material/Conditions/Comparator/Restrictive and Interstitial Lung Diseases|Restrictive and Interstitial Lung Diseases]] · [[Pulmonary/Study Material/Conditions/Comparator/Upper Airway, Sleep-Disordered Breathing, and Congenital Lung Anomalies|Upper Airway & Sleep-Disordered Breathing]]

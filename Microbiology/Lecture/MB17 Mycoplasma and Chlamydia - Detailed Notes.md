@@ -88,3 +88,21 @@ cssclasses: [study-guide]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p12.webp|720]]
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 12*
+>
+> ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p11.webp|720]]
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 11*
+>
+> ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p10.webp|720]]
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 10*
+>
+> ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p9.webp|720]]
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 9*
+>
+> ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p4.webp|720]]
+> *ID&HD 68 - Mycoplasma & Chlamydia.pdf, PDF p. 4*

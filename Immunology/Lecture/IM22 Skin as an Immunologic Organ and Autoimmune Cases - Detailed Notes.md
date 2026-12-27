@@ -104,3 +104,18 @@ A **24-year-old woman** was admitted with facial puffiness, bilateral 3+ pitting
 - [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - p12.webp|720]]
+> *ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf, PDF p. 12*
+>
+> ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - p9.webp|720]]
+> *ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf, PDF p. 9*
+>
+> ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - p6.webp|720]]
+> *ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf, PDF p. 6*
+>
+> ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - p4.webp|720]]
+> *ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf, PDF p. 4*

@@ -97,3 +97,21 @@ cssclasses:
 - [[Heme-Onc/Study Material/Conditions/Comparator/Transfusion Medicine and Blood Product Reactions|Transfusion Medicine and Blood Product Reactions]]
 - [[Heme-Onc/Lecture/H8 Primary Hemostasis Disorders - Detailed Notes|H8 — Primary Hemostasis Disorders]]
 - [[Heme-Onc/Lecture/H9 Secondary Hemostasis Disorders - Detailed Notes|H9 — Secondary Hemostasis Disorders]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p11.webp|720]]
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 11*
+>
+> ![[Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p12.webp|720]]
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 12*
+>
+> ![[Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p17.webp|720]]
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 17*
+>
+> ![[Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p16.webp|720]]
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 16*
+>
+> ![[Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p10.webp|720]]
+> *23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf, PDF p. 10*

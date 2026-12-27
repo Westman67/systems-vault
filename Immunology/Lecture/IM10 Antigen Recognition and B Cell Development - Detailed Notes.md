@@ -141,3 +141,21 @@ In the heavy-chain constant locus 3′ to VDJ, **Cμ and Cδ** lie closest and a
 - [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p3.webp|720]]
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 3*
+>
+> ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p14.webp|720]]
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 14*
+>
+> ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p9.webp|720]]
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 9*
+>
+> ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p6.webp|720]]
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 6*
+>
+> ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p13.webp|720]]
+> *ID&HD 6 - Antigen Recognition & B Cell Development.pdf, PDF p. 13*

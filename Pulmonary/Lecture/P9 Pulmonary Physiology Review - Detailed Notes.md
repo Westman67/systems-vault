@@ -76,6 +76,24 @@ Every concept below is reviewed in this lecture; none are new to P9.
 * [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|Cross-lecture integration (P1–P8)]]
 
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Pulmonary/Other/Media/P9/P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p28.webp|720]]
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 28*
+>
+> ![[Pulmonary/Other/Media/P9/P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p14.webp|720]]
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 14*
+>
+> ![[Pulmonary/Other/Media/P9/P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p5.webp|720]]
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 5*
+>
+> ![[Pulmonary/Other/Media/P9/P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p30.webp|720]]
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 30*
+>
+> ![[Pulmonary/Other/Media/P9/P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p33.webp|720]]
+> *P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf, PDF p. 33*
+
 ## Emphasized Exam Content
 
 No explicit exam-testability or lecturer-emphasis statement was identified in the supplied sources. Do not infer emphasis from formatting or clinical importance alone.

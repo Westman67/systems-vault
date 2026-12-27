@@ -124,3 +124,21 @@ Bacteria cluster pathway genes into polycistronic **operons** (absent in eukaryo
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p9.webp|720]]
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 9*
+>
+> ![[Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p7.webp|720]]
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 7*
+>
+> ![[Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p10.webp|720]]
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 10*
+>
+> ![[Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p8.webp|720]]
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 8*
+>
+> ![[Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p4.webp|720]]
+> *ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf, PDF p. 4*

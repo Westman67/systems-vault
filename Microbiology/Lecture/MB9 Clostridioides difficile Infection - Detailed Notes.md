@@ -96,3 +96,21 @@ First, **discontinue inciting antibiotics** whenever clinically safe (sufficient
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p9.webp|720]]
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 9*
+>
+> ![[Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p15.webp|720]]
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 15*
+>
+> ![[Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p3.webp|720]]
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 3*
+>
+> ![[Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p13.webp|720]]
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 13*
+>
+> ![[Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p12.webp|720]]
+> *ID&HD 53 - Clostridium Difficile.pdf, PDF p. 12*

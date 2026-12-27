@@ -83,3 +83,12 @@ Chronic severe trauma reshapes the trauma brain triad: the **amygdala** becomes 
 - Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
 - Related Lectures: [[Neuro-Psych/Lecture/NP2.18 Suicide Risk Assessment and Prevention - Detailed Notes|NP2.18 — Suicide Risk Assessment and Prevention]] · [[Neuro-Psych/Lecture/NP2.19 Violence Assessment and Behavioral Emergencies - Detailed Notes|NP2.19 — Violence Assessment and Behavioral Emergencies]]
 - Comparators, Drugs & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders|Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders]] · [[Neuro-Psych/Study Material/Drugs/Antidepressants, Anxiolytics, and Mood Stabilizers|Antidepressants, Anxiolytics, and Mood Stabilizers]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - p27.webp|720]]
+> *LBB27 Trauma.pdf, PDF p. 27*
+>
+> ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - p28.webp|720]]
+> *LBB27 Trauma.pdf, PDF p. 28*

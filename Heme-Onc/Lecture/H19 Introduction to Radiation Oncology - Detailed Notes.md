@@ -108,3 +108,21 @@ The oncology triad — Medical Oncologist (6 yr: 3 IM + 3 Heme/Onc), Surgical On
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
 - [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Lectures in One Minute]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Heme-Onc/Study Material/Conditions/Comparator/Principles of Neoplasia and Inherited Cancer Syndromes|Principles of Neoplasia and Inherited Cancer Syndromes]]
 - Related: [[Heme-Onc/Lecture/H16 Introduction to Clinical Oncology (Grasso Module) - Detailed Notes|H16 Introduction to Clinical Oncology]] · [[Heme-Onc/Lecture/H18 Clinical Oncology Cases and Q&A - Detailed Notes|H18 Clinical Oncology Cases and Q&A]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy and Pharmacology of Malignancy]] · [[Heme-Onc/Lecture/H26 Hematology and Oncology NBME Review and Neoplasia TBL - Detailed Notes|H26 Hematology and Oncology NBME Review and Neoplasia TBL]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p8.webp|720]]
+> *19 Medical_Student_Rad_Onc_Presentation_03.11.26_1.pdf, PDF p. 8*
+>
+> ![[Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p5.webp|720]]
+> *19 Medical_Student_Rad_Onc_Presentation_03.11.26_1.pdf, PDF p. 5*
+>
+> ![[Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p46.webp|720]]
+> *19 Medical_Student_Rad_Onc_Presentation_03.11.26_1.pdf, PDF p. 46*
+>
+> ![[Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p25.webp|720]]
+> *19 Medical_Student_Rad_Onc_Presentation_03.11.26_1.pdf, PDF p. 25*
+>
+> ![[Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p15.webp|720]]
+> *19 Medical_Student_Rad_Onc_Presentation_03.11.26_1.pdf, PDF p. 15*

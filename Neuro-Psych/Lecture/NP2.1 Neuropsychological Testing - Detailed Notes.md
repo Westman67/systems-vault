@@ -81,3 +81,15 @@ Standardized test scores convert to **age- and education-matched percentiles**, 
 - [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
 - [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders|Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - p25.webp|720]]
+> *LBB1 Neuropsychological Testing.pdf, PDF p. 25*
+>
+> ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - p19.webp|720]]
+> *LBB1 Neuropsychological Testing.pdf, PDF p. 19*
+>
+> ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - p24.webp|720]]
+> *LBB1 Neuropsychological Testing.pdf, PDF p. 24*

@@ -124,3 +124,21 @@ Lyme disease is the #1 reported arthropod-borne illness in the US, concentrated 
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p12.webp|720]]
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 12*
+>
+> ![[Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p11.webp|720]]
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 11*
+>
+> ![[Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p4.webp|720]]
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 4*
+>
+> ![[Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p13.webp|720]]
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 13*
+>
+> ![[Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p8.webp|720]]
+> *ID&HD 64 - Spirochetes.pdf, PDF p. 8*

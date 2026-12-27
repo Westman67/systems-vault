@@ -166,6 +166,21 @@ cssclasses:
 - More Na⁺ uptake helps water retention and may offset dilution of the listed normal serum Na⁺ as ADH retains water, but the lecturer explicitly distinguishes **ADH as the direct regulator of renal water reabsorption/fluid volume** from aldosterone's Na⁺ regulatory role
 - The same RLS review figure recalls proximal water/Na⁺ transport, TAL Na⁺/K⁺/2Cl⁻, distal NCC/ENaC, principal K⁺ secretion, and intercalated H⁺/K⁺/HCO₃⁻ handling · these are related segment assignments, not all newly induced in this one patient. (RLS pp. 3, 23–32 · transcript Part 6 pp. 1–3 · Lecture Slides pp. 17–24)
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R8/R8 ADH and Aldosterone (Physiology) RLS - p8.webp|720]]
+> *R8 ADH and Aldosterone (Physiology) RLS.pdf, PDF p. 8*
+>
+> ![[Renal/Other/Media/R8/R8 ADH and Aldosterone (Physiology) RLS - p7.webp|720]]
+> *R8 ADH and Aldosterone (Physiology) RLS.pdf, PDF p. 7*
+>
+> ![[Renal/Other/Media/R8/R8 ADH and Aldosterone (Physiology) RLS - p32.webp|720]]
+> *R8 ADH and Aldosterone (Physiology) RLS.pdf, PDF p. 32*
+>
+> ![[Renal/Other/Media/R8/R8 ADH and Aldosterone (Physiology) RLS - p35.webp|720]]
+> *R8 ADH and Aldosterone (Physiology) RLS.pdf, PDF p. 35*
+
 ## Emphasized Exam Content
 
 - Understand the **Uosm/Posm ratio** and why its relation to 1 makes free-water clearance zero, negative, or positive · the lecturer explicitly calls this the main point and asks students to understand the sign algebra. (RLS p. 13 · transcript Part 3 p. 2)

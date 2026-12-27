@@ -107,3 +107,12 @@ Evidence across inpatient and outpatient cohorts shows multidisciplinary care (*
 - Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
 - Related Lecture: [[Neuro-Psych/Lecture/NP2.28 Functional Neurologic Disorders II - Detailed Notes|NP2.28 — Functional Neurologic Disorders II]]
 - Comparators & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies|Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - p14.webp|720]]
+> *LBB16 Functional Neurologic Disorders.pdf, PDF p. 14*
+>
+> ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - p5.webp|720]]
+> *LBB16 Functional Neurologic Disorders.pdf, PDF p. 5*

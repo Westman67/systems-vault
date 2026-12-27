@@ -85,6 +85,24 @@ A normal A-a gradient directs attention outside the gas-exchange surface, while 
 ### Mechanism guides immediate care
 Opioid overdose requires restoration of ventilation and monitoring after naloxone. Air travel planning in COPD accounts for lower cabin pressure, exertion, portable oxygen, and thrombosis risk. Pulmonary AVM clues include central cyanosis, clubbing, epistaxis, and telangiectasia. Bleomycin injury warrants diffusion-capacity surveillance. Foreign-body obstruction and pulmonary embolism require removal of the airway or vascular obstruction rather than oxygen alone.
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Pulmonary/Other/Media/P10/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p19.webp|720]]
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 19*
+>
+> ![[Pulmonary/Other/Media/P10/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p16.webp|720]]
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 16*
+>
+> ![[Pulmonary/Other/Media/P10/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p8.webp|720]]
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 8*
+>
+> ![[Pulmonary/Other/Media/P10/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p39.webp|720]]
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 39*
+>
+> ![[Pulmonary/Other/Media/P10/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p27.webp|720]]
+> *P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf, PDF p. 27*
+
 ## Emphasized Exam Content
 
 - **Oxygen is transported dissolved in plasma and bound to hemoglobin; dissolved oxygen alone is insufficient for tissue demand.**

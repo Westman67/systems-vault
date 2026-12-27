@@ -95,3 +95,21 @@ Short, plump, environmental non-fermenter and occasional colonizer; forms the "A
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p13.webp|720]]
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 13*
+>
+> ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p6.webp|720]]
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 6*
+>
+> ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p16.webp|720]]
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 16*
+>
+> ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p12.webp|720]]
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 12*
+>
+> ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p5.webp|720]]
+> *ID&HD 63 - Gram Negative Rods IV.pdf, PDF p. 5*

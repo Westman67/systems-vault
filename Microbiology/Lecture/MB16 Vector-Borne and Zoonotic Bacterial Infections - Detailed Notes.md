@@ -118,3 +118,15 @@ Tiny, non-encapsulated, non-motile Gram-negative coccobacilli infecting **erythr
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - p21.webp|720]]
+> *ID&HD 65 - Vector Borne Bacterial Infections.pdf, PDF p. 21*
+>
+> ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - p7.webp|720]]
+> *ID&HD 65 - Vector Borne Bacterial Infections.pdf, PDF p. 7*
+>
+> ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - p3.webp|720]]
+> *ID&HD 65 - Vector Borne Bacterial Infections.pdf, PDF p. 3*

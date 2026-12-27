@@ -114,3 +114,21 @@ Kinetoplastids alternate between an insect vector and mammalian host via flagell
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p14.webp|720]]
+> *ID&HD 70 - Introduction to Protozoan Parasitology.pdf, PDF p. 14*
+>
+> ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p13.webp|720]]
+> *ID&HD 70 - Introduction to Protozoan Parasitology.pdf, PDF p. 13*
+>
+> ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p10.webp|720]]
+> *ID&HD 70 - Introduction to Protozoan Parasitology.pdf, PDF p. 10*
+>
+> ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p9.webp|720]]
+> *ID&HD 70 - Introduction to Protozoan Parasitology.pdf, PDF p. 9*
+>
+> ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p8.webp|720]]
+> *ID&HD 70 - Introduction to Protozoan Parasitology.pdf, PDF p. 8*

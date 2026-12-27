@@ -137,6 +137,24 @@ cssclasses:
 - The user’s annotated slides qualify that the lower pCO₂ is **compensation for metabolic acidosis**, not a universal finding in respiratory acidosis, and give a broad urine-pH span about **4.5–9.0**, usually **6.0–7.0**, rather than treating plasma and urine pH ranges as equal
 - The same slides emphasize that possible serum hyperkalemia in DKA coexists with potential total-body K⁺ deficit. (Lecture Slides pp. 27–28)
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R9/R9 Acid-Base Regulation (Physiology) RLS - p7.webp|720]]
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 7*
+>
+> ![[Renal/Other/Media/R9/R9 Acid-Base Regulation (Physiology) RLS - p19.webp|720]]
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 19*
+>
+> ![[Renal/Other/Media/R9/R9 Acid-Base Regulation (Physiology) RLS - p17.webp|720]]
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 17*
+>
+> ![[Renal/Other/Media/R9/R9 Acid-Base Regulation (Physiology) RLS - p29.webp|720]]
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 29*
+>
+> ![[Renal/Other/Media/R9/R9 Acid-Base Regulation (Physiology) RLS - p15.webp|720]]
+> *R9 Acid-Base Regulation (Physiology) RLS.pdf, PDF p. 15*
+
 ## Emphasized Exam Content
 
 - **Know the normal pH, pCO₂, and HCO₃⁻ target values and ranges**, and understand the reversible CO₂–carbonic acid–H⁺/HCO₃⁻ reaction. The lecturer explicitly says to memorize the values and understand the equation. (RLS p. 4 · transcript Part 1 p. 1)

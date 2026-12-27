@@ -86,3 +86,21 @@ Daily 9-month isoniazid (**`9H`**, `270` doses) cuts progression by `~80%` (plat
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p15.webp|720]]
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 15*
+>
+> ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p7.webp|720]]
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 7*
+>
+> ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p10.webp|720]]
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 10*
+>
+> ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p14.webp|720]]
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 14*
+>
+> ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p11.webp|720]]
+> *ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf, PDF p. 11*

@@ -164,6 +164,24 @@ cssclasses:
 | Cerebral edema and seizure | neurologic conditions | Incidental | Prep MDMA and water-load scenario illustrates hypotonic brain-cell swelling | Pre Lecture Lecture Slides p. 1 |
 | Osmotic demyelination / rapid-correction neurologic injury | neurologic condition | Incidental | Prep warns against overly rapid correction of dysnatremia | Pre Lecture Lecture Slides p. 1 |
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R23/R23 Fluid Regulation Disorders (Pathophysiology) RLS - p28.webp|720]]
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 28*
+>
+> ![[Renal/Other/Media/R23/R23 Fluid Regulation Disorders (Pathophysiology) RLS - p44.webp|720]]
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 44*
+>
+> ![[Renal/Other/Media/R23/R23 Fluid Regulation Disorders (Pathophysiology) RLS - p38.webp|720]]
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 38*
+>
+> ![[Renal/Other/Media/R23/R23 Fluid Regulation Disorders (Pathophysiology) RLS - p41.webp|720]]
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 41*
+>
+> ![[Renal/Other/Media/R23/R23 Fluid Regulation Disorders (Pathophysiology) RLS - p22.webp|720]]
+> *R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf, PDF p. 22*
+
 ## Emphasized Exam Content
 
 - Distinguish free-water dehydration/hypertonicity from salt-and-water volume depletion/low EABV · serum Na⁺ alone does not reveal EABV. (Transcript p. 8) <!-- emphasis-id:R23-EMPH-01 -->

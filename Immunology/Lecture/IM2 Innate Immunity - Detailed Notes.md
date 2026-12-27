@@ -133,3 +133,21 @@ The innate immune system pre-exists at entry portals to eradicate or contain ~90
 - [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p13.webp|720]]
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 13*
+>
+> ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p9.webp|720]]
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 9*
+>
+> ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p5.webp|720]]
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 5*
+>
+> ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p18.webp|720]]
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 18*
+>
+> ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p4.webp|720]]
+> *ID&HD 3 - Innate Immunity.pdf, PDF p. 4*

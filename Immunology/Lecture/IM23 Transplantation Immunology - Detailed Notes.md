@@ -107,3 +107,21 @@ Unlike solid organs, BMT requires sharing **at least one HLA Class I and one HLA
 - [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p17.webp|720]]
+> *ID&HD 35 - Transplantation.pdf, PDF p. 17*
+>
+> ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p13.webp|720]]
+> *ID&HD 35 - Transplantation.pdf, PDF p. 13*
+>
+> ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p6.webp|720]]
+> *ID&HD 35 - Transplantation.pdf, PDF p. 6*
+>
+> ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p11.webp|720]]
+> *ID&HD 35 - Transplantation.pdf, PDF p. 11*
+>
+> ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p23.webp|720]]
+> *ID&HD 35 - Transplantation.pdf, PDF p. 23*

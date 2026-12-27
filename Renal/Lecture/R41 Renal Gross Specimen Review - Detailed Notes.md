@@ -196,6 +196,24 @@ cssclasses:
 | Bacterium | *Proteus* | genus | Core organism | Classical urease-producing UTI association with alkaline urine and struvite staghorn calculus; no species named. | Guide p. 9 |
 | Bacterium | coliform bacteria | broader group/common label | Comparator | Usual high-colony-count urine-culture group in the pyelonephritis case; no genus or species named. | Guide p. 10 |
 
+## Lecture visuals
+
+> [!example]- Source lecture pages
+> ![[Renal/Other/Media/R41/R41 Renal Gross Specimen Review RLS - p4.webp|720]]
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 4*
+>
+> ![[Renal/Other/Media/R41/R41 Renal Gross Specimen Review RLS - p8.webp|720]]
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 8*
+>
+> ![[Renal/Other/Media/R41/R41 Renal Gross Specimen Review RLS - p14.webp|720]]
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 14*
+>
+> ![[Renal/Other/Media/R41/R41 Renal Gross Specimen Review RLS - p36.webp|720]]
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 36*
+>
+> ![[Renal/Other/Media/R41/R41 Renal Gross Specimen Review RLS - p11.webp|720]]
+> *R41 Renal Gross Specimen Review RLS.pdf, PDF p. 11*
+
 ## Emphasized Exam Content
 
 - No explicit lecturer exam-priority statement was identified
