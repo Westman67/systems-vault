@@ -819,7 +819,7 @@ $$
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
@@ -830,17 +830,17 @@ $$
 - [[Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation|Weight Regain and Neurohormonal Adaptation]]
 - [[Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]]
 - [[Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 - [[Obesity and Metabolic Comorbidities|Condition Comparator, Obesity and Metabolic Comorbidities]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 Physiology of Energy Homeostasis - Integration of Metabolism]]
 - [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 Obesity Medicine]]
 - [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **Keeps you thin** (Leptin): Satiety via hypothalamus. *(First Aid p.361, Endocrine)*

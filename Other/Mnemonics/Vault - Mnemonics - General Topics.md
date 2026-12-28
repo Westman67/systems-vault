@@ -762,4 +762,4 @@ cssclasses:
 | Osteoarthritis radiographic findings | **LOSS** | Loss of joint space, Osteophytes, Subchondral Sclerosis (plus subchondral cysts). | (FA Cases MSK p.38) |
 | Pharmacokinetics core processes | **ADME** | Absorption, Distribution, Metabolism, Excretion. | (FA Cases Pharm p.6) |
 
-System mnemonic notes: [[Cardiovascular - Mnemonics]] · [[Endo - Mnemonics]] · [[Heme-Onc - Mnemonics]] · [[Immunology - Mnemonics]] · [[Microbiology - Mnemonics]] · [[Neuro-Psych - Mnemonics]] · [[Pulmonary - Mnemonics]] · [[Renal - Mnemonics]] · [[Repro - Mnemonics]]
+System mnemonic notes: [[Cardiovascular/Study Material/Mnemonics|Cardiovascular — Mnemonics]] · [[Endo/Study Material/Mnemonics|Endo — Mnemonics]] · [[Heme-Onc/Study Material/Mnemonics|Heme-Onc — Mnemonics]] · [[Immunology/Study Material/Mnemonics|Immunology — Mnemonics]] · [[Microbiology/Study Material/Mnemonics|Microbiology — Mnemonics]] · [[Neuro-Psych/Study Material/Mnemonics|Neuro-Psych — Mnemonics]] · [[Pulmonary/Study Material/Mnemonics|Pulmonary — Mnemonics]] · [[Renal/Study Material/Mnemonics|Renal — Mnemonics]] · [[Repro/Study Material/Mnemonics|Repro — Mnemonics]]

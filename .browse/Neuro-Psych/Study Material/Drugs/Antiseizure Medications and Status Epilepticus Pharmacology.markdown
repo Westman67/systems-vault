@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Neuro-Psych%20-%20Drug%20Comparator.markdown) · [Epilepsy Integration](../Integration/From%20Seizure%20Semiology%20and%20EEG%20Pattern%20to%20Age-Specific%20ASM%20Selection.markdown) · [NP2.13 ASMs](../../Lecture/NP2.13%20Antiseizure%20Medications%20-%20Detailed%20Notes.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Epilepsy Integration](../Integration/From%20Seizure%20Semiology%20and%20EEG%20Pattern%20to%20Age-Specific%20ASM%20Selection.markdown) · [NP2.13 ASMs](../../Lecture/NP2.13%20Antiseizure%20Medications%20-%20Detailed%20Notes.markdown)
 
 > [!TIP]
 > **💡 Core pharmacologic rules (`NP2.12`–`NP2.14`)**

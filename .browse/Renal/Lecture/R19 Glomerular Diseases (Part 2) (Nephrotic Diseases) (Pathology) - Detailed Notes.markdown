@@ -142,7 +142,7 @@
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **4 Is** (Minimal change disease): Idiopathic, Infection, Immunization, Immune stimulus (typical triggers). *(First Aid p.638, Renal)*
 - **Four Is** (Minimal change disease): Idiopathic, Infection, Immunization, Immune stimulus. *(GuruPrep p.234, Nephrology)*

@@ -204,5 +204,5 @@ cssclasses:
 
 - [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
 - [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal Diagnostics]]
-- [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Renal Conditions Study Review]]
-- [[Renal - Lecture Index|Renal Lecture Index]]
+- [[Renal/Study Material/Conditions/Conditions Study Review|Renal Conditions Study Review]]
+- [[Renal/Lecture/Lecture Index|Renal Lecture Index]]

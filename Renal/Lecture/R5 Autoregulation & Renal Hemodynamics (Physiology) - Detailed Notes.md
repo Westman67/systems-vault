@@ -207,10 +207,10 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|Tubuloglomerular Feedback and the JGA]] · [[Renal/Other/Study Material/Concepts/Vasoactive Control of Renal Filtration|Vasoactive Control of Renal Filtration]] · [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|Tubuloglomerular Feedback and the JGA]] · [[Renal/Other/Study Material/Concepts/Vasoactive Control of Renal Filtration|Vasoactive Control of Renal Filtration]] · [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]] · [[Renal/Lecture/Lecture Index|Lecture Index]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal/Study Material/Mnemonics|Mnemonics]].
 
 - **ACE = Angiotensin II Constricts Efferent** (Renal hemodynamics): Angiotensin II preferentially constricts efferent arteriole; ACE inhibition dilates it. *(GuruPrep p.230, Nephrology)*

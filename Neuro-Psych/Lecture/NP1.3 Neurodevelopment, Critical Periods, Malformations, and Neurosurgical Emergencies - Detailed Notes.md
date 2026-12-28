@@ -157,7 +157,7 @@ Spine instability causes **mechanical pain worse upright/loaded and improved sup
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Sibling Lectures: [[Neuro-Psych/Lecture/NP1.2 Spinal Cord Syndromes and Adult-Pediatric PNS Disorders - Detailed Notes|NP1.2 Spinal Cord Syndromes and Adult-Pediatric PNS Disorders]] · [[Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes|NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics]]
 - Conditions & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care|CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care]] · [[Neuro-Psych/Study Material/Integration/From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization|From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization]]

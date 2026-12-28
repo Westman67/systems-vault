@@ -68,5 +68,5 @@ This is a subdocument of [[Endo/Lecture/E0 Introduction to the Endocrinology Mod
 ## Related
 
 - [[Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes|E0 detailed note]]
-- [[Endo - Quiz 1 Study Map|Endo - Quiz 1 Study Map]]
+- [[Endo/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]]
 - [[Endo/Endo Hub|Endo Hub]]

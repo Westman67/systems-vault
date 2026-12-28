@@ -169,7 +169,7 @@ Lipophilic IV agents enter the brain in seconds; single-bolus recovery stems fro
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Sibling Lectures: [[Neuro-Psych/Lecture/NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies - Detailed Notes|NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies]] · [[Neuro-Psych/Lecture/NP1.5 Brainstem Syndromes, Visual-Motor Pathways, Coma, and Neuro-Ophthalmology - Detailed Notes|NP1.5 Brainstem Syndromes, Visual-Motor Pathways, Coma, and Neuro-Ophthalmology]]
 - Drugs & Pharmacology: [[Neuro-Psych/Study Material/Drugs/CNS Neurotransmitters, Receptor Pharmacology, and Toxidromes|CNS Neurotransmitters, Receptor Pharmacology, and Toxidromes]] · [[Neuro-Psych/Study Material/Drugs/Opioids, Non-Opioid Analgesics, and General Anesthetics|Opioids, Non-Opioid Analgesics, and General Anesthetics]]

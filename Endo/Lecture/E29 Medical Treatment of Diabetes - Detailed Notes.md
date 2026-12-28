@@ -770,28 +770,28 @@ flowchart LR
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Clinical|Clinical Topic]]
 - [[Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
 - [[Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
-- [[Endo - Drug Comparator|Endo - Drug Comparator]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 - [[Endo/Other/Study Material/Drugs/Endo Drug Index|Endo Drug Index]]
 - [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Diabetes Mellitus Condition Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Endo - Conditions Index]]
 - [[Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 Diabetes Mellitus]]
 - [[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 Mini-Case Study Review]]
 - [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 Energy Homeostasis]]
 - [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 Obesity Medicine]]
 - [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 Medical Treatment of Pituitary Disorders]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **FORM FITTING** (Metformin): Typically weight-neutral or modest weight loss; remember GI effects and possible B12 deficiency. *(GuruPrep p.269, Endocrinology)*
 - **DisulFIRam first;** **FLOZ in urine** (Sulfonylureas and SGLT2 inhibitors): First-gen sulfonylurea reaction; SGLT2 inhibitors increase glucosuria. *(First Aid p.380, Endocrine)*

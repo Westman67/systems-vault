@@ -10,10 +10,10 @@ cssclasses:
 
 # Cardiovascular — Running Study Guide
 
-[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]]
+[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]]
 
 > [!summary]
-> This is the lecture-ordered **C0–C43** coverage trail across all 45 consolidated lectures (`C11.1` Echo + `C11.2` EKG). Use it to trace any topic directly back to its source session, then pivot to the [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]] or [[Cardiovascular/Study Material/Conditions/Comparator/Cardiovascular - Condition Comparators|Condition Comparators]].
+> This is the lecture-ordered **C0–C43** coverage trail across all 45 consolidated lectures (`C11.1` Echo + `C11.2` EKG). Use it to trace any topic directly back to its source session, then pivot to the [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] or [[Cardiovascular/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]].
 
 ## C0–C9 & C11.1 — Foundations, core physiology & echocardiography
 
@@ -29,7 +29,7 @@ cssclasses:
 - **[[Cardiovascular/Lecture/C9 Blood Pressure Control and Integrated Reflexes - Detailed Notes|C9]]:** Carotid/aortic baroreflex, chemoreceptor/Bainbridge/Cushing reflexes, long-term pressure natriuresis, and exercise response.
 - **[[Cardiovascular/Lecture/C11.1 Introduction to Echocardiography - Detailed Notes|C11.1]]:** Ultrasound reflection, TTE/TEE windows, Doppler Bernoulli (`ΔP ≈ 4v²`), and beam-angle dropout limits.
 
-Primary surfaces: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiovascular Physiology]] · [[Cardiovascular/Study Material/Integration/Cardiovascular Reflexes - Integrated Comparison|Cardiovascular Reflexes]] · [[Cardiovascular/Study Material/Integration/Cardiac Tracings - Electrical Pressure Volume and Bedside|Cardiac Tracings]]
+Primary surfaces: [[Cardiovascular/Study Material/Topics/Physiology|Cardiovascular Physiology]] · [[Cardiovascular/Study Material/Integration/Cardiovascular Reflexes - Integrated Comparison|Cardiovascular Reflexes]] · [[Cardiovascular/Study Material/Integration/Cardiac Tracings - Electrical Pressure Volume and Bedside|Cardiac Tracings]]
 
 ## C10, C11.2, C12–C16 — Autonomics, EKG, pathology, bedside exam, HF & nutrition
 
@@ -41,7 +41,7 @@ Primary surfaces: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascula
 - **[[Cardiovascular/Lecture/C15 Heart Failure Introduction and Pathophysiology - Detailed Notes|C15]]:** Clinical HFrEF vs. HFpEF, BNP, Swan–Ganz RHC hemodynamic profiles, and SCAI shock stages.
 - **[[Cardiovascular/Lecture/C16 Nutrition and Cardiovascular Disease - Detailed Notes|C16]]:** Mediterranean & DASH diet evidence, fatty acid inflammation, sodium restriction, and metabolic syndrome risk.
 
-Primary surfaces: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Diagnostics - Completed|Diagnostics]] · [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pathology - Completed|Pathology]] · [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical]]
+Primary surfaces: [[Cardiovascular/Study Material/Topics/Diagnostics|Diagnostics]] · [[Cardiovascular/Study Material/Topics/Pathology|Pathology]] · [[Cardiovascular/Study Material/Topics/Clinical|Clinical]]
 
 ## C17–C24 — Ischemia, antianginals, RAAS, EKG 2, CMP, antithrombotics & HF care
 
@@ -71,7 +71,7 @@ Primary surfaces: [[Cardiovascular/Study Material/Integration/Ischemic Heart Dis
 - **[[Cardiovascular/Lecture/C36 Cardiology Case Discussion 2 - Detailed Notes|C36]]:** Source-limited AF anticoagulation/rate strategy + scar-VT stabilization/ablation/ICD cases.
 - **[[Cardiovascular/Lecture/C37 Aortic Disease and Clinical Decision Making - Detailed Notes|C37]]:** Type A emergency surgery (`β-blocker BEFORE vasodilator`), `LIMA→LAD`, complete block pacing, and `AL → PYP` `ATTR` amyloidosis.
 
-Primary surfaces: [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Drug Comparator]] · [[Cardiovascular/Study Material/Integration/Hypertension - Measurement to Mechanism and Drug Selection|Hypertension]] · [[Cardiovascular/Study Material/Integration/Arrhythmia - Tracing to Drug and Device|Arrhythmias]]
+Primary surfaces: [[Cardiovascular/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Cardiovascular/Study Material/Integration/Hypertension - Measurement to Mechanism and Drug Selection|Hypertension]] · [[Cardiovascular/Study Material/Integration/Arrhythmia - Tracing to Drug and Device|Arrhythmias]]
 
 ## C38–C43 — Pericardium, congenital CHD & capstone clinical workshops
 

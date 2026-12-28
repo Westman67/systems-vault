@@ -10,7 +10,7 @@ cssclasses:
 
 # Antiparasitic Agents for Protozoa and Helminths
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Protozoan and Helminthic Parasitic Infections|Protozoa & Helminths]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Protozoan and Helminthic Parasitic Infections|Protozoa & Helminths]]
 
 ## Antiprotozoal Agents (`MB23`, `MB24`)
 

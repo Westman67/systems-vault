@@ -12,14 +12,15 @@ cssclasses:
 
 > [!info] Module setup
 > The Neuroscience, Brain, and Behavior (`Neuro-Psych` / `LBB`) module bridges **Year 1 Semester 2 neuroanatomy, spinal/brainstem localization, stroke, CNS infection/demyelination, neurodevelopment, receptor/anesthetic pharmacology, and developmental/mood psychiatry (`Exam 1`: `NP1.1`–`NP1.10`)** directly into **motor/basal ganglia disease, neurodegeneration, epilepsy, special senses, sleep, headaches, neuro-oncology, neurocritical care, psychosis, trauma, FND, forensics, and substance-use toxicology (`Exam 2`: `NP2.1`–`NP2.33`)**. All **43 canonical notes**, **8 Condition Comparators**, **7 Class Drug Cards**, **8 Integration Pathways**, **72 WebP diagrams**, and **43 SHA-256 manifests** live inside `Neuro-Psych/`.
-- **Mnemonics (First Aid 2023 + GuruPrep):** [[Neuro-Psych/Study Material/Mnemonics/Neuro-Psych - Mnemonics|Neuro-Psych Mnemonics]]
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Neuro-Psych/Study Material/Mnemonics|Neuro-Psych Mnemonics]]
 
 ## Start here (Step 1 & Cumulative Review)
 
-[[Neuro-Psych/Study Material/Concepts/Neuro-Psych - Concept Library|Concept Library]]
+[[Neuro-Psych/Study Material/Concepts|Concept Library]]
 
-- **High-yield review:** [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Emphasized Exam Content|Emphasized Exam Content]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Lectures in One Minute]]
-- **Side-by-side comparators & quick review:** [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych Drug Index|Drug Index]]
+- **High-yield review:** [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Neuro-Psych/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]] · [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators & quick review:** [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Neuro-Psych/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Drugs/Drug Index|Drug Index]]
+- **Organism review:** [[Neuro-Psych/Study Material/Organisms|Organisms]]
 - **8 Condition Comparator sheets:**
   - [[Neuro-Psych/Study Material/Conditions/Comparator/Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes|Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes]]
   - [[Neuro-Psych/Study Material/Conditions/Comparator/CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care|CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care]]
@@ -48,7 +49,7 @@ cssclasses:
   - [[Neuro-Psych/Study Material/Integration/From Brain Mass Imaging and Age to CNS Tumor Pathology and Management|From Brain Mass Imaging and Age to CNS Tumor Pathology and Management]]
 
 > [!note]- Reference & archive layers
-> - [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych Lecture Index (`NP1.1`–`NP2.33`)]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych Drug Index|Neuro-Psych Drug Index]]
+> - [[Neuro-Psych/Lecture/Lecture Index|Neuro-Psych Lecture Index (`NP1.1`–`NP2.33`)]] · [[Neuro-Psych/Study Material/Drugs/Drug Index|Neuro-Psych Drug Index]]
 > - `Neuro-Psych/Other/Media/` holds **72 WebP diagrams** converted cleanly from `LBB Exam 1` and `LBB Exam 2/Photos`.
 > - `Neuro-Psych/Other/Production/` holds all **43 `lecture-manifest.json`** provenance files with SHA-256 checksums.
 

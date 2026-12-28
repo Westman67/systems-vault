@@ -9,7 +9,7 @@ cssclasses:
 
 # Endo Running Study Guide
 
-[[Endo/Endo Hub|Endo Hub]] · [[Endo - Lecture Index|Endo - Lecture Index]] · [[Endo - Quiz 1 Study Map|Endo - Quiz 1 Study Map]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo/Lecture/Lecture Index|Lecture Index]] · [[Endo/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]]
 
 Each lecture adds one entry between its own marker pair, in processing order, and a later pass regroups the entries by subject.
 
@@ -812,7 +812,7 @@ Concepts [[BMI Limits and Body Composition|BMI Limits and Body Composition]] and
 - **Key traps** — DPP-4 inhibitors do not cause weight loss, insulin pumps carry no basal depot so interruption rapidly causes DKA, and SGLT2 inhibitors can cause ketoacidosis in type 2 DM (euglycemic DKA)
 - **Not tested** — insulin crystal/zinc/protamine/buffer variables, metformin's molecular mechanism, exact frequency of T2DM progression to insulin, and the 2015 ADA combination grid
 
-Concepts [[Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]] · [[Endo - Drug Comparator|Endo - Drug Comparator]]
+Concepts [[Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]] · [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 
 [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|Detailed E29 teaching]]
 <!-- lecture:E29:end -->

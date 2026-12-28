@@ -4,7 +4,7 @@
 <sub>Renal</sub>
 
 
-[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Renal%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Renal%20-%20Conditions%20Quick%20HY%20Review.markdown) · [From Osmoles to Volume Contraction](../../Integration/From%20Osmoles%20to%20Volume%20Contraction.markdown) · [Acid-Base and Potassium Reasoning](../../Integration/Acid-Base%20and%20Potassium%20Reasoning.markdown) · [Endo Water Balance Workup](../../../../Endo/Study%20Material/Integration/SIADH%2C%20Diabetes%20Insipidus%2C%20and%20Water%20Balance%20Workup.markdown)
+[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [From Osmoles to Volume Contraction](../../Integration/From%20Osmoles%20to%20Volume%20Contraction.markdown) · [Acid-Base and Potassium Reasoning](../../Integration/Acid-Base%20and%20Potassium%20Reasoning.markdown) · [Endo Water Balance Workup](../../../../Endo/Study%20Material/Integration/SIADH%2C%20Diabetes%20Insipidus%2C%20and%20Water%20Balance%20Workup.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

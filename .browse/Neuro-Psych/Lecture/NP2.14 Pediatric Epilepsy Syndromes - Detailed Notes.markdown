@@ -81,9 +81,9 @@ Early onset **before age 5** carries a **40.9% rate of IQ <80** (vs. 14.7% at ag
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [NP2.12 — Epilepsy and EEG Principles](NP2.12%20Epilepsy%20and%20EEG%20Principles%20-%20Detailed%20Notes.markdown)
 - [NP2.13 — Antiseizure Medications](NP2.13%20Antiseizure%20Medications%20-%20Detailed%20Notes.markdown)
 - [Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders](../Study%20Material/Conditions/Comparator/Epilepsy%2C%20Headaches%2C%20Neuralgias%2C%20Pain%2C%20and%20Sleep%20Disorders.markdown)

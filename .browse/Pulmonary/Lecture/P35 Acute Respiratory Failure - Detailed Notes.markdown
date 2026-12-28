@@ -244,7 +244,7 @@ Controller failure may reflect:
 - [DAD and ARDS](../Study%20Material/Concepts/How%20diffuse%20alveolar%20damage%20produces%20the%20phases%20and%20outcome%20of%20ARDS.markdown)
 - [Acute respiratory failure localization](../Study%20Material/Integration/How%20controller%20pump%20and%20gas%20exchanger%20failure%20localize%20acute%20respiratory%20failure.markdown)
 - [Restrictive disease localization](../Study%20Material/Integration/How%20physiology%20pathology%20and%20imaging%20localize%20restrictive%20lung%20disease.markdown)
-- [Pulmonary - Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 
 > [!TIP]
 > **💡 Clinical pattern supplement (External: FA CPR)**

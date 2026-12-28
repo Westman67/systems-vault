@@ -10,7 +10,7 @@ cssclasses:
 
 # Targeted Small-Molecule and Monoclonal Antibody Therapies
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy]]
 
 > [!summary] Class principle (Pathway-selective oncology & `-mab` vs. `-ib` nomenclature)
 > Targets specific oncogenic drivers (`BCR-ABL, JAK2, BTK, BRAF, HER2, VEGF, BCL2, proteasomes`) or unleashes antitumor T-cells via **immune checkpoints (`CTLA-4`, `PD-1/PD-L1`)** and **CAR-T**, trading classic myelosuppression for distinct mechanism-linked toxicities (`H20`–`H22`, `H25`).
@@ -31,4 +31,4 @@ cssclasses:
 
 ## Navigation
 
-[[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]]
+[[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]]

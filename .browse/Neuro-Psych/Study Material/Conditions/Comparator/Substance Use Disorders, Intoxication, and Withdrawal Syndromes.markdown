@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Neuro-Psych%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Neuro-Psych%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Toxidrome & Withdrawal Integration](../../Integration/From%20Agitation%2C%20Rigidity%2C%20or%20Autonomic%20Storm%20to%20Toxidrome%2C%20Withdrawal%2C%20and%20Emergency%20Reversal.markdown) · [SUD & Toxicology Drugs](../../Drugs/Substance%20Use%20Disorder%20Pharmacotherapy%20and%20Toxicology%20Antidotes.markdown)
+[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Toxidrome & Withdrawal Integration](../../Integration/From%20Agitation%2C%20Rigidity%2C%20or%20Autonomic%20Storm%20to%20Toxidrome%2C%20Withdrawal%2C%20and%20Emergency%20Reversal.markdown) · [SUD & Toxicology Drugs](../../Drugs/Substance%20Use%20Disorder%20Pharmacotherapy%20and%20Toxicology%20Antidotes.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

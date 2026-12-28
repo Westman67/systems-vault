@@ -300,7 +300,7 @@ proximal to the LAD/left-circumflex bifurcation.
 
 ## Related
 
-- Module: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Diagnostics - Completed|Electrocardiography MOC]]
+- Module: [[Cardiovascular/Study Material/Topics/Diagnostics|Electrocardiography MOC]]
 - Foundations: [[Cardiovascular/Lecture/C11.2 Introduction to EKG - Detailed Notes|C11-1 - Introduction to EKG - Fundamentals, Leads and Intervals]] · [[Cardiovascular/Lecture/C11.2 Introduction to EKG - Detailed Notes|C11-2 - Introduction to EKG - Rhythms, Ectopy and AV Block]]
 - Morphology: [[Cardiovascular/Lecture/C20 EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia - Detailed Notes|C20-1 - EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia]]
 - Synthesis: [[Arrhythmia - Tracing to Drug and Device]] · [[Cardiac Tracings - Electrical Pressure Volume and Bedside]]
@@ -313,4 +313,4 @@ proximal to the LAD/left-circumflex bifurcation.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

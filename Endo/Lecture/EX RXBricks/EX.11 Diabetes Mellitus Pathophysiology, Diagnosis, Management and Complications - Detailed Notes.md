@@ -143,11 +143,11 @@ cssclasses:
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]], [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]], and [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
 - [[Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
 - [[Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]]
 - [[Endo/Lecture/E0 Scholar Rx Bricks Scope|Scholar Rx Bricks Scope]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

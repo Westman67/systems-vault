@@ -765,28 +765,28 @@ flowchart LR
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Pharmacology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pharmacology.markdown)
 - [Clinical Topic](../Other/Study%20Material/Topics/Endo%20-%20Clinical.markdown)
 - [Oral Antihyperglycemic Drug Mechanisms](../Other/Study%20Material/Concepts/Oral%20Antihyperglycemic%20Drug%20Mechanisms.markdown)
 - [Type 1 Versus Type 2 Diabetes Mellitus](../Other/Study%20Material/Concepts/Type%201%20Versus%20Type%202%20Diabetes%20Mellitus.markdown)
-- [Endo - Drug Comparator](../Study%20Material/Drugs/Endo%20-%20Drug%20Comparator.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+- [Drug Comparator](../Study%20Material/Drugs/Drug%20Comparator.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Endo Drug Index](../Other/Study%20Material/Drugs/Endo%20Drug%20Index.markdown)
 - [Diabetes Mellitus Condition Comparator](../Study%20Material/Conditions/Comparator/Diabetes%20Mellitus.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [Endo - Conditions Index](../Other/Study%20Material/Conditions/Endo%20-%20Conditions%20Index.markdown)
 - [EX.11 Diabetes Mellitus](EX%20RXBricks/EX.11%20Diabetes%20Mellitus%20Pathophysiology%2C%20Diagnosis%2C%20Management%20and%20Complications%20-%20Detailed%20Notes.markdown)
 - [E9 Mini-Case Study Review](E9%20Physiologist%20and%20Clinician%20Mini-Case%20Study%20Review%20-%20Detailed%20Notes.markdown)
 - [E20 Energy Homeostasis](E20%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism%20-%20Detailed%20Notes.markdown)
 - [E21 Obesity Medicine](E21%20Obesity%20Medicine%20-%20Detailed%20Notes.markdown)
 - [E6 Medical Treatment of Pituitary Disorders](E6%20Medical%20Treatment%20of%20Pituitary%20Disorders%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **FORM FITTING** (Metformin): Typically weight-neutral or modest weight loss; remember GI effects and possible B12 deficiency. *(GuruPrep p.269, Endocrinology)*
 - **DisulFIRam first;** **FLOZ in urine** (Sulfonylureas and SGLT2 inhibitors): First-gen sulfonylurea reaction; SGLT2 inhibitors increase glucosuria. *(First Aid p.380, Endocrine)*

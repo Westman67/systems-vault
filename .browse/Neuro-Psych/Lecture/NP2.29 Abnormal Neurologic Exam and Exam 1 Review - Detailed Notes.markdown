@@ -85,9 +85,9 @@ All seven integrated review cases synthesize acute management, neuroanatomy, and
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [NP2.32 — Core Tenets of Neurocritical Care](NP2.32%20Core%20Tenets%20of%20Neurocritical%20Care%20-%20Detailed%20Notes.markdown)
 - [NP2.31 — Neuroradiology of Nervous System Tumors](NP2.31%20Neuroradiology%20of%20Nervous%20System%20Tumors%20-%20Detailed%20Notes.markdown)
 - [Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes](../Study%20Material/Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown)

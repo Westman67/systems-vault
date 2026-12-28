@@ -129,6 +129,6 @@ Actively transported into hypermetabolic tumor cells; **all are prodrugs EXCEPT 
 
 ## Navigation
 
-- [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Lectures in One Minute]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc - Drug Comparator]]
+- [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]
+- [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - Related: [[Heme-Onc/Lecture/H13 Principles of Neoplasia I - Detailed Notes|H13 Principles of Neoplasia I]] · [[Heme-Onc/Lecture/H17 Principles of Neoplasia II - Detailed Notes|H17 Principles of Neoplasia II]] · [[Heme-Onc/Lecture/H19 Introduction to Radiation Oncology - Detailed Notes|H19 Introduction to Radiation Oncology]] · [[Heme-Onc/Lecture/H20 Leukemias and Lymphomas - Detailed Notes|H20 Leukemias and Lymphomas]] · [[Heme-Onc/Lecture/H26 Hematology and Oncology NBME Review and Neoplasia TBL - Detailed Notes|H26 Hematology and Oncology NBME Review and Neoplasia TBL]]

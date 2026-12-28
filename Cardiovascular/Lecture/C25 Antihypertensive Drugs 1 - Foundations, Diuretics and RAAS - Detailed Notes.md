@@ -233,7 +233,7 @@ Complete professor visual sequence: C25-C26 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pharmacology - Completed|Cardiovascular Pharmacology MOC]]
+- [[Cardiovascular/Study Material/Topics/Pharmacology|Cardiovascular Pharmacology MOC]]
 - [[Cardiovascular/Lecture/C26 Antihypertensive Drugs 2 - Combination Therapy and Safety - Detailed Notes|C26-1 - Antihypertensive Drugs 2 - Combination Therapy and Safety]]
 - Concepts: [[Hypertension]] · [[Antihypertensive Pharmacology]] · [[Renin-Angiotensin-Aldosterone System]] · [[ACE Inhibitors]] · [[Angiotensin Receptor Blockers]] · [[Diuretics in Heart Failure]]
 
@@ -245,10 +245,10 @@ Complete professor visual sequence: C25-C26 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **Loops lose calcium** (Loop diuretics): Increase calcium excretion; thiazides decrease calcium excretion. *(GuruPrep p.173, Cardiology)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

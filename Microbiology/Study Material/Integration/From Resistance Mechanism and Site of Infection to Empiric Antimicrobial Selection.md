@@ -10,7 +10,7 @@ cssclasses:
 
 # From Resistance Mechanism and Site of Infection to Empiric Antimicrobial Selection
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Beta-Lactams, Glycopeptides, and Cell-Wall Active Antibacterials|Cell-Wall Antibacterials]] · [[Microbiology/Study Material/Drugs/Protein Synthesis, Nucleic Acid, and Folate-Pathway Antibacterials|Protein/DNA/Folate Abx]] · [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Beta-Lactams, Glycopeptides, and Cell-Wall Active Antibacterials|Cell-Wall Antibacterials]] · [[Microbiology/Study Material/Drugs/Protein Synthesis, Nucleic Acid, and Folate-Pathway Antibacterials|Protein/DNA/Folate Abx]] · [[Microbiology/Lecture/Lecture Index|Lecture Index]]
 
 ## Genetic Transfer (`MB2`) & Biochemical Resistance Matrix (`MB5`)
 

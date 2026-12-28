@@ -10,7 +10,7 @@ cssclasses:
 
 # From Recurrent Infections and Lab Pattern to Primary Immunodeficiency Diagnosis
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Primary Immunodeficiencies and Complement Deficiencies|PIDs & Complement]] · [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Primary Immunodeficiencies and Complement Deficiencies|PIDs & Complement]] · [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Immunology/Lecture/Lecture Index|Lecture Index]]
 
 ## Mechanistic Triage Pathway
 

@@ -132,7 +132,7 @@ Central tolerance is incomplete because tissue-restricted self-proteins may be a
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology/Study Material/Mnemonics|Mnemonics]].
 
 - **B = Bone marrow;** **T = Thymus** (B vs T cells): Sites of lymphocyte maturation. *(First Aid p.115, Immunology)*
 - **Th = third pouch;** **mature medulla** (Thymus): Thymus derived from third pharyngeal pouch; more mature T cells in medulla. *(First Aid p.117, Immunology)*
@@ -141,7 +141,7 @@ Central tolerance is incomplete because tissue-restricted self-proteins may be a
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]
-- [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
-- [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+- [[Immunology/Lecture/Lecture Index|Lecture Index]]
+- [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Immunology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Immunology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]

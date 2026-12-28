@@ -4,7 +4,7 @@
 <sub>Endo</sub>
 
 
-[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Endo - Conditions Study Review](../Endo%20-%20Conditions%20Study%20Review.markdown) · [Endo - Hormone Comparator](../../Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -189,4 +189,4 @@ flowchart TD
 
 ## Related
 
-[Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Adrenal Steroidogenesis and CAH Patterns](../../../Other/Study%20Material/Concepts/Adrenal%20Steroidogenesis%20and%20CAH%20Patterns.markdown) · [Adrenal Excess and Insufficiency Patterns](../../../Other/Study%20Material/Concepts/Adrenal%20Excess%20and%20Insufficiency%20Patterns.markdown) · [E25 detailed note](../../../Lecture/E25%20Adrenal%20Pathology%20-%20Detailed%20Notes.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)
+[Condition Comparators](Condition%20Comparators.markdown) · [Adrenal Steroidogenesis and CAH Patterns](../../../Other/Study%20Material/Concepts/Adrenal%20Steroidogenesis%20and%20CAH%20Patterns.markdown) · [Adrenal Excess and Insufficiency Patterns](../../../Other/Study%20Material/Concepts/Adrenal%20Excess%20and%20Insufficiency%20Patterns.markdown) · [E25 detailed note](../../../Lecture/E25%20Adrenal%20Pathology%20-%20Detailed%20Notes.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)

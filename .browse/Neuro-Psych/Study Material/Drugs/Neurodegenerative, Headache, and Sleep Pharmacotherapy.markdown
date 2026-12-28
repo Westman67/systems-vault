@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Neuro-Psych%20-%20Drug%20Comparator.markdown) · [Dementia Comparator](../Conditions/Comparator/Neurodegenerative%20Disorders%2C%20Dementias%2C%20and%20Movement%20Disorders.markdown) · [Headache & Sleep Comparator](../Conditions/Comparator/Epilepsy%2C%20Headaches%2C%20Neuralgias%2C%20Pain%2C%20and%20Sleep%20Disorders.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Dementia Comparator](../Conditions/Comparator/Neurodegenerative%20Disorders%2C%20Dementias%2C%20and%20Movement%20Disorders.markdown) · [Headache & Sleep Comparator](../Conditions/Comparator/Epilepsy%2C%20Headaches%2C%20Neuralgias%2C%20Pain%2C%20and%20Sleep%20Disorders.markdown)
 
 > [!TIP]
 > **💡 Core pharmacologic rules (`NP2.5`–`NP2.6`, `NP2.11`, `NP2.20`, `NP2.24`, `NP2.26`)**

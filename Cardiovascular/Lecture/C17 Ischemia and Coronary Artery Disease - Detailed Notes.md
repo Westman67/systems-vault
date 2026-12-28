@@ -668,7 +668,7 @@ spontaneous coronary artery dissection. **Follow the lecture for these.**
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - Previous in the arc: [[Cardiovascular/Lecture/C15 Heart Failure Introduction and Pathophysiology - Detailed Notes|C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure]]
 - Concepts: [[Stable Angina]] · [[Acute Coronary Syndrome]] · [[Vulnerable Plaque]] ·
   [[Myocardial Ischemia and Infarction]] · [[Myocardial Infarction Pathology]] ·
@@ -685,4 +685,4 @@ spontaneous coronary artery dissection. **Follow the lecture for these.**
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

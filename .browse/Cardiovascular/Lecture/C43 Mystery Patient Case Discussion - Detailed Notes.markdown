@@ -336,7 +336,7 @@ for these.**
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - Concepts: [Aortic Regurgitation](../Study%20Material/Concepts/Aortic%20Regurgitation.markdown) · [Peripheral Signs of Aortic Regurgitation](../Study%20Material/Concepts/Aortic%20Regurgitation.markdown) · [Pulse Pressure](../Study%20Material/Concepts/Pulse%20Pressure.markdown) · [Pressure-Volume Loop](../Study%20Material/Concepts/Pressure-Volume%20Loop.markdown) · [Law of Laplace](../Study%20Material/Concepts/Law%20of%20Laplace.markdown) · [Myocardial Compensation](../Study%20Material/Concepts/Myocardial%20Compensation.markdown) · [Ejection Fraction](../Study%20Material/Concepts/Ejection%20Fraction.markdown) · [Heart Murmurs](../Study%20Material/Concepts/Heart%20Murmurs.markdown) · [Aortic Stenosis](../Study%20Material/Concepts/Aortic%20Stenosis.markdown)
 
 ---
@@ -346,4 +346,4 @@ for these.**
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

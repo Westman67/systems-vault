@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Repro%20-%20Hormone%20Comparator.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -500,9 +500,9 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Amenorrhea Algorithm, Progestin Challenge, and FSH](../../../Other/Study%20Material/Concepts/Amenorrhea%20Algorithm%20Progestin%20Challenge%20and%20FSH.markdown)
 - [GnRH Suppression Pathways](../../../Other/Study%20Material/Concepts/GnRH%20Suppression%20Pathways.markdown)
 - [HPG Axis Feedback and Pulsatility](../../../Other/Study%20Material/Concepts/HPG%20Axis%20Feedback%20and%20Pulsatility.markdown)
-- [Hormone Comparator](../../Drugs/Repro%20-%20Hormone%20Comparator.markdown) for the feedback axes
+- [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown) for the feedback axes
 - [Physiology Topic](../../../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown)

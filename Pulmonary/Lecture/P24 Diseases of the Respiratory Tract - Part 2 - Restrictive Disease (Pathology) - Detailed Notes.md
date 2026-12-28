@@ -171,7 +171,7 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 - Detailed identification of other idiopathic interstitial pneumonias—NSIP, DIP, RB-ILD, and LIP—is not required for this module.
 
 ## Related
-- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Study Material/Organisms|Pulmonary Organisms Mentioned]]
 - [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25 radiology]]
 - [[How physiology pathology and imaging localize restrictive lung disease|Integrated restrictive-disease approach]]
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P24 — Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)|Running Study Guide]]
@@ -186,7 +186,7 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Pulmonary - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Pulmonary/Study Material/Mnemonics|Mnemonics]].
 
 - **SARCOIDS** (Sarcoidosis): Schaumann, Asteroid bodies, Rheumatoid-like arthritis, Calcium elevated, Ocular uveitis, Interstitial fibrosis, vitamin D activation, Skin changes. *(First Aid p.717, Respiratory)*
 - **Silly egg sandwich I found is mine** (Silicosis): Eggshell calcification; sandblasting, foundries, mines. *(First Aid p.718, Respiratory)*

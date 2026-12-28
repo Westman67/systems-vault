@@ -10,7 +10,7 @@ cssclasses:
 
 # Substance Use Disorder Pharmacotherapy and Toxicology Antidotes
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Substance Use Disorders, Intoxication, and Withdrawal Syndromes|SUD & Withdrawal Comparator]] · [[Neuro-Psych/Lecture/NP2.3 Substance Use Disorder Treatments - Detailed Notes|NP2.3 SUD Treatments]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Substance Use Disorders, Intoxication, and Withdrawal Syndromes|SUD & Withdrawal Comparator]] · [[Neuro-Psych/Lecture/NP2.3 Substance Use Disorder Treatments - Detailed Notes|NP2.3 SUD Treatments]]
 
 > [!summary] Core pharmacologic rules (`NP2.2`, `NP2.3`, `NP2.33`)
 > - **Alcohol:** Treat **acute withdrawal/DTs** with **Benzodiazepines** (**`OTL`: Oxazepam, Temazepam, Lorazepam** in cirrhosis); always give **`Thiamine` BEFORE `Glucose`**; maintain abstinence with **`Naltrexone` (`↑LFT check`)**, **`Acamprosate` (`safe in cirrhosis — renal!`)**, or **`Disulfiram`**.

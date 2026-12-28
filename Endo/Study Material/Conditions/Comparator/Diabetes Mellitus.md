@@ -10,7 +10,7 @@ cssclasses:
 
 # Diabetes Mellitus
 
-[[Endo/Endo Hub|Endo Hub]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 
 > [!info] How to use this note
 > - It puts the diabetes conditions the Endo lectures teach side by side, with a matrix, a clue-to-condition flowchart, and exam discriminators
@@ -182,4 +182,4 @@ flowchart TD
 
 ## Related
 
-[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]] · [[Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Other/Study Material/Concepts/Diabetic Complications and Screening|Diabetic Complications and Screening]] · [[Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]
+[[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]] · [[Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Other/Study Material/Concepts/Diabetic Complications and Screening|Diabetic Complications and Screening]] · [[Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]

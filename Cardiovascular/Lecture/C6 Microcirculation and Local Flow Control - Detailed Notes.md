@@ -653,7 +653,7 @@ Aid organises them by *disease*. **The lymphatic-blockage route (↑π<sub>i</su
 - **Next:** [[Cardiovascular/Lecture/C6 Microcirculation and Local Flow Control - Detailed Notes|C6-2 - Microcirculation - Control of Local Blood Flow]]
 - Study guide: [[Cardiovascular/Lecture/C6 Microcirculation and Local Flow Control - Detailed Notes|Microcirculation Lecture Notes and Study Guide]]
 - Practice: Microcirculation Practice Questions
-- Previous block: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Output and Venous Return MOC]] — this lecture drills down into the
+- Previous block: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Output and Venous Return MOC]] — this lecture drills down into the
   **[[Total Peripheral Resistance|TPR]]** that C4 treated as a single number
 - **New concepts:** [[Cardiovascular/Lecture/C6 Microcirculation and Local Flow Control - Detailed Notes|Microcirculation]] · [[Capillary Types]] · [[Capillary Recruitment]] ·
   [[Arterioles and Arteriolar Tone]] · [[Transcapillary Diffusion]] · [[Ficks Law of Diffusion]] ·
@@ -2113,10 +2113,10 @@ predicts physiologically:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **CHALK** (Autoregulation): CO2, H+, Adenosine, Lactate, K+ local metabolic vasodilators. *(First Aid p.321, Cardiovascular)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

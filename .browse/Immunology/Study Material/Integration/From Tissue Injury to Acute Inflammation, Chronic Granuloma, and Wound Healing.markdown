@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../Immunology%20Hub.markdown) · [Inflammation, Repair & Physical-Radiation](../Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) · [Lecture Index](../../Lecture/Immunology%20-%20Lecture%20Index.markdown)
+[Immunology Hub](../../Immunology%20Hub.markdown) · [Inflammation, Repair & Physical-Radiation](../Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Sequential Pathology Reasoning (`IM6`–`IM9`)
 

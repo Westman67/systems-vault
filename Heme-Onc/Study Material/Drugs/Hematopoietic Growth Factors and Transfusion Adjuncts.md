@@ -10,7 +10,7 @@ cssclasses:
 
 # Hematopoietic Growth Factors and Transfusion Adjuncts
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H6 Bone Marrow Failure Syndromes - Detailed Notes|H6 Bone Marrow Failure]] · [[Heme-Onc/Lecture/H23 Introduction to Transfusion Medicine - Detailed Notes|H23 Transfusion Medicine]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H6 Bone Marrow Failure Syndromes - Detailed Notes|H6 Bone Marrow Failure]] · [[Heme-Onc/Lecture/H23 Introduction to Transfusion Medicine - Detailed Notes|H23 Transfusion Medicine]]
 
 > [!summary] Class principle (Lineage stimulation, iron/urate control & sickling rescue)
 > Covers recombinant lineage cytokines (`EPO, G-CSF, TPO-RAs`), **hydroxyurea (`HbF` induction)**, **iron chelators**, **allopurinol vs. rasburicase** in Tumor Lysis Syndrome, and **RhIG (`RhoGAM`)** (`H3`–`H6`, `H20`, `H23`).
@@ -28,4 +28,4 @@ cssclasses:
 
 ## Navigation
 
-[[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]]
+[[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]]

@@ -218,4 +218,4 @@ cssclasses:
 - Last validation 2026-10-20
 
 ## Related
-- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]] · [[Renal/Lecture/Lecture Index|Lecture Index]]

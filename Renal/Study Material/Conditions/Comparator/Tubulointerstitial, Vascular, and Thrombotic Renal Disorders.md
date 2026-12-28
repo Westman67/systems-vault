@@ -10,7 +10,7 @@ cssclasses:
 
 # Tubulointerstitial, Vascular, and Thrombotic Renal Disorders
 
-[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Other/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury|From Hypoperfusion to Acute Tubular Injury]] · [[Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization|From Urinalysis to Renal Lesion Localization]]
+[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Other/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury|From Hypoperfusion to Acute Tubular Injury]] · [[Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization|From Urinalysis to Renal Lesion Localization]]
 
 > [!info] How to use this note
 > - It compares non-glomerular intrinsic AKI, infectious and drug tubulointerstitial lesions, thrombotic microangiopathy (TMA), renovascular disease, and vasculitis side by side

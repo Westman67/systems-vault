@@ -867,19 +867,19 @@ flowchart TD
 
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro - Condition Comparators|Condition Comparators]]
-- [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
-- [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]]
+- [[Repro/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Repro/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
 - [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R14.2 Puberty Case Study - Detailed Notes|R14.2 Puberty Case Study]]
 - [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 Physiology of the Menstrual Cycle]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro/Study Material/Mnemonics|Mnemonics]].
 
 - **Progesterone pro-gestation;** **prolactin pro-lactation** (Hormones): Progesterone supports gestation; prolactin stimulates milk synthesis. *(First Aid p.670, Reproductive)*

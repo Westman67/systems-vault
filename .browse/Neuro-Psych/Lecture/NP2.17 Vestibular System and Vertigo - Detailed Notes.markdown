@@ -92,9 +92,9 @@ Caloric irrigation tests horizontal VOR integrity at the bedside or in comatose 
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [NP2.15 — Auditory Transduction and Pathways](NP2.15%20Auditory%20Transduction%20and%20Pathways%20-%20Detailed%20Notes.markdown)
 - [Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes](../Study%20Material/Conditions/Comparator/Auditory%2C%20Vestibular%2C%20Neuro-Ophthalmology%2C%20and%20Autonomic-Bladder%20Syndromes.markdown)
 - [From Vertigo, Hearing Loss, or Diplopia to Peripheral vs Central Localization](../Study%20Material/Integration/From%20Vertigo%2C%20Hearing%20Loss%2C%20or%20Diplopia%20to%20Peripheral%20vs%20Central%20Localization.markdown)

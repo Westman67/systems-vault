@@ -4,7 +4,7 @@
 <sub>Endo</sub>
 
 
-[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Endo - Conditions Study Review](../Endo%20-%20Conditions%20Study%20Review.markdown) · [Endo - Hormone Comparator](../../Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -263,4 +263,4 @@ flowchart TD
 
 ## Related
 
-[Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Thyroid Function Test and Uptake Patterns](../../../Other/Study%20Material/Concepts/Thyroid%20Function%20Test%20and%20Uptake%20Patterns.markdown) · [Thyroid Nodule Work-up and Thyroid Cancer Staging](../../../Other/Study%20Material/Concepts/Thyroid%20Nodule%20Work-up%20and%20Thyroid%20Cancer%20Staging.markdown) · [Antithyroid Drugs and Thyroid Hormone Therapy](../../../Other/Study%20Material/Concepts/Antithyroid%20Drugs%20and%20Thyroid%20Hormone%20Therapy.markdown) · [Thyroid Cancer Types and Molecular Genetics](../../../Other/Study%20Material/Concepts/Thyroid%20Cancer%20Types%20and%20Molecular%20Genetics.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)
+[Condition Comparators](Condition%20Comparators.markdown) · [Thyroid Function Test and Uptake Patterns](../../../Other/Study%20Material/Concepts/Thyroid%20Function%20Test%20and%20Uptake%20Patterns.markdown) · [Thyroid Nodule Work-up and Thyroid Cancer Staging](../../../Other/Study%20Material/Concepts/Thyroid%20Nodule%20Work-up%20and%20Thyroid%20Cancer%20Staging.markdown) · [Antithyroid Drugs and Thyroid Hormone Therapy](../../../Other/Study%20Material/Concepts/Antithyroid%20Drugs%20and%20Thyroid%20Hormone%20Therapy.markdown) · [Thyroid Cancer Types and Molecular Genetics](../../../Other/Study%20Material/Concepts/Thyroid%20Cancer%20Types%20and%20Molecular%20Genetics.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)

@@ -4,7 +4,7 @@
 <sub>Cardiovascular</sub>
 
 
-[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Cardiovascular%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Cardiovascular%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Organisms Mentioned](../../../Other/Study%20Material/Organisms/Cardiovascular%20-%20Organisms%20Mentioned.markdown)
+[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Organisms Mentioned](../../Organisms.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -62,4 +62,4 @@ flowchart TD
 
 ## 4. Related
 
-[C28 Valve Pathology](../../../Lecture/C28%20Native%20Valvular%20Disease%20Pathology%20-%20Detailed%20Notes.markdown) · [C31 Valve Repair](../../../Lecture/C31%20Lipids%2C%20Hypertension%20and%20Valvular%20Disease%20-%20Detailed%20Notes.markdown) · [C42 Case 5 (Acute MR/IE)](../../../Lecture/C42%20Cardiology%20Case%20Discussion%203%20-%20Detailed%20Notes.markdown) · [C43 Mystery Patient (Chronic AR)](../../../Lecture/C43%20Mystery%20Patient%20Case%20Discussion%20-%20Detailed%20Notes.markdown) · [Aortic Stenosis](../../Concepts/Aortic%20Stenosis.markdown) · [Mitral Stenosis](../../Concepts/Mitral%20Stenosis.markdown) · [Organisms Mentioned](../../../Other/Study%20Material/Organisms/Cardiovascular%20-%20Organisms%20Mentioned.markdown)
+[C28 Valve Pathology](../../../Lecture/C28%20Native%20Valvular%20Disease%20Pathology%20-%20Detailed%20Notes.markdown) · [C31 Valve Repair](../../../Lecture/C31%20Lipids%2C%20Hypertension%20and%20Valvular%20Disease%20-%20Detailed%20Notes.markdown) · [C42 Case 5 (Acute MR/IE)](../../../Lecture/C42%20Cardiology%20Case%20Discussion%203%20-%20Detailed%20Notes.markdown) · [C43 Mystery Patient (Chronic AR)](../../../Lecture/C43%20Mystery%20Patient%20Case%20Discussion%20-%20Detailed%20Notes.markdown) · [Aortic Stenosis](../../Concepts/Aortic%20Stenosis.markdown) · [Mitral Stenosis](../../Concepts/Mitral%20Stenosis.markdown) · [Organisms Mentioned](../../Organisms.markdown)

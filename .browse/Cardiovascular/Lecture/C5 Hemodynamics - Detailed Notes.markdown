@@ -310,7 +310,7 @@ constant at ~**5 L/min** (≈ 83 mL/s) throughout.)*
 
 ### Related
 
-- Module index: [Hemodynamics MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Hemodynamics MOC](../Study%20Material/Topics/Physiology.markdown)
 - **Next:** [C5-2 - Hemodynamics - Ohms Law, Blood Flow and Blood Pressure](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown)
 - Study guide: [Hemodynamics Lecture Notes and Study Guide](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown)
 - Practice: Hemodynamics Practice Questions
@@ -689,7 +689,7 @@ Reference point = the heart. **Arterial pressure at heart level = 95 mmHg; CVP =
 
 ### Related
 
-- Module index: [Hemodynamics MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Hemodynamics MOC](../Study%20Material/Topics/Physiology.markdown)
 - **Previous:** [C5-1 - Hemodynamics - General Information and Flow-Velocity](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown)
 - **Next:** [C5-3 - Hemodynamics - Flow Resistance and Vessel Arrangement](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown)
 - **New concepts:** [Laminar and Turbulent Flow](../Study%20Material/Concepts/Laminar%20and%20Turbulent%20Flow.markdown) · [Reynolds Number](../Study%20Material/Concepts/Reynolds%20Number.markdown) · [Blood Pressure Measurement](../Study%20Material/Concepts/Blood%20Pressure%20Measurement.markdown) ·
@@ -963,7 +963,7 @@ $$\frac{1}{R_t} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} \qquad Q_t = Q_1
 
 ### Related
 
-- Module index: [Hemodynamics MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Hemodynamics MOC](../Study%20Material/Topics/Physiology.markdown)
 - **Previous:** [C5-2 - Hemodynamics - Ohms Law, Blood Flow and Blood Pressure](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown)
 - **Next:** [C5-4 - Hemodynamics - Compliance and Pulse Pressure](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown)
 - **New concepts:** [Poiseuilles Law](../Study%20Material/Concepts/Poiseuilles%20Law.markdown) · [Blood Viscosity](../Study%20Material/Concepts/Blood%20Viscosity.markdown) · [Series and Parallel Resistance](../Study%20Material/Concepts/Series%20and%20Parallel%20Resistance.markdown)
@@ -1206,7 +1206,7 @@ Two distinct aging effects, which the notes separate:
 
 ### Related
 
-- Module index: [Hemodynamics MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Hemodynamics MOC](../Study%20Material/Topics/Physiology.markdown)
 - **Previous:** [C5-3 - Hemodynamics - Flow Resistance and Vessel Arrangement](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown)
 - Study guide: [Hemodynamics Lecture Notes and Study Guide](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown)
 - Practice: Hemodynamics Practice Questions
@@ -1225,4 +1225,4 @@ except where a clearly-labelled summary block says otherwise.*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

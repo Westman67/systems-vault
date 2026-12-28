@@ -287,7 +287,7 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **A BIG FIB** (Cortisol): Appetite, BP, Insulin resistance, Gluconeogenesis; decreased Fibroblasts, Inflammatory/immune responses, Bone formation. *(First Aid p.361, Endocrine)*
 - **Primary pigments;** **tertiary treatment** (Adrenal insufficiency): Primary high ACTH pigmentation; tertiary hypothalamic suppression after steroids. *(First Aid p.374, Endocrine)*

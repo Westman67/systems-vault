@@ -60,7 +60,7 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Drug Comparator|Endo - Drug Comparator]]
+- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - [[Endo Drug Index|Endo Drug Index]]
 - [[Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
 - [[Endo - Pharmacology|Pharmacology Topic]]

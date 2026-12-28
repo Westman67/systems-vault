@@ -381,7 +381,7 @@ Complete professor visual sequence: C30 Visual Coverage Map.
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - [C20-1 - EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia](C20%20EKG%202%20-%20Chamber%20Enlargement%2C%20Conduction%20Blocks%20and%20Ischemia%20-%20Detailed%20Notes.markdown)
 - Concepts: [Atrial Fibrillation](../Study%20Material/Concepts/Atrial%20Fibrillation.markdown) · [Supraventricular Rhythms and Arrhythmias](../Study%20Material/Concepts/Supraventricular%20Rhythms%20and%20Arrhythmias.markdown) · [Ventricular Arrhythmias](../Study%20Material/Concepts/Ventricular%20Arrhythmias.markdown) · [Cardiac Implantable Electronic Devices](../Study%20Material/Integration/Arrhythmia%20-%20Tracing%20to%20Drug%20and%20Device.markdown) · [Bundle Branch Block](../Study%20Material/Concepts/Bundle%20Branch%20Block.markdown)
 
@@ -393,11 +393,11 @@ Complete professor visual sequence: C30 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Sawtooth** (Atrial flutter): Flutter waves. *(First Aid p.332, Cardiovascular)*
 - **Saw-tooth** (Atrial flutter): Flutter waves on ECG. *(GuruPrep p.173, Cardiology)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

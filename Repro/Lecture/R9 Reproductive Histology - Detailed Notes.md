@@ -797,17 +797,17 @@ flowchart TD
 
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Study Material/Organisms|Organism Review]]
 - [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]
 - [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
 - [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 Physiology of the Menstrual Cycle]]
 - [[R2 Male Physiology - Detailed Notes|R2 Male Physiology]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro/Study Material/Mnemonics|Mnemonics]].
 
 - **Mittel middle hurts** (Ovulation): Mittelschmerz ovulatory pain. *(First Aid p.671, Reproductive)*

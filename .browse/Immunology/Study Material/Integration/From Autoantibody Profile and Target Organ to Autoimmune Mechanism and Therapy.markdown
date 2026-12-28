@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../Immunology%20Hub.markdown) · [Autoimmune & Skin Disorders](../Conditions/Comparator/Autoimmune%20Diseases%20and%20Immunologic%20Skin%20Disorders.markdown) · [Biologics & Checkpoints](../Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) · [Lecture Index](../../Lecture/Immunology%20-%20Lecture%20Index.markdown)
+[Immunology Hub](../../Immunology%20Hub.markdown) · [Autoimmune & Skin Disorders](../Conditions/Comparator/Autoimmune%20Diseases%20and%20Immunologic%20Skin%20Disorders.markdown) · [Biologics & Checkpoints](../Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Tolerance Gate Breakdown → Diagnostic Cascade (`IM12`, `IM15`, `IM21`, `IM22`)
 

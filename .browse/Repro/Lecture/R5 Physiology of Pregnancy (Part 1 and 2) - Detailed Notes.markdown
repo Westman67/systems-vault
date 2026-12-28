@@ -1178,7 +1178,7 @@ flowchart TD
 
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Conditions Index](../Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown)
-- [Organism Review](../Other/Study%20Material/Organisms/Repro%20-%20Organisms%20Mentioned.markdown)
+- [Organism Review](../Study%20Material/Organisms.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown)
 - [Clinical Topic](../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)
 - [Phenotypic Sex Determination](../Other/Study%20Material/Concepts/Phenotypic%20Sex%20Determination.markdown)
@@ -1186,7 +1186,7 @@ flowchart TD
 - [Fetoplacental Estriol Synthesis](../Other/Study%20Material/Concepts/Fetoplacental%20Estriol%20Synthesis.markdown)
 - [Parturition and Lactation Positive Feedback](../Other/Study%20Material/Concepts/Parturition%20and%20Lactation%20Positive%20Feedback.markdown)
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
 
 > [!TIP]
@@ -1198,6 +1198,6 @@ flowchart TD
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Progesterone pro-gestation;** **prolactin pro-lactation** (Hormones): Progesterone supports gestation; prolactin stimulates milk synthesis. *(First Aid p.670, Reproductive)*

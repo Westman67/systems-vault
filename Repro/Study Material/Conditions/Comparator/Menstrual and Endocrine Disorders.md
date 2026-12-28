@@ -10,7 +10,7 @@ cssclasses:
 
 # Menstrual and Endocrine Disorders
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 
 > [!info] How to use this note
 > Compare the menstrual, feedback, amenorrhea workup, and puberty conditions taught in R2, R3, R4, R13, R14.2, and R19 by what defines them and which part of the axis fails
@@ -504,9 +504,9 @@ flowchart TD
 
 ## Related
 
-- [[Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators hub]]
 - [[Repro/Other/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea Algorithm, Progestin Challenge, and FSH]]
 - [[Repro/Other/Study Material/Concepts/GnRH Suppression Pathways|GnRH Suppression Pathways]]
 - [[Repro/Other/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG Axis Feedback and Pulsatility]]
-- [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] for the feedback axes
+- [[Repro/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] for the feedback axes
 - [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]

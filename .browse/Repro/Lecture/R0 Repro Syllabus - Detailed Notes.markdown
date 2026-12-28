@@ -401,10 +401,10 @@
 
 ## Related
 
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Conditions Index](../Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown)
-- [Conditions Study Review](../Study%20Material/Conditions/Repro%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Repro%20-%20Pathology.markdown)
 - [Pharmacology Topic](../Other/Study%20Material/Topics/Repro%20-%20Pharmacology.markdown)

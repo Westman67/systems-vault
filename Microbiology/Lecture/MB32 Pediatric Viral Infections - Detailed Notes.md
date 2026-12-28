@@ -88,7 +88,7 @@ Types 1–3 cause severe pediatric airway illness (types 1 & 2 peak in autumn, t
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology/Study Material/Mnemonics|Mnemonics]].
 
 - **4 Cs** (Measles): Cough, Coryza, Conjunctivitis, Koplik spots. *(First Aid p.188, Microbiology)*
 - **Seal-like bark** (Parainfluenza): Croup. *(First Aid p.188, Microbiology)*
@@ -96,7 +96,7 @@ Types 1–3 cause severe pediatric airway illness (types 1 & 2 peak in autumn, t
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]
-- [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+- [[Microbiology/Lecture/Lecture Index|Lecture Index]]
+- [[Microbiology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Microbiology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Microbiology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]

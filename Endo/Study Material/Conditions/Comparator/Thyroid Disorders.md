@@ -10,7 +10,7 @@ cssclasses:
 
 # Thyroid Disorders
 
-[[Endo/Endo Hub|Endo Hub]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 
 > [!info] How to use this note
 > - It puts the conditions the Endo lectures teach side by side, with a matrix, a clue-to-condition flowchart, and exam discriminators
@@ -267,4 +267,4 @@ flowchart TD
 
 ## Related
 
-[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]] · [[Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]] · [[Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]] · [[Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]] · [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]
+[[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]] · [[Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]] · [[Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]] · [[Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]] · [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]

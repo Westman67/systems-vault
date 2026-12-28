@@ -148,11 +148,11 @@ The following questions appear in the supplied Brick capture with `"Explanation 
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]], [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]], and [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]]
 - [[Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]]
 - [[Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]]
 - [[Endo/Lecture/E0 Scholar Rx Bricks Scope|Scholar Rx Bricks Scope]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

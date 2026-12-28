@@ -81,9 +81,9 @@ Beyond basal ganglia-thalamocortical loops, four non-pyramidal descending spinal
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [NP2.7 — Corticospinal Motor Systems](NP2.7%20Corticospinal%20Motor%20Systems%20-%20Detailed%20Notes.markdown)
 - [NP2.10 — Parkinson Disease and Huntington Disease](NP2.10%20Parkinson%20Disease%20and%20Huntington%20Disease%20-%20Detailed%20Notes.markdown)
 - [NP2.11 — Parkinson and Neurodegenerative Pharmacology](NP2.11%20Parkinson%20and%20Neurodegenerative%20Pharmacology%20-%20Detailed%20Notes.markdown)

@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown) · [Cancer comparator](Repro%20-%20Reproductive%20Cancers.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Cancer comparator](Reproductive%20Cancers.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -12,7 +12,7 @@
 > Compare the benign and precursor uterine and ovarian conditions taught in R3, R12, and R20 by the tissue involved and the hormone that drives it
 > - Start with the matrix, then read the flowchart for the group you are comparing
 > - **Solid arrows were taught in the lectures** and a dashed arrow or a *not taught* label is textbook backfill
-> - The malignant tumors have their own [Cancer comparator](Repro%20-%20Reproductive%20Cancers.markdown), and this page links to it where a benign tumor has a malignant look-alike
+> - The malignant tumors have their own [Cancer comparator](Reproductive%20Cancers.markdown), and this page links to it where a benign tumor has a malignant look-alike
 > - These are source-backed course comparisons, not clinical guidance
 
 **Bold** marks high-yield points carried over from the detailed notes
@@ -392,8 +392,8 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
-- [Cancer comparator](Repro%20-%20Reproductive%20Cancers.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
+- [Cancer comparator](Reproductive%20Cancers.markdown)
 - [Menstrual and Endocrine Disorders](Menstrual%20and%20Endocrine%20Disorders.markdown)
 - [Type 1 and Type 2 Endometrial Carcinoma](../../../Other/Study%20Material/Concepts/Type%201%20and%20Type%202%20Endometrial%20Carcinoma.markdown)
 - [Unopposed Estrogen and Endometrial Neoplasia](../../../Other/Study%20Material/Concepts/Unopposed%20Estrogen%20and%20Endometrial%20Neoplasia.markdown)

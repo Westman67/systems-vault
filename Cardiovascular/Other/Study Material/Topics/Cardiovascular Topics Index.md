@@ -10,16 +10,16 @@ cssclasses:
 
 # Cardiovascular Topics
 
-- [[Cardiovascular - Physiology - Completed|Physiology]] — muscle mechanics, electrical activity, cardiac cycle, output/venous return, hemodynamics, microcirculation, lymphatics, and reflex control.
-- [[Cardiovascular - Diagnostics - Completed|Diagnostics]] — systematic ECG, rhythm and conduction, ischemic patterns, JVP/RHC, echo, murmurs, and modality selection.
-- [[Cardiovascular - Pathology - Completed|Pathology]] — atherosclerosis, ischemic injury, HF morphology, cardiomyopathy, valve disease, pericardium, hypertension, aortic disease, and vasculitis.
-- [[Cardiovascular - Pharmacology - Completed|Pharmacology]] — autonomic, antianginal, RAAS, HF, antihypertensive, antithrombotic, lipid, and antiarrhythmic therapy.
-- [[Cardiovascular - Clinical - Completed|Clinical]] — bedside examination, chest pain, HF/shock, arrhythmias, hypertension, valves, congenital disease, aortic/pericardial disease, and management.
+- [[Cardiovascular/Study Material/Topics/Physiology|Physiology]] — muscle mechanics, electrical activity, cardiac cycle, output/venous return, hemodynamics, microcirculation, lymphatics, and reflex control.
+- [[Cardiovascular/Study Material/Topics/Diagnostics|Diagnostics]] — systematic ECG, rhythm and conduction, ischemic patterns, JVP/RHC, echo, murmurs, and modality selection.
+- [[Cardiovascular/Study Material/Topics/Pathology|Pathology]] — atherosclerosis, ischemic injury, HF morphology, cardiomyopathy, valve disease, pericardium, hypertension, aortic disease, and vasculitis.
+- [[Cardiovascular/Study Material/Topics/Pharmacology|Pharmacology]] — autonomic, antianginal, RAAS, HF, antihypertensive, antithrombotic, lipid, and antiarrhythmic therapy.
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical]] — bedside examination, chest pain, HF/shock, arrhythmias, hypertension, valves, congenital disease, aortic/pericardial disease, and management.
 
 ## Related surfaces
 
-- [[Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Cardiovascular Integration Index|Integration Index]]
-- [[Cardiovascular Concept Index|Concept Index]]
-- [[Cardiovascular Drug Index|Drug Index]]
+- [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Study Material/Integration/Integration Index|Integration Index]]
+- [[Cardiovascular/Study Material/Concepts/Concept Index|Concept Index]]
+- [[Cardiovascular/Study Material/Drugs/Drug Index|Drug Index]]
 

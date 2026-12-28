@@ -10,14 +10,14 @@ cssclasses:
 # Endo
 
 > [!info] Module setup
-> The Endocrine module is the third module of the Renal-Reproduction-Endocrine course, Academic Year 2026–27, and runs Nov 15 to Dec 17, 2026. It covers the hypothalamic-pituitary axis, thyroid and parathyroid, calcium and vitamin D, energy balance and obesity, adrenal, and the endocrine pancreas and diabetes. The hypothalamic-pituitary-ovarian axis was taught in Repro. All **47 processed units** — lectures **E0–E25**, **E27–E32**, **E34–E36** (no E26 or E33 assigned) and all 12 Scholar Rx Bricks (**EX.1–EX.12**) — are source-verified and integrated into the Comprehensive Study Guide, Completed layers, and comparators.
+> The Endocrine module is the third module of the Renal-Reproduction-Endocrine course, Academic Year 2026–27, and runs Nov 15 to Dec 17, 2026. It covers the hypothalamic-pituitary axis, thyroid and parathyroid, calcium and vitamin D, energy balance and obesity, adrenal, and the endocrine pancreas and diabetes. The hypothalamic-pituitary-ovarian axis was taught in Repro. All **47 processed units** — lectures **E0–E25**, **E27–E32**, **E34–E36** (no E26 or E33 assigned) and all 12 Scholar Rx Bricks (**EX.1–EX.12**) — are source-verified and integrated into the Comprehensive Study Guide, Topic/Concept/Drug reviews, and comparators.
 
 ## Start here (Step 1 & Cumulative Review)
 
-- **High-yield final review:** [[Endo - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content|Emphasized Exam Content]] · [[Endo - Lectures in One Minute|Lectures in One Minute]]
-- **Side-by-side comparators:** [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Drug Comparator|Drug Comparator]] · [[Endo - Hormone Comparator|Hormone Comparator]] · [[Endo - Conditions Quick HY Review|Conditions Quick HY Review]]
-- **Mnemonics (First Aid 2023 + GuruPrep):** [[Endo/Study Material/Mnemonics/Endo - Mnemonics|Endo Mnemonics]]
-- **Completed topic & concept roll-ups:** [[Endo - Physiology - Completed|Physiology]] · [[Endo - Pathology - Completed|Pathology]] · [[Endo - Pharmacology - Completed|Pharmacology]] · [[Endo - Diagnostics - Completed|Diagnostics]] · [[Endo - Clinical - Completed|Clinical]] · [[Endo/Study Material/Concepts/Completed/Endo Concepts - Completed|Completed Concepts]] · [[Endo/Study Material/Drugs/Completed/Endo Drugs - Completed|Completed Drugs]]
+- **High-yield final review:** [[Endo/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]] · [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators:** [[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Endo/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]]
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Endo/Study Material/Mnemonics|Endo Mnemonics]]
+- **Topic & concept roll-ups:** [[Endo/Study Material/Topics/Physiology|Physiology]] · [[Endo/Study Material/Topics/Pathology|Pathology]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology]] · [[Endo/Study Material/Topics/Diagnostics|Diagnostics]] · [[Endo/Study Material/Topics/Clinical|Clinical]] · [[Endo/Study Material/Concepts|Concepts]] · [[Endo/Study Material/Drugs/Drug Review|Drug Review]]
 - **Integration pathways (Weeks 2–4):**
   - [[Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup|SIADH, Diabetes Insipidus, and Water Balance Workup]]
   - [[Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup|Hypercalcemia and Calcium-Phosphate Workup]]
@@ -26,14 +26,14 @@ cssclasses:
   - [[Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup|Cushing Syndrome and Adrenal Insufficiency Workup]]
   - [[Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation|DKA, HHS, and Diabetes Therapy Escalation]]
   - [[Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways|MEN Syndromes and Neuroendocrine Tumor Pathways]]
-  - *Note:* Use [[Endo - Drug Comparator|Drug Comparator]] and [[Endo - Hormone Comparator|Hormone Comparator]] for cross-class drug lookups (19 standalone drug notes live in `Endo/Other/Study Material/Drugs/`).
+  - *Note:* Use [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] and [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] for cross-class drug lookups (19 standalone drug notes live in `Endo/Other/Study Material/Drugs/`).
 
 > [!note]- Reference, earlier quiz maps & archive layers
-> - [[Endo - Lecture Index|Lecture Index]] · [[Endo/Other/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Other/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Other/Study Material/Topics/Endo Topics Index|Topics Index]]
-> - [[Endo - Quiz 1 Study Map|Quiz 1 Study Map]] · [[Endo - Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Running Study Guide]]
-> - [[Endo/Study Material/Integration/Completed/Endo Integration - Completed|Completed Integration]]
-> - [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Conditions Index]] · [[Endo - Conditions Study Review|Conditions Study Review]]
-> - [[Endo/Other/Study Material/Organisms/Endo - Organisms Mentioned|Organism Review]]
+> - [[Endo/Lecture/Lecture Index|Lecture Index]] · [[Endo/Other/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Other/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Other/Study Material/Topics/Endo Topics Index|Topics Index]]
+> - [[Endo/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]] · [[Endo/Study Material/Study Guide/Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Running Study Guide]]
+> - [[Endo/Study Material/Integration/Integration Review|Integration Review]]
+> - [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Conditions Index]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+> - [[Endo/Study Material/Organisms|Organism Review]]
 > - `Endo/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures
@@ -94,8 +94,8 @@ Source *E0 Syllabus pp. 7–8, Roadmap RLS p. 12*
 
 | Assessment | Date | Weight | Format |
 |---|---|---:|---|
-| **Quiz 1** | Mon Nov 30, 1:00–1:45 pm | 5% | Open book, in person at the small-group tables, 30 questions, covers Nov 20 to 25 — see [[Endo - Quiz 1 Study Map\|Quiz 1 Study Map]] |
-| **Quiz 2** | Mon Dec 7, 9:00–9:45 am | 25% | Proctored in person, 30 questions, covers Nov 30 to Dec 4 — see [[Endo - Quiz 2 Study Map\|Quiz 2 Study Map]] |
+| **Quiz 1** | Mon Nov 30, 1:00–1:45 pm | 5% | Open book, in person at the small-group tables, 30 questions, covers Nov 20 to 25 — see [[Endo/Study Material/Study Guide/Quiz 1 Study Map\|Quiz 1 Study Map]] |
+| **Quiz 2** | Mon Dec 7, 9:00–9:45 am | 25% | Proctored in person, 30 questions, covers Nov 30 to Dec 4 — see [[Endo/Study Material/Study Guide/Quiz 2 Study Map\|Quiz 2 Study Map]] |
 | **Final exam** | Thu Dec 17, 9:00–11:30 am | 70% | Proctored in person, 100 questions, cumulative, **65% required to pass** |
 
 Exam-scope cues from the introduction and roadmap are in [[Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes|E0]]. The Brick practice questions are quizzed and the boxed supplementary material is not, cell signaling and thyroid cancer details are not tested but the basics are, only material presented in the Endocrine module is examined, and a good share of the final focuses on the adrenal, the pancreas, and the topics after Dec 4.
@@ -127,7 +127,7 @@ Course sources stay outside the vault and read-only (exact local paths live in `
 
 ## Week 4 integration coverage note
 
-All 7 Week 2–4 integration candidates now have standalone pathways in `Endo/Study Material/Integration/` (and are rolled into [[Endo/Study Material/Integration/Completed/Endo Integration - Completed|Completed Integration]]), paired with the organ-grouped [[Endo/Study Material/Conditions/Comparator/Endo - Condition Comparators|Condition Comparators]].
+All 7 Week 2–4 integration candidates now have standalone pathways in `Endo/Study Material/Integration/` (and are rolled into [[Endo/Study Material/Integration/Integration Review|Integration Review]]), paired with the organ-grouped [[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]].
 
 ## Cross-system integration priorities
 

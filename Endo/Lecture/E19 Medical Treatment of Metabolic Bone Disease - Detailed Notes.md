@@ -530,25 +530,25 @@ cssclasses:
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]]
 - [[Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]]
 - [[Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 - [[Calcium and Bone Disorders|Calcium and Bone Disorders Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 Physiology of the Parathyroid Glands, Calcium, Vit. D]]
 - [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH]]
 - [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 Calcium and Phosphate Metabolism]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **Tones down calcium;** **keeps in bones** (Calcitonin): Inhibits osteoclast-mediated resorption. *(First Aid p.358, Endocrine)*
 - **CalciTONin TONES down calcium** (Calcitonin): Opposes osteoclast-mediated resorption, lowers calcium. *(GuruPrep p.261, Endocrinology)*

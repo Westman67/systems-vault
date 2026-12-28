@@ -10,7 +10,7 @@ cssclasses:
 
 # Upper Airway, Sleep-Disordered Breathing, and Congenital Lung Anomalies
 
-[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]] · [[Pulmonary/Study Material/Integration/How anatomy and imaging localize congenital causes of neonatal respiratory distress|Neonatal Distress Integration]]
+[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Pulmonary/Study Material/Integration/How anatomy and imaging localize congenital causes of neonatal respiratory distress|Neonatal Distress Integration]]
 
 > [!info] How to use this note
 > - It compares sleep-disordered breathing (`OSA / CSA / OHS`, obesity PFTs, parasomnias), acute pediatric/adult upper-airway stridor emergencies, flow-volume loop morphology, and congenital/neonatal thoracic anomalies

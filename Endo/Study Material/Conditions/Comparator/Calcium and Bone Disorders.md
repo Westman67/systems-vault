@@ -10,7 +10,7 @@ cssclasses:
 
 # Calcium and Bone Disorders
 
-[[Endo/Endo Hub|Endo Hub]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 
 > [!info] How to use this note
 > - It puts the conditions the Endo lectures teach side by side, with a matrix, a clue-to-condition flowchart, and exam discriminators
@@ -162,4 +162,4 @@ flowchart TD
 
 ## Related
 
-[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] · [[Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] · [[Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]] · [[Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]] · [[Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D Synthesis and Activation]] · [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]
+[[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] · [[Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] · [[Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]] · [[Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]] · [[Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D Synthesis and Activation]] · [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]

@@ -71,9 +71,9 @@ Morphine simultaneously suppresses sensory pain localization and limbic sufferin
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [NP2.25 — Pain Physiology and Pain in Context](NP2.25%20Pain%20Physiology%20and%20Pain%20in%20Context%20-%20Detailed%20Notes.markdown)
 - [NP2.32 — Core Tenets of Neurocritical Care](NP2.32%20Core%20Tenets%20of%20Neurocritical%20Care%20-%20Detailed%20Notes.markdown)
 - [Opioids, Non-Opioid Analgesics, and General Anesthetics](../Study%20Material/Drugs/Opioids%2C%20Non-Opioid%20Analgesics%2C%20and%20General%20Anesthetics.markdown)

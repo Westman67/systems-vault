@@ -302,7 +302,7 @@ Complete source visual sequence: C36 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - [[Cardiovascular/Lecture/C30 Clinical Arrhythmias - Detailed Notes|C30-1 - Clinical Cardiology - Arrhythmias]]
 - [[Cardiovascular/Lecture/C32 Pharmacologic Treatment of Arrhythmias - Detailed Notes|C32-1 - Pharmacologic Treatment of Arrhythmias]]
 - [[Arrhythmia - Tracing to Drug and Device]]
@@ -317,4 +317,4 @@ Complete source visual sequence: C36 Visual Coverage Map.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

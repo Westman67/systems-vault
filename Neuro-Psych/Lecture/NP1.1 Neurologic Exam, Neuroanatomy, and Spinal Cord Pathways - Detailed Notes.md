@@ -204,7 +204,7 @@ Because active muscle tension and length vary independently during isometric con
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych/Study Material/Mnemonics|Mnemonics]].
 
 - **Rule of 4s;** **factors of 12 except 1 and 2** (Brainstem): 4 CN above pons (I–IV), 4 in pons region (V–VIII), 4 medulla region (IX–XII); medial nuclei III, IV, VI, XII. *(First Aid p.537, Neurology and special senses)*
 - **VPL vibration pain pressure proprioception light touch** (Thalamus): Somatic sensory relay from body. *(First Aid p.530, Neurology and special senses)*
@@ -214,7 +214,7 @@ Because active muscle tension and length vary independently during isometric con
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Next Lecture: [[Neuro-Psych/Lecture/NP1.2 Spinal Cord Syndromes and Adult-Pediatric PNS Disorders - Detailed Notes|NP1.2 Spinal Cord Syndromes and Adult-Pediatric PNS Disorders]]
 - Conditions & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes|Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes]] · [[Neuro-Psych/Study Material/Integration/From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization|From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization]]

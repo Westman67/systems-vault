@@ -10,7 +10,7 @@ cssclasses:
 
 # Antiseizure Medications and Status Epilepticus Pharmacology
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Integration/From Seizure Semiology and EEG Pattern to Age-Specific ASM Selection|Epilepsy Integration]] · [[Neuro-Psych/Lecture/NP2.13 Antiseizure Medications - Detailed Notes|NP2.13 ASMs]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Integration/From Seizure Semiology and EEG Pattern to Age-Specific ASM Selection|Epilepsy Integration]] · [[Neuro-Psych/Lecture/NP2.13 Antiseizure Medications - Detailed Notes|NP2.13 ASMs]]
 
 > [!summary] Core pharmacologic rules (`NP2.12`–`NP2.14`)
 > - **Mechanism groups:** **Voltage-gated `Na⁺` blockers** (`phenytoin, carbamazepine, oxcarbazepine, lamotrigine, lacosamide`) treat focal/tonic-clonic seizures **but WORSEN absence & JME**; **`Ethosuximide`** blocks thalamic **`T-type Ca²⁺`** for **absence ONLY**; **`Levetiracetam`** binds **`SV2A`** (`broad, zero CYP interactions`); **`Valproate`** hits `Na⁺ + GABA + Ca²⁺` (**broadest — AVOID in women of childbearing age!**).

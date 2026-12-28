@@ -418,7 +418,7 @@ cases are often labeled idiopathic in the lecturer's experience.
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - [Pericardium](C38%20Diseases%20of%20the%20Pericardium%20-%20Detailed%20Notes.markdown)
 - [Pericarditis](../Study%20Material/Conditions/Comparator/Cardiomyopathies%20and%20Pericardial%20Disease.markdown)
 - [Pericardial Effusion](../Study%20Material/Conditions/Comparator/Cardiomyopathies%20and%20Pericardial%20Disease.markdown)
@@ -443,11 +443,11 @@ cases are often labeled idiopathic in the lecturer's experience.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Pea COAT** (Pulsus paradoxus): Pericarditis, Croup, OSA, Asthma/COPD, Tamponade. *(First Aid p.338, Cardiovascular)*
 - **Swinging heart** (Pericardial effusion): Large effusion can produce electrical alternans. *(First Aid p.338, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

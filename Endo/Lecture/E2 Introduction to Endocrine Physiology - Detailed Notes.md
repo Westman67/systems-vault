@@ -784,7 +784,7 @@ flowchart TD
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
@@ -793,7 +793,7 @@ flowchart TD
 - [[Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]]
 - [[Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone Processing and Surrogate Markers]]
 - [[Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

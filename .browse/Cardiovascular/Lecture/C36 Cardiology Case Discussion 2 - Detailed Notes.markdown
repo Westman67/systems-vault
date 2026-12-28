@@ -301,7 +301,7 @@ Complete source visual sequence: C36 Visual Coverage Map.
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - [C30-1 - Clinical Cardiology - Arrhythmias](C30%20Clinical%20Arrhythmias%20-%20Detailed%20Notes.markdown)
 - [C32-1 - Pharmacologic Treatment of Arrhythmias](C32%20Pharmacologic%20Treatment%20of%20Arrhythmias%20-%20Detailed%20Notes.markdown)
 - [Arrhythmia - Tracing to Drug and Device](../Study%20Material/Integration/Arrhythmia%20-%20Tracing%20to%20Drug%20and%20Device.markdown)
@@ -316,4 +316,4 @@ Complete source visual sequence: C36 Visual Coverage Map.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

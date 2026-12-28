@@ -114,7 +114,7 @@ Emerging tools include blood-based tau biomarker assays, APOE4 testing, and inve
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych/Study Material/Mnemonics|Mnemonics]].
 
 - **DIRE** (Dementia): Decline in cognitive function, Impairment, Rule out delirium, Exclude mental disorder. *(GuruPrep p.97, Neurology & special senses)*
 - **Delirium changes sensorium** (Delirium): Acute fluctuating attention/awareness. *(First Aid p.597, Psychiatry)*
@@ -122,9 +122,9 @@ Emerging tools include blood-based tau biomarker assays, APOE4 testing, and inve
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Neuro-Psych/Lecture/NP2.6 Neurodegenerative Diseases and Proteinopathies II - Detailed Notes|NP2.6 — Neurodegenerative Diseases and Proteinopathies II]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Neurodegenerative Disorders, Dementias, and Movement Disorders|Neurodegenerative Disorders, Dementias, and Movement Disorders]]
 - [[Neuro-Psych/Study Material/Drugs/Neurodegenerative, Headache, and Sleep Pharmacotherapy|Neurodegenerative, Headache, and Sleep Pharmacotherapy]]

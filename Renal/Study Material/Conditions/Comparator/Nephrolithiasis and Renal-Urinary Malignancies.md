@@ -10,7 +10,7 @@ cssclasses:
 
 # Nephrolithiasis and Renal-Urinary Malignancies
 
-[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Other/Study Material/Concepts/Stone Type and Urine Chemistry|Stone Type and Urine Chemistry]] · [[Renal/Study Material/Drugs/Renal - Drug Comparator|Drug Comparator]]
+[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Other/Study Material/Concepts/Stone Type and Urine Chemistry|Stone Type and Urine Chemistry]] · [[Renal/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 
 > [!info] How to use this note
 > - It puts all taught kidney stone types and benign vs. malignant renal and urothelial tumors side by side by crystal/histology, genetics, imaging, and treatment

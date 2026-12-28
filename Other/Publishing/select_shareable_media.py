@@ -15,7 +15,7 @@ def include_note(path: Path) -> bool:
         return False
     if "/Other/Production/" in f"/{rel}" or rel.startswith("Other/"):
         return False
-    if path.name in {"AGENTS.md", "CLAUDE.md", "README.md", "SOURCES.md"}:
+    if path.name in {"AGENTS.md", "CLAUDE.md", "README.md", "SOURCES.md", "START HERE - Obsidian and AI Guide.md"}:
         return False
     if ".excalidraw" in path.name.lower():
         return False

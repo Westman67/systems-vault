@@ -790,17 +790,17 @@ flowchart TD
 
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Conditions Index](../Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown)
-- [Organism Review](../Other/Study%20Material/Organisms/Repro%20-%20Organisms%20Mentioned.markdown)
+- [Organism Review](../Study%20Material/Organisms.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Repro%20-%20Pathology.markdown)
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
 - [R3 Physiology of the Menstrual Cycle](R3%20Physiology%20of%20the%20Menstrual%20Cycle%20-%20Detailed%20Notes.markdown)
 - [R2 Male Physiology](R2%20Male%20Physiology%20-%20Detailed%20Notes.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Mittel middle hurts** (Ovulation): Mittelschmerz ovulatory pain. *(First Aid p.671, Reproductive)*

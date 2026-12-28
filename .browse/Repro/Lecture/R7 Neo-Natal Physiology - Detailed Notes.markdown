@@ -620,5 +620,5 @@ $$
 - [Neonatal Bilirubin Metabolism](../Other/Study%20Material/Concepts/Neonatal%20Bilirubin%20Metabolism.markdown)
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
 - [R5 Physiology of Pregnancy (Part 1 and 2)](R5%20Physiology%20of%20Pregnancy%20%28Part%201%20and%202%29%20-%20Detailed%20Notes.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)

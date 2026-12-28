@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../../Immunology%20Hub.markdown) · [Condition Comparators](Immunology%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Immunology%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Transplant Integration](../../Integration/From%20HLA%20Mismatch%20and%20Rejection%20Timeline%20to%20Transplant%20Immunosuppression.markdown)
+[Immunology Hub](../../../Immunology%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Transplant Integration](../../Integration/From%20HLA%20Mismatch%20and%20Rejection%20Timeline%20to%20Transplant%20Immunosuppression.markdown)
 
 ## Rejection Types, Timing & Allorecognition (`IM23`)
 

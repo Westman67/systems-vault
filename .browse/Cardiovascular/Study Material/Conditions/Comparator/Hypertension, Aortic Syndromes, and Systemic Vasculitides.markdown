@@ -4,7 +4,7 @@
 <sub>Cardiovascular</sub>
 
 
-[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Cardiovascular%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Cardiovascular%20-%20Conditions%20Quick%20HY%20Review.markdown) · [HTN Integration](../../Integration/Hypertension%20-%20Measurement%20to%20Mechanism%20and%20Drug%20Selection.markdown) · [Vasculitis Integration](../../Integration/Vasculitis%20-%20Vessel%20Size%20to%20Diagnosis%20and%20Treatment.markdown)
+[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [HTN Integration](../../Integration/Hypertension%20-%20Measurement%20to%20Mechanism%20and%20Drug%20Selection.markdown) · [Vasculitis Integration](../../Integration/Vasculitis%20-%20Vessel%20Size%20to%20Diagnosis%20and%20Treatment.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

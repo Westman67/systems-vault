@@ -730,7 +730,7 @@
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Pharmacology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pharmacology.markdown)
@@ -738,17 +738,17 @@
 - [Thyroid Hormone Synthesis and Its Interference](../Other/Study%20Material/Concepts/Thyroid%20Hormone%20Synthesis%20and%20Its%20Interference.markdown)
 - [Thyroid Hormone Transport and Action](../Other/Study%20Material/Concepts/Thyroid%20Hormone%20Transport%20and%20Action.markdown)
 - [Thyroiditis and Goiter Pathology Compared](../Other/Study%20Material/Concepts/Thyroiditis%20and%20Goiter%20Pathology%20Compared.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Thyroid Disorders Comparator](../Study%20Material/Conditions/Comparator/Thyroid%20Disorders.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [E12 Autoimmune Thyroid Disorders, Multinodular Goiter](E12%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter%20-%20Detailed%20Notes.markdown)
 - [E10 Physiology of the Thyroid Gland](E10%20Physiology%20of%20the%20Thyroid%20Gland%20-%20Detailed%20Notes.markdown)
 - [EX.6 All About the Thyroid](EX%20RXBricks/EX.6%20All%20About%20the%20Thyroid%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **4 Ps** (Thyroid storm): Propranolol, PTU, Prednisolone/glucocorticoid, Potassium iodide (order matters). *(First Aid p.367, Endocrine)*

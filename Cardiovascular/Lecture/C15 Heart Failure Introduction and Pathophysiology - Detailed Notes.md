@@ -463,7 +463,7 @@ hemodynamic monitors (CardioMEMS/Optivol). **Follow the lecture for these.**
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - Previous: [[Cardiovascular/Lecture/C13 Bedside Cardiac and Peripheral Vascular Examination - Detailed Notes|C13-1 - Clinical Cardiology - Bedside Cardiac and Peripheral Vascular Exam]]
 - Concepts: [[Heart Failure]] · [[Ejection Fraction]] · [[Preload]] · [[Afterload]] ·
   [[Contractility]] · [[Cardiac Output]] · [[Cardiogenic Shock]] · [[B-Type Natriuretic Peptide]] ·
@@ -477,4 +477,4 @@ hemodynamic monitors (CardioMEMS/Optivol). **Follow the lecture for these.**
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

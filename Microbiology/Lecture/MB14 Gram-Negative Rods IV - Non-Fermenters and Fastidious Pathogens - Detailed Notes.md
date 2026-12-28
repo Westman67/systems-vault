@@ -80,7 +80,7 @@ Short, plump, environmental non-fermenter and occasional colonizer; forms the "A
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology/Study Material/Mnemonics|Mnemonics]].
 
 - **100-day cough** (Pertussis): Prolonged paroxysmal cough. *(First Aid p.151, Microbiology)*
 - **Catarrhal coryza;** **paroxysmal whoop** (Pertussis): Stages of pertussis. *(First Aid p.162, Microbiology)*
@@ -91,10 +91,10 @@ Short, plump, environmental non-fermenter and occasional colonizer; forms the "A
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]
-- [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+- [[Microbiology/Lecture/Lecture Index|Lecture Index]]
+- [[Microbiology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Microbiology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Microbiology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 
 ## Lecture visuals
 

@@ -627,5 +627,5 @@ $$
 - [[Repro/Other/Study Material/Concepts/Neonatal Bilirubin Metabolism|Neonatal Bilirubin Metabolism]]
 - [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 Physiology of Pregnancy (Part 1 and 2)]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

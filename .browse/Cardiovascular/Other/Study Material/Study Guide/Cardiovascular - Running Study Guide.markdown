@@ -4,12 +4,12 @@
 <sub>Cardiovascular</sub>
 
 
-[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Comprehensive Study Guide](../../../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown) · [Lectures in One Minute](../../../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Cardiovascular - Lecture Index](../../../Lecture/Cardiovascular%20-%20Lecture%20Index.markdown)
+[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Comprehensive Study Guide](../../../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Lectures in One Minute](../../../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Lecture Index](../../../Lecture/Lecture%20Index.markdown)
 
 > [!TIP]
 > **💡 Summary**
 >
-> This is the lecture-ordered **C0–C43** coverage trail across all 45 consolidated lectures (`C11.1` Echo + `C11.2` EKG). Use it to trace any topic directly back to its source session, then pivot to the [Comprehensive Study Guide](../../../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown) or [Condition Comparators](../../../Study%20Material/Conditions/Comparator/Cardiovascular%20-%20Condition%20Comparators.markdown).
+> This is the lecture-ordered **C0–C43** coverage trail across all 45 consolidated lectures (`C11.1` Echo + `C11.2` EKG). Use it to trace any topic directly back to its source session, then pivot to the [Comprehensive Study Guide](../../../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown) or [Condition Comparators](../../../Study%20Material/Conditions/Comparator/Condition%20Comparators.markdown).
 
 ## C0–C9 & C11.1 — Foundations, core physiology & echocardiography
 
@@ -25,7 +25,7 @@
 - **[C9](../../../Lecture/C9%20Blood%20Pressure%20Control%20and%20Integrated%20Reflexes%20-%20Detailed%20Notes.markdown):** Carotid/aortic baroreflex, chemoreceptor/Bainbridge/Cushing reflexes, long-term pressure natriuresis, and exercise response.
 - **[C11.1](../../../Lecture/C11.1%20Introduction%20to%20Echocardiography%20-%20Detailed%20Notes.markdown):** Ultrasound reflection, TTE/TEE windows, Doppler Bernoulli (`ΔP ≈ 4v²`), and beam-angle dropout limits.
 
-Primary surfaces: [Cardiovascular Physiology](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown) · [Cardiovascular Reflexes](../../../Study%20Material/Integration/Cardiovascular%20Reflexes%20-%20Integrated%20Comparison.markdown) · [Cardiac Tracings](../../../Study%20Material/Integration/Cardiac%20Tracings%20-%20Electrical%20Pressure%20Volume%20and%20Bedside.markdown)
+Primary surfaces: [Cardiovascular Physiology](../../../Study%20Material/Topics/Physiology.markdown) · [Cardiovascular Reflexes](../../../Study%20Material/Integration/Cardiovascular%20Reflexes%20-%20Integrated%20Comparison.markdown) · [Cardiac Tracings](../../../Study%20Material/Integration/Cardiac%20Tracings%20-%20Electrical%20Pressure%20Volume%20and%20Bedside.markdown)
 
 ## C10, C11.2, C12–C16 — Autonomics, EKG, pathology, bedside exam, HF & nutrition
 
@@ -37,7 +37,7 @@ Primary surfaces: [Cardiovascular Physiology](../../../Study%20Material/Topics/C
 - **[C15](../../../Lecture/C15%20Heart%20Failure%20Introduction%20and%20Pathophysiology%20-%20Detailed%20Notes.markdown):** Clinical HFrEF vs. HFpEF, BNP, Swan–Ganz RHC hemodynamic profiles, and SCAI shock stages.
 - **[C16](../../../Lecture/C16%20Nutrition%20and%20Cardiovascular%20Disease%20-%20Detailed%20Notes.markdown):** Mediterranean & DASH diet evidence, fatty acid inflammation, sodium restriction, and metabolic syndrome risk.
 
-Primary surfaces: [Diagnostics](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Diagnostics%20-%20Completed.markdown) · [Pathology](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown) · [Clinical](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+Primary surfaces: [Diagnostics](../../../Study%20Material/Topics/Diagnostics.markdown) · [Pathology](../../../Study%20Material/Topics/Pathology.markdown) · [Clinical](../../../Study%20Material/Topics/Clinical.markdown)
 
 ## C17–C24 — Ischemia, antianginals, RAAS, EKG 2, CMP, antithrombotics & HF care
 
@@ -67,7 +67,7 @@ Primary surfaces: [Ischemic Heart Disease](../../../Study%20Material/Integration
 - **[C36](../../../Lecture/C36%20Cardiology%20Case%20Discussion%202%20-%20Detailed%20Notes.markdown):** Source-limited AF anticoagulation/rate strategy + scar-VT stabilization/ablation/ICD cases.
 - **[C37](../../../Lecture/C37%20Aortic%20Disease%20and%20Clinical%20Decision%20Making%20-%20Detailed%20Notes.markdown):** Type A emergency surgery (`β-blocker BEFORE vasodilator`), `LIMA→LAD`, complete block pacing, and `AL → PYP` `ATTR` amyloidosis.
 
-Primary surfaces: [Drug Comparator](../../../Study%20Material/Drugs/Cardiovascular%20-%20Drug%20Comparator.markdown) · [Hypertension](../../../Study%20Material/Integration/Hypertension%20-%20Measurement%20to%20Mechanism%20and%20Drug%20Selection.markdown) · [Arrhythmias](../../../Study%20Material/Integration/Arrhythmia%20-%20Tracing%20to%20Drug%20and%20Device.markdown)
+Primary surfaces: [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown) · [Hypertension](../../../Study%20Material/Integration/Hypertension%20-%20Measurement%20to%20Mechanism%20and%20Drug%20Selection.markdown) · [Arrhythmias](../../../Study%20Material/Integration/Arrhythmia%20-%20Tracing%20to%20Drug%20and%20Device.markdown)
 
 ## C38–C43 — Pericardium, congenital CHD & capstone clinical workshops
 

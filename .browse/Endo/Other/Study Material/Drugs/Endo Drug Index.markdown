@@ -6,11 +6,11 @@
 
 *Drugs are grouped by the endocrine problem they treat. Each note links to the lecture that taught it.*
 
-The [Endo - Hormone Comparator](../../../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown) lists the hormones, enzymes, and drug targets taught across the Endocrine module.
+The [Hormone Comparator](../../../Study%20Material/Drugs/Hormone%20Comparator.markdown) lists the hormones, enzymes, and drug targets taught across the Endocrine module.
 
-The [Endo - Drug Comparator](../../../Study%20Material/Drugs/Endo%20-%20Drug%20Comparator.markdown) puts related adrenal and antidiabetic drugs side by side by target, direction, and exam clues.
+The [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown) puts related adrenal and antidiabetic drugs side by side by target, direction, and exam clues.
 
-Return to [Endo Hub](../../../Endo%20Hub.markdown) or the [Endo - Lecture Index](../../../Lecture/Endo%20-%20Lecture%20Index.markdown).
+Return to [Endo Hub](../../../Endo%20Hub.markdown) or the [Lecture Index](../../../Lecture/Lecture%20Index.markdown).
 
 ## Adrenal and cortisol-lowering drugs
 

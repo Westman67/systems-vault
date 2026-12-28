@@ -12,14 +12,14 @@ cssclasses:
 
 > [!info] Module setup
 > The `Immunology` module distills the host-defense, inflammation/repair, physical/radiation injury, adaptive immunity, immunodeficiency, hypersensitivity, autoimmunity, transplantation, immunodiagnosis, and EBM diagnostic-accuracy sessions from Year 1 Semester 2 `ID&HD Exam 1` (`IM1`–`IM24`). All **24 canonical notes**, **5 Condition Comparators**, **4 Class Drug Cards**, **6 Integration Pathways**, **26 WebP diagrams**, and **24 SHA-256 manifests** live inside `Immunology/`.
-- **Mnemonics (First Aid 2023 + GuruPrep):** [[Immunology/Study Material/Mnemonics/Immunology - Mnemonics|Immunology Mnemonics]]
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Immunology/Study Material/Mnemonics|Immunology Mnemonics]]
 
 ## Start here (Step 1 & Cumulative Review)
 
-[[Immunology/Study Material/Concepts/Immunology - Concept Library|Concept Library]]
+[[Immunology/Study Material/Concepts|Concept Library]] · [[Immunology/Study Material/Organisms|Organisms]]
 
-- **High-yield review:** [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]] · [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
-- **Side-by-side comparators & quick review:** [[Immunology/Study Material/Conditions/Comparator/Immunology - Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Immunology - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Immunology/Study Material/Drugs/Immunology - Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Immunology Drug Index|Drug Index]]
+- **High-yield review:** [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Immunology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]] · [[Immunology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators & quick review:** [[Immunology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Immunology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Drug Index|Drug Index]]
 - **5 Condition Comparator sheets:**
   - [[Immunology/Study Material/Conditions/Comparator/Primary Immunodeficiencies and Complement Deficiencies|Primary Immunodeficiencies and Complement Deficiencies]]
   - [[Immunology/Study Material/Conditions/Comparator/Hypersensitivity Reactions and Drug Allergies|Hypersensitivity Reactions and Drug Allergies]]
@@ -40,7 +40,7 @@ cssclasses:
   - [[Immunology/Study Material/Integration/From Serology Assay and Sensitivity-Specificity to Diagnostic Accuracy and EBM Interpretation|From Serology Assay and Sensitivity-Specificity to Diagnostic Accuracy and EBM Interpretation]]
 
 > [!note]- Reference & archive layers
-> - [[Immunology/Lecture/Immunology - Lecture Index|Immunology Lecture Index (`IM1`–`IM24`)]] · [[Immunology/Study Material/Drugs/Immunology Drug Index|Immunology Drug Index]]
+> - [[Immunology/Lecture/Lecture Index|Immunology Lecture Index (`IM1`–`IM24`)]] · [[Immunology/Study Material/Drugs/Drug Index|Immunology Drug Index]]
 > - `Immunology/Other/Media/` holds **26 WebP diagrams** converted cleanly from `ID&HD Exam 1 BC:other Immuno/`.
 > - `Immunology/Other/Production/` holds all **24 `lecture-manifest.json`** provenance files with SHA-256 checksums.
 

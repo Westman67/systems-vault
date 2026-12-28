@@ -4,7 +4,7 @@
 <sub>Neuro-Psych · _Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses_ · 🎯 high priority</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Epilepsy & Sleep Comparator](../Conditions/Comparator/Epilepsy%2C%20Headaches%2C%20Neuralgias%2C%20Pain%2C%20and%20Sleep%20Disorders.markdown) · [ASM Pharmacology](../Drugs/Antiseizure%20Medications%20and%20Status%20Epilepticus%20Pharmacology.markdown) · [Comprehensive Study Guide](../Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Epilepsy & Sleep Comparator](../Conditions/Comparator/Epilepsy%2C%20Headaches%2C%20Neuralgias%2C%20Pain%2C%20and%20Sleep%20Disorders.markdown) · [ASM Pharmacology](../Drugs/Antiseizure%20Medications%20and%20Status%20Epilepticus%20Pharmacology.markdown) · [Comprehensive Study Guide](../Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 
 > [!TIP]
 > **💡 Core reasoning chain (`NP2.12`, `NP2.13`, `NP2.14`)**

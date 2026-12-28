@@ -10,7 +10,7 @@ cssclasses:
 
 # From Gram Stain, Culture Media, and Catalase-Coagulase to Bacterial Identification
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Gram-Positive Bacterial Infections and Toxin-Mediated Syndromes|Gram-Positive Infections]] · [[Microbiology/Study Material/Conditions/Comparator/Gram-Negative Enteric, Respiratory, and Non-Fermenter Infections|Gram-Negative Infections]] · [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Gram-Positive Bacterial Infections and Toxin-Mediated Syndromes|Gram-Positive Infections]] · [[Microbiology/Study Material/Conditions/Comparator/Gram-Negative Enteric, Respiratory, and Non-Fermenter Infections|Gram-Negative Infections]] · [[Microbiology/Lecture/Lecture Index|Lecture Index]]
 
 ## Microbiology Bench Decision Tree (`Labs 2–6` / `MB6`, `MB13`, `MB19`)
 

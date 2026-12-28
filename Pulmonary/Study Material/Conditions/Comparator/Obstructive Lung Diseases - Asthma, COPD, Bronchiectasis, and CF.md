@@ -10,7 +10,7 @@ cssclasses:
 
 # Obstructive Lung Diseases — Asthma, COPD, Bronchiectasis, and CF
 
-[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]] · [[Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns|Obstructive Patterns Integration]]
+[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns|Obstructive Patterns Integration]]
 
 > [!info] How to use this note
 > - It compares obstructive airway diseases taught in Pulmonary by spirometry/DLCO signature, airway pathology, imaging, GOLD/asthma stratification, and first-line vs. escalation strategy

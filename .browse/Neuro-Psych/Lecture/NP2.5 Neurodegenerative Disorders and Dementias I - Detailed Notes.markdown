@@ -107,7 +107,7 @@ Emerging tools include blood-based tau biomarker assays, APOE4 testing, and inve
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **DIRE** (Dementia): Decline in cognitive function, Impairment, Rule out delirium, Exclude mental disorder. *(GuruPrep p.97, Neurology & special senses)*
 - **Delirium changes sensorium** (Delirium): Acute fluctuating attention/awareness. *(First Aid p.597, Psychiatry)*
@@ -115,9 +115,9 @@ Emerging tools include blood-based tau biomarker assays, APOE4 testing, and inve
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [NP2.6 — Neurodegenerative Diseases and Proteinopathies II](NP2.6%20Neurodegenerative%20Diseases%20and%20Proteinopathies%20II%20-%20Detailed%20Notes.markdown)
 - [Neurodegenerative Disorders, Dementias, and Movement Disorders](../Study%20Material/Conditions/Comparator/Neurodegenerative%20Disorders%2C%20Dementias%2C%20and%20Movement%20Disorders.markdown)
 - [Neurodegenerative, Headache, and Sleep Pharmacotherapy](../Study%20Material/Drugs/Neurodegenerative%2C%20Headache%2C%20and%20Sleep%20Pharmacotherapy.markdown)

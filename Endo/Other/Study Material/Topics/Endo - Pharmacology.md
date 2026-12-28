@@ -421,7 +421,7 @@ In the `EX.11` review questions, type 1 DKA uses intravenous insulin (which also
 
 Sympathomimetics raise norepinephrine and are approved for 3 months, orlistat inhibits pancreatic lipase with fat-soluble vitamin loss, naltrexone/bupropion sustains α-MSH release and avoids uncontrolled hypertension and chronic opioid use, and phentermine/topiramate adds GABA and carbonic anhydrase effects with a cleft lip and palate risk. GLP-1 agonists reduce appetite, slow gastric emptying, and raise insulin, tirzepatide adds GIP, and placebo-subtracted loss is about 6.1% for liraglutide, 13% for semaglutide, and 18% for tirzepatide. Orforglipron is an oral nonpeptide GLP-1 agonist, setmelanotide treats genetic obesity, and retatrutide is a pipeline triple agonist.
 
-[[Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|Detailed E21 note]]
+[[Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|Detailed E21 note]]
 <!-- lecture:E21:end -->
 
 <!-- lecture:E22:start -->
@@ -429,7 +429,7 @@ Sympathomimetics raise norepinephrine and are approved for 3 months, orlistat in
 
 The FDA-approved list is orlistat, phentermine-topiramate, bupropion-naltrexone, setmelanotide, liraglutide, semaglutide, and tirzepatide, with the three GLP-1 drugs in red. GLP-1 drugs were first used for diabetes and are not new, and the big change was lengthening the 2-minute half-life of native GLP-1 so dosing could be weekly or oral and adherence better. GLP-1 receptor activation lowers food intake, slows gastric emptying, raises insulin secretion, and lowers glucagon secretion.
 
-[[Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo/Lecture/E22 Body Weight Control - Detailed Notes|Detailed E22 note]]
+[[Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Endo/Lecture/E22 Body Weight Control - Detailed Notes|Detailed E22 note]]
 <!-- lecture:E22:end -->
 
 <!-- lecture:E23:start -->
@@ -461,7 +461,7 @@ Spironolactone and eplerenone treat hyperplastic aldosteronism, and spironolacto
 
 Teplizumab (anti-CD3 mAb) slows autoimmune beta-cell loss to delay Stage 3 T1D onset, while insulin remains the mainstay of type 1 and advanced type 2 DM across rapid-acting (lispro, aspart, glulisine), short-acting (regular, IV for DKA and severe hyperkalemia with glucose), intermediate-acting (NPH, NPL, NPA), and peakless basal (glargine, degludec, detemir) formulations, with hypoglycemia rescued by glucose or IM/intranasal glucagon and lipohypertrophy prevented by site rotation. Pramlintide (amylin analog) slows gastric emptying, lowers glucagon, and induces satiety before meals. Metformin is first-line oral type 2 therapy (euglycemic, weight neutral/loss, UKPDS 39% MI reduction, contraindicated below eGFR 30 for lactic acidosis). GLP-1 analogs (-tide, notably exenatide, semaglutide, and dual GLP-1/GIP tirzepatide) give weight loss and CV benefit (pancreatitis, thyroid C-cell tumor boxed warning), whereas oral DPP-4 inhibitors (-gliptin) are weight neutral (linagliptin needs no renal adjustment). Second-generation sulfonylureas (glyburide, glipizide, glimepiride) and shorter glinides (repaglinide, nateglinide) close KATP channels and risk hypoglycemia (octreotide treats severe SU overdose). TZDs (pioglitazone, rosiglitazone) activate nuclear PPARγ slowly over weeks to months (visceral-to-subcutaneous fat shift, CHF, fractures, bladder cancer with pioglitazone, CYP2C8 interactions with gemfibrozil and rifampin). SGLT2 inhibitors (-gliflozin) lower the renal glycosuria threshold from ~180 to ~90 mg/dL with CV, renal, and non-diabetic HF benefits (dapagliflozin) alongside genital fungal infections, Fournier's gangrene, amputation, and ketoacidosis (euglycemic DKA). Acarbose and miglitol delay intestinal starch breakdown, colesevelam mildly lowers glucose and LDL, and rapid-release bromocriptine (CYCLOSET) showed a 55% MACE drop despite clinical skepticism.
 
-[[Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo - Drug Comparator|Endo - Drug Comparator]] · [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|Detailed E29 note]]
+[[Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|Detailed E29 note]]
 <!-- lecture:E29:end -->
 
 <!-- lecture:E31:start -->

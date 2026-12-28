@@ -131,14 +131,14 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych/Study Material/Mnemonics|Mnemonics]].
 
 - **SUPERior** (Superego): Moral standards and conscience. *(GuruPrep p.128, Psychiatry)*
 - **Schiz-oid likes to av-oid others** (Schizoid vs schizotypal): Schizoid personality disorder features voluntary social withdrawal and avoidance of relationships without the eccentric or magical thinking of schizotypal. *(FA CPR Pysch p.64)*
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Previous Lecture: [[Neuro-Psych/Lecture/NP1.9 Psychiatric Interview, Mental Status Exam, Development, ASD, and ADHD - Detailed Notes|NP1.9 Psychiatric Interview, Mental Status Exam, Development, ASD, and ADHD]]
 - Conditions, Drugs & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders|Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders]] · [[Neuro-Psych/Study Material/Drugs/Antidepressants, Anxiolytics, and Mood Stabilizers|Antidepressants, Anxiolytics, and Mood Stabilizers]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology]]

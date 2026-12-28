@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../../Immunology%20Hub.markdown) · [Condition Comparators](Immunology%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Immunology%20-%20Conditions%20Quick%20HY%20Review.markdown) · [PID Diagnostic Integration](../../Integration/From%20Recurrent%20Infections%20and%20Lab%20Pattern%20to%20Primary%20Immunodeficiency%20Diagnosis.markdown)
+[Immunology Hub](../../../Immunology%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [PID Diagnostic Integration](../../Integration/From%20Recurrent%20Infections%20and%20Lab%20Pattern%20to%20Primary%20Immunodeficiency%20Diagnosis.markdown)
 
 ## Humoral (B-Cell) vs. Cellular (T-Cell) & Combined Immunodeficiencies (`IM10`, `IM12`, `IM14`, `IM17`)
 

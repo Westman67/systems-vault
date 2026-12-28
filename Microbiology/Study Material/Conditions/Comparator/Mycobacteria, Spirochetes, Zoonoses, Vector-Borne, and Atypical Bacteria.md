@@ -10,7 +10,7 @@ cssclasses:
 
 # Mycobacteria, Spirochetes, Zoonoses, Vector-Borne, and Atypical Bacteria
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Microbiology - Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Microbiology - Conditions Quick HY Review|Quick HY Review]] · [[Microbiology/Study Material/Integration/From Travel, Vector, or Animal Exposure to Zoonotic and Vector-Borne Pathogens|Zoonoses & Vector Integration]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Microbiology/Study Material/Integration/From Travel, Vector, or Animal Exposure to Zoonotic and Vector-Borne Pathogens|Zoonoses & Vector Integration]]
 
 ## Mycobacteria, *Nocardia* & *Actinomyces* (`MB10`)
 

@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../Immunology%20Hub.markdown) · [IM24 — Serology, Lab 1 & EBM](../../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) · [Comprehensive Study Guide](../Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown) · [Lecture Index](../../Lecture/Immunology%20-%20Lecture%20Index.markdown)
+[Immunology Hub](../../Immunology%20Hub.markdown) · [IM24 — Serology, Lab 1 & EBM](../../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) · [Comprehensive Study Guide](../Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Serologic Assay Architecture (`Lab 1` / `IM24`)
 

@@ -8,8 +8,8 @@ These are source-backed course notes, not current treatment guidance. Product sp
 
 ## Hormone comparison
 
-- [Hormone Comparator](../../../Study%20Material/Drugs/Repro%20-%20Hormone%20Comparator.markdown), every Repro hormone with its pathways, enzymes, and drug targets
-- [Drug Comparator](../../../Study%20Material/Drugs/Repro%20-%20Drug%20Comparator.markdown), exam-focused contrasts among the drugs taught in R1, R2, and R4
+- [Hormone Comparator](../../../Study%20Material/Drugs/Hormone%20Comparator.markdown), every Repro hormone with its pathways, enzymes, and drug targets
+- [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown), exam-focused contrasts among the drugs taught in R1, R2, and R4
 
 ## Female physiology and contraception
 

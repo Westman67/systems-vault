@@ -4,7 +4,7 @@
 <sub>Renal</sub>
 
 
-[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Renal%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Renal%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Diuretics and Divalent Cation Patterns](../../Integration/Diuretics%20and%20Divalent%20Cation%20Patterns.markdown) · [Endo Calcium and Bone Disorders](../../../../Endo/Study%20Material/Conditions/Comparator/Calcium%20and%20Bone%20Disorders.markdown)
+[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Diuretics and Divalent Cation Patterns](../../Integration/Diuretics%20and%20Divalent%20Cation%20Patterns.markdown) · [Endo Calcium and Bone Disorders](../../../../Endo/Study%20Material/Conditions/Comparator/Calcium%20and%20Bone%20Disorders.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

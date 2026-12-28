@@ -117,7 +117,7 @@ ADHD (~6% worldwide, ~10–11% US children, ~3–3.5% adults) carries 3–5× fa
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Sibling Lectures: [NP1.8 Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage](NP1.8%20Cerebrovascular%20Anatomy%2C%20Ischemic%20Stroke%2C%20and%20Intracranial%20Hemorrhage%20-%20Detailed%20Notes.markdown) · [NP1.10 Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics](NP1.10%20Personality%20Disorders%2C%20Defense%20Mechanisms%2C%20Mood%20Disorders%2C%20and%20Antidepressants-Anxiolytics%20-%20Detailed%20Notes.markdown)
 - Conditions & Integration: [Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders](../Study%20Material/Conditions/Comparator/Mood%2C%20Anxiety%2C%20Trauma%2C%20Personality%2C%20and%20Neurodevelopmental%20Disorders.markdown) · [From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology](../Study%20Material/Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown)

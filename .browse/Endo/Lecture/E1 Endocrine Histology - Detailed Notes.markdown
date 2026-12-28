@@ -917,21 +917,21 @@ flowchart TD
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Diagnostics Topic](../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
 - [Endocrine Gland Histology Recognition](../Other/Study%20Material/Concepts/Endocrine%20Gland%20Histology%20Recognition.markdown)
 - [Prohormone Processing and Surrogate Markers](../Other/Study%20Material/Concepts/Prohormone%20Processing%20and%20Surrogate%20Markers.markdown)
 - [Embryologic Origins of Endocrine Tissues](../Other/Study%20Material/Concepts/Embryologic%20Origins%20of%20Endocrine%20Tissues.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [EX.2 Histology Brick](EX%20RXBricks/EX.2%20Histology%20of%20the%20Endocrine%20System%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **FLAT PiG** (Anterior pituitary): FSH, LH, ACTH, TSH, Prolactin, GH. *(First Aid p.352, Endocrine)*

@@ -398,7 +398,7 @@ these.**
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - Previous: [C18-1 - Calcium Channel Blockers, Nitrates and Antianginal Drugs](C18%20Calcium%20Channel%20Blockers%2C%20Nitrates%20and%20Antianginal%20Drugs%20-%20Detailed%20Notes.markdown)
 - Concepts: [Renin-Angiotensin-Aldosterone System](../Study%20Material/Concepts/Renin-Angiotensin-Aldosterone%20System.markdown) · [ACE Inhibitors](../Study%20Material/Drugs/ACE%20Inhibitors.markdown) ·
   [Angiotensin Receptor Blockers](../Study%20Material/Drugs/Angiotensin%20Receptor%20Blockers.markdown) · [Aldosterone Receptor Antagonists](../Study%20Material/Drugs/Aldosterone%20Receptor%20Antagonists.markdown) · [Renin Inhibitors](../Study%20Material/Drugs/Renin%20Inhibitors.markdown) ·
@@ -411,4 +411,4 @@ these.**
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

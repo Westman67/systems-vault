@@ -139,7 +139,7 @@ Rising allergy prevalence in developed nations reflects two complementary evolut
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology/Study Material/Mnemonics|Mnemonics]].
 
 - **ABCD** (Hypersensitivity): Anaphylactic/atopic I; antiBody II; Complex III; Delayed IV. *(First Aid p.131, Immunology)*
 - **4 Ts** (Type IV hypersensitivity): T cells, Transplant rejection, TB skin test, Touch/contact dermatitis. *(First Aid p.132, Immunology)*
@@ -149,7 +149,7 @@ Rising allergy prevalence in developed nations reflects two complementary evolut
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]
-- [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
-- [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+- [[Immunology/Lecture/Lecture Index|Lecture Index]]
+- [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Immunology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Immunology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]

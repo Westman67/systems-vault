@@ -70,9 +70,9 @@ Standardized test scores convert to **age- and education-matched percentiles**, 
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders](../Study%20Material/Conditions/Comparator/Mood%2C%20Anxiety%2C%20Trauma%2C%20Personality%2C%20and%20Neurodevelopmental%20Disorders.markdown)
 
 ## Lecture visuals

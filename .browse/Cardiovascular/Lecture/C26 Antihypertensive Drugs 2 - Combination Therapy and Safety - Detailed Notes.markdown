@@ -166,7 +166,7 @@ Complete professor visual sequence: C25-C26 Visual Coverage Map.
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - [C25-1 - Antihypertensive Drugs 1 - Foundations Diuretics and RAAS](C25%20Antihypertensive%20Drugs%201%20-%20Foundations%2C%20Diuretics%20and%20RAAS%20-%20Detailed%20Notes.markdown)
 - Concepts: [Antihypertensive Pharmacology](../Study%20Material/Drugs/Antihypertensive%20Pharmacology.markdown) · [Hypertension](../Study%20Material/Concepts/Hypertension.markdown) · [ACE Inhibitors](../Study%20Material/Drugs/ACE%20Inhibitors.markdown) · [Angiotensin Receptor Blockers](../Study%20Material/Drugs/Angiotensin%20Receptor%20Blockers.markdown) · [Renin-Angiotensin-Aldosterone System](../Study%20Material/Concepts/Renin-Angiotensin-Aldosterone%20System.markdown)
 
@@ -177,4 +177,4 @@ Complete professor visual sequence: C25-C26 Visual Coverage Map.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

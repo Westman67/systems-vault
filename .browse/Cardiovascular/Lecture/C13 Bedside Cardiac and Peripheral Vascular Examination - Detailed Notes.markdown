@@ -410,7 +410,7 @@ index, chronic venous insufficiency, PMI/heaves/thrills. **Follow the lecture fo
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - Next: [C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure](C15%20Heart%20Failure%20Introduction%20and%20Pathophysiology%20-%20Detailed%20Notes.markdown)
 - Concepts: [Peripheral Arterial Disease](../Study%20Material/Concepts/Peripheral%20Arterial%20Disease.markdown) · [Ankle-Brachial Index](../Study%20Material/Concepts/Ankle-Brachial%20Index.markdown) ·
   [Chronic Venous Insufficiency](C14%20Vascular%20Pathology%20-%20Detailed%20Notes.markdown) · [Jugular Venous Pulse](../Study%20Material/Concepts/Jugular%20Venous%20Pulse.markdown) · [Heart Sounds](../Study%20Material/Concepts/Heart%20Sounds.markdown) ·
@@ -427,10 +427,10 @@ index, chronic venous insufficiency, PMI/heaves/thrills. **Follow the lecture fo
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Kentucky / Tennessee** (Heart sounds): Kentucky cadence approximates S3 (early diastole); Tennessee approximates S4 (late diastole). *(GuruPrep p.187, Cardiology)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

@@ -4,7 +4,7 @@
 <sub>Endo</sub>
 
 
-[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Endo - Conditions Study Review](../Endo%20-%20Conditions%20Study%20Review.markdown) · [Endo - Hormone Comparator](../../Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -178,4 +178,4 @@ flowchart TD
 
 ## Related
 
-[Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Type 1 Versus Type 2 Diabetes Mellitus](../../../Other/Study%20Material/Concepts/Type%201%20Versus%20Type%202%20Diabetes%20Mellitus.markdown) · [Oral Antihyperglycemic Drug Mechanisms](../../../Other/Study%20Material/Concepts/Oral%20Antihyperglycemic%20Drug%20Mechanisms.markdown) · [Diabetic Complications and Screening](../../../Other/Study%20Material/Concepts/Diabetic%20Complications%20and%20Screening.markdown) · [Fuel Use in Fed Fasting and Exercise States](../../../Other/Study%20Material/Concepts/Fuel%20Use%20in%20Fed%20Fasting%20and%20Exercise%20States.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)
+[Condition Comparators](Condition%20Comparators.markdown) · [Type 1 Versus Type 2 Diabetes Mellitus](../../../Other/Study%20Material/Concepts/Type%201%20Versus%20Type%202%20Diabetes%20Mellitus.markdown) · [Oral Antihyperglycemic Drug Mechanisms](../../../Other/Study%20Material/Concepts/Oral%20Antihyperglycemic%20Drug%20Mechanisms.markdown) · [Diabetic Complications and Screening](../../../Other/Study%20Material/Concepts/Diabetic%20Complications%20and%20Screening.markdown) · [Fuel Use in Fed Fasting and Exercise States](../../../Other/Study%20Material/Concepts/Fuel%20Use%20in%20Fed%20Fasting%20and%20Exercise%20States.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)

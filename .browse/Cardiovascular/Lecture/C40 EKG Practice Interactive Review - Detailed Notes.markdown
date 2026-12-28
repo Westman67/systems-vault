@@ -298,7 +298,7 @@ proximal to the LAD/left-circumflex bifurcation.
 
 ## Related
 
-- Module: [Electrocardiography MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Diagnostics%20-%20Completed.markdown)
+- Module: [Electrocardiography MOC](../Study%20Material/Topics/Diagnostics.markdown)
 - Foundations: [C11-1 - Introduction to EKG - Fundamentals, Leads and Intervals](C11.2%20Introduction%20to%20EKG%20-%20Detailed%20Notes.markdown) · [C11-2 - Introduction to EKG - Rhythms, Ectopy and AV Block](C11.2%20Introduction%20to%20EKG%20-%20Detailed%20Notes.markdown)
 - Morphology: [C20-1 - EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia](C20%20EKG%202%20-%20Chamber%20Enlargement%2C%20Conduction%20Blocks%20and%20Ischemia%20-%20Detailed%20Notes.markdown)
 - Synthesis: [Arrhythmia - Tracing to Drug and Device](../Study%20Material/Integration/Arrhythmia%20-%20Tracing%20to%20Drug%20and%20Device.markdown) · [Cardiac Tracings - Electrical Pressure Volume and Bedside](../Study%20Material/Integration/Cardiac%20Tracings%20-%20Electrical%20Pressure%20Volume%20and%20Bedside.markdown)
@@ -311,4 +311,4 @@ proximal to the LAD/left-circumflex bifurcation.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

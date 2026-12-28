@@ -10,7 +10,7 @@ cssclasses:
 
 # Antifungal Pharmacology and Toxicity Profiles
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Superficial, Dimorphic, and Opportunistic Fungal Mycoses|Fungal Mycoses]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Superficial, Dimorphic, and Opportunistic Fungal Mycoses|Fungal Mycoses]]
 
 ## Antifungal Target Sites & Drug Selection (`MB22`)
 

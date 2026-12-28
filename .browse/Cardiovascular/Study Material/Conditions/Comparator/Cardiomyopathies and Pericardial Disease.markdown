@@ -4,7 +4,7 @@
 <sub>Cardiovascular</sub>
 
 
-[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Cardiovascular%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Cardiovascular%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Cardiomyopathy Integration](../../Integration/Cardiomyopathy%20Patterns%20-%20Structure%20to%20Hemodynamics.markdown)
+[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Cardiomyopathy Integration](../../Integration/Cardiomyopathy%20Patterns%20-%20Structure%20to%20Hemodynamics.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

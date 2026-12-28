@@ -159,17 +159,17 @@ Severe asthma traps air dynamically and can progress to respiratory failure. Chr
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [Pulmonary Organisms Mentioned](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- Organisms: [Pulmonary Organisms Mentioned](../Study%20Material/Organisms.markdown)
 
 - [Running Study Guide — P19](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p19)
 - Topic contributions: [Pathology — P19](../Other/Study%20Material/Topics/Pulmonary%20-%20Pathology.markdown#p19) · [Physiology — P19](../Other/Study%20Material/Topics/Pulmonary%20-%20Physiology.markdown#p19) · [Diagnostics — P19](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown#p19) · [Clinical — P19](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown#p19)
 - Concepts: [How pathology separates asthma emphysema chronic bronchitis and bronchiectasis](../Study%20Material/Concepts/How%20pathology%20separates%20asthma%20emphysema%20chronic%20bronchitis%20and%20bronchiectasis.markdown)
 - Integration: [How pathology explains obstructive pulmonary function patterns](../Study%20Material/Integration/How%20pathology%20explains%20obstructive%20pulmonary%20function%20patterns.markdown)
-- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Pulmonary Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
-- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Pulmonary%20-%20Emphasized%20Exam%20Content.markdown)
+- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Pulmonary Lecture Index](Lecture%20Index.markdown)
+- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
 - [Cumulative Not Required](../Other/Study%20Material/Topics/Pulmonary%20-%20Not%20Required.markdown)
-- Completed Topics: [Pathology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Pathology%20-%20Completed.markdown) · [Physiology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Physiology%20-%20Completed.markdown) · [Diagnostics — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Diagnostics%20-%20Completed.markdown) · [Clinical — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Clinical%20-%20Completed.markdown)
+- Completed Topics: [Pathology](../Study%20Material/Topics/Pathology.markdown) · [Physiology](../Study%20Material/Topics/Physiology.markdown) · [Diagnostics](../Study%20Material/Topics/Diagnostics.markdown) · [Clinical](../Study%20Material/Topics/Clinical.markdown)
 
 > [!TIP]
 > **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**

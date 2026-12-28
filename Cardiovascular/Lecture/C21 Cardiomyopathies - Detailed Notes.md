@@ -327,7 +327,7 @@ See C21 Professor Slide Visual Atlas for all 41 meaningful professor pages in so
 ## Related
 
 [[Cardiomyopathies]] ·
-[[Cardiovascular/Lecture/C12 Cardiovascular Pathology 1 - Heart Failure, Atherosclerosis and MI - Detailed Notes|C12-1 - Cardiovascular Pathology - Heart Failure]] · C21 Professor Slide Visual Atlas · [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pathology - Completed|Cardiovascular Pathology MOC]]
+[[Cardiovascular/Lecture/C12 Cardiovascular Pathology 1 - Heart Failure, Atherosclerosis and MI - Detailed Notes|C12-1 - Cardiovascular Pathology - Heart Failure]] · C21 Professor Slide Visual Atlas · [[Cardiovascular/Study Material/Topics/Pathology|Cardiovascular Pathology MOC]]
 
 ---
 
@@ -339,11 +339,11 @@ See C21 Professor Slide Visual Atlas for all 41 meaningful professor pages in so
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **PLEASE Help** (Restrictive cardiomyopathy): Postradiation, Löffler, Endocardial fibroelastosis, Amyloid, Sarcoid, Hemochromatosis. *(First Aid p.336, Cardiovascular)*
 - **ABCCCDD** (Dilated cardiomyopathy): Alcohol, Beriberi, Coxsackievirus, Cocaine, Chagas, Daunorubicin, Doxorubicin. *(GuruPrep p.187, Cardiology)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

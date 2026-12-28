@@ -518,13 +518,13 @@ cssclasses:
 
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
+- [[Repro/Study Material/Conditions/Comparator/Reproductive Cancers|Cancer Condition Comparator]]
 - [[Scrotal and Testicular Conditions|Scrotal and Testicular Conditions Comparator]]
-- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Study Material/Organisms|Organism Review]]
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
 - [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
 > [!tip]- Clinical pattern supplement (External: FA Cases)
@@ -534,6 +534,6 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro/Study Material/Mnemonics|Mnemonics]].
 
 - **Gleason glandular** (Prostate cancer): Gleason grade based on gland architecture. *(First Aid p.694, Reproductive)*

@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Microbiology%20-%20Drug%20Comparator.markdown) · [Drug Index](Microbiology%20Drug%20Index.markdown) · [Gram-Positive Infections](../Conditions/Comparator/Gram-Positive%20Bacterial%20Infections%20and%20Toxin-Mediated%20Syndromes.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [Gram-Positive Infections](../Conditions/Comparator/Gram-Positive%20Bacterial%20Infections%20and%20Toxin-Mediated%20Syndromes.markdown)
 
 ## Beta-Lactam Families, Spectrum Evolution & Suicide Inhibitors (`MB3`, `MB5`)
 

@@ -4,7 +4,7 @@
 <sub>Heme-Onc · _Unit 4 - Neoplasia, Oncology and Chemotherapy_ · 🎯 high priority</sub>
 
 
-[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Neoplasia & Inherited Syndromes Comparator](../Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown) · [Heme-Onc Drug Comparator](../Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown) · [Comprehensive Study Guide](../Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown)
+[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Neoplasia & Inherited Syndromes Comparator](../Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown) · [Heme-Onc Drug Comparator](../Drugs/Drug%20Comparator.markdown) · [Comprehensive Study Guide](../Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 
 > [!TIP]
 > **💡 Core reasoning chain (`H13`, `H16`–`H19`, `H24`–`H25`)**

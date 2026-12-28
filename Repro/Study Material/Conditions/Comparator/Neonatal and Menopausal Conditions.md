@@ -10,7 +10,7 @@ cssclasses:
 
 # Neonatal and Menopausal Conditions
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 
 > [!info] How to use this note
 > Compare the newborn and menopausal conditions taught in R7 and R4 by the physiology that fails at the two ends of the reproductive years
@@ -281,9 +281,9 @@ flowchart TD
 
 ## Related
 
-- [[Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators hub]]
 - [[Repro/Other/Study Material/Concepts/Fetal to Neonatal Circulatory Transition|Fetal to Neonatal Circulatory Transition]]
 - [[Repro/Other/Study Material/Concepts/Neonatal Bilirubin Metabolism|Neonatal Bilirubin Metabolism]]
 - [[Repro/Other/Study Material/Concepts/Estrogen Loss Consequences After Menopause|Estrogen Loss Consequences After Menopause]]
-- [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] for the menopause and bone drugs
+- [[Repro/Study Material/Drugs/Drug Comparator|Drug Comparator]] for the menopause and bone drugs
 - [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]

@@ -10,7 +10,7 @@ cssclasses:
 
 # From Autoantibody Profile and Target Organ to Autoimmune Mechanism and Therapy
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Autoimmune Diseases and Immunologic Skin Disorders|Autoimmune & Skin Disorders]] · [[Immunology/Study Material/Drugs/Biologics, Monoclonal Antibodies, and Checkpoint Immunotherapy|Biologics & Checkpoints]] · [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Autoimmune Diseases and Immunologic Skin Disorders|Autoimmune & Skin Disorders]] · [[Immunology/Study Material/Drugs/Biologics, Monoclonal Antibodies, and Checkpoint Immunotherapy|Biologics & Checkpoints]] · [[Immunology/Lecture/Lecture Index|Lecture Index]]
 
 ## Tolerance Gate Breakdown → Diagnostic Cascade (`IM12`, `IM15`, `IM21`, `IM22`)
 

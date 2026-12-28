@@ -457,7 +457,7 @@ tamponade, advanced HF**. See [[Pulse Pressure]].
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Output and Venous Return MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Output and Venous Return MOC]]
 - **Next:** [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|C4-2 - Cardiac Output and Venous Return - Factors Affecting Cardiac Output]]
 - Previous block: [[Cardiovascular/Study Material/Integration/Cardiac Tracings - Electrical Pressure Volume and Bedside|Cardiac Cycle MOC]] — this part recaps
   [[Cardiovascular/Lecture/C3 Events of the Cardiac Cycle - Detailed Notes|C3-2 - Events of the Cardiac Cycle - Pressure-Volume Loop]]
@@ -1017,7 +1017,7 @@ with **catecholamines, dobutamine, milrinone, digoxin**; ↓ with **loss of func
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Output and Venous Return MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Output and Venous Return MOC]]
 - **Previous:** [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|C4-1 - Cardiac Output and Venous Return - Basic Concepts and Measurements]]
 - **Next:** [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|C4-3 - Cardiac Output and Venous Return - Vascular and Cardiac Function Curves]]
 - Study guide: [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|Cardiac Output and Venous Return Lesson Notes and Study Guide]]
@@ -1600,7 +1600,7 @@ Its table of the three interventions, with clinical examples the lecture does no
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Output and Venous Return MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Output and Venous Return MOC]]
 - **Previous:** [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|C4-2 - Cardiac Output and Venous Return - Factors Affecting Cardiac Output]]
 - **Next:** [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|C4-4 - Cardiac Output and Venous Return - Integrated Examples]]
 - Study guide: [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|Cardiac Output and Venous Return Lesson Notes and Study Guide]]
@@ -1975,7 +1975,7 @@ order to ↓wall stress"* — [[Myocardial Compensation|concentric hypertrophy]]
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Output and Venous Return MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Output and Venous Return MOC]]
 - **Previous:** [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|C4-3 - Cardiac Output and Venous Return - Vascular and Cardiac Function Curves]]
 - Study guide: [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes|Cardiac Output and Venous Return Lesson Notes and Study Guide]]
 - Practice: Cardiac Output and Venous Return Practice Questions
@@ -2006,4 +2006,4 @@ order to ↓wall stress"* — [[Myocardial Compensation|concentric hypertrophy]]
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -251,9 +251,9 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Scrotal and Testicular Conditions](Scrotal%20and%20Testicular%20Conditions.markdown)
 - [Urinary Incontinence Types Mechanism and Treatment](../../../Other/Study%20Material/Concepts/Urinary%20Incontinence%20Types%20Mechanism%20and%20Treatment.markdown)
 - [Urinary Tract Infection Types and Management](../../../Other/Study%20Material/Concepts/Urinary%20Tract%20Infection%20Types%20and%20Management.markdown)
-- [Drug Comparator](../../Drugs/Repro%20-%20Drug%20Comparator.markdown)
+- [Drug Comparator](../../Drugs/Drug%20Comparator.markdown)
 - [Clinical Topic](../../../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)

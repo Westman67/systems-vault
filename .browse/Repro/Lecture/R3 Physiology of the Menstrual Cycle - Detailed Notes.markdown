@@ -478,5 +478,5 @@ flowchart TD
 - [Physiology Topic](../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown)
 - [Clinical Topic](../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)

@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Neuro-Psych%20-%20Drug%20Comparator.markdown) · [NP2.33 Opioids](../../Lecture/NP2.33%20Opioid%20Pharmacology%20and%20Analgesics%20-%20Detailed%20Notes.markdown) · [NP1.4 Anesthetics](../../Lecture/NP1.4%20Receptor%20Theory%2C%20Neurotransmitters%2C%20Reticular%20Formation%2C%20and%20Anesthetics%20-%20Detailed%20Notes.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [NP2.33 Opioids](../../Lecture/NP2.33%20Opioid%20Pharmacology%20and%20Analgesics%20-%20Detailed%20Notes.markdown) · [NP1.4 Anesthetics](../../Lecture/NP1.4%20Receptor%20Theory%2C%20Neurotransmitters%2C%20Reticular%20Formation%2C%20and%20Anesthetics%20-%20Detailed%20Notes.markdown)
 
 > [!TIP]
 > **💡 Core pharmacologic rules (`NP1.4`, `NP2.25`, `NP2.33`)**

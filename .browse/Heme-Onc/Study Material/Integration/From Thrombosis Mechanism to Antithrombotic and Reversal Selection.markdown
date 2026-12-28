@@ -4,7 +4,7 @@
 <sub>Heme-Onc · _Unit 2 - Hemostasis, Thrombosis and Transfusion_ · 🎯 high priority</sub>
 
 
-[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Hemostasis & Thrombophilia Comparator](../Conditions/Comparator/Hemostasis%2C%20Coagulopathies%2C%20and%20Thrombophilia.markdown) · [Heme-Onc Drug Comparator](../Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown) · [Cardio Antithrombotic Integration](../../../Cardiovascular/Study%20Material/Integration/Antithrombotic%20Therapy%20-%20Clot%20Biology%20to%20Drug%20Target%20and%20Reversal.markdown)
+[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Hemostasis & Thrombophilia Comparator](../Conditions/Comparator/Hemostasis%2C%20Coagulopathies%2C%20and%20Thrombophilia.markdown) · [Heme-Onc Drug Comparator](../Drugs/Drug%20Comparator.markdown) · [Cardio Antithrombotic Integration](../../../Cardiovascular/Study%20Material/Integration/Antithrombotic%20Therapy%20-%20Clot%20Biology%20to%20Drug%20Target%20and%20Reversal.markdown)
 
 > [!TIP]
 > **💡 Core reasoning chain (`H7`, `H10`, `H12` ↔ Cardio Bridge)**
@@ -59,4 +59,4 @@ flowchart LR
 ## Related Lectures & Notes
 
 - [H7 Coagulation Cascades](../../Lecture/H7%20Coagulation%20Cascades%20-%20Detailed%20Notes.markdown) · [H10 Thrombophilia](../../Lecture/H10%20Thrombosis%20and%20Thrombophilia%20-%20Detailed%20Notes.markdown) · [H12 Anticoagulants & Antiplatelets](../../Lecture/H12%20Anticoagulants%2C%20Thrombolytics%20and%20Antiplatelet%20Drugs%20-%20Detailed%20Notes.markdown)
-- [Cardio Drug Comparator](../../../Cardiovascular/Study%20Material/Drugs/Cardiovascular%20-%20Drug%20Comparator.markdown) · [Antiplatelet Drugs](../../../Cardiovascular/Study%20Material/Drugs/Antiplatelet%20Drugs.markdown) · [Heparins & HIT](../../../Cardiovascular/Study%20Material/Drugs/Heparins%20and%20Heparin-Induced%20Thrombocytopenia.markdown) · [Warfarin](../../../Cardiovascular/Study%20Material/Drugs/Warfarin.markdown) · [Direct Oral Anticoagulants](../../../Cardiovascular/Study%20Material/Drugs/Direct%20Oral%20Anticoagulants.markdown) · [Fibrinolytics](../../../Cardiovascular/Study%20Material/Drugs/Fibrinolysis%20and%20Thrombolytic%20Drugs.markdown)
+- [Cardio Drug Comparator](../../../Cardiovascular/Study%20Material/Drugs/Drug%20Comparator.markdown) · [Antiplatelet Drugs](../../../Cardiovascular/Study%20Material/Drugs/Antiplatelet%20Drugs.markdown) · [Heparins & HIT](../../../Cardiovascular/Study%20Material/Drugs/Heparins%20and%20Heparin-Induced%20Thrombocytopenia.markdown) · [Warfarin](../../../Cardiovascular/Study%20Material/Drugs/Warfarin.markdown) · [Direct Oral Anticoagulants](../../../Cardiovascular/Study%20Material/Drugs/Direct%20Oral%20Anticoagulants.markdown) · [Fibrinolytics](../../../Cardiovascular/Study%20Material/Drugs/Fibrinolysis%20and%20Thrombolytic%20Drugs.markdown)

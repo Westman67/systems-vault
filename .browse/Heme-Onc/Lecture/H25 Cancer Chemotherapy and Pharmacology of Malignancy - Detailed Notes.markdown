@@ -122,6 +122,6 @@ Actively transported into hypermetabolic tumor cells; **all are prodrugs EXCEPT 
 
 ## Navigation
 
-- [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
-- [Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown) · [Heme-Onc - Drug Comparator](../Study%20Material/Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown)
+- [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Drug Comparator](../Study%20Material/Drugs/Drug%20Comparator.markdown)
 - Related: [H13 Principles of Neoplasia I](H13%20Principles%20of%20Neoplasia%20I%20-%20Detailed%20Notes.markdown) · [H17 Principles of Neoplasia II](H17%20Principles%20of%20Neoplasia%20II%20-%20Detailed%20Notes.markdown) · [H19 Introduction to Radiation Oncology](H19%20Introduction%20to%20Radiation%20Oncology%20-%20Detailed%20Notes.markdown) · [H20 Leukemias and Lymphomas](H20%20Leukemias%20and%20Lymphomas%20-%20Detailed%20Notes.markdown) · [H26 Hematology and Oncology NBME Review and Neoplasia TBL](H26%20Hematology%20and%20Oncology%20NBME%20Review%20and%20Neoplasia%20TBL%20-%20Detailed%20Notes.markdown)

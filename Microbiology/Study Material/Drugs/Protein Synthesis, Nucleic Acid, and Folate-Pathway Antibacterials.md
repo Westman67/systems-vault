@@ -10,7 +10,7 @@ cssclasses:
 
 # Protein Synthesis, Nucleic Acid, and Folate-Pathway Antibacterials
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Gram-Negative Enteric, Respiratory, and Non-Fermenter Infections|Gram-Negative & Atypical Infections]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Gram-Negative Enteric, Respiratory, and Non-Fermenter Infections|Gram-Negative & Atypical Infections]]
 
 ## `30S` & `50S` Ribosomal Protein Synthesis Inhibitors (`MB4`, `MB5`)
 

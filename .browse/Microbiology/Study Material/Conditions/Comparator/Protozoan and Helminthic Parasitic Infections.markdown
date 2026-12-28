@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../../Microbiology%20Hub.markdown) · [Condition Comparators](Microbiology%20-%20Condition%20Comparators.markdown) · [Antiparasitic Pharmacology](../../Drugs/Antiparasitic%20Agents%20for%20Protozoa%20and%20Helminths.markdown) · [Parasitology Integration](../../Integration/From%20Stool%2C%20Blood%20Smear%2C%20or%20Tissue%20Cyst%20to%20Protozoan%20and%20Helminth%20Diagnosis.markdown)
+[Microbiology Hub](../../../Microbiology%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Antiparasitic Pharmacology](../../Drugs/Antiparasitic%20Agents%20for%20Protozoa%20and%20Helminths.markdown) · [Parasitology Integration](../../Integration/From%20Stool%2C%20Blood%20Smear%2C%20or%20Tissue%20Cyst%20to%20Protozoan%20and%20Helminth%20Diagnosis.markdown)
 
 ## Protozoan Infections Comparator (`MB23`)
 

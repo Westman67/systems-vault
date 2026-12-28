@@ -10,7 +10,7 @@ cssclasses:
 
 # Skin and Breast Development
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 
 > [!info] How to use this note
 > Compare the pigment, keratin, hair, and mammary conditions taught in the R8 integumentary chapter by the embryologic cell or structure involved
@@ -308,8 +308,8 @@ flowchart TD
 
 ## Related
 
-- [[Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators hub]]
 - [[Neonatal and Menopausal Conditions|Neonatal and Menopausal Conditions]] for thyroid autoimmunity
-- [[Repro - Reproductive Cancers|Cancer]] for breast carcinoma
+- [[Repro/Study Material/Conditions/Comparator/Reproductive Cancers|Cancer]] for breast carcinoma
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
 - [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]

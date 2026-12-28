@@ -10,7 +10,7 @@ cssclasses:
 
 # Antimetabolites and Cell-Cycle S-Phase Chemotherapy
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy]]
 
 > [!summary] Class principle (`S-Phase` cell-cycle specific)
 > Antimetabolites mimic endogenous folates, pyrimidines, or purines to halt DNA/RNA synthesis selectively during **`S` phase**, causing prominent **myelosuppression and mucositis** (`H25`).
@@ -32,4 +32,4 @@ cssclasses:
 
 ## Navigation
 
-[[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]]
+[[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]]

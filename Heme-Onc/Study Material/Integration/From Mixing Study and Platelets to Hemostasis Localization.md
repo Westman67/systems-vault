@@ -11,7 +11,7 @@ cssclasses:
 
 # From Mixing Study and Platelets to Hemostasis Localization
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Hemostasis, Coagulopathies, and Thrombophilia|Hemostasis & Thrombophilia Comparator]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Hemostasis, Coagulopathies, and Thrombophilia|Hemostasis & Thrombophilia Comparator]] · [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 
 > [!summary] Core diagnostic chain (`H7`–`H9`, `H26`)
 > Combine **bleeding phenotype** (`mucocutaneous` vs. `deep tissue`), **`Platelets + PT + aPTT`**, **`50:50` mixing study**, and **schistocyte smear** to distinguish platelet adhesion/aggregation defects, microangiopathic destruction (`TTP/HUS/DIC`), isolated factor deficiencies, and circulating inhibitors.

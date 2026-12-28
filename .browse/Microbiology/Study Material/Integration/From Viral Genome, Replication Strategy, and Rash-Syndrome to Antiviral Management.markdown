@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [DNA Viruses & TORCHeS](../Conditions/Comparator/DNA%20Viruses%2C%20Herpesviruses%2C%20and%20Congenital%20Viral%20Syndromes.markdown) · [RNA Viruses, Hepatitis & HIV](../Conditions/Comparator/RNA%20Viruses%2C%20Hepatitis%2C%20HIV-AIDS%2C%20and%20Viral%20Zoonoses.markdown) · [Lecture Index](../../Lecture/Microbiology%20-%20Lecture%20Index.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [DNA Viruses & TORCHeS](../Conditions/Comparator/DNA%20Viruses%2C%20Herpesviruses%2C%20and%20Congenital%20Viral%20Syndromes.markdown) · [RNA Viruses, Hepatitis & HIV](../Conditions/Comparator/RNA%20Viruses%2C%20Hepatitis%2C%20HIV-AIDS%2C%20and%20Viral%20Zoonoses.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Viral Classification Laws & Exceptions (`MB26`–`MB34`)
 

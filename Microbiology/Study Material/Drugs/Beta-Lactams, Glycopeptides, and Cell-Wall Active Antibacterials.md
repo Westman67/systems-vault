@@ -10,7 +10,7 @@ cssclasses:
 
 # Beta-Lactams, Glycopeptides, and Cell-Wall Active Antibacterials
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Gram-Positive Bacterial Infections and Toxin-Mediated Syndromes|Gram-Positive Infections]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Gram-Positive Bacterial Infections and Toxin-Mediated Syndromes|Gram-Positive Infections]]
 
 ## Beta-Lactam Families, Spectrum Evolution & Suicide Inhibitors (`MB3`, `MB5`)
 

@@ -121,7 +121,7 @@ The innate immune system pre-exists at entry portals to eradicate or contain ~90
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology/Study Material/Mnemonics|Mnemonics]].
 
 - **Hot T-bone stEAK** (Cytokines): IL-1 fever, IL-2 T cells, IL-3 bone marrow, IL-4 IgE, IL-5 IgA, IL-6 acute phase. *(First Aid p.127, Immunology)*
 - **Interfere** (Interferons): Inhibit viral replication. *(First Aid p.128, Immunology)*
@@ -129,10 +129,10 @@ The innate immune system pre-exists at entry portals to eradicate or contain ~90
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]
-- [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
-- [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+- [[Immunology/Lecture/Lecture Index|Lecture Index]]
+- [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Immunology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Immunology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 
 ## Lecture visuals
 

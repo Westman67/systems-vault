@@ -82,10 +82,10 @@
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)
-- [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
-- [Heme-Onc - Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Hemostasis, Coagulopathies, and Thrombophilia](../Study%20Material/Conditions/Comparator/Hemostasis%2C%20Coagulopathies%2C%20and%20Thrombophilia.markdown)
-- [Heme-Onc - Drug Comparator](../Study%20Material/Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown)
+- [Drug Comparator](../Study%20Material/Drugs/Drug%20Comparator.markdown)
 - [H9 — Secondary Hemostasis Disorders](H9%20Secondary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown)
 - [H12 — Anticoagulants, Thrombolytics and Antiplatelet Drugs](H12%20Anticoagulants%2C%20Thrombolytics%20and%20Antiplatelet%20Drugs%20-%20Detailed%20Notes.markdown)
 - [Heparins and Heparin-Induced Thrombocytopenia](../../Cardiovascular/Study%20Material/Drugs/Heparins%20and%20Heparin-Induced%20Thrombocytopenia.markdown)

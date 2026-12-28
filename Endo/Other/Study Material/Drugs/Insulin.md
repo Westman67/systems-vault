@@ -75,7 +75,7 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Drug Comparator|Endo - Drug Comparator]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 - [[Endo Drug Index|Endo Drug Index]]
 - [[Endo - Pharmacology|Pharmacology Topic]]

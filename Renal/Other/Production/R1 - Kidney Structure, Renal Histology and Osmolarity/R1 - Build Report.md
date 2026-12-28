@@ -16,7 +16,7 @@ R1 notes are complete. Picture Quiz is not generated or approved.
 - [[Renal - Running Study Guide|Running Study Guide]]
 - [[Renal Topics Index|Two running Topics]]
 - [[Renal Concept Index|Three Concepts]]
-- [[Renal/Renal Hub|Renal Hub]] and [[Renal - Lecture Index|Renal - Lecture Index]] updated
+- [[Renal/Renal Hub|Renal Hub]] and [[Renal/Lecture/Lecture Index|Lecture Index]] updated
 
 The detailed note contains five captioned library images. Source originals remain external and unchanged. No new lecture deck or assembled PDF was created.
 

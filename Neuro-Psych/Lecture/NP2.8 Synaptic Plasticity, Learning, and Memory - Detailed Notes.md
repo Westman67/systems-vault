@@ -106,9 +106,9 @@ In the **Morris water maze**, wild-type mice rapidly learn a submerged platform'
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Neuro-Psych/Lecture/NP2.6 Neurodegenerative Diseases and Proteinopathies II - Detailed Notes|NP2.6 — Neurodegenerative Diseases and Proteinopathies II]]
 - [[Neuro-Psych/Lecture/NP2.10 Parkinson Disease and Huntington Disease - Detailed Notes|NP2.10 — Parkinson Disease and Huntington Disease]]
 - [[Neuro-Psych/Lecture/NP2.11 Parkinson and Neurodegenerative Pharmacology - Detailed Notes|NP2.11 — Parkinson and Neurodegenerative Pharmacology]]

@@ -598,7 +598,7 @@ in its **Immunology** chapter, not Cardiovascular), varicose veins/venous diseas
 
 ## Related
 
-- Module: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pathology - Completed|Cardiovascular Pathology MOC]]
+- Module: [[Cardiovascular/Study Material/Topics/Pathology|Cardiovascular Pathology MOC]]
 - Previous: [[Cardiovascular/Lecture/C12 Cardiovascular Pathology 1 - Heart Failure, Atherosclerosis and MI - Detailed Notes|C12-3 - Cardiovascular Pathology - Myocardial Infarction Pathology and Complications]]
 - Concepts: [[Vasculitis]] · [[Atherosclerosis]] · [[Vulnerable Plaque]] · [[Aortic Dissection]] ·
   [[Aneurysm]] · [[Syphilitic Aortitis]] · [[Hypertension]] · [[Cardiovascular/Lecture/C14 Vascular Pathology - Detailed Notes|Diseases of the Veins]] ·
@@ -613,11 +613,11 @@ in its **Immunology** chapter, not Cardiovascular), varicose veins/venous diseas
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **A copy cat named Willis** (Atherosclerosis): Abdominal aorta, Coronary, Popliteal, Carotid, circle of Willis (classic relative distribution). *(First Aid p.326, Cardiovascular)*
 - **A ascending;** **B below** (Aortic dissection): Stanford A involves ascending aorta; B excludes ascending aorta. *(First Aid p.328, Cardiovascular)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

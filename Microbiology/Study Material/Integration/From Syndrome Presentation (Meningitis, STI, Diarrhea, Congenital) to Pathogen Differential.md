@@ -10,7 +10,7 @@ cssclasses:
 
 # From Syndrome Presentation (Meningitis, STI, Diarrhea, Congenital) to Pathogen Differential
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Microbiology - Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Microbiology - Conditions Quick HY Review|Quick HY Review]] · [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Microbiology/Lecture/Lecture Index|Lecture Index]]
 
 ## High-Yield Four-Syndrome Board Triage (`MB25`, `MB30`, `MB33`, `MB38`)
 

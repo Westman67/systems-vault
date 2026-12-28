@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Condition Comparators](../Conditions/Comparator/Microbiology%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Conditions/Microbiology%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Lecture Index](../../Lecture/Microbiology%20-%20Lecture%20Index.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Condition Comparators](../Conditions/Comparator/Condition%20Comparators.markdown) · [Quick HY Review](../Conditions/Conditions%20Quick%20HY%20Review.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## High-Yield Four-Syndrome Board Triage (`MB25`, `MB30`, `MB33`, `MB38`)
 

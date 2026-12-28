@@ -22,7 +22,7 @@ import sys
 from urllib.parse import quote
 
 EXCLUDE_PARTS = ("/Production/", "/Templates/", "/Agent Instructions/", "/Bases/")
-EXCLUDE_FILES = ("CLAUDE.md", "AGENTS.md", "README.md", "SOURCES.md")
+EXCLUDE_FILES = ("CLAUDE.md", "AGENTS.md", "README.md", "SOURCES.md", "START HERE - Obsidian and AI Guide.md")
 # Hidden folder: Obsidian and the vault validators skip dot-directories, so the generated copy
 # never creates duplicate basenames. GitHub still renders it.
 OUT_NAME = ".browse"
@@ -120,12 +120,15 @@ class Index:
             return self.notes[k]
         base = os.path.basename(k)
         c = self.by_name.get(base)
-        if c:
-            # prefer the candidate whose path ends with the requested path
-            for rel in c:
-                if rel[:-3].lower().endswith(k):
-                    return rel
+        if not c:
+            return None
+        # prefer a unique candidate whose path ends with the requested suffix path
+        suffix_matches = [rel for rel in c if rel[:-3].lower().endswith("/" + k) or rel[:-3].lower() == k]
+        if len(suffix_matches) == 1:
+            return suffix_matches[0]
+        if len(c) == 1:
             return c[0]
+        # Reject ambiguous bare or partial targets instead of silently linking to the wrong system
         return None
 
     def image(self, target):
@@ -328,13 +331,13 @@ SYSTEMS = [
     ("Heme-Onc", "🩸"), ("Neuro-Psych", "🧠"), ("Immunology", "🛡️"), ("Microbiology", "🦠"),
 ]
 ENTRY = [
-    ("Hub", "{s} Hub"),
-    ("Comprehensive Study Guide", "{s} - Comprehensive Study Guide"),
-    ("Lectures in One Minute", "{s} - Lectures in One Minute"),
-    ("Emphasized Exam Content", "{s} - Emphasized Exam Content"),
-    ("Lecture Index", "{s} - Lecture Index"),
-    ("Condition Comparators", "{s} - Condition Comparators"),
-    ("Drug Comparator", "{s} - Drug Comparator"),
+    ("Hub", "{s}/{s} Hub"),
+    ("Comprehensive Study Guide", "{s}/Study Material/Study Guide/Comprehensive Study Guide"),
+    ("Lectures in One Minute", "{s}/Study Material/Study Guide/Lectures in One Minute"),
+    ("Emphasized Exam Content", "{s}/Study Material/Study Guide/Emphasized Exam Content"),
+    ("Lecture Index", "{s}/Lecture/Lecture Index"),
+    ("Condition Comparators", "{s}/Study Material/Conditions/Comparator/Condition Comparators"),
+    ("Drug Comparator", "{s}/Study Material/Drugs/Drug Comparator"),
 ]
 
 
@@ -350,9 +353,7 @@ def write_index(idx, out):
     for name, icon in SYSTEMS:
         cells = []
         for label, pat in ENTRY[:5]:
-            n = idx.note(f"{name}/{name} Hub" if label == "Hub" else pat.format(s=name))
-            if not n:
-                n = idx.note(pat.format(s=name))
+            n = idx.note(pat.format(s=name))
             cells.append(f"[{label}]({quote(docs_rel(n), safe='/-._~')})" if n else "—")
         lines.append(f"| {icon} **{name}** | " + " | ".join(cells) + " |")
     lines += ["", "> [!NOTE]", "> Wikilinks, callouts and images were converted for GitHub. The original Obsidian notes (with live Bases and full styling) are the source of truth.", ""]

@@ -105,7 +105,7 @@ Lyme disease is the #1 reported arthropod-borne illness in the US, concentrated 
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Little Twirling Bacteria** (Spirochetes): Leptospira, Treponema, Borrelia. *(First Aid p.165, Microbiology)*
 - **Secondary systemic** (Syphilis): Systemic manifestations in secondary disease. *(First Aid p.166, Microbiology)*
@@ -116,10 +116,10 @@ Lyme disease is the #1 reported arthropod-borne illness in the US, concentrated 
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)
-- [Lecture Index](Microbiology%20-%20Lecture%20Index.markdown)
-- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
-- [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Emphasized Exam Content](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 
 ## Lecture visuals
 

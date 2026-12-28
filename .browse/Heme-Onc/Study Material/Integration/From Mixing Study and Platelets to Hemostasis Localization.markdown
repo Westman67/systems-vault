@@ -4,7 +4,7 @@
 <sub>Heme-Onc · _Unit 2 - Hemostasis, Thrombosis and Transfusion_ · 🎯 high priority</sub>
 
 
-[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Hemostasis & Thrombophilia Comparator](../Conditions/Comparator/Hemostasis%2C%20Coagulopathies%2C%20and%20Thrombophilia.markdown) · [Comprehensive Study Guide](../Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown)
+[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Hemostasis & Thrombophilia Comparator](../Conditions/Comparator/Hemostasis%2C%20Coagulopathies%2C%20and%20Thrombophilia.markdown) · [Comprehensive Study Guide](../Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 
 > [!TIP]
 > **💡 Core diagnostic chain (`H7`–`H9`, `H26`)**

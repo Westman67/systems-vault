@@ -10,7 +10,7 @@ cssclasses:
 
 # Anemias and Bone Marrow Failure Syndromes
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Integration/From MCV and Reticulocytes to Anemia Mechanism and Therapy|Anemia Integration]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Integration/From MCV and Reticulocytes to Anemia Mechanism and Therapy|Anemia Integration]]
 
 > [!info] How to use this note
 > - Organizes anemia first by **MCV** (`<80`, `80–100`, `>100 fL`) and **corrected reticulocyte / RI response** (`RI >2%` adequate hemolysis/bleed vs. `<2%` hypoproliferative), then separates microcytic, hemolytic, megaloblastic, and marrow-failure syndromes (`H2`–`H6`, `H11`, `H15`)

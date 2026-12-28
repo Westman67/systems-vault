@@ -10,7 +10,7 @@ cssclasses:
 
 # From HLA Mismatch and Rejection Timeline to Transplant Immunosuppression
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Transplant Rejection and Graft-Versus-Host Syndromes|Transplant Rejection & GVHD]] · [[Immunology/Study Material/Drugs/Immunosuppressants, Calcineurin Inhibitors, and Transplant Pharmacology|Transplant Pharmacology]] · [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Transplant Rejection and Graft-Versus-Host Syndromes|Transplant Rejection & GVHD]] · [[Immunology/Study Material/Drugs/Immunosuppressants, Calcineurin Inhibitors, and Transplant Pharmacology|Transplant Pharmacology]] · [[Immunology/Lecture/Lecture Index|Lecture Index]]
 
 ## Pre-Transplant Matching to Post-Transplant Triage (`IM11`, `IM23`, `IM24`)
 

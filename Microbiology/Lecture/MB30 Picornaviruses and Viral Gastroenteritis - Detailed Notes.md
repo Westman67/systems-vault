@@ -106,7 +106,7 @@ Reoviridae (isolated by Albert Sabin in 1959) possess a double-layered naked ico
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology/Study Material/Mnemonics|Mnemonics]].
 
 - **Right Out The Anus** (Rotavirus): Fecal-oral spread/diarrhea. *(First Aid p.186, Microbiology)*
 - **PERCH** (Picornaviruses): Polio, Echo, Rhino, Coxsackie, HAV. *(First Aid p.185, Microbiology)*
@@ -114,7 +114,7 @@ Reoviridae (isolated by Albert Sabin in 1959) possess a double-layered naked ico
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]
-- [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+- [[Microbiology/Lecture/Lecture Index|Lecture Index]]
+- [[Microbiology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Microbiology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Microbiology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]

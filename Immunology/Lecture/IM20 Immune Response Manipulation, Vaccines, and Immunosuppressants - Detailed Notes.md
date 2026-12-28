@@ -105,14 +105,14 @@ In older DTP formulations, killed whole *Bordetella pertussis* naturally functio
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology - Mnemonics]] and [[Microbiology - Mnemonics]].
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology/Study Material/Mnemonics|Mnemonics]] and [[Microbiology/Study Material/Mnemonics|Microbiology — Mnemonics]].
 
 - **RIP Always** (Killed/inactivated vaccines): Rabies, Influenza (injected), Polio (Salk), Hepatitis A. *(FA Cases Micro p.127)*
 
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]
-- [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
-- [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+- [[Immunology/Lecture/Lecture Index|Lecture Index]]
+- [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Immunology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Immunology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]

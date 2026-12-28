@@ -805,7 +805,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Diagnostics Topic](../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
@@ -815,13 +815,13 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - [Hypercalcemia Mechanisms](../Other/Study%20Material/Concepts/Hypercalcemia%20Mechanisms.markdown)
 - [Hypocalcemia Causes and Management](../Other/Study%20Material/Concepts/Hypocalcemia%20Causes%20and%20Management.markdown)
 - [Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism](../Other/Study%20Material/Concepts/Familial%20Hypocalciuric%20Hypercalcemia%20Versus%20Primary%20Hyperparathyroidism.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Calcium and Bone Disorders Comparator](../Study%20Material/Conditions/Comparator/Calcium%20and%20Bone%20Disorders.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [EX.7 Calcium and Phosphate Metabolism](EX%20RXBricks/EX.7%20Calcium%20and%20Phosphate%20Metabolism%20-%20Detailed%20Notes.markdown)
 - [EX.9 MEN Syndromes and Neuroendocrine Tumors](EX%20RXBricks/EX.9%20Multiple%20Endocrine%20Neoplasia%20Syndromes%20and%20Neuroendocrine%20Tumors%20-%20Detailed%20Notes.markdown)
 - [E9 Physiologist and Clinician Mini-Case Study Review](E9%20Physiologist%20and%20Clinician%20Mini-Case%20Study%20Review%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 > [!TIP]
@@ -834,7 +834,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Stones, thrones, bones, groans, psychiatric overtones** (Hypercalcemia): Renal stones, polyuria, bone pain, GI symptoms, neuropsychiatric changes. *(First Aid p.370, Endocrine)*
 - **Bones, stones, groans, moans** (Hypercalcemia): Bone discomfort, kidney stones, abdominal complaints, neuropsychiatric symptoms. *(GuruPrep p.262, Endocrinology)*

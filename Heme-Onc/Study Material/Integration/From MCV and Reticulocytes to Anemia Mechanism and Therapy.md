@@ -11,7 +11,7 @@ cssclasses:
 
 # From MCV and Reticulocytes to Anemia Mechanism and Therapy
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Anemias and Bone Marrow Failure Syndromes|Anemias & BMF Comparator]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Anemias and Bone Marrow Failure Syndromes|Anemias & BMF Comparator]] · [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 
 > [!summary] Core diagnostic chain (`H2`–`H6`, `H11`, `H15`)
 > Never memorize anemia lists in isolation: determine **`MCV`** (kinetic/morphologic bucket) and **corrected `Reticulocyte Index`** (marrow output), verify the peripheral smear + rectal/GI bleeding check (`H11`), confirm iron/B12/hemolysis/marrow chemistry, and match treatment to the exact pathophysiologic block.

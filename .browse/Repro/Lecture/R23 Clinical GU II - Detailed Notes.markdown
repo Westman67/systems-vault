@@ -401,10 +401,10 @@
 
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Conditions Index](../Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown)
-- [Organism Review](../Other/Study%20Material/Organisms/Repro%20-%20Organisms%20Mentioned.markdown)
+- [Organism Review](../Study%20Material/Organisms.markdown)
 - [Clinical Topic](../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
 - [R22 Clinical GU I](R22%20Clinical%20GU%20I%20-%20Detailed%20Notes.markdown)
 - [R15 GU Pathology I](R15%20GU%20Pathology%20I%20-%20Detailed%20Notes.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)

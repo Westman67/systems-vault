@@ -111,7 +111,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 ## Related
 
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P9|Running Study Guide — P9]]
-- [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
-- [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
-- [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
+- [[Pulmonary/Study Material/Study Guide/Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
+- [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]
+- [[Pulmonary/Study Material/Study Guide/Emphasized Exam Content|Cumulative Emphasized Exam Content]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]

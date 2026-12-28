@@ -338,6 +338,6 @@ $$\text{Corrected calcium (mg/dL)}=\text{measured total calcium (mg/dL)}+0.8\,[4
 - [E16 calcium lecture](E16%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH%20-%20Detailed%20Notes.markdown)
 - [E19 bone-drug lecture](E19%20Medical%20Treatment%20of%20Metabolic%20Bone%20Disease%20-%20Detailed%20Notes.markdown)
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Calcium and Bone Disorders Comparator](../Study%20Material/Conditions/Comparator/Calcium%20and%20Bone%20Disorders.markdown)
 - [Osteoporosis Diagnosis and Treatment Thresholds](../Other/Study%20Material/Concepts/Osteoporosis%20Diagnosis%20and%20Treatment%20Thresholds.markdown)

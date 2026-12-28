@@ -10,7 +10,7 @@ cssclasses:
 
 # Glomerular Diseases — Nephritic vs Nephrotic
 
-[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy|From Nephritic Urine to Glomerular Biopsy]] · [[Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis|From Nephrotic Protein Loss to Renal Vein Thrombosis]]
+[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy|From Nephritic Urine to Glomerular Biopsy]] · [[Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis|From Nephrotic Protein Loss to Renal Vein Thrombosis]]
 
 > [!info] How to use this note
 > - It puts the glomerular conditions taught in Renal pathology and clinical cases side by side by clinical pattern, serology, light microscopy (LM), immunofluorescence (IF), and electron microscopy (EM)

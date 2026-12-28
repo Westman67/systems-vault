@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Repro%20-%20Hormone%20Comparator.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -275,7 +275,7 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Complete Versus Partial Hydatidiform Mole](../../../Other/Study%20Material/Concepts/Complete%20Versus%20Partial%20Hydatidiform%20Mole.markdown)
 - [hCG Rescue and the Luteal-Placental Shift](../../../Other/Study%20Material/Concepts/hCG%20Rescue%20and%20the%20Luteal-Placental%20Shift.markdown)
 - [Urogenital Malformations](Urogenital%20Malformations.markdown) for the septate uterus

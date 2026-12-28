@@ -10,7 +10,7 @@ cssclasses:
 
 # CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Brain Mass Imaging and Age to CNS Tumor Pathology and Management|Brain Tumor Integration]] · [[Neuro-Psych/Study Material/Integration/From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care|Stroke & Neurocritical Integration]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Brain Mass Imaging and Age to CNS Tumor Pathology and Management|Brain Tumor Integration]] · [[Neuro-Psych/Study Material/Integration/From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care|Stroke & Neurocritical Integration]]
 
 > [!info] How to use this note
 > - Contrasts **CSF meningitis patterns & encephalitis triggers**, **central vs. peripheral demyelination** (`MS, NMO, ADEM, PML, CPM`), **congenital CNS malformations** (`neural tube defects, Chiari I/II, Dandy-Walker`), **adult vs. pediatric brain tumors** (`histology + MRI`), and **herniation / ICP / brain-death neurocritical care** (`NP1.3`, `NP1.7`, `NP2.30`, `NP2.31`, `NP2.32`).

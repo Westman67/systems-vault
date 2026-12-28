@@ -244,7 +244,7 @@ Complete source disposition: C41 Visual Coverage Map.
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - [C25-1 - Antihypertensive Drugs 1 - Foundations Diuretics and RAAS](C25%20Antihypertensive%20Drugs%201%20-%20Foundations%2C%20Diuretics%20and%20RAAS%20-%20Detailed%20Notes.markdown)
 - [C26-1 - Antihypertensive Drugs 2 - Combination Therapy and Safety](C26%20Antihypertensive%20Drugs%202%20-%20Combination%20Therapy%20and%20Safety%20-%20Detailed%20Notes.markdown)
 - [C35-1 - Practical Management of Hypertension](C35%20Practical%20Management%20of%20Hypertension%20-%20Detailed%20Notes.markdown)
@@ -258,4 +258,4 @@ Complete source disposition: C41 Visual Coverage Map.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

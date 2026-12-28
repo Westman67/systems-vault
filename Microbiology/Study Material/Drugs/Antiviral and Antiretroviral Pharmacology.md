@@ -10,7 +10,7 @@ cssclasses:
 
 # Antiviral and Antiretroviral Pharmacology
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/RNA Viruses, Hepatitis, HIV-AIDS, and Viral Zoonoses|RNA Viruses, Hepatitis & HIV]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/RNA Viruses, Hepatitis, HIV-AIDS, and Viral Zoonoses|RNA Viruses, Hepatitis & HIV]]
 
 ## Non-HIV Antiviral Classes (`Herpes, Influenza, RSV, HCV`, `MB28`, `MB31`, `MB35`, `MB37`)
 

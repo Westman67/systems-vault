@@ -135,17 +135,17 @@ The A-a gradient separates low inspired oxygen or extrapulmonary hypoventilation
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Study Material/Organisms|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P17|Running Study Guide — P17]]
 - Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P17|Physiology — P17]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P17|Pathology — P17]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P17|Diagnostics — P17]]
 - Concepts: [[How type II pneumocytes repair alveolar injury|How type II pneumocytes repair alveolar injury]] · [[How radiographic patterns localize pulmonary pathology|How radiographic patterns localize pulmonary pathology]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
-- [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
-- [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
-- [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
+- [[Pulmonary/Study Material/Study Guide/Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
+- [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]
+- [[Pulmonary/Study Material/Study Guide/Emphasized Exam Content|Cumulative Emphasized Exam Content]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
-- Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]]
+- Completed Topics: [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]]
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P17 Introduction to Respiratory Pathophysiology|Running Study Guide P17]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P17 Introduction to Respiratory Pathophysiology|Physiology]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P17 Introduction to Respiratory Pathophysiology|Pathology]]

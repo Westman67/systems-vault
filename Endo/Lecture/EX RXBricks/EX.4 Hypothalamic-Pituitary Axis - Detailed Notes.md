@@ -122,10 +122,10 @@ cssclasses:
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]], [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]], and [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones]]
 - [[Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]]
 - [[Endo/Lecture/E0 Scholar Rx Bricks Scope|Scholar Rx Bricks Scope]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

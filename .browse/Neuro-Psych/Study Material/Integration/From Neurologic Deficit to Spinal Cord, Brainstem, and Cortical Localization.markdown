@@ -4,7 +4,7 @@
 <sub>Neuro-Psych · _Exam 1 Unit 1 - Neuroanatomy, Tracts, PNS, and Neurodevelopment_ · 🎯 high priority</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Localization Comparator](../Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [Comprehensive Study Guide](../Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Localization Comparator](../Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [Comprehensive Study Guide](../Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 
 > [!TIP]
 > **💡 Core reasoning chain (`NP1.1`, `NP1.2`, `NP1.5`, `NP1.6`, `NP2.7`, `NP2.29`)**

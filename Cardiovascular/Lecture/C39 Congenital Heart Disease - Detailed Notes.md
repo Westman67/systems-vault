@@ -593,7 +593,7 @@ Complete professor visual sequence: C39 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - [[Congenital Cardiac Shunts]] · [[Fetal Circulation]] · [[Cardiovascular/Study Material/Conditions/Comparator/Congenital Heart Disease and Fetal-to-Neonatal Shunts|Cyanosis and the Hyperoxia Test]]
 - [[Ventricular Septal Defect]] · [[Atrial Septal Defect]] · [[Patent Ductus Arteriosus]]
 - [[Cardiovascular/Lecture/C39 Congenital Heart Disease - Detailed Notes|Atrioventricular Canal Defect]] · [[Coarctation of the Aorta]] · [[Tetralogy of Fallot]]
@@ -607,7 +607,7 @@ Complete professor visual sequence: C39 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **Endomethacin ends;** **E1/E2 keep open** (Ductus arteriosus): Indomethacin can close PDA; prostaglandins maintain patency. *(First Aid p.308, Cardiovascular)*
 - **PROV** (Tetralogy of Fallot): Pulmonary stenosis, RVH, Overriding aorta, VSD. *(First Aid p.323, Cardiovascular)*
@@ -617,4 +617,4 @@ Complete professor visual sequence: C39 Visual Coverage Map.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

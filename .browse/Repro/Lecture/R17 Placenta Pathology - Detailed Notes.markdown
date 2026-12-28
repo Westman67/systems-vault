@@ -425,14 +425,14 @@
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Conditions Index](../Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown)
 - [Gestational Trophoblastic Disease and Early Pregnancy Condition Comparator](../Study%20Material/Conditions/Comparator/Gestational%20Trophoblastic%20Disease%20and%20Early%20Pregnancy.markdown)
-- [Cancer Condition Comparator](../Study%20Material/Conditions/Comparator/Repro%20-%20Reproductive%20Cancers.markdown)
-- [Organism Review](../Other/Study%20Material/Organisms/Repro%20-%20Organisms%20Mentioned.markdown)
+- [Cancer Condition Comparator](../Study%20Material/Conditions/Comparator/Reproductive%20Cancers.markdown)
+- [Organism Review](../Study%20Material/Organisms.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Repro%20-%20Pathology.markdown)
 - [Complete Versus Partial Hydatidiform Mole](../Other/Study%20Material/Concepts/Complete%20Versus%20Partial%20Hydatidiform%20Mole.markdown)
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
 - [R11 GU Gyn Anatomy Physiology Through Imaging](R11%20GU%20Gyn%20Anatomy%20Physiology%20Through%20Imaging%20-%20Detailed%20Notes.markdown)
 - [R12 Gyn Pathology II](R12%20Gyn%20Pathology%20II%20-%20Detailed%20Notes.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
 
 > [!TIP]
@@ -444,6 +444,6 @@
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Cannonball metastases** (Choriocarcinoma): Hematogenous lung nodules. *(First Aid p.682, Reproductive)*

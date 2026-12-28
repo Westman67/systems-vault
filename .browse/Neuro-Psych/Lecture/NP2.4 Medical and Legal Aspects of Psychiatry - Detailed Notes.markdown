@@ -100,7 +100,7 @@ A physician-patient relationship begins upon examination and treatment—and **c
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Related Lectures: [NP2.18 — Suicide Risk Assessment and Prevention](NP2.18%20Suicide%20Risk%20Assessment%20and%20Prevention%20-%20Detailed%20Notes.markdown) · [NP2.19 — Violence Assessment and Behavioral Emergencies](NP2.19%20Violence%20Assessment%20and%20Behavioral%20Emergencies%20-%20Detailed%20Notes.markdown)
 - Comparators & Integration: [Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies](../Study%20Material/Conditions/Comparator/Psychotic%20Disorders%2C%20Functional%20Neurologic%20Disorders%2C%20and%20Psychiatric%20Emergencies.markdown) · [From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology](../Study%20Material/Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown)

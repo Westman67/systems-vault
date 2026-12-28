@@ -137,10 +137,10 @@ In the heavy-chain constant locus 3′ to VDJ, **Cμ and Cδ** lie closest and a
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]
-- [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
-- [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+- [[Immunology/Lecture/Lecture Index|Lecture Index]]
+- [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Immunology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Immunology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 
 ## Lecture visuals
 

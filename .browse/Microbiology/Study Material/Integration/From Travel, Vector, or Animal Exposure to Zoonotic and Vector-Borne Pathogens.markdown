@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Spirochetes, Zoonoses & Vector-Borne](../Conditions/Comparator/Mycobacteria%2C%20Spirochetes%2C%20Zoonoses%2C%20Vector-Borne%2C%20and%20Atypical%20Bacteria.markdown) · [Lecture Index](../../Lecture/Microbiology%20-%20Lecture%20Index.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Spirochetes, Zoonoses & Vector-Borne](../Conditions/Comparator/Mycobacteria%2C%20Spirochetes%2C%20Zoonoses%2C%20Vector-Borne%2C%20and%20Atypical%20Bacteria.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Vector & Animal Reservoir Master Map (`MB15`, `MB16`, `MB23`, `MB34`, `MB38`)
 

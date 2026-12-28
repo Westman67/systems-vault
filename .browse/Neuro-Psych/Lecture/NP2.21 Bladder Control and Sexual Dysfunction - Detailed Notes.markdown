@@ -66,9 +66,9 @@ Because patients rarely volunteer sexual complaints despite major quality-of-lif
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes](../Study%20Material/Conditions/Comparator/Auditory%2C%20Vestibular%2C%20Neuro-Ophthalmology%2C%20and%20Autonomic-Bladder%20Syndromes.markdown)
 - [Neurodegenerative, Headache, and Sleep Pharmacotherapy](../Study%20Material/Drugs/Neurodegenerative%2C%20Headache%2C%20and%20Sleep%20Pharmacotherapy.markdown)
 

@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Protozoa & Helminths](../Conditions/Comparator/Protozoan%20and%20Helminthic%20Parasitic%20Infections.markdown) · [Antiparasitic Pharmacology](../Drugs/Antiparasitic%20Agents%20for%20Protozoa%20and%20Helminths.markdown) · [Lecture Index](../../Lecture/Microbiology%20-%20Lecture%20Index.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Protozoa & Helminths](../Conditions/Comparator/Protozoan%20and%20Helminthic%20Parasitic%20Infections.markdown) · [Antiparasitic Pharmacology](../Drugs/Antiparasitic%20Agents%20for%20Protozoa%20and%20Helminths.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Diagnostic Specimen → Organism → Definitive Drug (`MB23`, `MB24`)
 

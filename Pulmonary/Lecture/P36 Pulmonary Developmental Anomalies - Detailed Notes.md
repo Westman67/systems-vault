@@ -440,7 +440,7 @@ Causes include post-surgical or post-traumatic malunion, congenital premature fu
 - [[How pulmonary AVMs cause hypoxemia and neurologic complications|Pulmonary AVM physiology]]
 - [[How anatomy and imaging localize congenital causes of neonatal respiratory distress|Congenital neonatal distress integration]]
 - [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33 — Upper Airway Pathology]]
-- [[Pulmonary - Lecture Index|Pulmonary - Lecture Index]]
+- [[Pulmonary/Lecture/Lecture Index|Lecture Index]]
 
 > [!tip]- Clinical pattern supplement (External: FA Cases)
 > Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
@@ -449,6 +449,6 @@ Causes include post-surgical or post-traumatic malunion, congenital premature fu
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Pulmonary - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Pulmonary/Study Material/Mnemonics|Mnemonics]].
 
 - **Every Pulmonologist Can See Alveoli** (Lung development): Embryonic, Pseudoglandular, Canalicular, Saccular, Alveolar. *(First Aid p.700, Respiratory)*

@@ -10,7 +10,7 @@ cssclasses:
 
 # Urinary Tract Infection and Incontinence
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 
 > [!info] How to use this note
 > Compare the UTI types, the incontinence types, and the hematuria and priapism emergencies taught in R22 to R24 by what fails and how it is treated
@@ -255,9 +255,9 @@ flowchart TD
 
 ## Related
 
-- [[Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators hub]]
 - [[Scrotal and Testicular Conditions|Scrotal and Testicular Conditions]]
 - [[Repro/Other/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]]
 - [[Repro/Other/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]]
-- [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
+- [[Repro/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]

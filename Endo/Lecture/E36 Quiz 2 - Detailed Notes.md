@@ -709,5 +709,5 @@ The two Step labels are source emphasis cues. The recap does not give a separate
 
 ## Related
 
-- [[Endo - Quiz 2 Study Map|Endo - Quiz 2 Study Map]] · [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]] · [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Study Material/Study Guide/Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]] · [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection|Thyroid function tests and treatment]] · [[Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup|Hypercalcemia workup]] · [[Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy|Fuel switching and energy homeostasis]]

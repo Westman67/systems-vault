@@ -282,4 +282,4 @@ cssclasses:
 - [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 - [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]]
 - [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]
-- [[Renal - Lecture Index|Renal Lecture Index]]
+- [[Renal/Lecture/Lecture Index|Renal Lecture Index]]

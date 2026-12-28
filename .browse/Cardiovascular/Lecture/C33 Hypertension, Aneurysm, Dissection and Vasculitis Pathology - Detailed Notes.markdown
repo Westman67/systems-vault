@@ -257,7 +257,7 @@ Complete professor visual sequence: C33 Visual Coverage Map.
 
 ## Related
 
-- [Cardiovascular Pathology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown)
+- [Cardiovascular Pathology MOC](../Study%20Material/Topics/Pathology.markdown)
 - [C14-1 - Cardiovascular Pathology - Vascular Pathology](C14%20Vascular%20Pathology%20-%20Detailed%20Notes.markdown)
 - Concepts: [Hypertension](../Study%20Material/Concepts/Hypertension.markdown) · [Aneurysm](../Study%20Material/Concepts/Aneurysm.markdown) · [Aortic Dissection](../Study%20Material/Concepts/Aortic%20Dissection.markdown) · [Vasculitis](../Study%20Material/Concepts/Vasculitis.markdown) · [Infective Endocarditis](../Study%20Material/Conditions/Comparator/Valvular%20Heart%20Disease%20-%20Stenosis%2C%20Regurgitation%2C%20and%20Endocarditis.markdown) · [Law of Laplace](../Study%20Material/Concepts/Law%20of%20Laplace.markdown)
 
@@ -277,11 +277,11 @@ Complete professor visual sequence: C33 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Ouchy Osler;** **Roth retina** (Endocarditis): Painful nodules; retinal hemorrhages. *(First Aid p.339, Cardiovascular)*
 - **A ascending;** **B below** (Aortic dissection): Stanford A involves ascending aorta; B excludes ascending aorta. *(First Aid p.328, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

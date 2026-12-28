@@ -10,7 +10,7 @@ cssclasses:
 
 # Acute-Chronic Inflammation, Repair, and Physical-Radiation Injury
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Immunology - Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Immunology - Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Integration/From Tissue Injury to Acute Inflammation, Chronic Granuloma, and Wound Healing|Inflammation & Repair Integration]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Integration/From Tissue Injury to Acute Inflammation, Chronic Granuloma, and Wound Healing|Inflammation & Repair Integration]]
 
 ## Acute vs. Chronic Inflammation & Morphologic Patterns (`IM6`, `IM7`, `IM8`)
 

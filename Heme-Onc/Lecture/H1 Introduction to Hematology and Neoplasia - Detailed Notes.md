@@ -68,6 +68,6 @@ These sessions are mandatory pass/fail requirements (not numerically graded asid
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]
-- [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Heme-Onc - Lectures in One Minute]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Heme-Onc - Comprehensive Study Guide]]
+- [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]
+- [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

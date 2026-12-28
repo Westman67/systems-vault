@@ -44,7 +44,7 @@
 
 ## Related
 
-- [Endo - Drug Comparator](../../../Study%20Material/Drugs/Endo%20-%20Drug%20Comparator.markdown)
-- [Endo - Hormone Comparator](../../../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+- [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown)
+- [Hormone Comparator](../../../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Endo Drug Index](Endo%20Drug%20Index.markdown)
 - [Pharmacology Topic](../Topics/Endo%20-%20Pharmacology.markdown)

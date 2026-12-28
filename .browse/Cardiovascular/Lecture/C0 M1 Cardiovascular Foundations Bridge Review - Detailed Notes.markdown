@@ -628,8 +628,8 @@ Answer aloud before opening the callout.
 ## Related
 
 - [M1 Cardio Review MOC](../Cardiovascular%20Hub.markdown)
-- [Cardiovascular Comprehensive High-Yield Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Cardiovascular C1-C38 Exam Blueprint](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Emphasized%20Exam%20Content.markdown)
+- [Cardiovascular Comprehensive High-Yield Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular C1-C38 Exam Blueprint](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
 - [Cardiovascular Syllabus Learning Objective Coverage Audit](../Cardiovascular%20Hub.markdown)
 
 ---
@@ -639,4 +639,4 @@ Answer aloud before opening the callout.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

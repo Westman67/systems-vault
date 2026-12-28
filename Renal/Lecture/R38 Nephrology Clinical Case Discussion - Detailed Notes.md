@@ -232,4 +232,4 @@ cssclasses:
 
 - [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]]
 - [[Renal/Other/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury|From Hypoperfusion to Acute Tubular Injury]] · [[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] · [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md|Acid-Base and Potassium Reasoning]]
-- [[Renal/Other/Study Material/Drugs/Furosemide|Furosemide]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Other/Study Material/Drugs/Furosemide|Furosemide]] · [[Renal/Lecture/Lecture Index|Lecture Index]]

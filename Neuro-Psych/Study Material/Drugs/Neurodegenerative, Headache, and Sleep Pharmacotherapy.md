@@ -10,7 +10,7 @@ cssclasses:
 
 # Neurodegenerative, Headache, and Sleep Pharmacotherapy
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neurodegenerative Disorders, Dementias, and Movement Disorders|Dementia Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders|Headache & Sleep Comparator]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neurodegenerative Disorders, Dementias, and Movement Disorders|Dementia Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders|Headache & Sleep Comparator]]
 
 > [!summary] Core pharmacologic rules (`NP2.5`–`NP2.6`, `NP2.11`, `NP2.20`, `NP2.24`, `NP2.26`)
 > - **Alzheimer Disease:** Mild–moderate → **CNS `AChE` inhibitors (`donepezil, rivastigmine, galantamine`)**; Moderate–severe → add **`memantine`** (`NMDA` channel blocker preventing glutamate excitotoxicity); early amyloid disease-modifying → **`lecanemab`** (`monitor ARIA edema/microhemorrhage!`).

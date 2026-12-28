@@ -1159,14 +1159,14 @@ cssclasses:
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Clinical|Clinical Topic]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Adrenal Disorders|Condition Comparator, Adrenal Disorders]]
 - [[E24 Physiology of the Adrenal Glands - Detailed Notes|E24 Physiology of the Adrenal Glands]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 > [!tip]- Clinical pattern supplement (External: FA Cases)
@@ -1176,7 +1176,7 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **Rule of 10s** (Pheochromocytoma): Historical approximate figures for malignant, bilateral, extra-adrenal, calcified, childhood tumors; outdated estimates. *(First Aid p.376, Endocrine)*
 - **5 Ps** (Pheochromocytoma): Pressure, Pain/headache, Perspiration, Palpitations, Pallor. *(First Aid p.376, Endocrine)*

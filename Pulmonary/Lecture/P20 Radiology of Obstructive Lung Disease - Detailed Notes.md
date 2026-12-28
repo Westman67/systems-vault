@@ -130,14 +130,14 @@ A child with choking followed by unilateral hyperinflation needs evaluation for 
   *Source cue:* These are terms you don't need to know; even reticular, nodular, and reticulonodular are probably above your pay grade at this point. (Transcript page 7)
 
 ## Related
-- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Study Material/Organisms|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P20|Running Study Guide — P20]]
 - Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P20|Diagnostics — P20]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P20|Pathology — P20]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P20|Clinical — P20]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P20|Physiology — P20]]
 - Concepts: [[How inspiratory and expiratory imaging reveals air trapping|How inspiratory and expiratory imaging reveals air trapping]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|How pathology separates asthma emphysema chronic bronchitis and bronchiectasis]] · [[How radiographic patterns localize pulmonary pathology|How radiographic patterns localize pulmonary pathology]]
 - Integration: [[How pathology explains obstructive pulmonary function patterns|How pathology explains obstructive pulmonary function patterns]]
-- [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
-- [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
-- [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
+- [[Pulmonary/Study Material/Study Guide/Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
+- [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]
+- [[Pulmonary/Study Material/Study Guide/Emphasized Exam Content|Cumulative Emphasized Exam Content]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
-- Completed Topics: [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]] · [[Pulmonary - Physiology - Completed|Physiology — Completed]]
+- Completed Topics: [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Physiology|Physiology]]

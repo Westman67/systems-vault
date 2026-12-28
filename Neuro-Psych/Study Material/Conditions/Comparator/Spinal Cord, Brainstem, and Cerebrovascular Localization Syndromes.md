@@ -10,7 +10,7 @@ cssclasses:
 
 # Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization|Localization Integration]] · [[Neuro-Psych/Study Material/Integration/From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care|Stroke & ICH Integration]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization|Localization Integration]] · [[Neuro-Psych/Study Material/Integration/From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care|Stroke & ICH Integration]]
 
 > [!info] How to use this note
 > - Contrasts **UMN vs. LMN** findings, **spinal cord tract decussations** (`DCML`, `STT`, `CST`), **spinal cord syndromes**, **adult & pediatric PNS/neuromuscular disorders**, **Brainstem Rule of 4**, **cortical localization/aphasias**, **ischemic stroke territories (`MCA/ACA/PCA/Basilar/Lacunar`)**, and **intracranial hemorrhages** (`NP1.1`, `NP1.2`, `NP1.5`, `NP1.6`, `NP1.8`, `NP2.7`, `NP2.29`).

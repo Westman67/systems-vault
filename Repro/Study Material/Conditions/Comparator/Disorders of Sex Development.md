@@ -10,7 +10,7 @@ cssclasses:
 
 # Disorders of Sex Development
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 
 > [!info] How to use this note
 > Compare the disorders of sex development and the sex chromosome disorders taught in R2, R5, R8, and R11 by where the sex differentiation pathway breaks
@@ -293,8 +293,8 @@ flowchart TD
 
 ## Related
 
-- [[Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators hub]]
 - [[Repro/Other/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]]
 - [[Repro/Other/Study Material/Concepts/Alternative Androgen Pathway and CAH|Alternative Androgen Pathway and CAH]]
-- [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] for the steroid pathway
+- [[Repro/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] for the steroid pathway
 - [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]

@@ -10,7 +10,7 @@ cssclasses:
 
 # From Stool, Blood Smear, or Tissue Cyst to Protozoan and Helminth Diagnosis
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Protozoan and Helminthic Parasitic Infections|Protozoa & Helminths]] · [[Microbiology/Study Material/Drugs/Antiparasitic Agents for Protozoa and Helminths|Antiparasitic Pharmacology]] · [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Protozoan and Helminthic Parasitic Infections|Protozoa & Helminths]] · [[Microbiology/Study Material/Drugs/Antiparasitic Agents for Protozoa and Helminths|Antiparasitic Pharmacology]] · [[Microbiology/Lecture/Lecture Index|Lecture Index]]
 
 ## Diagnostic Specimen → Organism → Definitive Drug (`MB23`, `MB24`)
 

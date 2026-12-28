@@ -75,9 +75,9 @@ Each **~90-minute cycle** (3–6/night) comprises ~80 min NREM followed by ~10 m
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [Pulmonary P21 — Overview of Sleep Disorders](../../Pulmonary/Lecture/P21%20Overview%20of%20Sleep%20Disorders%20-%20Detailed%20Notes.markdown)
 - [Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders](../Study%20Material/Conditions/Comparator/Epilepsy%2C%20Headaches%2C%20Neuralgias%2C%20Pain%2C%20and%20Sleep%20Disorders.markdown)
 - [Neurodegenerative, Headache, and Sleep Pharmacotherapy](../Study%20Material/Drugs/Neurodegenerative%2C%20Headache%2C%20and%20Sleep%20Pharmacotherapy.markdown)

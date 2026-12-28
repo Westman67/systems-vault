@@ -133,17 +133,17 @@ The A-a gradient separates low inspired oxygen or extrapulmonary hypoventilation
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [Pulmonary Organisms Mentioned](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- Organisms: [Pulmonary Organisms Mentioned](../Study%20Material/Organisms.markdown)
 
 - [Running Study Guide — P17](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p17)
 - Topic contributions: [Physiology — P17](../Other/Study%20Material/Topics/Pulmonary%20-%20Physiology.markdown#p17) · [Pathology — P17](../Other/Study%20Material/Topics/Pulmonary%20-%20Pathology.markdown#p17) · [Diagnostics — P17](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown#p17)
 - Concepts: [How type II pneumocytes repair alveolar injury](../Study%20Material/Concepts/How%20type%20II%20pneumocytes%20repair%20alveolar%20injury.markdown) · [How radiographic patterns localize pulmonary pathology](../Study%20Material/Concepts/How%20radiographic%20patterns%20localize%20pulmonary%20pathology.markdown)
 - Integration: [How structure, surfactant, resistance, and mechanics keep alveoli ventilated](../Study%20Material/Integration/How%20structure%2C%20surfactant%2C%20resistance%2C%20and%20mechanics%20keep%20alveoli%20ventilated.markdown)
-- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Pulmonary Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
-- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Pulmonary%20-%20Emphasized%20Exam%20Content.markdown)
+- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Pulmonary Lecture Index](Lecture%20Index.markdown)
+- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
 - [Cumulative Not Required](../Other/Study%20Material/Topics/Pulmonary%20-%20Not%20Required.markdown)
-- Completed Topics: [Physiology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Physiology%20-%20Completed.markdown) · [Pathology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Pathology%20-%20Completed.markdown) · [Diagnostics — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Diagnostics%20-%20Completed.markdown)
+- Completed Topics: [Physiology](../Study%20Material/Topics/Physiology.markdown) · [Pathology](../Study%20Material/Topics/Pathology.markdown) · [Diagnostics](../Study%20Material/Topics/Diagnostics.markdown)
 - [Running Study Guide P17](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p17-introduction-to-respiratory-pathophysiology)
 - [Physiology](../Other/Study%20Material/Topics/Pulmonary%20-%20Physiology.markdown#p17-introduction-to-respiratory-pathophysiology)
 - [Pathology](../Other/Study%20Material/Topics/Pulmonary%20-%20Pathology.markdown#p17-introduction-to-respiratory-pathophysiology)

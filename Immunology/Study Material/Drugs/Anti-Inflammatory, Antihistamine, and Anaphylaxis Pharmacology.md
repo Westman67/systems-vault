@@ -10,7 +10,7 @@ cssclasses:
 
 # Anti-Inflammatory, Antihistamine, and Anaphylaxis Pharmacology
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Drugs/Immunology - Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Immunology Drug Index|Drug Index]] · [[Immunology/Study Material/Conditions/Comparator/Hypersensitivity Reactions and Drug Allergies|Hypersensitivity & Drug Allergies]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Drug Index|Drug Index]] · [[Immunology/Study Material/Conditions/Comparator/Hypersensitivity Reactions and Drug Allergies|Hypersensitivity & Drug Allergies]]
 
 ![[Immunology/Other/Media/Arachidonic-Acid-Pathways.webp|720]]
 

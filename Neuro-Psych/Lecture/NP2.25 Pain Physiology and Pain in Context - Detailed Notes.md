@@ -81,9 +81,9 @@ Every comprehensive evaluation integrates Katz's **5-Domain Interview**: (1) **P
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Neuro-Psych/Lecture/NP2.24 Trigeminal and Occipital Neuralgia - Detailed Notes|NP2.24 — Trigeminal and Occipital Neuralgia]]
 - [[Neuro-Psych/Lecture/NP2.33 Opioid Pharmacology and Analgesics - Detailed Notes|NP2.33 — Opioid Pharmacology and Analgesics]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders|Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders]]

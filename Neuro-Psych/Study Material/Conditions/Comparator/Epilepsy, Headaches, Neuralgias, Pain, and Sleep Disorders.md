@@ -10,7 +10,7 @@ cssclasses:
 
 # Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Seizure Semiology and EEG Pattern to Age-Specific ASM Selection|Epilepsy Integration]] · [[Neuro-Psych/Study Material/Drugs/Antiseizure Medications and Status Epilepticus Pharmacology|ASM Pharmacology]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Seizure Semiology and EEG Pattern to Age-Specific ASM Selection|Epilepsy Integration]] · [[Neuro-Psych/Study Material/Drugs/Antiseizure Medications and Status Epilepticus Pharmacology|ASM Pharmacology]]
 
 > [!info] How to use this note
 > - Contrasts **focal vs. generalized seizures & status epilepticus**, **pediatric epilepsy syndromes**, **primary vs. secondary headaches (`SNOOP`)**, **trigeminal vs. occipital neuralgia**, **pain/CRPS physiology**, and **normal sleep architecture & sleep disorders (`narcolepsy, RBD, OSA/CSA`)** (`NP2.12`–`NP2.14`, `NP2.20`, `NP2.24`–`NP2.26`).

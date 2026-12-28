@@ -124,16 +124,16 @@ Obstructive and restrictive patterns provide a first framework, while vascular, 
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Study Material/Organisms|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P14|Running Study Guide — P14]]
 - Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P14|Pathology — P14]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P14|Diagnostics — P14]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P14|Clinical — P14]]
 - Concepts: [[How radiographic patterns localize pulmonary pathology|How radiographic patterns localize pulmonary pathology]]
-- [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
-- [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
-- [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
+- [[Pulmonary/Study Material/Study Guide/Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
+- [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]
+- [[Pulmonary/Study Material/Study Guide/Emphasized Exam Content|Cumulative Emphasized Exam Content]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
-- Completed Topics: [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]
+- Completed Topics: [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P14 Introduction to Pulmonary Pathophysiology|Running Study Guide P14]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P14 Introduction to Pulmonary Pathophysiology|Pathology]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P14 Introduction to Pulmonary Pathophysiology|Diagnostics]]

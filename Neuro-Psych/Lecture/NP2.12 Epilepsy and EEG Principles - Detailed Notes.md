@@ -111,9 +111,9 @@ Status epilepticus (SE) carries 50,000–100,000 US episodes/year (6× higher in
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Neuro-Psych/Lecture/NP2.13 Antiseizure Medications - Detailed Notes|NP2.13 — Antiseizure Medications]]
 - [[Neuro-Psych/Lecture/NP2.14 Pediatric Epilepsy Syndromes - Detailed Notes|NP2.14 — Pediatric Epilepsy Syndromes]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders|Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders]]

@@ -101,14 +101,14 @@ In older DTP formulations, killed whole *Bordetella pertussis* naturally functio
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Immunology - Mnemonics](../Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown) and [Microbiology - Mnemonics](../../Microbiology/Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown) and [Microbiology — Mnemonics](../../Microbiology/Study%20Material/Mnemonics.markdown).
 
 - **RIP Always** (Killed/inactivated vaccines): Rabies, Influenza (injected), Polio (Salk), Hepatitis A. *(FA Cases Micro p.127)*
 
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)
-- [Lecture Index](Immunology%20-%20Lecture%20Index.markdown)
-- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Emphasized Exam Content](../Study%20Material/Study%20Guide/Immunology%20-%20Emphasized%20Exam%20Content.markdown)
-- [Lectures in One Minute](../Study%20Material/Study%20Guide/Immunology%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Emphasized Exam Content](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)

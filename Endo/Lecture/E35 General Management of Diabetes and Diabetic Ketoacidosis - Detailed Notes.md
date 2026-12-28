@@ -676,6 +676,6 @@ flowchart TD
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **FORM FITTING** (Metformin): Typically weight-neutral or modest weight loss; remember GI effects and possible B12 deficiency. *(GuruPrep p.269, Endocrinology)*

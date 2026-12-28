@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Neuro-Psych%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Neuro-Psych%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Special Senses Integration](../../Integration/From%20Vertigo%2C%20Hearing%20Loss%2C%20or%20Diplopia%20to%20Peripheral%20vs%20Central%20Localization.markdown)
+[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Special Senses Integration](../../Integration/From%20Vertigo%2C%20Hearing%20Loss%2C%20or%20Diplopia%20to%20Peripheral%20vs%20Central%20Localization.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

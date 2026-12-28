@@ -485,5 +485,5 @@ flowchart TD
 - [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
 - [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

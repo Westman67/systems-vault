@@ -490,4 +490,4 @@ $$\mathrm{mEq/L}=\mathrm{mmol/L}\times |\mathrm{valence}|$$
 
 - [Glomerular Filtration Selectivity](../Other/Study%20Material/Concepts/Glomerular%20Filtration%20Selectivity.markdown) · [Renal Histology Recognition](../Other/Study%20Material/Concepts/Renal%20Histology%20Recognition.markdown) · [Osmoles, Tonicity and Milliequivalents](../Other/Study%20Material/Concepts/Osmoles%2C%20Tonicity%20and%20Milliequivalents.markdown)
 
-- [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown) · [Renal Hub](../Renal%20Hub.markdown)
+- [Lecture Index](Lecture%20Index.markdown) · [Renal Hub](../Renal%20Hub.markdown)

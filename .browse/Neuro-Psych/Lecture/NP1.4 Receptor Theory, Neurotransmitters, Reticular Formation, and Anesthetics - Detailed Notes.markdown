@@ -164,7 +164,7 @@ Lipophilic IV agents enter the brain in seconds; single-bolus recovery stems fro
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Sibling Lectures: [NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies](NP1.3%20Neurodevelopment%2C%20Critical%20Periods%2C%20Malformations%2C%20and%20Neurosurgical%20Emergencies%20-%20Detailed%20Notes.markdown) · [NP1.5 Brainstem Syndromes, Visual-Motor Pathways, Coma, and Neuro-Ophthalmology](NP1.5%20Brainstem%20Syndromes%2C%20Visual-Motor%20Pathways%2C%20Coma%2C%20and%20Neuro-Ophthalmology%20-%20Detailed%20Notes.markdown)
 - Drugs & Pharmacology: [CNS Neurotransmitters, Receptor Pharmacology, and Toxidromes](../Study%20Material/Drugs/CNS%20Neurotransmitters%2C%20Receptor%20Pharmacology%2C%20and%20Toxidromes.markdown) · [Opioids, Non-Opioid Analgesics, and General Anesthetics](../Study%20Material/Drugs/Opioids%2C%20Non-Opioid%20Analgesics%2C%20and%20General%20Anesthetics.markdown)

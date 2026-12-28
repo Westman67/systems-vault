@@ -10,13 +10,13 @@ cssclasses:
 
 # Uterine and Ovarian Conditions
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro - Reproductive Cancers|Cancer comparator]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Conditions/Comparator/Reproductive Cancers|Cancer comparator]]
 
 > [!info] How to use this note
 > Compare the benign and precursor uterine and ovarian conditions taught in R3, R12, and R20 by the tissue involved and the hormone that drives it
 > - Start with the matrix, then read the flowchart for the group you are comparing
 > - **Solid arrows were taught in the lectures** and a dashed arrow or a *not taught* label is textbook backfill
-> - The malignant tumors have their own [[Repro - Reproductive Cancers|Cancer comparator]], and this page links to it where a benign tumor has a malignant look-alike
+> - The malignant tumors have their own [[Repro/Study Material/Conditions/Comparator/Reproductive Cancers|Cancer comparator]], and this page links to it where a benign tumor has a malignant look-alike
 > - These are source-backed course comparisons, not clinical guidance
 
 **Bold** marks high-yield points carried over from the detailed notes
@@ -396,8 +396,8 @@ flowchart TD
 
 ## Related
 
-- [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro - Reproductive Cancers|Cancer comparator]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators hub]]
+- [[Repro/Study Material/Conditions/Comparator/Reproductive Cancers|Cancer comparator]]
 - [[Menstrual and Endocrine Disorders|Menstrual and Endocrine Disorders]]
 - [[Repro/Other/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|Type 1 and Type 2 Endometrial Carcinoma]]
 - [[Repro/Other/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia|Unopposed Estrogen and Endometrial Neoplasia]]

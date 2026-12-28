@@ -445,7 +445,7 @@ the seven-device CXR challenge. Follow the lecture for these.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - Aortic disease: [[Aortic Dissection]] · [[Aneurysm]] · [[Aortic Regurgitation]]
 - Clinical reasoning: [[Vasovagal Syncope]] · [[Cardiogenic Shock]] · [[Right Heart Catheterization]]
 - Cases: [[Cardiomyopathies|Peripartum cardiomyopathy]] · [[Cardiac Amyloidosis]] ·
@@ -461,10 +461,10 @@ the seven-device CXR challenge. Follow the lecture for these.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **A ascending;** **B below** (Aortic dissection): Stanford A involves ascending aorta; B excludes ascending aorta. *(First Aid p.328, Cardiovascular)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

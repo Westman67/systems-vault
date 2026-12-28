@@ -37,17 +37,18 @@ cssclasses:
 
 ## Start here
 
-- **Active exam prep:** [[{system}/Study Material/Study Guide/{system} - Quiz 1 Study Map|{system} Quiz 1 Study Map]] · [[{system}/Study Material/Study Guide/{system} - Final Study Map|{system} Final Study Map]]
-- **Fast daily review:** [[{system}/Study Material/Study Guide/{system} - Lectures in One Minute|Lectures in One Minute]] · [[{system}/Study Material/Study Guide/{system} - Emphasized Exam Content|Emphasized Exam Content]]
-- **Side-by-side comparators:** [[{system}/Study Material/Conditions/{system} - Condition Comparators|Condition Comparators]] · [[{system}/Study Material/Conditions/{system} - Conditions Quick HY Review|Conditions Quick HY Review]] · [[{system}/Study Material/Drugs/{system} - Drug Comparator|Drug Comparator]]
-- **Live lecture index:** [[{system}/Lecture/{system} - Lecture Index|{system} Lecture Index]] · [[Other/Bases/Vault Lectures.base|Vault Lectures Base]]
+- **Active exam prep:** [[{system}/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]] · [[{system}/Study Material/Study Guide/Final Study Map|Final Study Map]]
+- **Fast daily review:** [[{system}/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[{system}/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- **Side-by-side comparators:** [[{system}/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[{system}/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[{system}/Study Material/Drugs/Drug Comparator|Drug Comparator]]
+- **Organisms & mnemonics:** [[{system}/Study Material/Organisms|Organisms]] · [[{system}/Study Material/Mnemonics|Mnemonics]]
+- **Live lecture index:** [[{system}/Lecture/Lecture Index|Lecture Index]] · [[Other/Bases/Vault Lectures.base|Vault Lectures Base]]
 
 ## Assessments
 
 | Assessment | Date | Weight | Scope / Map |
 |---|---|---:|---|
-| **Quiz 1** | TBD | TBD | [[{system}/Study Material/Study Guide/{system} - Quiz 1 Study Map\\|Quiz 1 Study Map]] |
-| **Final exam** | TBD | TBD | [[{system}/Study Material/Study Guide/{system} - Final Study Map\\|Final Study Map]] |
+| **Quiz 1** | TBD | TBD | [[{system}/Study Material/Study Guide/Quiz 1 Study Map\\|Quiz 1 Study Map]] |
+| **Final exam** | TBD | TBD | [[{system}/Study Material/Study Guide/Final Study Map\\|Final Study Map]] |
 
 ## Per-exam-unit Integration checkpoints
 
@@ -67,15 +68,17 @@ Build integration pathways **at the end of each exam unit** (never wait until fi
 """
 
     lecture_index = f"""---
-title: {system} - Lecture Index
+title: Lecture Index
 type: lecture-index
 system: {system}
 status: active
 cssclasses:
   - study-guide
+aliases:
+  - "{system} - Lecture Index"
 ---
 
-# {system} — Lecture Index
+# Lecture Index
 
 Each lecture has one canonical flat detailed note in `{system}/Lecture/` (target ≤3,500 words, bold ≤15–20%). Source files remain external and read-only.
 
@@ -90,45 +93,51 @@ Each lecture has one canonical flat detailed note in `{system}/Lecture/` (target
 """
 
     one_min = f"""---
-title: {system} - Lectures in One Minute
+title: Lectures in One Minute
 type: study-guide
 system: {system}
 status: active
 cssclasses:
   - study-guide
+aliases:
+  - "{system} - Lectures in One Minute"
 ---
 
-# {system} — Lectures in One Minute
+# Lectures in One Minute
 
 > [!info] Budget rule
 > Strictly **3–5 bullets (≤100 words) per lecture** so the entire block stays readable in ~15 minutes.
 """
 
     emphasized = f"""---
-title: {system} - Emphasized Exam Content
+title: Emphasized Exam Content
 type: study-guide
 system: {system}
 status: active
 cssclasses:
   - study-guide
+aliases:
+  - "{system} - Emphasized Exam Content"
 ---
 
-# {system} — Emphasized Exam Content
+# Emphasized Exam Content
 
 Explicit lecturer exam cues, repeated stress points, and confirmed "not tested" boundaries captured from transcripts and slide notes.
 """
 
     quiz1_map = f"""---
-title: {system} - Quiz 1 Study Map
+title: Quiz 1 Study Map
 type: study-map
 system: {system}
 status: active
 exam_unit: Quiz 1
 cssclasses:
   - study-guide
+aliases:
+  - "{system} - Quiz 1 Study Map"
 ---
 
-# {system} — Quiz 1 Study Map
+# Quiz 1 Study Map
 
 > [!info] Assessment scope
 > Date: TBD · Weight: TBD · Covers lectures tagged `exam_unit: Quiz 1`.
@@ -147,37 +156,41 @@ cssclasses:
 """
 
     final_map = f"""---
-title: {system} - Final Study Map
+title: Final Study Map
 type: study-map
 system: {system}
 status: active
 exam_unit: Final
 cssclasses:
   - study-guide
+aliases:
+  - "{system} - Final Study Map"
 ---
 
-# {system} — Final Study Map
+# Final Study Map
 
 > [!info] Assessment scope
 > Date: TBD · Weight: TBD · Cumulative — highlight late-block heavy topics here.
 
 ## High-Yield Priorities
 
-- [[{system}/Study Material/Study Guide/{system} - Emphasized Exam Content|Emphasized Exam Content]]
-- [[{system}/Study Material/Conditions/{system} - Condition Comparators|Condition Comparators]]
-- [[{system}/Study Material/Drugs/{system} - Drug Comparator|Drug Comparator]]
+- [[{system}/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[{system}/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]]
+- [[{system}/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 """
 
     drug_comp = f"""---
-title: {system} - Drug Comparator
+title: Drug Comparator
 type: comparator
 system: {system}
 status: active
 cssclasses:
   - study-guide
+aliases:
+  - "{system} - Drug Comparator"
 ---
 
-# {system} — Drug Comparator
+# Drug Comparator
 
 > [!info] Pharmacology completeness rule
 > Every lecture teaching pharmacology MUST route its drug classes here (class-level tables first; avoid near-identical per-drug clone notes).
@@ -187,36 +200,73 @@ cssclasses:
 """
 
     cond_comp = f"""---
-title: {system} - Condition Comparators
+title: Condition Comparators
 type: condition-comparator
 system: {system}
 status: active
 cssclasses:
   - study-guide
+aliases:
+  - "{system} - Condition Comparators"
 ---
 
-# {system} — Condition Comparators
+# Condition Comparators
 
 > [!info] Scope
 > Core and Comparator conditions only (incidental mentions excluded; synonyms merged to one canonical heading). Link organ-grouped comparator sheets below.
 
 ## Organ / Topic Comparator Sheets
 
-- *(Add links to `{system}/Study Material/Conditions/Comparator/{system} - <Group>.md` as lectures are processed)*
+- *(Add links to `{system}/Study Material/Conditions/Comparator/<Organ/Subtopic> Disorders.md` as lectures are processed)*
 """
 
     cond_hy = f"""---
-title: {system} - Conditions Quick HY Review
+title: Conditions Quick HY Review
 type: conditions-quick-hy
 system: {system}
 status: active
 cssclasses:
   - study-guide
+aliases:
+  - "{system} - Conditions Quick HY Review"
 ---
 
-# {system} — Conditions Quick HY Review
+# Conditions Quick HY Review
 
 High-yield 3-line discriminator cards for **Core** and **Comparator** conditions only.
+"""
+
+    organisms = f"""---
+title: Organism Review
+type: organism-index
+system: {system}
+status: active
+cssclasses:
+  - study-guide
+aliases:
+  - "{system} - Organisms Mentioned"
+  - "{system} - Organism Review"
+---
+
+# Organism Review
+
+Pathogens and clinically relevant organisms explicitly discussed in {system} lectures.
+"""
+
+    mnemonics = f"""---
+title: Mnemonics
+type: mnemonics
+system: {system}
+status: complete
+cssclasses:
+  - study-guide
+aliases:
+  - "{system} - Mnemonics"
+---
+
+# Mnemonics
+
+Source-tagged mnemonics for {system}.
 """
 
     integ_json = json.dumps(
@@ -235,15 +285,17 @@ High-yield 3-line discriminator cards for **Core** and **Comparator** conditions
 
     return {
         sdir / f"{system} Hub.md": hub,
-        sdir / "Lecture" / f"{system} - Lecture Index.md": lecture_index,
-        sm / "Study Guide" / f"{system} - Lectures in One Minute.md": one_min,
-        sm / "Study Guide" / f"{system} - Emphasized Exam Content.md": emphasized,
-        sm / "Study Guide" / f"{system} - Quiz 1 Study Map.md": quiz1_map,
+        sdir / "Lecture" / "Lecture Index.md": lecture_index,
+        sm / "Study Guide" / "Lectures in One Minute.md": one_min,
+        sm / "Study Guide" / "Emphasized Exam Content.md": emphasized,
+        sm / "Study Guide" / "Quiz 1 Study Map.md": quiz1_map,
         sm / "Study Material": None,  # unused placeholder
-        sm / "Study Guide" / f"{system} - Final Study Map.md": final_map,
-        sm / "Drugs" / f"{system} - Drug Comparator.md": drug_comp,
-        sm / "Conditions" / f"{system} - Condition Comparators.md": cond_comp,
-        sm / "Conditions" / f"{system} - Conditions Quick HY Review.md": cond_hy,
+        sm / "Study Guide" / "Final Study Map.md": final_map,
+        sm / "Drugs" / "Drug Comparator.md": drug_comp,
+        sm / "Conditions" / "Comparator" / "Condition Comparators.md": cond_comp,
+        sm / "Conditions" / "Conditions Quick HY Review.md": cond_hy,
+        sm / "Organisms.md": organisms,
+        sm / "Mnemonics.md": mnemonics,
         sdir / "Other" / "Production" / "integration-resolution.json": integ_json,
     }
 
@@ -257,10 +309,10 @@ def update_bookmarks(system: str, dry_run: bool) -> None:
         "title": f"{system} — Active Study",
         "items": [
             {"type": "file", "ctime": 1796500000001, "path": f"Systems Vault/{system}/{system} Hub.md", "title": f"{system} Hub"},
-            {"type": "file", "ctime": 1796500000002, "path": f"Systems Vault/{system}/Study Material/Study Guide/{system} - Quiz 1 Study Map.md", "title": f"{system} Quiz 1 Study Map"},
-            {"type": "file", "ctime": 1796500000003, "path": f"Systems Vault/{system}/Study Material/Study Guide/{system} - Lectures in One Minute.md", "title": "Lectures in One Minute"},
-            {"type": "file", "ctime": 1796500000004, "path": f"Systems Vault/{system}/Study Material/Conditions/{system} - Condition Comparators.md", "title": "Condition Comparators"},
-            {"type": "file", "ctime": 1796500000005, "path": f"Systems Vault/{system}/Study Material/Drugs/{system} - Drug Comparator.md", "title": "Drug Comparator"},
+            {"type": "file", "ctime": 1796500000002, "path": f"Systems Vault/{system}/Study Material/Study Guide/Quiz 1 Study Map.md", "title": f"{system} Quiz 1 Study Map"},
+            {"type": "file", "ctime": 1796500000003, "path": f"Systems Vault/{system}/Study Material/Study Guide/Lectures in One Minute.md", "title": "Lectures in One Minute"},
+            {"type": "file", "ctime": 1796500000004, "path": f"Systems Vault/{system}/Study Material/Conditions/Comparator/Condition Comparators.md", "title": "Condition Comparators"},
+            {"type": "file", "ctime": 1796500000005, "path": f"Systems Vault/{system}/Study Material/Drugs/Drug Comparator.md", "title": "Drug Comparator"},
         ],
     }
     # Keep every other bookmark; replace only a same-named group, placed after Vault Control & Bases

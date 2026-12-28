@@ -452,7 +452,7 @@ the seven-device CXR challenge. Follow the lecture for these.
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - Aortic disease: [Aortic Dissection](../Study%20Material/Concepts/Aortic%20Dissection.markdown) · [Aneurysm](../Study%20Material/Concepts/Aneurysm.markdown) · [Aortic Regurgitation](../Study%20Material/Concepts/Aortic%20Regurgitation.markdown)
 - Clinical reasoning: [Vasovagal Syncope](../Study%20Material/Concepts/Vasovagal%20Syncope.markdown) · [Cardiogenic Shock](../Study%20Material/Concepts/Cardiogenic%20Shock.markdown) · [Right Heart Catheterization](../Study%20Material/Concepts/Right%20Heart%20Catheterization.markdown)
 - Cases: [Peripartum cardiomyopathy](../Study%20Material/Concepts/Cardiomyopathies.markdown) · [Cardiac Amyloidosis](../Study%20Material/Concepts/Cardiac%20Amyloidosis.markdown) ·
@@ -468,10 +468,10 @@ the seven-device CXR challenge. Follow the lecture for these.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **A ascending;** **B below** (Aortic dissection): Stanford A involves ascending aorta; B excludes ascending aorta. *(First Aid p.328, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

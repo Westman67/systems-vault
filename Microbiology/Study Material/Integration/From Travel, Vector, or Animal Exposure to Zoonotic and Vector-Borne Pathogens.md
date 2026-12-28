@@ -10,7 +10,7 @@ cssclasses:
 
 # From Travel, Vector, or Animal Exposure to Zoonotic and Vector-Borne Pathogens
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Mycobacteria, Spirochetes, Zoonoses, Vector-Borne, and Atypical Bacteria|Spirochetes, Zoonoses & Vector-Borne]] · [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Mycobacteria, Spirochetes, Zoonoses, Vector-Borne, and Atypical Bacteria|Spirochetes, Zoonoses & Vector-Borne]] · [[Microbiology/Lecture/Lecture Index|Lecture Index]]
 
 ## Vector & Animal Reservoir Master Map (`MB15`, `MB16`, `MB23`, `MB34`, `MB38`)
 

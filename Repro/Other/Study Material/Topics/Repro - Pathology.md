@@ -182,7 +182,7 @@ cssclasses:
 
 Renal anomalies include Wilms tumor and WAGR from WT1, agenesis with Potter sequence, polycystic kidney disease as ciliopathies, duplicated and ectopic ureters, and pelvic and horseshoe kidneys. Genital anomalies include hypospadias, cryptorchidism, indirect hernia, uterine duplications, and disorders of sex development such as CAH, androgen insensitivity, 5α-reductase deficiency, Klinefelter, Swyer, and Turner syndromes. Skin and breast anomalies include pigmentary disorders, ichthyosis, polythelia, and polymastia.
 
-[[Alternative Androgen Pathway and CAH|CAH concept]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|Detailed R8 note]]
+[[Alternative Androgen Pathway and CAH|CAH concept]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|Detailed R8 note]]
 <!-- lecture:R8:end -->
 
 <!-- lecture:R9:start -->
@@ -222,7 +222,7 @@ HPV types 6 and 11 are low risk and 16 and 18 are high risk. LSIL is productive 
 
 Bladder congenital lesions are diverticula, vesicoureteral reflux, urachal remnants, and exstrophy, which can lead to infection, squamous metaplasia, and adenocarcinoma. Brunn nests and cystitis cystica et glandularis are reactive, and adenocarcinoma at the base is tied to cystitis glandularis whereas dome adenocarcinoma is urachal. Cystitis is acute with neutrophils or chronic with lymphocytes and plasma cells, and malakoplakia shows Michaelis-Gutmann bodies. Over 95% of urinary tract tumors are urothelial carcinoma, with painless hematuria, multifocality, and recurrence. The hyperplasia pathway gives low-grade papillary tumors with FGFR3 and the dysplasia pathway gives high-grade tumors with RAS, PI3-kinase, and p53 changes. Flat CIS sheds cells into urine and 20 to 80% progress, and staging at diagnosis is the most important prognostic factor. Pure squamous carcinoma is 2 to 7% and tied to schistosomiasis, and bladder adenocarcinoma needs metastasis and direct extension excluded. Penile disease includes hypospadias, epispadias, phimosis, paraphimosis, balanitis, HPV 6 and 11 condyloma, and PeIN that evolves to HPV 16 and 18 squamous carcinoma in about 10%. [R15 RLS pp. 12–49]
 
-[[Urothelial Carcinoma Grade Pathway and Invasion|Urothelial carcinoma concept]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[R15 GU Pathology I - Detailed Notes|Detailed R15 note]]
+[[Urothelial Carcinoma Grade Pathway and Invasion|Urothelial carcinoma concept]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[R15 GU Pathology I - Detailed Notes|Detailed R15 note]]
 <!-- lecture:R15:end -->
 
 <!-- lecture:R19:start -->

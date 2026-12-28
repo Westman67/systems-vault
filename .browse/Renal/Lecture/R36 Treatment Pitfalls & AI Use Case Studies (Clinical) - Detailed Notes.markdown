@@ -215,4 +215,4 @@
 - Last validation 2026-10-20
 
 ## Related
-- [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Pharmacology](../Other/Study%20Material/Topics/Renal%20-%20Pharmacology.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [ADH and aquaporins](../Other/Study%20Material/Concepts/ADH%2C%20Aquaporins%20and%20Water%20Balance.markdown) · [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Pharmacology](../Other/Study%20Material/Topics/Renal%20-%20Pharmacology.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [ADH and aquaporins](../Other/Study%20Material/Concepts/ADH%2C%20Aquaporins%20and%20Water%20Balance.markdown) · [Lecture Index](Lecture%20Index.markdown)

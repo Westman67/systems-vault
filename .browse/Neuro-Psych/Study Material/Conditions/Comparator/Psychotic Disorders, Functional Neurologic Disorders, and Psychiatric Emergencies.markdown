@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Neuro-Psych%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Neuro-Psych%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Psychiatry Integration](../../Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown) · [Antipsychotic Pharmacology](../../Drugs/Antipsychotics%2C%20EPS%2C%20NMS%2C%20and%20Movement%20Disorder%20Pharmacology.markdown)
+[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Psychiatry Integration](../../Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown) · [Antipsychotic Pharmacology](../../Drugs/Antipsychotics%2C%20EPS%2C%20NMS%2C%20and%20Movement%20Disorder%20Pharmacology.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

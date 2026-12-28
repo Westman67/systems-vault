@@ -4,7 +4,7 @@
 <sub>Endo</sub>
 
 
-[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Endo - Conditions Study Review](../Endo%20-%20Conditions%20Study%20Review.markdown) · [Endo - Hormone Comparator](../../Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -158,4 +158,4 @@ flowchart TD
 
 ## Related
 
-[Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Hypercalcemia Mechanisms](../../../Other/Study%20Material/Concepts/Hypercalcemia%20Mechanisms.markdown) · [PTH Calcitriol and Calcitonin Actions](../../../Other/Study%20Material/Concepts/PTH%20Calcitriol%20and%20Calcitonin%20Actions.markdown) · [Bone Remodeling and PTH Timing](../../../Other/Study%20Material/Concepts/Bone%20Remodeling%20and%20PTH%20Timing.markdown) · [Osteoporosis and Paget Disease Drug Therapy](../../../Other/Study%20Material/Concepts/Osteoporosis%20and%20Paget%20Disease%20Drug%20Therapy.markdown) · [Vitamin D Synthesis and Activation](../../../Other/Study%20Material/Concepts/Vitamin%20D%20Synthesis%20and%20Activation.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)
+[Condition Comparators](Condition%20Comparators.markdown) · [Hypercalcemia Mechanisms](../../../Other/Study%20Material/Concepts/Hypercalcemia%20Mechanisms.markdown) · [PTH Calcitriol and Calcitonin Actions](../../../Other/Study%20Material/Concepts/PTH%20Calcitriol%20and%20Calcitonin%20Actions.markdown) · [Bone Remodeling and PTH Timing](../../../Other/Study%20Material/Concepts/Bone%20Remodeling%20and%20PTH%20Timing.markdown) · [Osteoporosis and Paget Disease Drug Therapy](../../../Other/Study%20Material/Concepts/Osteoporosis%20and%20Paget%20Disease%20Drug%20Therapy.markdown) · [Vitamin D Synthesis and Activation](../../../Other/Study%20Material/Concepts/Vitamin%20D%20Synthesis%20and%20Activation.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)

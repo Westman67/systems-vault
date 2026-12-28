@@ -229,4 +229,4 @@
 - [Renal Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown)
 - [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown)
 - [Glomerular Biopsy Pattern Logic](../Other/Study%20Material/Concepts/Glomerular%20Biopsy%20Pattern%20Logic.markdown) · [Nephritic versus Nephrotic Presentations](../Other/Study%20Material/Concepts/Nephritic%20versus%20Nephrotic%20Presentations.markdown)
-- [Renal Organism Review](../Other/Study%20Material/Organisms/Renal%20-%20Organisms%20Mentioned.markdown) · [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Renal Organism Review](../Study%20Material/Organisms.markdown) · [Lecture Index](Lecture%20Index.markdown)

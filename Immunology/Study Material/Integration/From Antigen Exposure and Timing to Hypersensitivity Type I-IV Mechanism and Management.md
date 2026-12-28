@@ -10,7 +10,7 @@ cssclasses:
 
 # From Antigen Exposure and Timing to Hypersensitivity Type I-IV Mechanism and Management
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Hypersensitivity Reactions and Drug Allergies|Hypersensitivity & Drug Allergies]] · [[Immunology/Study Material/Drugs/Anti-Inflammatory, Antihistamine, and Anaphylaxis Pharmacology|Anti-Inflammatory & Anaphylaxis Pharmacology]] · [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Hypersensitivity Reactions and Drug Allergies|Hypersensitivity & Drug Allergies]] · [[Immunology/Study Material/Drugs/Anti-Inflammatory, Antihistamine, and Anaphylaxis Pharmacology|Anti-Inflammatory & Anaphylaxis Pharmacology]] · [[Immunology/Lecture/Lecture Index|Lecture Index]]
 
 ## Timing & Effector Decision Tree
 

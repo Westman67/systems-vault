@@ -314,7 +314,7 @@ Complete professor visual sequence: C32 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pharmacology - Completed|Cardiovascular Pharmacology MOC]]
+- [[Cardiovascular/Study Material/Topics/Pharmacology|Cardiovascular Pharmacology MOC]]
 - [[Cardiovascular/Lecture/C30 Clinical Arrhythmias - Detailed Notes|C30-1 - Clinical Cardiology - Arrhythmias]]
 - Concepts: [[Antiarrhythmic Drugs]] · [[Cardiac Action Potential]] · [[Atrial Fibrillation]] · [[Ventricular Arrhythmias]] · [[Calcium Channel Blockers]] · [[Beta Blockers]] · [[Digoxin]]
 
@@ -326,7 +326,7 @@ Complete professor visual sequence: C32 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **AIDS** (Class III): Amiodarone, Ibutilide, Dofetilide, Sotalol. *(First Aid p.349, Cardiovascular)*
 - **Decrease VELOCITY** (Class IV): Diltiazem/verapamil slow AV conduction. *(First Aid p.349, Cardiovascular)*
@@ -334,4 +334,4 @@ Complete professor visual sequence: C32 Visual Coverage Map.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

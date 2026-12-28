@@ -78,8 +78,8 @@ How you deliver the FND diagnosis is therapeutic in itself. Deliver a definitive
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Related Lecture: [[Neuro-Psych/Lecture/NP2.16 Functional Neurologic Disorders I - Detailed Notes|NP2.16 — Functional Neurologic Disorders I]]
 - Comparators & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies|Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology]]
 

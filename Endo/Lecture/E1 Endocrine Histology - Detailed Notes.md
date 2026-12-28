@@ -920,21 +920,21 @@ flowchart TD
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Other/Study Material/Concepts/Endocrine Gland Histology Recognition|Endocrine Gland Histology Recognition]]
 - [[Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone Processing and Surrogate Markers]]
 - [[Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues|Embryologic Origins of Endocrine Tissues]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Endo/Lecture/EX RXBricks/EX.2 Histology of the Endocrine System - Detailed Notes|EX.2 Histology Brick]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **FLAT PiG** (Anterior pituitary): FSH, LH, ACTH, TSH, Prolactin, GH. *(First Aid p.352, Endocrine)*

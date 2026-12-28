@@ -60,7 +60,7 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Drug Comparator|Endo - Drug Comparator]]
+- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - [[Endo Drug Index|Endo Drug Index]]
 - [[Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
 - [[Endo - Pharmacology|Pharmacology Topic]]

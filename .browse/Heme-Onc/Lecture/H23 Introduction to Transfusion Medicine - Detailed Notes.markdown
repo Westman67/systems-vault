@@ -85,8 +85,8 @@
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)
-- [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
-- [Heme-Onc - Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Transfusion Medicine and Blood Product Reactions](../Study%20Material/Conditions/Comparator/Transfusion%20Medicine%20and%20Blood%20Product%20Reactions.markdown)
 - [H8 — Primary Hemostasis Disorders](H8%20Primary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown)
 - [H9 — Secondary Hemostasis Disorders](H9%20Secondary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown)

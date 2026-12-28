@@ -466,8 +466,8 @@ cssclasses:
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Quiz 1 Study Map|Endo - Quiz 1 Study Map]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
@@ -481,8 +481,8 @@ cssclasses:
 - [[Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
 - [[Endo/Other/Study Material/Concepts/Acromegaly Diagnosis and Treatment|Acromegaly Diagnosis and Treatment]]
 - [[Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, Secondary, and Tertiary Endocrine Disorders]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes|E0 Introduction to the Endocrinology Module]]
 - [[Endo/Lecture/E1 Endocrine Histology - Detailed Notes|E1 Endocrine Histology]]
 - [[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 Introduction to Endocrine Physiology]]
@@ -490,5 +490,5 @@ cssclasses:
 - [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 Physiology of the Hypothalamus and Pituitary]]
 - [[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 Posterior Pituitary Hormones]]
 - [[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 Physiology of Growth Hormone and Prolactin]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

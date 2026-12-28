@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../../Microbiology%20Hub.markdown) · [Condition Comparators](Microbiology%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Microbiology%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Zoonoses & Vector Integration](../../Integration/From%20Travel%2C%20Vector%2C%20or%20Animal%20Exposure%20to%20Zoonotic%20and%20Vector-Borne%20Pathogens.markdown)
+[Microbiology Hub](../../../Microbiology%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Zoonoses & Vector Integration](../../Integration/From%20Travel%2C%20Vector%2C%20or%20Animal%20Exposure%20to%20Zoonotic%20and%20Vector-Borne%20Pathogens.markdown)
 
 ## Mycobacteria, *Nocardia* & *Actinomyces* (`MB10`)
 

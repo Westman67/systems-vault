@@ -4,7 +4,7 @@
 <sub>Renal</sub>
 
 
-[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Renal%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Renal%20-%20Conditions%20Quick%20HY%20Review.markdown) · [From Nephritic Urine to Glomerular Biopsy](../../Integration/From%20Nephritic%20Urine%20to%20Glomerular%20Biopsy.markdown) · [From Nephrotic Protein Loss to Renal Vein Thrombosis](../../Integration/From%20Nephrotic%20Protein%20Loss%20to%20Renal%20Vein%20Thrombosis.markdown)
+[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [From Nephritic Urine to Glomerular Biopsy](../../Integration/From%20Nephritic%20Urine%20to%20Glomerular%20Biopsy.markdown) · [From Nephrotic Protein Loss to Renal Vein Thrombosis](../../Integration/From%20Nephrotic%20Protein%20Loss%20to%20Renal%20Vein%20Thrombosis.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

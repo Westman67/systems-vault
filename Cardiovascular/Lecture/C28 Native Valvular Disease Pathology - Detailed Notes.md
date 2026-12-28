@@ -538,7 +538,7 @@ vault's primary source for that material.
 
 ## Related
 
-- Module: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pathology - Completed|Cardiovascular Pathology MOC]]
+- Module: [[Cardiovascular/Study Material/Topics/Pathology|Cardiovascular Pathology MOC]]
 - Concepts: [[Aortic Stenosis]] · [[Mitral Stenosis]] · [[Aortic Regurgitation]] · [[Mitral Regurgitation]] ·
   [[Rheumatic Fever]] · [[Heart Failure]]
 - Sister lectures: [[Cardiovascular/Lecture/C21 Cardiomyopathies - Detailed Notes|C21-1 - Cardiovascular Pathology - Cardiomyopathies]] ·
@@ -562,7 +562,7 @@ vault's primary source for that material.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **SAD** (Aortic stenosis): Syncope, Angina, Dyspnea. *(First Aid p.317, Cardiovascular)*
 - **BEAR** (Aortic regurgitation): Bicuspid valve, Endocarditis, Aortic root dilation, Rheumatic fever. *(First Aid p.317, Cardiovascular)*
@@ -570,4 +570,4 @@ vault's primary source for that material.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

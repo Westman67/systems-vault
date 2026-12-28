@@ -92,16 +92,16 @@ Before diagnosing neurodegenerative dementia, systematically exclude reversible 
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **AcetYlcholine from meYnert** (Alzheimer disease): Loss of cholinergic neurons in nucleus basalis of Meynert. *(GuruPrep p.95, Neurology & special senses)*
 
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [NP2.5 — Neurodegenerative Disorders and Dementias I](NP2.5%20Neurodegenerative%20Disorders%20and%20Dementias%20I%20-%20Detailed%20Notes.markdown)
 - [NP2.8 — Synaptic Plasticity, Learning, and Memory](NP2.8%20Synaptic%20Plasticity%2C%20Learning%2C%20and%20Memory%20-%20Detailed%20Notes.markdown)
 - [NP2.11 — Parkinson and Neurodegenerative Pharmacology](NP2.11%20Parkinson%20and%20Neurodegenerative%20Pharmacology%20-%20Detailed%20Notes.markdown)

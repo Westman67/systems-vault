@@ -11,7 +11,7 @@ cssclasses:
 
 # From Brain Mass Imaging and Age to CNS Tumor Pathology and Management
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care|Neuro-Oncology Comparator]] · [[Heme-Onc/Study Material/Conditions/Comparator/Principles of Neoplasia and Inherited Cancer Syndromes|Inherited Cancer Syndromes]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care|Neuro-Oncology Comparator]] · [[Heme-Onc/Study Material/Conditions/Comparator/Principles of Neoplasia and Inherited Cancer Syndromes|Inherited Cancer Syndromes]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 
 > [!summary] Core reasoning chain (`NP2.30`, `NP2.31`, `NP2.32`, `NP1.3`)
 > On CNS neoplasm vignettes, integrate **(1) patient age (`adult supratentorial vs pediatric infratentorial`)**, **(2) compartment (`intra-axial vs extra-axial dural tail vs sellar/CPA/4th ventricle`)**, **(3) MRI contrast & mass-effect/herniation risk** (`vasogenic edema → dexamethasone`; **NO LP before CT!**), and **(4) pathognomonic histopathology + genetic syndromes (`NF1, NF2, VHL, TSC, Li-Fraumeni`)**.

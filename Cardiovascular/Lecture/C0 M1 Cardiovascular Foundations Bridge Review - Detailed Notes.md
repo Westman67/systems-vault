@@ -619,8 +619,8 @@ Answer aloud before opening the callout.
 ## Related
 
 - [[Cardiovascular/Cardiovascular Hub|M1 Cardio Review MOC]]
-- [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Cardiovascular Comprehensive High-Yield Study Guide]]
-- [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Emphasized Exam Content|Cardiovascular C1-C38 Exam Blueprint]]
+- [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Cardiovascular Comprehensive High-Yield Study Guide]]
+- [[Cardiovascular/Study Material/Study Guide/Emphasized Exam Content|Cardiovascular C1-C38 Exam Blueprint]]
 - [[Cardiovascular/Cardiovascular Hub|Cardiovascular Syllabus Learning Objective Coverage Audit]]
 
 ---
@@ -630,4 +630,4 @@ Answer aloud before opening the callout.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

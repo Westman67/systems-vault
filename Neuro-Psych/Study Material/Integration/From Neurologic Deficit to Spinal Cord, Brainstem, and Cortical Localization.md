@@ -11,7 +11,7 @@ cssclasses:
 
 # From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes|Localization Comparator]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes|Localization Comparator]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 
 > [!summary] Core reasoning chain (`NP1.1`, `NP1.2`, `NP1.5`, `NP1.6`, `NP2.7`, `NP2.29`)
 > On Step 1 / NBME localization vignettes, lock the **anatomical level FIRST** (`Cortex → Brainstem → Spinal Cord → Root/Plexus/PNS → NMJ/Muscle`) using **(1) UMN (`↑reflexes, +Babinski, spasticity`) vs. LMN (`fasciculations, atrophy, ↓reflexes`)**, **(2) ipsilateral vs. contralateral cranial nerves (`Rule of 4`)**, and **(3) tract decussation intersections (`DCML` vs `STT` vs `CST`)**.

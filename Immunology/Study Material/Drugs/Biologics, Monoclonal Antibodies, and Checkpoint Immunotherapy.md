@@ -10,7 +10,7 @@ cssclasses:
 
 # Biologics, Monoclonal Antibodies, and Checkpoint Immunotherapy
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Drugs/Immunology - Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Immunology Drug Index|Drug Index]] · [[Immunology/Study Material/Conditions/Comparator/Autoimmune Diseases and Immunologic Skin Disorders|Autoimmune & Skin Disorders]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Drug Index|Drug Index]] · [[Immunology/Study Material/Conditions/Comparator/Autoimmune Diseases and Immunologic Skin Disorders|Autoimmune & Skin Disorders]]
 
 ## Monoclonal Antibody Nomenclature (`IM15`)
 

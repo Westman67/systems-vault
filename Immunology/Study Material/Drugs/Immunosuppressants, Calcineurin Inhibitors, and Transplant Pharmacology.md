@@ -10,7 +10,7 @@ cssclasses:
 
 # Immunosuppressants, Calcineurin Inhibitors, and Transplant Pharmacology
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Drugs/Immunology - Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Immunology Drug Index|Drug Index]] · [[Immunology/Study Material/Conditions/Comparator/Transplant Rejection and Graft-Versus-Host Syndromes|Transplant Rejection & GVHD]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Drug Index|Drug Index]] · [[Immunology/Study Material/Conditions/Comparator/Transplant Rejection and Graft-Versus-Host Syndromes|Transplant Rejection & GVHD]]
 
 ## T-Cell Activation Signals 1–3 & Drug Targets (`IM15`, `IM20`, `IM23`)
 

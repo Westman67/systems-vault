@@ -461,8 +461,8 @@
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Endo - Quiz 1 Study Map](../Study%20Material/Study%20Guide/Endo%20-%20Quiz%201%20Study%20Map.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Quiz 1 Study Map](../Study%20Material/Study%20Guide/Quiz%201%20Study%20Map.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Diagnostics Topic](../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
@@ -476,8 +476,8 @@
 - [Pituitary Neuroendocrine Tumors and Hypopituitarism](../Other/Study%20Material/Concepts/Pituitary%20Neuroendocrine%20Tumors%20and%20Hypopituitarism.markdown)
 - [Acromegaly Diagnosis and Treatment](../Other/Study%20Material/Concepts/Acromegaly%20Diagnosis%20and%20Treatment.markdown)
 - [Primary, Secondary, and Tertiary Endocrine Disorders](../Other/Study%20Material/Concepts/Primary%20Secondary%20and%20Tertiary%20Endocrine%20Disorders.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [E0 Introduction to the Endocrinology Module](E0%20Introduction%20to%20the%20Endocrinology%20Module%20-%20Detailed%20Notes.markdown)
 - [E1 Endocrine Histology](E1%20Endocrine%20Histology%20-%20Detailed%20Notes.markdown)
 - [E2 Introduction to Endocrine Physiology](E2%20Introduction%20to%20Endocrine%20Physiology%20-%20Detailed%20Notes.markdown)
@@ -485,5 +485,5 @@
 - [E4 Physiology of the Hypothalamus and Pituitary](E4%20Physiology%20of%20the%20Hypothalamus%20and%20Pituitary%20-%20Detailed%20Notes.markdown)
 - [E7 Posterior Pituitary Hormones](E7%20Posterior%20Pituitary%20Hormones%20-%20Detailed%20Notes.markdown)
 - [E8 Physiology of Growth Hormone and Prolactin](E8%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)

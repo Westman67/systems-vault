@@ -10,7 +10,7 @@ cssclasses:
 
 # Primary Immunodeficiencies and Complement Deficiencies
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Immunology - Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Immunology - Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Integration/From Recurrent Infections and Lab Pattern to Primary Immunodeficiency Diagnosis|PID Diagnostic Integration]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Integration/From Recurrent Infections and Lab Pattern to Primary Immunodeficiency Diagnosis|PID Diagnostic Integration]]
 
 ## Humoral (B-Cell) vs. Cellular (T-Cell) & Combined Immunodeficiencies (`IM10`, `IM12`, `IM14`, `IM17`)
 

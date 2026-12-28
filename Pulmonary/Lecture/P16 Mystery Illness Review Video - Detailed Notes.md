@@ -126,5 +126,5 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - [[Pulmonary/Study Material/Concepts/How CFTR mutation class predicts modulator responsiveness|CFTR mutation classes and therapy]]
 - [[Pulmonary/Study Material/Integration/How cystic fibrosis integrates genetics physiology infection and precision therapy|CF integration pathway]]
 - [[Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea|History and examination localization framework]]
-- [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
-- [[Pulmonary/Lecture/Pulmonary - Lecture Index|Pulmonary Lecture Index]]
+- [[Pulmonary/Study Material/Study Guide/Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
+- [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]

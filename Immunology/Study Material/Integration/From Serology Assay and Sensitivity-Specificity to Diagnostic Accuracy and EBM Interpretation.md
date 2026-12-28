@@ -10,7 +10,7 @@ cssclasses:
 
 # From Serology Assay and Sensitivity-Specificity to Diagnostic Accuracy and EBM Interpretation
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Lecture/IM24 Serology, Immunodiagnosis Lab, and EBM Diagnostic Accuracy - Detailed Notes|IM24 — Serology, Lab 1 & EBM]] · [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Lecture/IM24 Serology, Immunodiagnosis Lab, and EBM Diagnostic Accuracy - Detailed Notes|IM24 — Serology, Lab 1 & EBM]] · [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Immunology/Lecture/Lecture Index|Lecture Index]]
 
 ## Serologic Assay Architecture (`Lab 1` / `IM24`)
 

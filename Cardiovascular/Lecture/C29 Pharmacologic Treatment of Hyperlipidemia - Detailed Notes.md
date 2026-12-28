@@ -237,7 +237,7 @@ Complete professor visual sequence: C29 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pharmacology - Completed|Cardiovascular Pharmacology MOC]]
+- [[Cardiovascular/Study Material/Topics/Pharmacology|Cardiovascular Pharmacology MOC]]
 - Concepts: [[Hyperlipidemia and Lipoprotein Metabolism]] · [[Lipid-Lowering Drugs]] · [[Atherosclerosis]]
 
 ---
@@ -247,4 +247,4 @@ Complete professor visual sequence: C29 Visual Coverage Map.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

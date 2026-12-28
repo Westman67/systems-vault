@@ -87,9 +87,9 @@ Illicit (heroin, **fentanyl**—now the leading cause of accidental overdose dea
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Neuro-Psych/Lecture/NP2.3 Substance Use Disorder Treatments - Detailed Notes|NP2.3 — Substance Use Disorder Treatments]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Substance Use Disorders, Intoxication, and Withdrawal Syndromes|Substance Use Disorders, Intoxication, and Withdrawal Syndromes]]
 - [[Neuro-Psych/Study Material/Drugs/Substance Use Disorder Pharmacotherapy and Toxicology Antidotes|Substance Use Disorder Pharmacotherapy and Toxicology Antidotes]]

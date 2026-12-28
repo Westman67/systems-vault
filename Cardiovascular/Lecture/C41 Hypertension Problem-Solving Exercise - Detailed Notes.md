@@ -241,7 +241,7 @@ Complete source disposition: C41 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pharmacology - Completed|Cardiovascular Pharmacology MOC]]
+- [[Cardiovascular/Study Material/Topics/Pharmacology|Cardiovascular Pharmacology MOC]]
 - [[Cardiovascular/Lecture/C25 Antihypertensive Drugs 1 - Foundations, Diuretics and RAAS - Detailed Notes|C25-1 - Antihypertensive Drugs 1 - Foundations Diuretics and RAAS]]
 - [[Cardiovascular/Lecture/C26 Antihypertensive Drugs 2 - Combination Therapy and Safety - Detailed Notes|C26-1 - Antihypertensive Drugs 2 - Combination Therapy and Safety]]
 - [[Cardiovascular/Lecture/C35 Practical Management of Hypertension - Detailed Notes|C35-1 - Practical Management of Hypertension]]
@@ -255,4 +255,4 @@ Complete source disposition: C41 Visual Coverage Map.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

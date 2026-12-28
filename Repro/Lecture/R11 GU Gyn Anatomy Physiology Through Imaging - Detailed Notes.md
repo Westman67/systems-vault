@@ -912,11 +912,11 @@ flowchart TD
 - [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R9 Reproductive Histology - Detailed Notes|R9 Reproductive Histology]]
 - [[R10 Gyn Pathology I - Detailed Notes|R10 Gyn Pathology I]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro/Study Material/Mnemonics|Mnemonics]].
 
 - **Cannonball metastases** (Choriocarcinoma): Hematogenous lung nodules. *(First Aid p.682, Reproductive)*

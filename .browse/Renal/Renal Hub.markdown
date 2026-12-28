@@ -8,13 +8,13 @@
 > **📘 Module setup**
 >
 > The Renal module is the first module of the Renal–Reproduction–Endocrine course (Year 2). It covers renal histology, fluid compartments and EABV, glomerular filtration and autoregulation, tubular solute and countercurrent handling, ADH/aldosterone, acid–base regulation and RTA, diuretics, glomerular/tubulointerstitial/vascular/cystic-congenital pathology, divalent cations and CKD-MBD, nephrolithiasis and urologic malignancies, and dialysis. All **41 processed lectures (`R1`–`R41`)** are source-verified (with `R40` handout-only complete and `R22.2` embryology excluded as supplemental) and integrated across the Comprehensive Study Guide, Condition Comparators, Drug Comparator, Lectures in One Minute, Emphasized Exam Content, and 11 Integration pathways.
-- **Mnemonics (First Aid 2023 + GuruPrep):** [Renal Mnemonics](Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown)
+- **Mnemonics (First Aid 2023 + GuruPrep):** [Renal Mnemonics](Study%20Material/Mnemonics.markdown)
 
 ## Start here (Step 1 & Cumulative Review)
 
-- **High-yield review:** [Comprehensive Study Guide](Study%20Material/Study%20Guide/Renal%20-%20Comprehensive%20Study%20Guide.markdown) · [Emphasized Exam Content](Study%20Material/Study%20Guide/Renal%20-%20Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Study%20Material/Study%20Guide/Renal%20-%20Lectures%20in%20One%20Minute.markdown)
-- **Side-by-side comparators:** [Condition Comparators](Study%20Material/Conditions/Comparator/Renal%20-%20Condition%20Comparators.markdown) · [Drug Comparator](Study%20Material/Drugs/Renal%20-%20Drug%20Comparator.markdown) · [Conditions Quick HY Review](Study%20Material/Conditions/Renal%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Nephron Solute Handling Map](Other/Study%20Material/Concepts/Nephron%20Solute%20Handling%20Map.markdown)
-- **Completed topic & concept roll-ups:** [Physiology](Study%20Material/Topics/Completed/Renal%20-%20Physiology%20-%20Completed.markdown) · [Pathology](Study%20Material/Topics/Completed/Renal%20-%20Pathology%20-%20Completed.markdown) · [Pharmacology](Study%20Material/Topics/Completed/Renal%20-%20Pharmacology%20-%20Completed.markdown) · [Diagnostics](Study%20Material/Topics/Completed/Renal%20-%20Diagnostics%20-%20Completed.markdown) · [Clinical](Study%20Material/Topics/Completed/Renal%20-%20Clinical%20-%20Completed.markdown) · [Completed Concepts](Study%20Material/Concepts/Completed/Renal%20Concepts%20-%20Completed.markdown) · [Completed Drugs](Study%20Material/Drugs/Completed/Renal%20Drugs%20-%20Completed.markdown)
+- **High-yield review:** [Comprehensive Study Guide](Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Emphasized Exam Content](Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- **Side-by-side comparators:** [Condition Comparators](Study%20Material/Conditions/Comparator/Condition%20Comparators.markdown) · [Drug Comparator](Study%20Material/Drugs/Drug%20Comparator.markdown) · [Conditions Quick HY Review](Study%20Material/Conditions/Conditions%20Quick%20HY%20Review.markdown) · [Nephron Solute Handling Map](Other/Study%20Material/Concepts/Nephron%20Solute%20Handling%20Map.markdown)
+- **Topic & concept roll-ups:** [Physiology](Study%20Material/Topics/Physiology.markdown) · [Pathology](Study%20Material/Topics/Pathology.markdown) · [Pharmacology](Study%20Material/Topics/Pharmacology.markdown) · [Diagnostics](Study%20Material/Topics/Diagnostics.markdown) · [Clinical](Study%20Material/Topics/Clinical.markdown) · [Concepts](Study%20Material/Concepts.markdown) · [Drug Review](Study%20Material/Drugs/Drug%20Review.markdown)
 - **Integration pathways (11 cross-lecture chains):**
   - [From Osmoles to Volume Contraction](Study%20Material/Integration/From%20Osmoles%20to%20Volume%20Contraction.markdown)
   - [Volume Contraction and Glomerular Filtration](Study%20Material/Integration/Volume%20Contraction%20and%20Glomerular%20Filtration.markdown)
@@ -31,9 +31,9 @@
 > [!NOTE]
 > **📘 Reference & archive layers**
 >
-> - [Lecture Index](Lecture/Renal%20-%20Lecture%20Index.markdown) · [Topics Index](Other/Study%20Material/Topics/Renal%20Topics%20Index.markdown) · [Concept Index](Other/Study%20Material/Concepts/Renal%20Concept%20Index.markdown) · [Drug Index](Other/Study%20Material/Drugs/Renal%20Drug%20Index.markdown)
-> - [Running Study Guide](Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Completed Integration](Study%20Material/Integration/Completed/Renal%20Integration%20-%20Completed.markdown)
-> - [Conditions Index](Other/Study%20Material/Conditions/Renal%20-%20Conditions%20Index.markdown) · [Conditions Study Review](Study%20Material/Conditions/Renal%20-%20Conditions%20Study%20Review.markdown) · [Organisms Mentioned](Other/Study%20Material/Organisms/Renal%20-%20Organisms%20Mentioned.markdown)
+> - [Lecture Index](Lecture/Lecture%20Index.markdown) · [Topics Index](Other/Study%20Material/Topics/Renal%20Topics%20Index.markdown) · [Concept Index](Other/Study%20Material/Concepts/Renal%20Concept%20Index.markdown) · [Drug Index](Other/Study%20Material/Drugs/Renal%20Drug%20Index.markdown)
+> - [Running Study Guide](Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Integration Review](Study%20Material/Integration/Integration%20Review.markdown)
+> - [Conditions Index](Other/Study%20Material/Conditions/Renal%20-%20Conditions%20Index.markdown) · [Conditions Study Review](Study%20Material/Conditions/Conditions%20Study%20Review.markdown) · [Organisms Mentioned](Study%20Material/Organisms.markdown)
 > - `Renal/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures

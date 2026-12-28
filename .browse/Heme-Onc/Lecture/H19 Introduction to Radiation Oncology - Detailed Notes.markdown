@@ -98,8 +98,8 @@ The oncology triad — Medical Oncologist (6 yr: 3 IM + 3 Heme/Onc), Surgical On
 
 ## Navigation
 
-- [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
-- [Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown) · [Principles of Neoplasia and Inherited Cancer Syndromes](../Study%20Material/Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown)
+- [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Principles of Neoplasia and Inherited Cancer Syndromes](../Study%20Material/Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown)
 - Related: [H16 Introduction to Clinical Oncology](H16%20Introduction%20to%20Clinical%20Oncology%20%28Grasso%20Module%29%20-%20Detailed%20Notes.markdown) · [H18 Clinical Oncology Cases and Q&A](H18%20Clinical%20Oncology%20Cases%20and%20Q%26A%20-%20Detailed%20Notes.markdown) · [H25 Cancer Chemotherapy and Pharmacology of Malignancy](H25%20Cancer%20Chemotherapy%20and%20Pharmacology%20of%20Malignancy%20-%20Detailed%20Notes.markdown) · [H26 Hematology and Oncology NBME Review and Neoplasia TBL](H26%20Hematology%20and%20Oncology%20NBME%20Review%20and%20Neoplasia%20TBL%20-%20Detailed%20Notes.markdown)
 
 ## Lecture visuals

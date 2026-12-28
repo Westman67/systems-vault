@@ -142,7 +142,7 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc/Study Material/Mnemonics|Mnemonics]].
 
 - **Three Ts** (Adult T-cell leukemia/lymphoma): HTLV-1 endemic regions: Tokyo/Japan, Togo/West Africa, Trinidad/Caribbean. *(GuruPrep p.335, Hematology)*
 - **Flower cell** (Adult T-cell leukemia/lymphoma): Multilobulated nuclei on peripheral smear. *(GuruPrep p.335, Hematology)*
@@ -152,10 +152,10 @@ cssclasses:
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]
-- [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Heme-Onc - Lectures in One Minute]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Heme-Onc - Comprehensive Study Guide]]
+- [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]
+- [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Heme-Onc/Study Material/Conditions/Comparator/Acute and Chronic Leukemias and Myeloproliferative Neoplasms|Acute and Chronic Leukemias and Myeloproliferative Neoplasms]]
 - [[Heme-Onc/Study Material/Conditions/Comparator/Lymphomas and Plasma Cell Dyscrasias|Lymphomas and Plasma Cell Dyscrasias]]
-- [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc - Drug Comparator]]
+- [[Heme-Onc/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - Sibling notes: [[Heme-Onc/Lecture/H14 Pathology of Malignant Hematology - Detailed Notes|H14 — Pathology of Malignant Hematology]] · [[Heme-Onc/Lecture/H21 Plasma Cell Dyscrasias - Detailed Notes|H21 — Plasma Cell Dyscrasias]] · [[Heme-Onc/Lecture/H22 Myeloproliferative Neoplasms - Detailed Notes|H22 — Myeloproliferative Neoplasms]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 — Cancer Chemotherapy and Pharmacology of Malignancy]]

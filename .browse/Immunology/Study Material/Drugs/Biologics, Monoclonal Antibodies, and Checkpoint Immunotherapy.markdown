@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../Immunology%20Hub.markdown) · [Drug Comparator](Immunology%20-%20Drug%20Comparator.markdown) · [Drug Index](Immunology%20Drug%20Index.markdown) · [Autoimmune & Skin Disorders](../Conditions/Comparator/Autoimmune%20Diseases%20and%20Immunologic%20Skin%20Disorders.markdown)
+[Immunology Hub](../../Immunology%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [Autoimmune & Skin Disorders](../Conditions/Comparator/Autoimmune%20Diseases%20and%20Immunologic%20Skin%20Disorders.markdown)
 
 ## Monoclonal Antibody Nomenclature (`IM15`)
 

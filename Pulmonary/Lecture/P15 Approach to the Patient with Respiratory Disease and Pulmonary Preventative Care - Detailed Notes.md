@@ -159,18 +159,18 @@ A cough begins when a stimulus activates cough receptors, passes through afferen
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Study Material/Organisms|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P15|Running Study Guide — P15]]
 - Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P15|Clinical — P15]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P15|Diagnostics — P15]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P15|Pharmacology — P15]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P15|Pathology — P15]]
 - Concepts: [[How Light criteria distinguish exudative from transudative pleural effusions|How Light criteria distinguish exudative from transudative pleural effusions]] · [[How TST and IGRA test for tuberculosis infection|How TST and IGRA test for tuberculosis infection]]
 - Drugs: [[Varenicline|Varenicline]] · [[Bupropion|Bupropion]]
 - Integration: [[How history examination and initial tests localize pulmonary dyspnea|How history examination and initial tests localize pulmonary dyspnea]]
-- [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
-- [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
-- [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
+- [[Pulmonary/Study Material/Study Guide/Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
+- [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]
+- [[Pulmonary/Study Material/Study Guide/Emphasized Exam Content|Cumulative Emphasized Exam Content]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
-- Completed Topics: [[Pulmonary - Clinical - Completed|Clinical — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Pharmacology - Completed|Pharmacology — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]]
+- Completed Topics: [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]]
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Running Study Guide P15]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Clinical]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics]]

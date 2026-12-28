@@ -716,7 +716,7 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Diagnostics Topic](../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
 - [Pharmacology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pharmacology.markdown)
@@ -725,12 +725,12 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 - [Thyroid Function Test and Uptake Patterns](../Other/Study%20Material/Concepts/Thyroid%20Function%20Test%20and%20Uptake%20Patterns.markdown)
 - [Thyroid Disorders Comparator](../Study%20Material/Conditions/Comparator/Thyroid%20Disorders.markdown)
 - [MEN Syndromes and Neuroendocrine Tumors Comparator](../Study%20Material/Conditions/Comparator/MEN%20Syndromes%20and%20Neuroendocrine%20Tumors.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [E12 Autoimmune Thyroid Disorders, Multinodular Goiter](E12%20Autoimmune%20Thyroid%20Disorders%2C%20Multinodular%20Goiter%20-%20Detailed%20Notes.markdown)
 - [E17 Parathyroid Pathology and MEN 1 Syndrome](E17%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome%20-%20Detailed%20Notes.markdown)
 - [EX.6 All About the Thyroid](EX%20RXBricks/EX.6%20All%20About%20the%20Thyroid%20-%20Detailed%20Notes.markdown)
 - [EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors](EX%20RXBricks/EX.9%20Multiple%20Endocrine%20Neoplasia%20Syndromes%20and%20Neuroendocrine%20Tumors%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 > [!TIP]
@@ -742,7 +742,7 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **3 Cs** (Medullary thyroid carcinoma): C cells, Calcitonin, Congo red amyloid. *(First Aid p.368, Endocrine)*
 - **MENACED** (Medullary thyroid carcinoma): MEN2 association, C-cell origin, calcitonin/amyloid; RET alterations. *(GuruPrep p.258, Endocrinology)*

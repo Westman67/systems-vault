@@ -197,5 +197,5 @@
 
 - [Renal Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown)
 - [Renal Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown)
-- [Renal Conditions Study Review](../Study%20Material/Conditions/Renal%20-%20Conditions%20Study%20Review.markdown)
-- [Renal Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Renal Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
+- [Renal Lecture Index](Lecture%20Index.markdown)

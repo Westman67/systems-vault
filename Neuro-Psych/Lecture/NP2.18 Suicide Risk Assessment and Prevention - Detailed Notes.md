@@ -91,13 +91,13 @@ Ask directly about suicidal ideation before discharge (e.g., an unkempt older wi
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych/Study Material/Mnemonics|Mnemonics]].
 
 - **SAD PERSONS** (Suicide risk): Sex, Age, Depression, Prior attempt, Ethanol/drugs, Rational thinking loss, Sickness, Organized plan, No support, Stated intent. Historical exam mnemonic, not standalone clinical risk assessment. *(First Aid p.601, Psychiatry)*
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Related Lectures: [[Neuro-Psych/Lecture/NP2.4 Medical and Legal Aspects of Psychiatry - Detailed Notes|NP2.4 — Medical and Legal Aspects of Psychiatry]] · [[Neuro-Psych/Lecture/NP2.19 Violence Assessment and Behavioral Emergencies - Detailed Notes|NP2.19 — Violence Assessment and Behavioral Emergencies]] · [[Neuro-Psych/Lecture/NP2.23 Schizophrenia and Psychotic Disorders - Detailed Notes|NP2.23 — Schizophrenia and Psychotic Disorders]]
 - Comparators & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies|Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology]]

@@ -13,4 +13,4 @@
 
 ## Related
 
-- [Endo - Drug Comparator](../../../Study%20Material/Drugs/Endo%20-%20Drug%20Comparator.markdown)
+- [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown)

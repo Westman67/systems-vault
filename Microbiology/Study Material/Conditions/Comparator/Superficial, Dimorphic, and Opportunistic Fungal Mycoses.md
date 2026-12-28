@@ -10,7 +10,7 @@ cssclasses:
 
 # Superficial, Dimorphic, and Opportunistic Fungal Mycoses
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Microbiology - Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Drugs/Antifungal Pharmacology and Toxicity Profiles|Antifungal Pharmacology]] · [[Microbiology/Study Material/Integration/From Fungal Morphology, Dimorphism, and Host Immunity to Antifungal Therapy|Fungal Integration]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Drugs/Antifungal Pharmacology and Toxicity Profiles|Antifungal Pharmacology]] · [[Microbiology/Study Material/Integration/From Fungal Morphology, Dimorphism, and Host Immunity to Antifungal Therapy|Fungal Integration]]
 
 ## Superficial, Cutaneous & Subcutaneous Mycoses (`MB20`)
 

@@ -128,14 +128,14 @@ A child with choking followed by unilateral hyperinflation needs evaluation for 
   *Source cue:* These are terms you don't need to know; even reticular, nodular, and reticulonodular are probably above your pay grade at this point. (Transcript page 7)
 
 ## Related
-- Organisms: [Pulmonary Organisms Mentioned](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- Organisms: [Pulmonary Organisms Mentioned](../Study%20Material/Organisms.markdown)
 
 - [Running Study Guide — P20](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p20)
 - Topic contributions: [Diagnostics — P20](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown#p20) · [Pathology — P20](../Other/Study%20Material/Topics/Pulmonary%20-%20Pathology.markdown#p20) · [Clinical — P20](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown#p20) · [Physiology — P20](../Other/Study%20Material/Topics/Pulmonary%20-%20Physiology.markdown#p20)
 - Concepts: [How inspiratory and expiratory imaging reveals air trapping](../Study%20Material/Concepts/How%20inspiratory%20and%20expiratory%20imaging%20reveals%20air%20trapping.markdown) · [How pathology separates asthma emphysema chronic bronchitis and bronchiectasis](../Study%20Material/Concepts/How%20pathology%20separates%20asthma%20emphysema%20chronic%20bronchitis%20and%20bronchiectasis.markdown) · [How radiographic patterns localize pulmonary pathology](../Study%20Material/Concepts/How%20radiographic%20patterns%20localize%20pulmonary%20pathology.markdown)
 - Integration: [How pathology explains obstructive pulmonary function patterns](../Study%20Material/Integration/How%20pathology%20explains%20obstructive%20pulmonary%20function%20patterns.markdown)
-- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Pulmonary Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
-- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Pulmonary%20-%20Emphasized%20Exam%20Content.markdown)
+- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Pulmonary Lecture Index](Lecture%20Index.markdown)
+- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
 - [Cumulative Not Required](../Other/Study%20Material/Topics/Pulmonary%20-%20Not%20Required.markdown)
-- Completed Topics: [Diagnostics — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Diagnostics%20-%20Completed.markdown) · [Pathology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Pathology%20-%20Completed.markdown) · [Clinical — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Clinical%20-%20Completed.markdown) · [Physiology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Physiology%20-%20Completed.markdown)
+- Completed Topics: [Diagnostics](../Study%20Material/Topics/Diagnostics.markdown) · [Pathology](../Study%20Material/Topics/Pathology.markdown) · [Clinical](../Study%20Material/Topics/Clinical.markdown) · [Physiology](../Study%20Material/Topics/Physiology.markdown)

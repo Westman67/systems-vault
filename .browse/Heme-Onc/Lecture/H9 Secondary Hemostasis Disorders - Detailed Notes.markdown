@@ -95,15 +95,15 @@ TMAs generate platelet-rich hyaline microthrombi that shear RBCs into **schistoc
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Enteric baKteria;** **antibiotiKs** (Vitamin K): Gut bacteria synthesize vitamin K; antibiotics may reduce it. *(First Aid p.440, Hematology and oncology)*
 
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)
-- [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
-- [Heme-Onc - Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Hemostasis, Coagulopathies, and Thrombophilia](../Study%20Material/Conditions/Comparator/Hemostasis%2C%20Coagulopathies%2C%20and%20Thrombophilia.markdown)
 - [H7 — Coagulation Cascades](H7%20Coagulation%20Cascades%20-%20Detailed%20Notes.markdown)
 - [H8 — Primary Hemostasis Disorders](H8%20Primary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown)

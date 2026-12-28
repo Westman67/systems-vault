@@ -240,4 +240,4 @@
 - [Renal - Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Renal - Pharmacology](../Other/Study%20Material/Topics/Renal%20-%20Pharmacology.markdown)
 - [CKD Endocrine Consequences](../Other/Study%20Material/Concepts/CKD%20Endocrine%20Consequences.markdown) · [Micturition and Bladder Control](../Other/Study%20Material/Concepts/Micturition%20and%20Bladder%20Control.markdown)
 - [Amiloride](../Other/Study%20Material/Drugs/Amiloride.markdown) · [spironolactone](../Other/Study%20Material/Drugs/Spironolactone.markdown)
-- [R11 micturition](R11%20Micturition%20%28Self-Study%29%20-%20Detailed%20Notes.markdown) · [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [R11 micturition](R11%20Micturition%20%28Self-Study%29%20-%20Detailed%20Notes.markdown) · [Lecture Index](Lecture%20Index.markdown)

@@ -552,7 +552,7 @@ vault's primary source for that material.
 
 ## Related
 
-- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown)
+- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Pathology.markdown)
 - Concepts: [Aortic Stenosis](../Study%20Material/Concepts/Aortic%20Stenosis.markdown) · [Mitral Stenosis](../Study%20Material/Concepts/Mitral%20Stenosis.markdown) · [Aortic Regurgitation](../Study%20Material/Concepts/Aortic%20Regurgitation.markdown) · [Mitral Regurgitation](../Study%20Material/Concepts/Mitral%20Regurgitation.markdown) ·
   [Rheumatic Fever](../Study%20Material/Concepts/Rheumatic%20Fever.markdown) · [Heart Failure](../Study%20Material/Concepts/Heart%20Failure.markdown)
 - Sister lectures: [C21-1 - Cardiovascular Pathology - Cardiomyopathies](C21%20Cardiomyopathies%20-%20Detailed%20Notes.markdown) ·
@@ -578,7 +578,7 @@ vault's primary source for that material.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **SAD** (Aortic stenosis): Syncope, Angina, Dyspnea. *(First Aid p.317, Cardiovascular)*
 - **BEAR** (Aortic regurgitation): Bicuspid valve, Endocarditis, Aortic root dilation, Rheumatic fever. *(First Aid p.317, Cardiovascular)*
@@ -586,4 +586,4 @@ vault's primary source for that material.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

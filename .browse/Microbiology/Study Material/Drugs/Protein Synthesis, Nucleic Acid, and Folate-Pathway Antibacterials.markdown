@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Microbiology%20-%20Drug%20Comparator.markdown) · [Drug Index](Microbiology%20Drug%20Index.markdown) · [Gram-Negative & Atypical Infections](../Conditions/Comparator/Gram-Negative%20Enteric%2C%20Respiratory%2C%20and%20Non-Fermenter%20Infections.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [Gram-Negative & Atypical Infections](../Conditions/Comparator/Gram-Negative%20Enteric%2C%20Respiratory%2C%20and%20Non-Fermenter%20Infections.markdown)
 
 ## `30S` & `50S` Ribosomal Protein Synthesis Inhibitors (`MB4`, `MB5`)
 

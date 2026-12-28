@@ -10,7 +10,7 @@ cssclasses:
 
 # Arrhythmias, Conduction Blocks, and EKG Patterns
 
-[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Cardiovascular - Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Integration/Arrhythmia - Tracing to Drug and Device|Arrhythmia Integration]] · [[Cardiovascular/Study Material/Drugs/Antiarrhythmic Drugs|Antiarrhythmic Drugs]]
+[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Integration/Arrhythmia - Tracing to Drug and Device|Arrhythmia Integration]] · [[Cardiovascular/Study Material/Drugs/Antiarrhythmic Drugs|Antiarrhythmic Drugs]]
 
 > [!info] How to use this note
 > - Standardizes the fixed ECG reading sequence (`C11.2`, `C20`, `C40`) and separates supraventricular, pre-excitation, ventricular, AV nodal block, and bundle-branch patterns (`C30`, `C32`, `C36`, `C40`)

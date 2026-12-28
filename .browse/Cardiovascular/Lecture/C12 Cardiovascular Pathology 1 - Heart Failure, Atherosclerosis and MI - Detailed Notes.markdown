@@ -251,7 +251,7 @@ than toward it. See [C18](C18%20Calcium%20Channel%20Blockers%2C%20Nitrates%20and
 
 ### Related
 
-- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown)
+- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Pathology.markdown)
 - Next: [C12-2 - Cardiovascular Pathology - Atherosclerosis and Ischemic Syndromes](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown)
 - Concepts: [Heart Failure](../Study%20Material/Concepts/Heart%20Failure.markdown) · [High-Output Heart Failure](../Study%20Material/Concepts/High-Output%20Heart%20Failure.markdown) · [Myocardial Compensation](../Study%20Material/Concepts/Myocardial%20Compensation.markdown) ·
   [Frank-Starling Law of the Heart](../Study%20Material/Concepts/Frank-Starling%20Law%20of%20the%20Heart.markdown) · [Law of Laplace](../Study%20Material/Concepts/Law%20of%20Laplace.markdown) · [Ejection Fraction](../Study%20Material/Concepts/Ejection%20Fraction.markdown) · [Heart Sounds](../Study%20Material/Concepts/Heart%20Sounds.markdown) ·
@@ -479,7 +479,7 @@ detail.
 
 ### Related
 
-- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown)
+- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Pathology.markdown)
 - Previous: [C12-1 - Cardiovascular Pathology - Heart Failure](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown)
 - Next: [C12-3 - Cardiovascular Pathology - Myocardial Infarction Pathology and Complications](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown)
 - Concepts: [Atherosclerosis](../Study%20Material/Concepts/Atherosclerosis.markdown) · [Myocardial Oxygen Supply and Demand](../Study%20Material/Concepts/Myocardial%20Oxygen%20Supply%20and%20Demand.markdown) · [Stable Angina](../Study%20Material/Concepts/Stable%20Angina.markdown) ·
@@ -711,7 +711,7 @@ Epicardial coronary **anatomy** → **atherosclerosis** (inflammation) → super
 
 ### Related
 
-- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown)
+- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Pathology.markdown)
 - Previous: [C12-2 - Cardiovascular Pathology - Atherosclerosis and Ischemic Syndromes](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown)
 - Concepts: [Myocardial Infarction Pathology](../Study%20Material/Concepts/Myocardial%20Infarction%20Pathology.markdown) · [Complications of Myocardial Infarction](../Study%20Material/Concepts/Complications%20of%20Myocardial%20Infarction.markdown) ·
   [Myocardial Ischemia and Infarction](../Study%20Material/Concepts/Myocardial%20Ischemia%20and%20Infarction.markdown) · [Vulnerable Plaque](../Study%20Material/Concepts/Vulnerable%20Plaque.markdown) · [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circulation.markdown) · [Heart Failure](../Study%20Material/Concepts/Heart%20Failure.markdown)
@@ -734,10 +734,10 @@ Epicardial coronary **anatomy** → **atherosclerosis** (inflammation) → super
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **A copy cat named Willis** (Atherosclerosis): Abdominal aorta, Coronary, Popliteal, Carotid, circle of Willis (classic relative distribution). *(First Aid p.326, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

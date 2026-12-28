@@ -86,13 +86,13 @@ Ask directly about suicidal ideation before discharge (e.g., an unkempt older wi
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **SAD PERSONS** (Suicide risk): Sex, Age, Depression, Prior attempt, Ethanol/drugs, Rational thinking loss, Sickness, Organized plan, No support, Stated intent. Historical exam mnemonic, not standalone clinical risk assessment. *(First Aid p.601, Psychiatry)*
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Related Lectures: [NP2.4 — Medical and Legal Aspects of Psychiatry](NP2.4%20Medical%20and%20Legal%20Aspects%20of%20Psychiatry%20-%20Detailed%20Notes.markdown) · [NP2.19 — Violence Assessment and Behavioral Emergencies](NP2.19%20Violence%20Assessment%20and%20Behavioral%20Emergencies%20-%20Detailed%20Notes.markdown) · [NP2.23 — Schizophrenia and Psychotic Disorders](NP2.23%20Schizophrenia%20and%20Psychotic%20Disorders%20-%20Detailed%20Notes.markdown)
 - Comparators & Integration: [Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies](../Study%20Material/Conditions/Comparator/Psychotic%20Disorders%2C%20Functional%20Neurologic%20Disorders%2C%20and%20Psychiatric%20Emergencies.markdown) · [From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology](../Study%20Material/Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown)

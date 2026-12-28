@@ -10,7 +10,7 @@ cssclasses:
 
 # Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Vertigo, Hearing Loss, or Diplopia to Peripheral vs Central Localization|Special Senses Integration]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Vertigo, Hearing Loss, or Diplopia to Peripheral vs Central Localization|Special Senses Integration]]
 
 > [!info] How to use this note
 > - Unifies **Weber/Rinne auditory localization**, **peripheral (`BPPV, Neuritis, Ménière`) vs. central (`HINTS`) vertigo**, **visual field lesions + pupil/gaze/INO palsies**, and **neurogenic bladder (`UMN` vs. `LMN` vs. `dyssynergia`)** (`NP1.5`, `NP2.15`, `NP2.17`, `NP2.21`, `NP2.29`).

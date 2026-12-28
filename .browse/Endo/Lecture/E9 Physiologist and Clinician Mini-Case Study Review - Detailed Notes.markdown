@@ -1046,7 +1046,7 @@
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Diagnostics Topic](../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
@@ -1055,8 +1055,8 @@
 - [Pituitary Neuroendocrine Tumors and Hypopituitarism](../Other/Study%20Material/Concepts/Pituitary%20Neuroendocrine%20Tumors%20and%20Hypopituitarism.markdown)
 - [Type 1 Versus Type 2 Diabetes Mellitus](../Other/Study%20Material/Concepts/Type%201%20Versus%20Type%202%20Diabetes%20Mellitus.markdown)
 - [Primary, Secondary, and Tertiary Endocrine Disorders](../Other/Study%20Material/Concepts/Primary%20Secondary%20and%20Tertiary%20Endocrine%20Disorders.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [E8 Physiology of Growth Hormone and Prolactin](E8%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)

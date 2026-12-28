@@ -33,4 +33,4 @@
 - Which ingredient mainly blocks ovulation
 - What makes a progestin-only pill fail faster than a combination pill
 
-[R20](../../../Lecture/R20%20Sex%20Hormones%20Pharm%20-%20Detailed%20Notes.markdown) · [R1](../../../Lecture/R1%20Female%20Physiology%20-%20Detailed%20Notes.markdown) · [Drug Comparator](../../../Study%20Material/Drugs/Repro%20-%20Drug%20Comparator.markdown) · [Concept Index](Repro%20Concept%20Index.markdown)
+[R20](../../../Lecture/R20%20Sex%20Hormones%20Pharm%20-%20Detailed%20Notes.markdown) · [R1](../../../Lecture/R1%20Female%20Physiology%20-%20Detailed%20Notes.markdown) · [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown) · [Concept Index](Repro%20Concept%20Index.markdown)

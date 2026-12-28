@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Gram-Positive Infections](../Conditions/Comparator/Gram-Positive%20Bacterial%20Infections%20and%20Toxin-Mediated%20Syndromes.markdown) · [Gram-Negative Infections](../Conditions/Comparator/Gram-Negative%20Enteric%2C%20Respiratory%2C%20and%20Non-Fermenter%20Infections.markdown) · [Lecture Index](../../Lecture/Microbiology%20-%20Lecture%20Index.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Gram-Positive Infections](../Conditions/Comparator/Gram-Positive%20Bacterial%20Infections%20and%20Toxin-Mediated%20Syndromes.markdown) · [Gram-Negative Infections](../Conditions/Comparator/Gram-Negative%20Enteric%2C%20Respiratory%2C%20and%20Non-Fermenter%20Infections.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Microbiology Bench Decision Tree (`Labs 2–6` / `MB6`, `MB13`, `MB19`)
 

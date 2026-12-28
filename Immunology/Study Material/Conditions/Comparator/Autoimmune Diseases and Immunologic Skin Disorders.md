@@ -10,7 +10,7 @@ cssclasses:
 
 # Autoimmune Diseases and Immunologic Skin Disorders
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Immunology - Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Immunology - Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Integration/From Autoantibody Profile and Target Organ to Autoimmune Mechanism and Therapy|Autoimmune Integration]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Integration/From Autoantibody Profile and Target Organ to Autoimmune Mechanism and Therapy|Autoimmune Integration]]
 
 ## Tolerance Breakdown Syndromes & Systemic Autoimmunity (`IM15`, `IM21`, `IM22`)
 

@@ -486,4 +486,4 @@ cssclasses:
 - [[Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]]
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Repro Clinical topic]], [[Repro/Other/Study Material/Topics/Repro - Physiology|Repro Physiology topic]], and [[Repro/Other/Study Material/Topics/Repro - Pharmacology|Repro Pharmacology topic]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]

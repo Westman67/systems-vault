@@ -4,12 +4,12 @@
 <sub>Renal</sub>
 
 
-- [Physiology](../../../Study%20Material/Topics/Completed/Renal%20-%20Physiology%20-%20Completed.markdown) connects circulation, filtration, tubular transport, water and electrolyte regulation, and acid–base mechanisms.
-- [Pathology](../../../Study%20Material/Topics/Completed/Renal%20-%20Pathology%20-%20Completed.markdown) organizes glomerular, tubulointerstitial, vascular, cystic, and tumor patterns.
-- [Pharmacology](../../../Study%20Material/Topics/Completed/Renal%20-%20Pharmacology%20-%20Completed.markdown) follows drug site, action, treatment purpose, and renal adverse effects.
-- [Diagnostics](../../../Study%20Material/Topics/Completed/Renal%20-%20Diagnostics%20-%20Completed.markdown) joins functional measurement, sediment, biopsy, imaging, and acid–base interpretation.
-- [Clinical](../../../Study%20Material/Topics/Completed/Renal%20-%20Clinical%20-%20Completed.markdown) groups presentations and decisions by EABV, injury pattern, acid–base state, anatomy, and treatment.
+- [Physiology](../../../Study%20Material/Topics/Physiology.markdown) connects circulation, filtration, tubular transport, water and electrolyte regulation, and acid–base mechanisms.
+- [Pathology](../../../Study%20Material/Topics/Pathology.markdown) organizes glomerular, tubulointerstitial, vascular, cystic, and tumor patterns.
+- [Pharmacology](../../../Study%20Material/Topics/Pharmacology.markdown) follows drug site, action, treatment purpose, and renal adverse effects.
+- [Diagnostics](../../../Study%20Material/Topics/Diagnostics.markdown) joins functional measurement, sediment, biopsy, imaging, and acid–base interpretation.
+- [Clinical](../../../Study%20Material/Topics/Clinical.markdown) groups presentations and decisions by EABV, injury pattern, acid–base state, anatomy, and treatment.
 
 The [Renal - Physiology](Renal%20-%20Physiology.markdown), [Renal - Pathology](Renal%20-%20Pathology.markdown), [Renal - Pharmacology](Renal%20-%20Pharmacology.markdown), [Renal - Diagnostics](Renal%20-%20Diagnostics.markdown), and [Renal - Clinical](Renal%20-%20Clinical.markdown) running Topics retain lecture-order provenance and exact lecturer-guidance markers.
 
-[Conditions Index](../Conditions/Renal%20-%20Conditions%20Index.markdown) lists named diseases, syndromes, clinical conditions, and lesions; [Conditions Study Review](../../../Study%20Material/Conditions/Renal%20-%20Conditions%20Study%20Review.markdown) explains their course-taught distinctions. Return to [Renal Hub](../../../Renal%20Hub.markdown).
+[Conditions Index](../Conditions/Renal%20-%20Conditions%20Index.markdown) lists named diseases, syndromes, clinical conditions, and lesions; [Conditions Study Review](../../../Study%20Material/Conditions/Conditions%20Study%20Review.markdown) explains their course-taught distinctions. Return to [Renal Hub](../../../Renal%20Hub.markdown).

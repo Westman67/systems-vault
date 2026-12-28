@@ -958,12 +958,12 @@
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
 - [R3 Physiology of the Menstrual Cycle](R3%20Physiology%20of%20the%20Menstrual%20Cycle%20-%20Detailed%20Notes.markdown)
 - [R13 Puberty and Transgender Health](R13%20Puberty%20and%20Transgender%20Health%20-%20Detailed%20Notes.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Estradiol two ovaries** (Estrogen): Estradiol primary ovarian estrogen. *(First Aid p.670, Reproductive)*
 - **SHOX short** (Turner syndrome): Haploinsufficiency contributes to short stature. *(First Aid p.677, Reproductive)*

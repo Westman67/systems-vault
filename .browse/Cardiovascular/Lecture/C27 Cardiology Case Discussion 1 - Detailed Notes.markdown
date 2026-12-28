@@ -348,7 +348,7 @@ criteria, or LVAD/transplant — this session is the vault's most detailed sourc
 
 ## Related
 
-- Module: [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- Module: [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - Concepts: [Myocardial Ischemia and Infarction](../Study%20Material/Concepts/Myocardial%20Ischemia%20and%20Infarction.markdown) · [Percutaneous Coronary Intervention](../Study%20Material/Concepts/Percutaneous%20Coronary%20Intervention.markdown) ·
   [Acute Coronary Syndrome](../Study%20Material/Concepts/Acute%20Coronary%20Syndrome.markdown) · [Antiplatelet Drugs](../Study%20Material/Drugs/Antiplatelet%20Drugs.markdown) · [Heart Failure](../Study%20Material/Concepts/Heart%20Failure.markdown) ·
   [Heart Failure Pharmacotherapy](../Study%20Material/Concepts/Heart%20Failure%20Pharmacotherapy.markdown) · [NYHA Classification](../Study%20Material/Concepts/NYHA%20Classification.markdown) · [Sacubitril-Valsartan](../Study%20Material/Drugs/Sacubitril-Valsartan.markdown) ·
@@ -368,4 +368,4 @@ criteria, or LVAD/transplant — this session is the vault's most detailed sourc
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

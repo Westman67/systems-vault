@@ -10,7 +10,7 @@ cssclasses:
 
 # Heart Failure Phenotypes and Shock States
 
-[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Cardiovascular - Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Integration/Heart Failure - From Hemodynamics to Drug Targets|Heart Failure Integration]] · [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Drug Comparator]]
+[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Integration/Heart Failure - From Hemodynamics to Drug Targets|Heart Failure Integration]] · [[Cardiovascular/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 
 > [!info] How to use this note
 > - Contrasts HFrEF vs. HFpEF, ACC/AHA `A–D` vs. NYHA `I–IV`, Guyton cardiac/vascular curve mechanics (`C4`), Swan–Ganz RHC hemodynamics (`C15`, `C24`), and the four shock classes (`C15`, `C38`)

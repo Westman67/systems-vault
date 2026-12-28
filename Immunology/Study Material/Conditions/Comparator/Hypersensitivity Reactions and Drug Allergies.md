@@ -10,7 +10,7 @@ cssclasses:
 
 # Hypersensitivity Reactions and Drug Allergies
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Immunology - Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Immunology - Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Drugs/Anti-Inflammatory, Antihistamine, and Anaphylaxis Pharmacology|Anti-Inflammatory & Anaphylaxis Pharmacology]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Drugs/Anti-Inflammatory, Antihistamine, and Anaphylaxis Pharmacology|Anti-Inflammatory & Anaphylaxis Pharmacology]]
 
 ## Gell–Coombs Hypersensitivity Types I–IV (`IM18`, `IM19`, `IM22`)
 

@@ -117,5 +117,5 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - [CFTR mutation classes and therapy](../Study%20Material/Concepts/How%20CFTR%20mutation%20class%20predicts%20modulator%20responsiveness.markdown)
 - [CF integration pathway](../Study%20Material/Integration/How%20cystic%20fibrosis%20integrates%20genetics%20physiology%20infection%20and%20precision%20therapy.markdown)
 - [History and examination localization framework](../Study%20Material/Integration/How%20history%20examination%20and%20initial%20tests%20localize%20pulmonary%20dyspnea.markdown)
-- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Pulmonary Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
+- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Pulmonary Lecture Index](Lecture%20Index.markdown)

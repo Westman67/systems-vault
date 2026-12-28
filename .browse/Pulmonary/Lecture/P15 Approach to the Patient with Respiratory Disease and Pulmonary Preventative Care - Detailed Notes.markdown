@@ -157,18 +157,18 @@ A cough begins when a stimulus activates cough receptors, passes through afferen
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [Pulmonary Organisms Mentioned](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- Organisms: [Pulmonary Organisms Mentioned](../Study%20Material/Organisms.markdown)
 
 - [Running Study Guide — P15](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p15)
 - Topic contributions: [Clinical — P15](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown#p15) · [Diagnostics — P15](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown#p15) · [Pharmacology — P15](../Other/Study%20Material/Topics/Pulmonary%20-%20Pharmacology.markdown#p15) · [Pathology — P15](../Other/Study%20Material/Topics/Pulmonary%20-%20Pathology.markdown#p15)
 - Concepts: [How Light criteria distinguish exudative from transudative pleural effusions](../Study%20Material/Concepts/How%20Light%20criteria%20distinguish%20exudative%20from%20transudative%20pleural%20effusions.markdown) · [How TST and IGRA test for tuberculosis infection](../Study%20Material/Concepts/How%20TST%20and%20IGRA%20test%20for%20tuberculosis%20infection.markdown)
 - Drugs: [Varenicline](../Study%20Material/Drugs/Varenicline.markdown) · [Bupropion](../Study%20Material/Drugs/Bupropion.markdown)
 - Integration: [How history examination and initial tests localize pulmonary dyspnea](../Study%20Material/Integration/How%20history%20examination%20and%20initial%20tests%20localize%20pulmonary%20dyspnea.markdown)
-- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Pulmonary Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
-- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Pulmonary%20-%20Emphasized%20Exam%20Content.markdown)
+- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Pulmonary Lecture Index](Lecture%20Index.markdown)
+- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
 - [Cumulative Not Required](../Other/Study%20Material/Topics/Pulmonary%20-%20Not%20Required.markdown)
-- Completed Topics: [Clinical — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Clinical%20-%20Completed.markdown) · [Diagnostics — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Diagnostics%20-%20Completed.markdown) · [Pharmacology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Pharmacology%20-%20Completed.markdown) · [Pathology — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Pathology%20-%20Completed.markdown)
+- Completed Topics: [Clinical](../Study%20Material/Topics/Clinical.markdown) · [Diagnostics](../Study%20Material/Topics/Diagnostics.markdown) · [Pharmacology](../Study%20Material/Topics/Pharmacology.markdown) · [Pathology](../Study%20Material/Topics/Pathology.markdown)
 - [Running Study Guide P15](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p15-approach-to-the-patient-with-respiratory-disease-and-pulmonary-preventative-care)
 - [Clinical](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown#p15-approach-to-the-patient-with-respiratory-disease-and-pulmonary-preventative-care)
 - [Diagnostics](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown#p15-approach-to-the-patient-with-respiratory-disease-and-pulmonary-preventative-care)

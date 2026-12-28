@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Neuro-Psych%20-%20Drug%20Comparator.markdown) · [PD & HD Comparator](../Conditions/Comparator/Neurodegenerative%20Disorders%2C%20Dementias%2C%20and%20Movement%20Disorders.markdown) · [Psychosis Comparator](../Conditions/Comparator/Psychotic%20Disorders%2C%20Functional%20Neurologic%20Disorders%2C%20and%20Psychiatric%20Emergencies.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [PD & HD Comparator](../Conditions/Comparator/Neurodegenerative%20Disorders%2C%20Dementias%2C%20and%20Movement%20Disorders.markdown) · [Psychosis Comparator](../Conditions/Comparator/Psychotic%20Disorders%2C%20Functional%20Neurologic%20Disorders%2C%20and%20Psychiatric%20Emergencies.markdown)
 
 > [!TIP]
 > **💡 Core pharmacologic rules (`NP2.10`, `NP2.11`, `NP2.19`, `NP2.22`)**

@@ -400,7 +400,7 @@ cases are often labeled idiopathic in the lecturer's experience.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - [[Cardiovascular/Lecture/C38 Diseases of the Pericardium - Detailed Notes|Pericardium]]
 - [[Cardiovascular/Study Material/Conditions/Comparator/Cardiomyopathies and Pericardial Disease|Pericarditis]]
 - [[Cardiovascular/Study Material/Conditions/Comparator/Cardiomyopathies and Pericardial Disease|Pericardial Effusion]]
@@ -423,11 +423,11 @@ cases are often labeled idiopathic in the lecturer's experience.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **Pea COAT** (Pulsus paradoxus): Pericarditis, Croup, OSA, Asthma/COPD, Tamponade. *(First Aid p.338, Cardiovascular)*
 - **Swinging heart** (Pericardial effusion): Large effusion can produce electrical alternans. *(First Aid p.338, Cardiovascular)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

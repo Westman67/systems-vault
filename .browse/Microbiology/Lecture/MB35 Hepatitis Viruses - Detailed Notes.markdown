@@ -134,7 +134,7 @@ WHO's goal is to eliminate hepatitis as a public health threat by **2030**: the 
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Vowels hit your bowels** (Hepatitis): HAV and HEV fecal-oral, nonenveloped. *(First Aid p.192, Microbiology)*
 - **3 Bs** (Hepatitis B): Blood, Bedroom, Birthing. *(First Aid p.192, Microbiology)*
@@ -145,7 +145,7 @@ WHO's goal is to eliminate hepatitis as a public health threat by **2030**: the 
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)
-- [Lecture Index](Microbiology%20-%20Lecture%20Index.markdown)
-- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Emphasized Exam Content](../Study%20Material/Study%20Guide/Microbiology%20-%20Emphasized%20Exam%20Content.markdown)
-- [Lectures in One Minute](../Study%20Material/Study%20Guide/Microbiology%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Emphasized Exam Content](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)

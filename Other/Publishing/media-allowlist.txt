@@ -469,6 +469,9 @@ Cardiovascular/Other/Media/Normal Sinus Rhythm EKG.webp
 Cardiovascular/Other/Media/Normal heart sounds.webp
 Cardiovascular/Other/Media/Normal resting cardiac pressures.webp
 Cardiovascular/Other/Media/Obstructive shock (postpulmonary).webp
+Cardiovascular/Other/Media/Organisms/Infectious Myocarditis to Cardiomyopathy Flow.webp
+Cardiovascular/Other/Media/Organisms/Infective Endocarditis Organism Retrieval Flow.webp
+Cardiovascular/Other/Media/Organisms/Infective versus Rheumatic Vegetations Flow.webp
 Cardiovascular/Other/Media/Organophosphate poisoning.webp
 Cardiovascular/Other/Media/Origin locations of common supraventricular arrhythmias.webp
 Cardiovascular/Other/Media/Orthodromic and antidromic AVRT EKG.webp
@@ -1534,9 +1537,6 @@ Cardiovascular/Other/Media/vsm-cgmp-signaling.webp
 Cardiovascular/Other/Media/vsm-mlck-mlcp-contraction.webp
 Cardiovascular/Other/Media/vsm-receptor-calcium-release.webp
 Cardiovascular/Other/Media/vsm-relaxation-mechanisms.webp
-Cardiovascular/Study Material/Organisms/Diagrams/Infectious Myocarditis to Cardiomyopathy Flow.webp
-Cardiovascular/Study Material/Organisms/Diagrams/Infective Endocarditis Organism Retrieval Flow.webp
-Cardiovascular/Study Material/Organisms/Diagrams/Infective versus Rheumatic Vegetations Flow.webp
 Endo/Other/Media/Concept Diagrams/Fuel Switching Timeline.excalidraw.svg
 Endo/Other/Media/Concept Diagrams/Levels of Endocrine Dysfunction.excalidraw.svg
 Endo/Other/Media/Concept Diagrams/Polyuria Polydipsia Workup.excalidraw.svg
@@ -2557,6 +2557,8 @@ Pulmonary/Other/Media/Comprehensive Study Guide/Reversible-Obstruction-on-Spirom
 Pulmonary/Other/Media/Comprehensive Study Guide/Streptococcus Pneumoniae with Capsule.webp
 Pulmonary/Other/Media/Comprehensive Study Guide/Usual-Interstitial-Pneumonia.webp
 Pulmonary/Other/Media/Comprehensive Study Guide/Vq-Mismatch-Spectrum.webp
+Pulmonary/Other/Media/Organisms/Endemic Dimorphic Fungi Retrieval Flow.webp
+Pulmonary/Other/Media/Organisms/Pulmonary Organism Retrieval Flow.webp
 Pulmonary/Other/Media/P1 - Histology of the Respiratory System Review/alveolus-and-respiratory-bronchiole-histology.webp
 Pulmonary/Other/Media/P1 - Histology of the Respiratory System Review/conducting-and-respiratory-zone-histology-overview.webp
 Pulmonary/Other/Media/P10/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS - p16.webp
@@ -2940,8 +2942,6 @@ Pulmonary/Study Material/Diagrams/Sleep Disordered Breathing Mechanism Flow.webp
 Pulmonary/Study Material/Diagrams/Spirometry Obstructive versus Restrictive Flow.webp
 Pulmonary/Study Material/Diagrams/Spirometry Quality and Pattern Interpretation Flow.webp
 Pulmonary/Study Material/Diagrams/TST versus IGRA Interpretation Flow.webp
-Pulmonary/Study Material/Organisms/Diagrams/Endemic Dimorphic Fungi Retrieval Flow.webp
-Pulmonary/Study Material/Organisms/Diagrams/Pulmonary Organism Retrieval Flow.webp
 Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.webp
 Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.webp
 Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.webp

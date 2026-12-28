@@ -169,4 +169,4 @@
 - [Renal physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown)
 - [Proximal tubule transport and glucose handling](../Other/Study%20Material/Concepts/Proximal%20Tubule%20Transport%20and%20Glucose%20Handling.markdown)
 - [Volume contraction and glomerular filtration](../Study%20Material/Integration/Volume%20Contraction%20and%20Glomerular%20Filtration.markdown)
-- [Renal lecture index](Renal%20-%20Lecture%20Index.markdown)
+- [Renal lecture index](Lecture%20Index.markdown)

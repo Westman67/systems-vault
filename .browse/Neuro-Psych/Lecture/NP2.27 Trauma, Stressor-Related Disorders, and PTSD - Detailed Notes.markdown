@@ -74,8 +74,8 @@ Chronic severe trauma reshapes the trauma brain triad: the **amygdala** becomes 
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Related Lectures: [NP2.18 — Suicide Risk Assessment and Prevention](NP2.18%20Suicide%20Risk%20Assessment%20and%20Prevention%20-%20Detailed%20Notes.markdown) · [NP2.19 — Violence Assessment and Behavioral Emergencies](NP2.19%20Violence%20Assessment%20and%20Behavioral%20Emergencies%20-%20Detailed%20Notes.markdown)
 - Comparators, Drugs & Integration: [Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders](../Study%20Material/Conditions/Comparator/Mood%2C%20Anxiety%2C%20Trauma%2C%20Personality%2C%20and%20Neurodevelopmental%20Disorders.markdown) · [Antidepressants, Anxiolytics, and Mood Stabilizers](../Study%20Material/Drugs/Antidepressants%2C%20Anxiolytics%2C%20and%20Mood%20Stabilizers.markdown) · [From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology](../Study%20Material/Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown)
 

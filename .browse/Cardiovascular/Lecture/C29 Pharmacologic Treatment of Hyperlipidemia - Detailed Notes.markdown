@@ -244,7 +244,7 @@ Complete professor visual sequence: C29 Visual Coverage Map.
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - Concepts: [Hyperlipidemia and Lipoprotein Metabolism](../Study%20Material/Concepts/Hyperlipidemia%20and%20Lipoprotein%20Metabolism.markdown) · [Lipid-Lowering Drugs](../Study%20Material/Drugs/Lipid-Lowering%20Drugs.markdown) · [Atherosclerosis](../Study%20Material/Concepts/Atherosclerosis.markdown)
 
 ---
@@ -254,4 +254,4 @@ Complete professor visual sequence: C29 Visual Coverage Map.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

@@ -10,7 +10,7 @@ cssclasses:
 
 # Alkylating Agents and Platinum Compounds
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy]]
 
 > [!summary] Class principle (Cell-cycle nonspecific DNA cross-linkers)
 > Bifunctional alkylators and platinum complexes covalently cross-link DNA strands (**primarily at `N7` of guanine**), triggering strand scission/apoptosis across resting and dividing cells (**Watch emetogenesis, secondary `AML/MDS`, and organ-specific toxicities**, `H25`).
@@ -27,4 +27,4 @@ cssclasses:
 
 ## Navigation
 
-[[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]]
+[[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]]

@@ -4,15 +4,15 @@
 <sub>Cardiovascular</sub>
 
 
-- [Physiology](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown) — muscle mechanics, electrical activity, cardiac cycle, output/venous return, hemodynamics, microcirculation, lymphatics, and reflex control.
-- [Diagnostics](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Diagnostics%20-%20Completed.markdown) — systematic ECG, rhythm and conduction, ischemic patterns, JVP/RHC, echo, murmurs, and modality selection.
-- [Pathology](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown) — atherosclerosis, ischemic injury, HF morphology, cardiomyopathy, valve disease, pericardium, hypertension, aortic disease, and vasculitis.
-- [Pharmacology](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown) — autonomic, antianginal, RAAS, HF, antihypertensive, antithrombotic, lipid, and antiarrhythmic therapy.
-- [Clinical](../../../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown) — bedside examination, chest pain, HF/shock, arrhythmias, hypertension, valves, congenital disease, aortic/pericardial disease, and management.
+- [Physiology](../../../Study%20Material/Topics/Physiology.markdown) — muscle mechanics, electrical activity, cardiac cycle, output/venous return, hemodynamics, microcirculation, lymphatics, and reflex control.
+- [Diagnostics](../../../Study%20Material/Topics/Diagnostics.markdown) — systematic ECG, rhythm and conduction, ischemic patterns, JVP/RHC, echo, murmurs, and modality selection.
+- [Pathology](../../../Study%20Material/Topics/Pathology.markdown) — atherosclerosis, ischemic injury, HF morphology, cardiomyopathy, valve disease, pericardium, hypertension, aortic disease, and vasculitis.
+- [Pharmacology](../../../Study%20Material/Topics/Pharmacology.markdown) — autonomic, antianginal, RAAS, HF, antihypertensive, antithrombotic, lipid, and antiarrhythmic therapy.
+- [Clinical](../../../Study%20Material/Topics/Clinical.markdown) — bedside examination, chest pain, HF/shock, arrhythmias, hypertension, valves, congenital disease, aortic/pericardial disease, and management.
 
 ## Related surfaces
 
-- [Comprehensive Study Guide](../../../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Integration Index](../../../Study%20Material/Integration/Cardiovascular%20Integration%20Index.markdown)
-- [Concept Index](../../../Study%20Material/Concepts/Cardiovascular%20Concept%20Index.markdown)
-- [Drug Index](../../../Study%20Material/Drugs/Cardiovascular%20Drug%20Index.markdown)
+- [Comprehensive Study Guide](../../../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Integration Index](../../../Study%20Material/Integration/Integration%20Index.markdown)
+- [Concept Index](../../../Study%20Material/Concepts/Concept%20Index.markdown)
+- [Drug Index](../../../Study%20Material/Drugs/Drug%20Index.markdown)

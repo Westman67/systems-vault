@@ -129,14 +129,14 @@ The **motor unit** comprises one anterior horn alpha motor neuron plus all skele
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Five Ds** (Botulism): Dysarthria, Descending flaccid paralysis, Dysphagia, Deep tendon reflexes absent, Diplopia. *(GuruPrep p.110, Neurology & special senses)*
 - **Glove and stocking** (Polyneuropathy): Distal symmetric sensory distribution. *(GuruPrep p.107, Neurology & special senses)*
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Sibling Lectures: [NP1.1 Neurologic Exam, Neuroanatomy, and Spinal Cord Pathways](NP1.1%20Neurologic%20Exam%2C%20Neuroanatomy%2C%20and%20Spinal%20Cord%20Pathways%20-%20Detailed%20Notes.markdown) · [NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies](NP1.3%20Neurodevelopment%2C%20Critical%20Periods%2C%20Malformations%2C%20and%20Neurosurgical%20Emergencies%20-%20Detailed%20Notes.markdown)
 - Conditions & Integration: [Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes](../Study%20Material/Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization](../Study%20Material/Integration/From%20Neurologic%20Deficit%20to%20Spinal%20Cord%2C%20Brainstem%2C%20and%20Cortical%20Localization.markdown)

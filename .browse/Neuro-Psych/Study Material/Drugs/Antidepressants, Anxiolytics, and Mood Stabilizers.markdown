@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Neuro-Psych%20-%20Drug%20Comparator.markdown) · [Mood & Anxiety Comparator](../Conditions/Comparator/Mood%2C%20Anxiety%2C%20Trauma%2C%20Personality%2C%20and%20Neurodevelopmental%20Disorders.markdown) · [NP1.10 Mood & Antidepressants](../../Lecture/NP1.10%20Personality%20Disorders%2C%20Defense%20Mechanisms%2C%20Mood%20Disorders%2C%20and%20Antidepressants-Anxiolytics%20-%20Detailed%20Notes.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Mood & Anxiety Comparator](../Conditions/Comparator/Mood%2C%20Anxiety%2C%20Trauma%2C%20Personality%2C%20and%20Neurodevelopmental%20Disorders.markdown) · [NP1.10 Mood & Antidepressants](../../Lecture/NP1.10%20Personality%20Disorders%2C%20Defense%20Mechanisms%2C%20Mood%20Disorders%2C%20and%20Antidepressants-Anxiolytics%20-%20Detailed%20Notes.markdown)
 
 > [!TIP]
 > **💡 Core pharmacologic rules**
@@ -39,4 +39,4 @@
 
 ## 3. Related
 
-[NP1.10 Mood & Antidepressants](../../Lecture/NP1.10%20Personality%20Disorders%2C%20Defense%20Mechanisms%2C%20Mood%20Disorders%2C%20and%20Antidepressants-Anxiolytics%20-%20Detailed%20Notes.markdown) · [Receptors & Toxidromes](CNS%20Neurotransmitters%2C%20Receptor%20Pharmacology%2C%20and%20Toxidromes.markdown) · [Renal Lithium-Diuretic Bridge](../../../Renal/Study%20Material/Drugs/Renal%20-%20Drug%20Comparator.markdown)
+[NP1.10 Mood & Antidepressants](../../Lecture/NP1.10%20Personality%20Disorders%2C%20Defense%20Mechanisms%2C%20Mood%20Disorders%2C%20and%20Antidepressants-Anxiolytics%20-%20Detailed%20Notes.markdown) · [Receptors & Toxidromes](CNS%20Neurotransmitters%2C%20Receptor%20Pharmacology%2C%20and%20Toxidromes.markdown) · [Renal Lithium-Diuretic Bridge](../../../Renal/Study%20Material/Drugs/Drug%20Comparator.markdown)

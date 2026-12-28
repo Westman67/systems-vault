@@ -277,4 +277,4 @@
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown)
 - [Renal - Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown)
 - [Micturition and Bladder Control](../Other/Study%20Material/Concepts/Micturition%20and%20Bladder%20Control.markdown)
-- [Renal Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Renal Lecture Index](Lecture%20Index.markdown)

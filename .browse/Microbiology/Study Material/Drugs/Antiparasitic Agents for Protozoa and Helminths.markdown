@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Microbiology%20-%20Drug%20Comparator.markdown) · [Drug Index](Microbiology%20Drug%20Index.markdown) · [Protozoa & Helminths](../Conditions/Comparator/Protozoan%20and%20Helminthic%20Parasitic%20Infections.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [Protozoa & Helminths](../Conditions/Comparator/Protozoan%20and%20Helminthic%20Parasitic%20Infections.markdown)
 
 ## Antiprotozoal Agents (`MB23`, `MB24`)
 

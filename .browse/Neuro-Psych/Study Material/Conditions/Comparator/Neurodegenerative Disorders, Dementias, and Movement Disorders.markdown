@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Neuro-Psych%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Neuro-Psych%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Neurodegenerative Integration](../../Integration/From%20Tremor%2C%20Rigidity%2C%20or%20Cognitive%20Decline%20to%20Neurodegenerative%20Pathology%20and%20Therapy.markdown) · [Neurodegenerative Pharmacology](../../Drugs/Neurodegenerative%2C%20Headache%2C%20and%20Sleep%20Pharmacotherapy.markdown)
+[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Neurodegenerative Integration](../../Integration/From%20Tremor%2C%20Rigidity%2C%20or%20Cognitive%20Decline%20to%20Neurodegenerative%20Pathology%20and%20Therapy.markdown) · [Neurodegenerative Pharmacology](../../Drugs/Neurodegenerative%2C%20Headache%2C%20and%20Sleep%20Pharmacotherapy.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

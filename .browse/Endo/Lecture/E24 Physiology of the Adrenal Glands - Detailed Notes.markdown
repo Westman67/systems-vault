@@ -1274,7 +1274,7 @@ flowchart TD
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Pharmacology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pharmacology.markdown)
@@ -1282,16 +1282,16 @@ flowchart TD
 - [Clinical Topic](../Other/Study%20Material/Topics/Endo%20-%20Clinical.markdown)
 - [Adrenal Steroidogenesis and CAH Patterns](../Other/Study%20Material/Concepts/Adrenal%20Steroidogenesis%20and%20CAH%20Patterns.markdown)
 - [Adrenal Excess and Insufficiency Patterns](../Other/Study%20Material/Concepts/Adrenal%20Excess%20and%20Insufficiency%20Patterns.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Condition Comparator, Adrenal Disorders](../Study%20Material/Conditions/Comparator/Adrenal%20Disorders.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders](EX%20RXBricks/EX.8%20Physiology%2C%20Pathology%20and%20Pharmacology%20of%20Adrenal%20Cortex%20and%20Medullary%20Disorders%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **A BIG FIB** (Cortisol): Appetite, BP, Insulin resistance, Gluconeogenesis; decreased Fibroblasts, Inflammatory/immune responses, Bone formation. *(First Aid p.361, Endocrine)*
 - **MOON FACIES** (Cushing syndrome): Metabolic syndrome, Obesity, Osteoporosis, Neuropsychiatric, Facial plethora, Androgens, Cataract, Immunosuppression, Ecchymoses, Skin changes. *(First Aid p.373, Endocrine)*

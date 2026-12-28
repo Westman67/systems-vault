@@ -489,7 +489,7 @@ tamponade, advanced HF**. See [Pulse Pressure](../Study%20Material/Concepts/Puls
 
 ### Related
 
-- Module index: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Physiology.markdown)
 - **Next:** [C4-2 - Cardiac Output and Venous Return - Factors Affecting Cardiac Output](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
 - Previous block: [Cardiac Cycle MOC](../Study%20Material/Integration/Cardiac%20Tracings%20-%20Electrical%20Pressure%20Volume%20and%20Bedside.markdown) — this part recaps
   [C3-2 - Events of the Cardiac Cycle - Pressure-Volume Loop](C3%20Events%20of%20the%20Cardiac%20Cycle%20-%20Detailed%20Notes.markdown)
@@ -1091,7 +1091,7 @@ with **catecholamines, dobutamine, milrinone, digoxin**; ↓ with **loss of func
 
 ### Related
 
-- Module index: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Physiology.markdown)
 - **Previous:** [C4-1 - Cardiac Output and Venous Return - Basic Concepts and Measurements](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
 - **Next:** [C4-3 - Cardiac Output and Venous Return - Vascular and Cardiac Function Curves](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
 - Study guide: [Cardiac Output and Venous Return Lesson Notes and Study Guide](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
@@ -1722,7 +1722,7 @@ Its table of the three interventions, with clinical examples the lecture does no
 
 ### Related
 
-- Module index: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Physiology.markdown)
 - **Previous:** [C4-2 - Cardiac Output and Venous Return - Factors Affecting Cardiac Output](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
 - **Next:** [C4-4 - Cardiac Output and Venous Return - Integrated Examples](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
 - Study guide: [Cardiac Output and Venous Return Lesson Notes and Study Guide](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
@@ -2123,7 +2123,7 @@ order to ↓wall stress"* — [concentric hypertrophy](../Study%20Material/Conce
 
 ### Related
 
-- Module index: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Physiology.markdown)
 - **Previous:** [C4-3 - Cardiac Output and Venous Return - Vascular and Cardiac Function Curves](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
 - Study guide: [Cardiac Output and Venous Return Lesson Notes and Study Guide](C4%20Cardiac%20Output%20and%20Venous%20Return%20-%20Detailed%20Notes.markdown)
 - Practice: Cardiac Output and Venous Return Practice Questions
@@ -2154,4 +2154,4 @@ order to ↓wall stress"* — [concentric hypertrophy](../Study%20Material/Conce
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

@@ -284,7 +284,7 @@ Explicitly framed by the lecturer as self-study/supplemental material meshing wi
 - No other explicit negative study guidance (e.g., "not tested," "do not memorize") was identified in the P26.1 sources. The P26.2 supplementary "Lung Infections" review is explicitly framed by the lecturer as self-study/supplemental material provided to mesh with other curricular coverage, rather than graded content of this specific session.
 
 ## Related
-- Organisms: [Pulmonary Organisms Mentioned](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- Organisms: [Pulmonary Organisms Mentioned](../Study%20Material/Organisms.markdown)
 - [P25 — imaging correlate for PE and CTEPH](P25%20Radiology%20of%20Restrictive%20Lung%20Disease%20and%20Extras%20-%20Detailed%20Notes.markdown)
 - [Lung cancer histology discriminators](../Study%20Material/Concepts/How%20smoking%20status%20location%20and%20IHC%20markers%20distinguish%20the%20major%20lung%20cancer%20histologies.markdown)
 - [Goodpasture syndrome versus GPA](../Study%20Material/Concepts/How%20Goodpasture%20syndrome%20differs%20from%20granulomatosis%20with%20polyangiitis.markdown)
@@ -294,6 +294,6 @@ Explicitly framed by the lecturer as self-study/supplemental material meshing wi
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Pulmonary - Mnemonics](../Study%20Material/Mnemonics/Pulmonary%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **S squamous/small central smoking** (Lung cancer): Typical central smoking-associated cancers. *(First Aid p.725, Respiratory)*

@@ -120,4 +120,4 @@
 - [BMI Limits and Body Composition](BMI%20Limits%20and%20Body%20Composition.markdown) · BMI as a screen, sarcopenic and hypermuscular obesity, and fat distribution
 - [Energy Expenditure and Weight Loss Arithmetic](Energy%20Expenditure%20and%20Weight%20Loss%20Arithmetic.markdown) · expenditure components, the 3500 kcal rule, and why exercise alone fails
 
-Return to [Endo Hub](../../../Endo%20Hub.markdown) or the [Endo - Lecture Index](../../../Lecture/Endo%20-%20Lecture%20Index.markdown).
+Return to [Endo Hub](../../../Endo%20Hub.markdown) or the [Lecture Index](../../../Lecture/Lecture%20Index.markdown).

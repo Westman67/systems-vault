@@ -4,7 +4,7 @@
 <sub>Pulmonary</sub>
 
 
-[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Pulmonary%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Pulmonary%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Drug Comparator](../../Drugs/Pulmonary%20-%20Drug%20Comparator.markdown) · [Neonatal Distress Integration](../../Integration/How%20anatomy%20and%20imaging%20localize%20congenital%20causes%20of%20neonatal%20respiratory%20distress.markdown)
+[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Drug Comparator](../../Drugs/Drug%20Comparator.markdown) · [Neonatal Distress Integration](../../Integration/How%20anatomy%20and%20imaging%20localize%20congenital%20causes%20of%20neonatal%20respiratory%20distress.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

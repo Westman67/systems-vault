@@ -119,16 +119,16 @@
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Bone marrow cries** (Myelofibrosis): Teardrop erythrocytes. *(First Aid p.459, Hematology and oncology)*
 
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)
-- [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
-- [Heme-Onc - Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Heme-Onc - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [Acute and Chronic Leukemias and Myeloproliferative Neoplasms](../Study%20Material/Conditions/Comparator/Acute%20and%20Chronic%20Leukemias%20and%20Myeloproliferative%20Neoplasms.markdown)
-- [Heme-Onc - Drug Comparator](../Study%20Material/Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown)
+- [Drug Comparator](../Study%20Material/Drugs/Drug%20Comparator.markdown)
 - Sibling notes: [H6 — Bone Marrow Failure Syndromes](H6%20Bone%20Marrow%20Failure%20Syndromes%20-%20Detailed%20Notes.markdown) · [H14 — Pathology of Malignant Hematology](H14%20Pathology%20of%20Malignant%20Hematology%20-%20Detailed%20Notes.markdown) · [H20 — Leukemias and Lymphomas](H20%20Leukemias%20and%20Lymphomas%20-%20Detailed%20Notes.markdown) · [H21 — Plasma Cell Dyscrasias](H21%20Plasma%20Cell%20Dyscrasias%20-%20Detailed%20Notes.markdown)

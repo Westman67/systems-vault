@@ -155,4 +155,4 @@
 - [Renal - Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown)
 - [Micturition and Bladder Control](../Other/Study%20Material/Concepts/Micturition%20and%20Bladder%20Control.markdown)
 - [R10 physiology review](R10%20Renal%20Physiology%20Lecture%20Review%20%28Physiology%29%20-%20Detailed%20Notes.markdown)
-- [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)

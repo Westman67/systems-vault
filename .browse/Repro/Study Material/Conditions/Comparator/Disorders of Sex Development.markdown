@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Repro%20-%20Hormone%20Comparator.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -289,8 +289,8 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Phenotypic Sex Determination](../../../Other/Study%20Material/Concepts/Phenotypic%20Sex%20Determination.markdown)
 - [Alternative Androgen Pathway and CAH](../../../Other/Study%20Material/Concepts/Alternative%20Androgen%20Pathway%20and%20CAH.markdown)
-- [Hormone Comparator](../../Drugs/Repro%20-%20Hormone%20Comparator.markdown) for the steroid pathway
+- [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown) for the steroid pathway
 - [Physiology Topic](../../../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown)

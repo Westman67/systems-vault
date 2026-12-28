@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown) · [Drug Comparator](../../Drugs/Repro%20-%20Drug%20Comparator.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Drug Comparator](../../Drugs/Drug%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -277,9 +277,9 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Fetal to Neonatal Circulatory Transition](../../../Other/Study%20Material/Concepts/Fetal%20to%20Neonatal%20Circulatory%20Transition.markdown)
 - [Neonatal Bilirubin Metabolism](../../../Other/Study%20Material/Concepts/Neonatal%20Bilirubin%20Metabolism.markdown)
 - [Estrogen Loss Consequences After Menopause](../../../Other/Study%20Material/Concepts/Estrogen%20Loss%20Consequences%20After%20Menopause.markdown)
-- [Drug Comparator](../../Drugs/Repro%20-%20Drug%20Comparator.markdown) for the menopause and bone drugs
+- [Drug Comparator](../../Drugs/Drug%20Comparator.markdown) for the menopause and bone drugs
 - [Physiology Topic](../../../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown)

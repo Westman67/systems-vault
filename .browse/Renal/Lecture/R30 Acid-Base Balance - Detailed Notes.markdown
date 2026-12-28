@@ -173,7 +173,7 @@
 
 ## Related
 
-- [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Lecture Index](Lecture%20Index.markdown)
 
 > [!TIP]
 > **💡 Clinical pattern supplement (External: FA CPR / FA Cases)**
@@ -185,7 +185,7 @@
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **MUDPILES** (High anion gap metabolic acidosis): Methanol, Uremia, Diabetic/alcoholic ketoacidosis, Propylene glycol/Paraldehyde (or Phenformin), Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates. *(FA CPR Renal p.100, FA Cases Renal p.45)*
 - **HARDASS** (Normal anion gap metabolic acidosis): Hyperalimentation, Addison disease, Renal tubular acidosis, Diarrhea, Acetazolamide, Spironolactone, Saline infusion. *(FA CPR Renal p.101, FA Cases Renal p.45)*

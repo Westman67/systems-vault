@@ -395,7 +395,7 @@ index, chronic venous insufficiency, PMI/heaves/thrills. **Follow the lecture fo
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - Next: [[Cardiovascular/Lecture/C15 Heart Failure Introduction and Pathophysiology - Detailed Notes|C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure]]
 - Concepts: [[Peripheral Arterial Disease]] · [[Ankle-Brachial Index]] ·
   [[Cardiovascular/Lecture/C14 Vascular Pathology - Detailed Notes|Chronic Venous Insufficiency]] · [[Jugular Venous Pulse]] · [[Heart Sounds]] ·
@@ -412,10 +412,10 @@ index, chronic venous insufficiency, PMI/heaves/thrills. **Follow the lecture fo
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **Kentucky / Tennessee** (Heart sounds): Kentucky cadence approximates S3 (early diastole); Tennessee approximates S4 (late diastole). *(GuruPrep p.187, Cardiology)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

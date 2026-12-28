@@ -40,4 +40,4 @@
 
 ## Related
 
-[E21 detailed note](../../../Lecture/E21%20Obesity%20Medicine%20-%20Detailed%20Notes.markdown) · [Endo - Hormone Comparator](../../../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown) · [POMC Derivatives and Melanocortin Signaling](POMC%20Derivatives%20and%20Melanocortin%20Signaling.markdown) · [Oral Antihyperglycemic Drug Mechanisms](Oral%20Antihyperglycemic%20Drug%20Mechanisms.markdown) · [Concept Index](Endo%20Concept%20Index.markdown) · [Pharmacology Topic](../Topics/Endo%20-%20Pharmacology.markdown)
+[E21 detailed note](../../../Lecture/E21%20Obesity%20Medicine%20-%20Detailed%20Notes.markdown) · [Hormone Comparator](../../../Study%20Material/Drugs/Hormone%20Comparator.markdown) · [POMC Derivatives and Melanocortin Signaling](POMC%20Derivatives%20and%20Melanocortin%20Signaling.markdown) · [Oral Antihyperglycemic Drug Mechanisms](Oral%20Antihyperglycemic%20Drug%20Mechanisms.markdown) · [Concept Index](Endo%20Concept%20Index.markdown) · [Pharmacology Topic](../Topics/Endo%20-%20Pharmacology.markdown)

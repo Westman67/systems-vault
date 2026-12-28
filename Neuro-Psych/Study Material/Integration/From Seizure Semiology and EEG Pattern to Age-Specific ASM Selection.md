@@ -11,7 +11,7 @@ cssclasses:
 
 # From Seizure Semiology and EEG Pattern to Age-Specific ASM Selection
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders|Epilepsy & Sleep Comparator]] · [[Neuro-Psych/Study Material/Drugs/Antiseizure Medications and Status Epilepticus Pharmacology|ASM Pharmacology]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders|Epilepsy & Sleep Comparator]] · [[Neuro-Psych/Study Material/Drugs/Antiseizure Medications and Status Epilepticus Pharmacology|ASM Pharmacology]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 
 > [!summary] Core reasoning chain (`NP2.12`, `NP2.13`, `NP2.14`)
 > First **confirm a true epileptic seizure vs. syncope or `PNES`** (`postictal confusion/CK/prolactin vs rapid recovery/forced eye closure`), then classify **Focal vs. Generalized (`EEG` spike-wave)** and **age-specific pediatric syndrome**, and match **channel mechanism (`Na⁺` vs `T-Ca²⁺` vs `SV2A` vs `GABA-T`)** while avoiding fatal worsening (`CBZ/phenytoin` worsen Absence/JME) and pregnancy teratogens (`valproate`).

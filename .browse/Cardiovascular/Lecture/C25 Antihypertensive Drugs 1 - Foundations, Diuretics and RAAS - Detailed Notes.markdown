@@ -236,7 +236,7 @@ Complete professor visual sequence: C25-C26 Visual Coverage Map.
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - [C26-1 - Antihypertensive Drugs 2 - Combination Therapy and Safety](C26%20Antihypertensive%20Drugs%202%20-%20Combination%20Therapy%20and%20Safety%20-%20Detailed%20Notes.markdown)
 - Concepts: [Hypertension](../Study%20Material/Concepts/Hypertension.markdown) · [Antihypertensive Pharmacology](../Study%20Material/Drugs/Antihypertensive%20Pharmacology.markdown) · [Renin-Angiotensin-Aldosterone System](../Study%20Material/Concepts/Renin-Angiotensin-Aldosterone%20System.markdown) · [ACE Inhibitors](../Study%20Material/Drugs/ACE%20Inhibitors.markdown) · [Angiotensin Receptor Blockers](../Study%20Material/Drugs/Angiotensin%20Receptor%20Blockers.markdown) · [Diuretics in Heart Failure](../Study%20Material/Drugs/Diuretics%20in%20Heart%20Failure.markdown)
 
@@ -248,10 +248,10 @@ Complete professor visual sequence: C25-C26 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Loops lose calcium** (Loop diuretics): Increase calcium excretion; thiazides decrease calcium excretion. *(GuruPrep p.173, Cardiology)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

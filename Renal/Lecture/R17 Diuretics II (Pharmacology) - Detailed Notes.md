@@ -151,7 +151,7 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal/Study Material/Mnemonics|Mnemonics]].
 
 - **HyperGLUC** (Thiazides): HyperGlycemia, hyperLipidemia, hyperUricemia, hyperCalcemia. *(GuruPrep p.231, Nephrology)*
 - **-one** (MR antagonists): Spironolactone/eplerenone antagonize aldosterone receptor. *(First Aid p.649, Renal)*

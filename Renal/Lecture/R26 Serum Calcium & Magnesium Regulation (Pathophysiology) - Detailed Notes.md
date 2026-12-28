@@ -255,11 +255,11 @@ cssclasses:
 - [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
 - [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal Physiology]]
 - [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal Clinical]]
-- [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Renal Conditions Study Review]]
-- [[Renal - Lecture Index|Renal Lecture Index]]
+- [[Renal/Study Material/Conditions/Conditions Study Review|Renal Conditions Study Review]]
+- [[Renal/Lecture/Lecture Index|Renal Lecture Index]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal/Study Material/Mnemonics|Mnemonics]].
 
 - **Stones, bones, groans, thrones, psychiatric overtones** (Hypercalcemia): Classic hypercalcemic manifestations. *(First Aid p.631, Renal)*

@@ -163,17 +163,17 @@ Severe asthma traps air dynamically and can progress to respiratory failure. Chr
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Study Material/Organisms|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P19|Running Study Guide — P19]]
 - Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P19|Pathology — P19]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P19|Physiology — P19]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P19|Diagnostics — P19]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P19|Clinical — P19]]
 - Concepts: [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|How pathology separates asthma emphysema chronic bronchitis and bronchiectasis]]
 - Integration: [[How pathology explains obstructive pulmonary function patterns|How pathology explains obstructive pulmonary function patterns]]
-- [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
-- [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
-- [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
+- [[Pulmonary/Study Material/Study Guide/Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
+- [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]
+- [[Pulmonary/Study Material/Study Guide/Emphasized Exam Content|Cumulative Emphasized Exam Content]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
-- Completed Topics: [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]
+- Completed Topics: [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 
 > [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
 > Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.

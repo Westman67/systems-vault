@@ -10,7 +10,7 @@ cssclasses:
 
 # Antidepressants, Anxiolytics, and Mood Stabilizers
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders|Mood & Anxiety Comparator]] · [[Neuro-Psych/Lecture/NP1.10 Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics - Detailed Notes|NP1.10 Mood & Antidepressants]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders|Mood & Anxiety Comparator]] · [[Neuro-Psych/Lecture/NP1.10 Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics - Detailed Notes|NP1.10 Mood & Antidepressants]]
 
 > [!summary] Core pharmacologic rules
 > - Most antidepressants require **4–6 weeks** for full efficacy (**screen for prior mania/hypomania before starting an SSRI/SNRI!**) and risk **Serotonin Syndrome** (`hyperreflexia + clonus`) when stacked (`MAOI`, `linezolid`, `tramadol`, `triptans`, `St. John's wort`).
@@ -43,4 +43,4 @@ cssclasses:
 
 ## 3. Related
 
-[[Neuro-Psych/Lecture/NP1.10 Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics - Detailed Notes|NP1.10 Mood & Antidepressants]] · [[Neuro-Psych/Study Material/Drugs/CNS Neurotransmitters, Receptor Pharmacology, and Toxidromes|Receptors & Toxidromes]] · [[Renal/Study Material/Drugs/Renal - Drug Comparator|Renal Lithium-Diuretic Bridge]]
+[[Neuro-Psych/Lecture/NP1.10 Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics - Detailed Notes|NP1.10 Mood & Antidepressants]] · [[Neuro-Psych/Study Material/Drugs/CNS Neurotransmitters, Receptor Pharmacology, and Toxidromes|Receptors & Toxidromes]] · [[Renal/Study Material/Drugs/Drug Comparator|Renal Lithium-Diuretic Bridge]]

@@ -359,7 +359,7 @@ Complete professor visual sequence: C30 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - [[Cardiovascular/Lecture/C20 EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia - Detailed Notes|C20-1 - EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia]]
 - Concepts: [[Atrial Fibrillation]] · [[Supraventricular Rhythms and Arrhythmias]] · [[Ventricular Arrhythmias]] · [[Cardiovascular/Study Material/Integration/Arrhythmia - Tracing to Drug and Device|Cardiac Implantable Electronic Devices]] · [[Bundle Branch Block]]
 
@@ -371,11 +371,11 @@ Complete professor visual sequence: C30 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **Sawtooth** (Atrial flutter): Flutter waves. *(First Aid p.332, Cardiovascular)*
 - **Saw-tooth** (Atrial flutter): Flutter waves on ECG. *(GuruPrep p.173, Cardiology)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

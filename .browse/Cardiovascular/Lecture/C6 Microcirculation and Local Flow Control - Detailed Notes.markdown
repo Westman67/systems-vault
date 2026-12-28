@@ -696,7 +696,7 @@ Aid organises them by *disease*. **The lymphatic-blockage route (↑π<sub>i</su
 - **Next:** [C6-2 - Microcirculation - Control of Local Blood Flow](C6%20Microcirculation%20and%20Local%20Flow%20Control%20-%20Detailed%20Notes.markdown)
 - Study guide: [Microcirculation Lecture Notes and Study Guide](C6%20Microcirculation%20and%20Local%20Flow%20Control%20-%20Detailed%20Notes.markdown)
 - Practice: Microcirculation Practice Questions
-- Previous block: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown) — this lecture drills down into the
+- Previous block: [Cardiac Output and Venous Return MOC](../Study%20Material/Topics/Physiology.markdown) — this lecture drills down into the
   **[TPR](../Study%20Material/Concepts/Total%20Peripheral%20Resistance.markdown)** that C4 treated as a single number
 - **New concepts:** [Microcirculation](C6%20Microcirculation%20and%20Local%20Flow%20Control%20-%20Detailed%20Notes.markdown) · [Capillary Types](../Study%20Material/Concepts/Capillary%20Types.markdown) · [Capillary Recruitment](../Study%20Material/Concepts/Capillary%20Recruitment.markdown) ·
   [Arterioles and Arteriolar Tone](../Study%20Material/Concepts/Arterioles%20and%20Arteriolar%20Tone.markdown) · [Transcapillary Diffusion](../Study%20Material/Concepts/Transcapillary%20Diffusion.markdown) · [Ficks Law of Diffusion](../Study%20Material/Concepts/Ficks%20Law%20of%20Diffusion.markdown) ·
@@ -2268,10 +2268,10 @@ predicts physiologically:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **CHALK** (Autoregulation): CO2, H+, Adenosine, Lactate, K+ local metabolic vasodilators. *(First Aid p.321, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

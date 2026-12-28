@@ -4,7 +4,7 @@
 <sub>Cardiovascular</sub>
 
 
-[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Cardiovascular%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Cardiovascular%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Arrhythmia Integration](../../Integration/Arrhythmia%20-%20Tracing%20to%20Drug%20and%20Device.markdown) · [Antiarrhythmic Drugs](../../Drugs/Antiarrhythmic%20Drugs.markdown)
+[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Arrhythmia Integration](../../Integration/Arrhythmia%20-%20Tracing%20to%20Drug%20and%20Device.markdown) · [Antiarrhythmic Drugs](../../Drugs/Antiarrhythmic%20Drugs.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

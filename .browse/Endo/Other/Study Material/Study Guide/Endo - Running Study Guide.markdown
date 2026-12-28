@@ -4,7 +4,7 @@
 <sub>Endo</sub>
 
 
-[Endo Hub](../../../Endo%20Hub.markdown) · [Endo - Lecture Index](../../../Lecture/Endo%20-%20Lecture%20Index.markdown) · [Endo - Quiz 1 Study Map](../../../Study%20Material/Study%20Guide/Endo%20-%20Quiz%201%20Study%20Map.markdown)
+[Endo Hub](../../../Endo%20Hub.markdown) · [Lecture Index](../../../Lecture/Lecture%20Index.markdown) · [Quiz 1 Study Map](../../../Study%20Material/Study%20Guide/Quiz%201%20Study%20Map.markdown)
 
 Each lecture adds one entry between its own marker pair, in processing order, and a later pass regroups the entries by subject.
 
@@ -867,7 +867,7 @@ Concepts [BMI Limits and Body Composition](../Concepts/BMI%20Limits%20and%20Body
 - **Key traps** — DPP-4 inhibitors do not cause weight loss, insulin pumps carry no basal depot so interruption rapidly causes DKA, and SGLT2 inhibitors can cause ketoacidosis in type 2 DM (euglycemic DKA)
 - **Not tested** — insulin crystal/zinc/protamine/buffer variables, metformin's molecular mechanism, exact frequency of T2DM progression to insulin, and the 2015 ADA combination grid
 
-Concepts [Oral Antihyperglycemic Drug Mechanisms](../Concepts/Oral%20Antihyperglycemic%20Drug%20Mechanisms.markdown) · [Type 1 Versus Type 2 Diabetes Mellitus](../Concepts/Type%201%20Versus%20Type%202%20Diabetes%20Mellitus.markdown) · [Endo - Drug Comparator](../../../Study%20Material/Drugs/Endo%20-%20Drug%20Comparator.markdown)
+Concepts [Oral Antihyperglycemic Drug Mechanisms](../Concepts/Oral%20Antihyperglycemic%20Drug%20Mechanisms.markdown) · [Type 1 Versus Type 2 Diabetes Mellitus](../Concepts/Type%201%20Versus%20Type%202%20Diabetes%20Mellitus.markdown) · [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown)
 
 [Detailed E29 teaching](../../../Lecture/E29%20Medical%20Treatment%20of%20Diabetes%20-%20Detailed%20Notes.markdown)
 <!-- lecture:E29:end -->

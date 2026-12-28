@@ -486,7 +486,7 @@ hemodynamic monitors (CardioMEMS/Optivol). **Follow the lecture for these.**
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - Previous: [C13-1 - Clinical Cardiology - Bedside Cardiac and Peripheral Vascular Exam](C13%20Bedside%20Cardiac%20and%20Peripheral%20Vascular%20Examination%20-%20Detailed%20Notes.markdown)
 - Concepts: [Heart Failure](../Study%20Material/Concepts/Heart%20Failure.markdown) · [Ejection Fraction](../Study%20Material/Concepts/Ejection%20Fraction.markdown) · [Preload](../Study%20Material/Concepts/Preload.markdown) · [Afterload](../Study%20Material/Concepts/Afterload.markdown) ·
   [Contractility](../Study%20Material/Concepts/Contractility.markdown) · [Cardiac Output](../Study%20Material/Concepts/Cardiac%20Output.markdown) · [Cardiogenic Shock](../Study%20Material/Concepts/Cardiogenic%20Shock.markdown) · [B-Type Natriuretic Peptide](../Study%20Material/Concepts/B-Type%20Natriuretic%20Peptide.markdown) ·
@@ -500,4 +500,4 @@ hemodynamic monitors (CardioMEMS/Optivol). **Follow the lecture for these.**
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

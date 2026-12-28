@@ -270,7 +270,7 @@ this lecture's protein list rewritten as arrows: **PKA → phospholamban phospho
 the [[Sarcoplasmic Reticulum|SR]] / [[Troponin Complex|TnC]] relationships built here.
 
 ### Related
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac and Vascular Muscle MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac and Vascular Muscle MOC]]
 - Next lectures: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|C1-CM2 - Regulation of Contractile Force - Preload]] ·
   [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|C1-CM3 - Regulation of Contractile Force - Contractility]]
 - Full handout: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|Cardiac Muscle Lesson Notes and Study Guide]]
@@ -527,7 +527,7 @@ inhibitors and ARBs lower **both**.)
 mirror of this lecture's passive-tension material — the same protein, seen from the disease end.
 
 ### Related
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac and Vascular Muscle MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac and Vascular Muscle MOC]]
 - Previous: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|C1-CM1 - Cardiac Muscle Structure and EC Coupling]] ·
   Next: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|C1-CM3 - Regulation of Contractile Force - Contractility]]
 - Full handout: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|Cardiac Muscle Lesson Notes and Study Guide]]
@@ -804,7 +804,7 @@ vagus nerve → ↓HR**. What the lecture does not cover and First Aid does:
 > binding and toxicity — which is exactly why the antidote begins with normalising K⁺.
 
 ### Related
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac and Vascular Muscle MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac and Vascular Muscle MOC]]
 - Previous: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|C1-CM2 - Regulation of Contractile Force - Preload]]
 - Full handout: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|Cardiac Muscle Lesson Notes and Study Guide]]
 - Practice: Cardiac Muscle Practice Questions
@@ -1046,7 +1046,7 @@ smooth-muscle signalling diagram.
 > source.** That is not a gap in these notes; it is what the chapter is for.
 
 ### Related
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac and Vascular Muscle MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac and Vascular Muscle MOC]]
 - Next lecture: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|C1-VSM2 - Regulation of VSM Tone]]
 - Practice: Vascular Smooth Muscle Practice Questions
 - Core concepts: [[Smooth Muscle Contractile Apparatus]] · [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|Types of Smooth Muscle]] ·
@@ -1352,7 +1352,7 @@ alone respond to **hypoxia with vasoconstriction**; heart and brain by **local m
 Lactate, K⁺); **skin by sympathetic vasoconstriction for temperature control.**
 
 ### Related
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac and Vascular Muscle MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac and Vascular Muscle MOC]]
 - Previous lecture: [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes|C1-VSM1 - VSM Excitation-Contraction Coupling]]
 - Practice: Vascular Smooth Muscle Practice Questions
 - Core concepts: [[Adrenergic Receptors in Vascular Smooth Muscle]] ·
@@ -1365,4 +1365,4 @@ Lactate, K⁺); **skin by sympathetic vasoconstriction for temperature control.*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

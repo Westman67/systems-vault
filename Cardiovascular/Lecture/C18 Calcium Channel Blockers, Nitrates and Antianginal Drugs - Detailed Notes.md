@@ -552,7 +552,7 @@ stepwise stable-ischemic-heart-disease treatment algorithm. **Follow the lecture
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pharmacology - Completed|Cardiovascular Pharmacology MOC]]
+- [[Cardiovascular/Study Material/Topics/Pharmacology|Cardiovascular Pharmacology MOC]]
 - Next: [[Cardiovascular/Lecture/C19 Renin-Angiotensin Pharmacology - Detailed Notes|C19-1 - RAAS Pharmacology]]
 - Concepts: [[Calcium Channel Blockers]] · [[Organic Nitrates]] · [[Beta Blockers]] ·
   [[Ranolazine]] · [[Myocardial Oxygen Supply and Demand]] · [[Stable Angina]] ·
@@ -568,11 +568,11 @@ stepwise stable-ischemic-heart-disease treatment algorithm. **Follow the lecture
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **Donate NO** (Nitrates): Nitric oxide → increased cGMP → smooth muscle relaxation. *(GuruPrep p.168, Cardiology)*
 - **CARD** (Oxygen demand): Contractility, Afterload, heart Rate, ventricular Diameter. *(First Aid p.310, Cardiovascular)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

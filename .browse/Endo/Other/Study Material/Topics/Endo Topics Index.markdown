@@ -4,12 +4,20 @@
 <sub>Endo</sub>
 
 
-- [Endo - Physiology](Endo%20-%20Physiology.markdown) will cover hormone action, feedback axes, and gland physiology.
-- [Endo - Pathology](Endo%20-%20Pathology.markdown) will cover gland disease, neoplasia, and histology.
-- [Endo - Pharmacology](Endo%20-%20Pharmacology.markdown) will cover hormone replacement, suppression, and antidiabetic and steroid drugs.
-- [Endo - Diagnostics](Endo%20-%20Diagnostics.markdown) will cover hormone assays, stimulation and suppression tests, and imaging.
-- [Endo - Clinical](Endo%20-%20Clinical.markdown) will group presentations and management decisions by gland.
+## Active Topic Reviews
 
-These running Topics retain lecture-order provenance and exact lecturer-guidance markers. The completed versions are created at the end of the module with `complete-topics`. Diagnostics may be removed at completion if the lectures teach too little testing content to justify it.
+- [Physiology](../../../Study%20Material/Topics/Physiology.markdown) — hormone action, feedback axes, and gland physiology
+- [Pathology](../../../Study%20Material/Topics/Pathology.markdown) — gland disease, neoplasia, and histology
+- [Pharmacology](../../../Study%20Material/Topics/Pharmacology.markdown) — hormone replacement, suppression, and antidiabetic and steroid drugs
+- [Diagnostics](../../../Study%20Material/Topics/Diagnostics.markdown) — hormone assays, stimulation and suppression tests, and imaging
+- [Clinical](../../../Study%20Material/Topics/Clinical.markdown) — presentations and management decisions by gland
+
+## Archived Running Topics (Lecture-Order Provenance)
+
+- [Endo - Physiology](Endo%20-%20Physiology.markdown)
+- [Endo - Pathology](Endo%20-%20Pathology.markdown)
+- [Endo - Pharmacology](Endo%20-%20Pharmacology.markdown)
+- [Endo - Diagnostics](Endo%20-%20Diagnostics.markdown)
+- [Endo - Clinical](Endo%20-%20Clinical.markdown)
 
 Return to [Endo Hub](../../../Endo%20Hub.markdown).

@@ -136,7 +136,7 @@ Magnesium sulfate prevents eclamptic seizures by antagonizing NMDA receptors and
 
 Thiazides lower urinary calcium and allopurinol blocks xanthine oxidase to prevent stones. Uncomplicated lower UTI is treated with nitrofurantoin, trimethoprim-sulfamethoxazole (avoid in G6PD deficiency and pregnancy), or fosfomycin, and complicated UTI with IV ceftriaxone (cell wall synthesis) or ciprofloxacin (DNA gyrase) for 7 to 14 days. Urge incontinence responds to M3-blocking antimuscarinics, the beta-3 agonist mirabegron, and botulinum toxin A, no drug is approved for stress incontinence, and none works for overflow. Tamsulosin relaxes the prostate through alpha-1A and 1D blockade within days, and finasteride and dutasteride lower DHT over weeks.
 
-[Repro - Tamsulosin](../Drugs/Repro%20-%20Tamsulosin.markdown) · [Oxybutynin](../Drugs/Oxybutynin.markdown) · [Mirabegron](../Drugs/Mirabegron.markdown) · [Drug Comparator](../../../Study%20Material/Drugs/Repro%20-%20Drug%20Comparator.markdown) · [Detailed R24 note](../../../Lecture/R24%20Pharmacology%20Therapy%20for%20GU%20Disorders%20-%20Detailed%20Notes.markdown)
+[Repro - Tamsulosin](../Drugs/Repro%20-%20Tamsulosin.markdown) · [Oxybutynin](../Drugs/Oxybutynin.markdown) · [Mirabegron](../Drugs/Mirabegron.markdown) · [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown) · [Detailed R24 note](../../../Lecture/R24%20Pharmacology%20Therapy%20for%20GU%20Disorders%20-%20Detailed%20Notes.markdown)
 <!-- lecture:R24:end -->
 
 <!-- lecture:R25:start -->

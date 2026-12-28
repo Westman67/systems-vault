@@ -10,7 +10,7 @@ cssclasses:
 
 # Pulmonary Infections — Bacterial, Viral, Fungal, and Mycobacterial
 
-[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Organisms Mentioned]] · [[Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection|Infection Integration]]
+[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Organisms|Organisms Mentioned]] · [[Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection|Infection Integration]]
 
 > [!info] How to use this note
 > - It integrates acquisition setting (`CAP / HAP / VAP`), imaging pattern, bacterial/viral/fungal/mycobacterial discriminators, TST vs. IGRA, and empiric therapy principles
@@ -86,4 +86,4 @@ flowchart TD
 
 ## Related
 
-[[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]] · [[Pulmonary/Study Material/Drugs/Amphotericin B|Amphotericin B]] · [[Pulmonary/Study Material/Drugs/Fluconazole|Fluconazole]] · [[Pulmonary/Study Material/Drugs/Azithromycin|Azithromycin]] · [[Pulmonary/Study Material/Study Guide/Pulmonary - Diagnostic Flowcharts|Diagnostic Flowcharts]]
+[[Pulmonary/Study Material/Organisms|Pulmonary Organisms Mentioned]] · [[Pulmonary/Study Material/Drugs/Amphotericin B|Amphotericin B]] · [[Pulmonary/Study Material/Drugs/Fluconazole|Fluconazole]] · [[Pulmonary/Study Material/Drugs/Azithromycin|Azithromycin]] · [[Pulmonary/Study Material/Study Guide/Diagnostic Flowcharts|Diagnostic Flowcharts]]

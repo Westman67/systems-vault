@@ -10,7 +10,7 @@ cssclasses:
 
 # From Tissue Injury to Acute Inflammation, Chronic Granuloma, and Wound Healing
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Acute-Chronic Inflammation, Repair, and Physical-Radiation Injury|Inflammation, Repair & Physical-Radiation]] · [[Immunology/Lecture/Immunology - Lecture Index|Lecture Index]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Acute-Chronic Inflammation, Repair, and Physical-Radiation Injury|Inflammation, Repair & Physical-Radiation]] · [[Immunology/Lecture/Lecture Index|Lecture Index]]
 
 ## Sequential Pathology Reasoning (`IM6`–`IM9`)
 

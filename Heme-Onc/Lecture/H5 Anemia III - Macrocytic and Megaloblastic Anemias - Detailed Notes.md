@@ -90,15 +90,15 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc/Study Material/Mnemonics|Mnemonics]].
 
 - **MMA fighter kicked in the head** (Vitamin B12 deficiency): Increased methylmalonic acid and neurologic abnormalities in B12 deficiency. *(GuruPrep p.317, Hematology)*
 
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]
-- [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Heme-Onc - Lectures in One Minute]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Heme-Onc - Comprehensive Study Guide]]
+- [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]
+- [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Heme-Onc/Study Material/Conditions/Comparator/Anemias and Bone Marrow Failure Syndromes|Condition Comparator: Anemias & BMF]]
 - [[Heme-Onc/Study Material/Integration/From MCV and Reticulocytes to Anemia Mechanism and Therapy|Integration: MCV & Reticulocytes to Anemia Mechanism]]

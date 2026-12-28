@@ -344,7 +344,7 @@ comparisons, and antifibrinolytics. Follow the lecture for these.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pharmacology - Completed|Cardiovascular Pharmacology MOC]]
+- [[Cardiovascular/Study Material/Topics/Pharmacology|Cardiovascular Pharmacology MOC]]
 - [[Cardiovascular/Lecture/C17 Ischemia and Coronary Artery Disease - Detailed Notes|C17-1 - Clinical Cardiology - Ischemia and Coronary Artery Disease]]
 - [[Antithrombotic Therapy - Clot Biology to Drug Target and Reversal]]
 - [[Acute Coronary Syndrome]]
@@ -360,10 +360,10 @@ comparison and First Aid p. 315 supplement.*
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]] and [[Heme-Onc - Mnemonics]].
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]] and [[Heme-Onc/Study Material/Mnemonics|Heme-Onc — Mnemonics]].
 
 - **WEPT** (Warfarin monitoring): Warfarin affects the Extrinsic pathway, increasing PT (monitored via PT/INR). *(FA Cases HO p.113)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

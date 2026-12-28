@@ -163,4 +163,4 @@
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown)
 - [Renal - Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown)
 - [Anion Gap Interpretation](../Other/Study%20Material/Concepts/Anion%20Gap%20Interpretation.markdown) · [Renal Acid-Base Handling](../Other/Study%20Material/Concepts/Renal%20Acid-Base%20Handling.markdown)
-- [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)

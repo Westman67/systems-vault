@@ -112,8 +112,8 @@ Autoimmune encephalitis (13.7/100,000) rivals infectious encephalitis (11.6/100,
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Sibling Lectures: [[Neuro-Psych/Lecture/NP1.6 Cerebral Cortex Functions, Aphasias, Agnosias, and Apraxias - Detailed Notes|NP1.6 Cerebral Cortex Functions, Aphasias, Agnosias, and Apraxias]] · [[Neuro-Psych/Lecture/NP1.8 Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage - Detailed Notes|NP1.8 Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage]]
 - Conditions & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care|CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care]] · [[Neuro-Psych/Study Material/Integration/From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care|From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care]]
 

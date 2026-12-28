@@ -92,8 +92,8 @@ cssclasses:
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]
-- [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Heme-Onc - Lectures in One Minute]]
+- [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]
+- [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Heme-Onc/Study Material/Conditions/Comparator/Transfusion Medicine and Blood Product Reactions|Transfusion Medicine and Blood Product Reactions]]
 - [[Heme-Onc/Lecture/H8 Primary Hemostasis Disorders - Detailed Notes|H8 — Primary Hemostasis Disorders]]
 - [[Heme-Onc/Lecture/H9 Secondary Hemostasis Disorders - Detailed Notes|H9 — Secondary Hemostasis Disorders]]

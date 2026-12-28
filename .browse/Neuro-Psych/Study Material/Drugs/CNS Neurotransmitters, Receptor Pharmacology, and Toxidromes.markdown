@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Neuro-Psych%20-%20Drug%20Comparator.markdown) · [NP1.4 Receptor Theory & NTs](../../Lecture/NP1.4%20Receptor%20Theory%2C%20Neurotransmitters%2C%20Reticular%20Formation%2C%20and%20Anesthetics%20-%20Detailed%20Notes.markdown) · [Cardio C10 Autonomic Bridge](../../../Cardiovascular/Lecture/C10%20Autonomic%20Pharmacology%20of%20the%20Cardiovascular%20System%20-%20Detailed%20Notes.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [NP1.4 Receptor Theory & NTs](../../Lecture/NP1.4%20Receptor%20Theory%2C%20Neurotransmitters%2C%20Reticular%20Formation%2C%20and%20Anesthetics%20-%20Detailed%20Notes.markdown) · [Cardio C10 Autonomic Bridge](../../../Cardiovascular/Lecture/C10%20Autonomic%20Pharmacology%20of%20the%20Cardiovascular%20System%20-%20Detailed%20Notes.markdown)
 
 > [!TIP]
 > **💡 Core pharmacologic rules (`NP1.4`, `NP2.22`)**
@@ -37,4 +37,4 @@
 
 ## 3. Related
 
-[NP1.4 Receptor Theory & NTs](../../Lecture/NP1.4%20Receptor%20Theory%2C%20Neurotransmitters%2C%20Reticular%20Formation%2C%20and%20Anesthetics%20-%20Detailed%20Notes.markdown) · [NP2.22 Antipsychotics](../../Lecture/NP2.22%20Antipsychotic%20Medications%20-%20Detailed%20Notes.markdown) · [Toxidrome Integration](../Integration/From%20Agitation%2C%20Rigidity%2C%20or%20Autonomic%20Storm%20to%20Toxidrome%2C%20Withdrawal%2C%20and%20Emergency%20Reversal.markdown) · [Cardio Autonomic Bridge](../../../Cardiovascular/Study%20Material/Drugs/Cardiovascular%20-%20Drug%20Comparator.markdown)
+[NP1.4 Receptor Theory & NTs](../../Lecture/NP1.4%20Receptor%20Theory%2C%20Neurotransmitters%2C%20Reticular%20Formation%2C%20and%20Anesthetics%20-%20Detailed%20Notes.markdown) · [NP2.22 Antipsychotics](../../Lecture/NP2.22%20Antipsychotic%20Medications%20-%20Detailed%20Notes.markdown) · [Toxidrome Integration](../Integration/From%20Agitation%2C%20Rigidity%2C%20or%20Autonomic%20Storm%20to%20Toxidrome%2C%20Withdrawal%2C%20and%20Emergency%20Reversal.markdown) · [Cardio Autonomic Bridge](../../../Cardiovascular/Study%20Material/Drugs/Drug%20Comparator.markdown)

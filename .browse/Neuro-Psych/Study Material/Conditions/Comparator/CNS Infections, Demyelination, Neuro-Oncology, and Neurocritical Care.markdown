@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Neuro-Psych%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Neuro-Psych%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Brain Tumor Integration](../../Integration/From%20Brain%20Mass%20Imaging%20and%20Age%20to%20CNS%20Tumor%20Pathology%20and%20Management.markdown) · [Stroke & Neurocritical Integration](../../Integration/From%20Acute%20Focal%20Deficit%20or%20Headache%20to%20Stroke%2C%20Hemorrhage%2C%20and%20Neurocritical%20Care.markdown)
+[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Brain Tumor Integration](../../Integration/From%20Brain%20Mass%20Imaging%20and%20Age%20to%20CNS%20Tumor%20Pathology%20and%20Management.markdown) · [Stroke & Neurocritical Integration](../../Integration/From%20Acute%20Focal%20Deficit%20or%20Headache%20to%20Stroke%2C%20Hemorrhage%2C%20and%20Neurocritical%20Care.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

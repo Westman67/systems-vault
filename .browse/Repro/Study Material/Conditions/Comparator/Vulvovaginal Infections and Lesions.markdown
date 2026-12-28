@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -408,7 +408,7 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Vaginitis and Genital Infection Discriminators](../../../Other/Study%20Material/Concepts/Vaginitis%20and%20Genital%20Infection%20Discriminators.markdown)
 - [HPV-Positive and HPV-Negative Vulvar Neoplasia](../../../Other/Study%20Material/Concepts/HPV-Positive%20and%20HPV-Negative%20Vulvar%20Neoplasia.markdown)
 - [Cervical Transformation Zone and HPV Susceptibility](../../../Other/Study%20Material/Concepts/Cervical%20Transformation%20Zone%20and%20HPV%20Susceptibility.markdown)

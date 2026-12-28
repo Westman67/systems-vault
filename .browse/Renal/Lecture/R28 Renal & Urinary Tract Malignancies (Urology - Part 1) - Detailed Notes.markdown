@@ -229,4 +229,4 @@
 
 ## Related
 
-- [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Lecture Index](Lecture%20Index.markdown)

@@ -709,7 +709,7 @@ spontaneous coronary artery dissection. **Follow the lecture for these.**
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - Previous in the arc: [C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure](C15%20Heart%20Failure%20Introduction%20and%20Pathophysiology%20-%20Detailed%20Notes.markdown)
 - Concepts: [Stable Angina](../Study%20Material/Concepts/Stable%20Angina.markdown) · [Acute Coronary Syndrome](../Study%20Material/Concepts/Acute%20Coronary%20Syndrome.markdown) · [Vulnerable Plaque](../Study%20Material/Concepts/Vulnerable%20Plaque.markdown) ·
   [Myocardial Ischemia and Infarction](../Study%20Material/Concepts/Myocardial%20Ischemia%20and%20Infarction.markdown) · [Myocardial Infarction Pathology](../Study%20Material/Concepts/Myocardial%20Infarction%20Pathology.markdown) ·
@@ -726,4 +726,4 @@ spontaneous coronary artery dissection. **Follow the lecture for these.**
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

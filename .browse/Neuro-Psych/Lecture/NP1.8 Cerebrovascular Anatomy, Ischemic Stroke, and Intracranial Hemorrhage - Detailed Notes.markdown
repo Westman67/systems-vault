@@ -94,7 +94,7 @@ Under Monro-Kellie, fixed skull volume forces expanding masses to compress CSF a
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Sibling Lectures: [NP1.7 CNS Infections, Autoimmune Demyelination, and Encephalitis](NP1.7%20CNS%20Infections%2C%20Autoimmune%20Demyelination%2C%20and%20Encephalitis%20-%20Detailed%20Notes.markdown) · [NP1.9 Psychiatric Interview, Mental Status Exam, Development, ASD, and ADHD](NP1.9%20Psychiatric%20Interview%2C%20Mental%20Status%20Exam%2C%20Development%2C%20ASD%2C%20and%20ADHD%20-%20Detailed%20Notes.markdown)
 - Conditions & Integration: [Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes](../Study%20Material/Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care](../Study%20Material/Integration/From%20Acute%20Focal%20Deficit%20or%20Headache%20to%20Stroke%2C%20Hemorrhage%2C%20and%20Neurocritical%20Care.markdown)

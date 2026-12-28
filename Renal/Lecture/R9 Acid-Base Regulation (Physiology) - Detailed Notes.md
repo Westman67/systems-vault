@@ -178,4 +178,4 @@ cssclasses:
 - [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal Clinical]]
 - [[Renal/Other/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]]
 - [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
-- [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Lecture/Lecture Index|Lecture Index]]

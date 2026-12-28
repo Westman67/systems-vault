@@ -8,13 +8,13 @@
 > **📘 Module setup**
 >
 > The Reproductive module is the second module of the Renal–Reproduction–Endocrine course (Academic Year 2026–27) and runs Oct 28 to Nov 19, 2026. It covers female and male HPG physiology, menstrual cycle and menopause, pregnancy and neonatal transition, GU/GYN/breast embryology and histology, GYN/GU/placental/breast pathology, primary and secondary amenorrhea, hypertension in pregnancy, reproductive and urologic pharmacology, GYN/GU oncology, and GU radiology. All **36 processed units** (`R0`–`R33` including `R14.1` and `R14.2`, plus `RX`) are source-verified and integrated across the Comprehensive Study Guide, Condition Comparators, Drug/Hormone Comparators, Emphasized Exam Content, and Integration layers.
-- **Mnemonics (First Aid 2023 + GuruPrep):** [Repro Mnemonics](Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown)
+- **Mnemonics (First Aid 2023 + GuruPrep):** [Repro Mnemonics](Study%20Material/Mnemonics.markdown)
 
 ## Start here (Step 1 & Cumulative Review)
 
-- **High-yield review:** [Comprehensive Study Guide](Study%20Material/Study%20Guide/Repro%20-%20Comprehensive%20Study%20Guide.markdown) · [Emphasized Exam Content](Study%20Material/Study%20Guide/Repro%20-%20Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Study%20Material/Study%20Guide/Repro%20-%20Lectures%20in%20One%20Minute.markdown)
-- **Side-by-side comparators:** [Condition Comparators](Study%20Material/Conditions/Comparator/Repro%20-%20Condition%20Comparators.markdown) · [Drug Comparator](Study%20Material/Drugs/Repro%20-%20Drug%20Comparator.markdown) · [Hormone Comparator](Study%20Material/Drugs/Repro%20-%20Hormone%20Comparator.markdown) · [Conditions Quick HY Review](Study%20Material/Conditions/Repro%20-%20Conditions%20Quick%20HY%20Review.markdown) · [All Flowcharts](Study%20Material/Conditions/Repro%20-%20All%20Flowcharts.markdown)
-- **Completed topic & concept roll-ups:** [Physiology](Study%20Material/Topics/Completed/Repro%20-%20Physiology%20-%20Completed.markdown) · [Pathology](Study%20Material/Topics/Completed/Repro%20-%20Pathology%20-%20Completed.markdown) · [Pharmacology](Study%20Material/Topics/Completed/Repro%20-%20Pharmacology%20-%20Completed.markdown) · [Clinical](Study%20Material/Topics/Completed/Repro%20-%20Clinical%20-%20Completed.markdown) · [Completed Concepts](Study%20Material/Concepts/Completed/Repro%20Concepts%20-%20Completed.markdown) · [Completed Drugs](Study%20Material/Drugs/Completed/Repro%20Drugs%20-%20Completed.markdown)
+- **High-yield review:** [Comprehensive Study Guide](Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Emphasized Exam Content](Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- **Side-by-side comparators:** [Condition Comparators](Study%20Material/Conditions/Comparator/Condition%20Comparators.markdown) · [Drug Comparator](Study%20Material/Drugs/Drug%20Comparator.markdown) · [Hormone Comparator](Study%20Material/Drugs/Hormone%20Comparator.markdown) · [Conditions Quick HY Review](Study%20Material/Conditions/Conditions%20Quick%20HY%20Review.markdown) · [All Flowcharts](Study%20Material/Conditions/All%20Flowcharts.markdown)
+- **Topic & concept roll-ups:** [Physiology](Study%20Material/Topics/Physiology.markdown) · [Pathology](Study%20Material/Topics/Pathology.markdown) · [Pharmacology](Study%20Material/Topics/Pharmacology.markdown) · [Clinical](Study%20Material/Topics/Clinical.markdown) · [Concepts](Study%20Material/Concepts.markdown) · [Drug Review](Study%20Material/Drugs/Drug%20Review.markdown)
 - **Integration pathways (6 cross-lecture chains):**
   - [HPO Axis, Amenorrhea, and Menstrual-Menopause Workup](Study%20Material/Integration/HPO%20Axis%2C%20Amenorrhea%2C%20and%20Menstrual-Menopause%20Workup.markdown)
   - [Sex Differentiation, DSD, and Puberty Pathways](Study%20Material/Integration/Sex%20Differentiation%2C%20DSD%2C%20and%20Puberty%20Pathways.markdown)
@@ -26,10 +26,10 @@
 > [!NOTE]
 > **📘 Reference & archive layers**
 >
-> - [Lecture Index](Lecture/Repro%20-%20Lecture%20Index.markdown) · [Concept Index](Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown) · [Drug Index](Other/Study%20Material/Drugs/Repro%20Drug%20Index.markdown)
-> - [Running Study Guide](Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown) · [Completed Integration](Study%20Material/Integration/Completed/Repro%20Integration%20-%20Completed.markdown)
-> - [Cancer Molecular Markers Chart](Study%20Material/Conditions/Comparator/Repro%20-%20Cancer%20Molecular%20Markers%20Chart.markdown) · [Conditions Index](Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown) · [Conditions Study Review](Study%20Material/Conditions/Repro%20-%20Conditions%20Study%20Review.markdown)
-> - [Organism Review](Other/Study%20Material/Organisms/Repro%20-%20Organisms%20Mentioned.markdown)
+> - [Lecture Index](Lecture/Lecture%20Index.markdown) · [Concept Index](Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown) · [Drug Index](Other/Study%20Material/Drugs/Repro%20Drug%20Index.markdown)
+> - [Running Study Guide](Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown) · [Integration Review](Study%20Material/Integration/Integration%20Review.markdown)
+> - [Cancer Molecular Markers Chart](Study%20Material/Conditions/Comparator/Cancer%20Molecular%20Markers%20Chart.markdown) · [Conditions Index](Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown) · [Conditions Study Review](Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
+> - [Organism Review](Study%20Material/Organisms.markdown)
 > - `Repro/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures

@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Microbiology%20-%20Drug%20Comparator.markdown) · [Drug Index](Microbiology%20Drug%20Index.markdown) · [RNA Viruses, Hepatitis & HIV](../Conditions/Comparator/RNA%20Viruses%2C%20Hepatitis%2C%20HIV-AIDS%2C%20and%20Viral%20Zoonoses.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [RNA Viruses, Hepatitis & HIV](../Conditions/Comparator/RNA%20Viruses%2C%20Hepatitis%2C%20HIV-AIDS%2C%20and%20Viral%20Zoonoses.markdown)
 
 ## Non-HIV Antiviral Classes (`Herpes, Influenza, RSV, HCV`, `MB28`, `MB31`, `MB35`, `MB37`)
 

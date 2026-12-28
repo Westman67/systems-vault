@@ -332,7 +332,7 @@ for these.**
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - Concepts: [[Aortic Regurgitation]] · [[Cardiovascular/Study Material/Concepts/Aortic Regurgitation|Peripheral Signs of Aortic Regurgitation]] · [[Pulse Pressure]] · [[Pressure-Volume Loop]] · [[Law of Laplace]] · [[Myocardial Compensation]] · [[Ejection Fraction]] · [[Heart Murmurs]] · [[Aortic Stenosis]]
 
 ---
@@ -342,4 +342,4 @@ for these.**
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

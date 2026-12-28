@@ -245,4 +245,4 @@ cssclasses:
 - [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal - Pharmacology]]
 - [[Renal/Other/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]] · [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]
 - [[Renal/Other/Study Material/Drugs/Amiloride|Amiloride]] · [[Renal/Other/Study Material/Drugs/Spironolactone|spironolactone]]
-- [[R11 Micturition (Self-Study) - Detailed Notes|R11 micturition]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[R11 Micturition (Self-Study) - Detailed Notes|R11 micturition]] · [[Renal/Lecture/Lecture Index|Lecture Index]]

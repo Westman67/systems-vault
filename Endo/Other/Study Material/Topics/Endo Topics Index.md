@@ -9,12 +9,20 @@ cssclasses:
 
 # Endo Topics Index
 
-- [[Endo - Physiology|Endo - Physiology]] will cover hormone action, feedback axes, and gland physiology.
-- [[Endo - Pathology|Endo - Pathology]] will cover gland disease, neoplasia, and histology.
-- [[Endo - Pharmacology|Endo - Pharmacology]] will cover hormone replacement, suppression, and antidiabetic and steroid drugs.
-- [[Endo - Diagnostics|Endo - Diagnostics]] will cover hormone assays, stimulation and suppression tests, and imaging.
-- [[Endo - Clinical|Endo - Clinical]] will group presentations and management decisions by gland.
+## Active Topic Reviews
 
-These running Topics retain lecture-order provenance and exact lecturer-guidance markers. The completed versions are created at the end of the module with `complete-topics`. Diagnostics may be removed at completion if the lectures teach too little testing content to justify it.
+- [[Endo/Study Material/Topics/Physiology|Physiology]] — hormone action, feedback axes, and gland physiology
+- [[Endo/Study Material/Topics/Pathology|Pathology]] — gland disease, neoplasia, and histology
+- [[Endo/Study Material/Topics/Pharmacology|Pharmacology]] — hormone replacement, suppression, and antidiabetic and steroid drugs
+- [[Endo/Study Material/Topics/Diagnostics|Diagnostics]] — hormone assays, stimulation and suppression tests, and imaging
+- [[Endo/Study Material/Topics/Clinical|Clinical]] — presentations and management decisions by gland
+
+## Archived Running Topics (Lecture-Order Provenance)
+
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Endo - Physiology]]
+- [[Endo/Other/Study Material/Topics/Endo - Pathology|Endo - Pathology]]
+- [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Endo - Pharmacology]]
+- [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Endo - Diagnostics]]
+- [[Endo/Other/Study Material/Topics/Endo - Clinical|Endo - Clinical]]
 
 Return to [[Endo/Endo Hub|Endo Hub]].

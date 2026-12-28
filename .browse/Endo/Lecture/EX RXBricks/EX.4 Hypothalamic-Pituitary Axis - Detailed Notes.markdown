@@ -117,10 +117,10 @@
 ## Related
 
 - [Endo - Running Study Guide](../../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown), [Pharmacology Topic](../../Other/Study%20Material/Topics/Endo%20-%20Pharmacology.markdown), and [Diagnostics Topic](../../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
 - [Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones](../../Other/Study%20Material/Concepts/Hypothalamic-Pituitary%20Axis%20Releasing%20and%20Inhibiting%20Hormones.markdown)
 - [POMC Derivatives and Melanocortin Signaling](../../Other/Study%20Material/Concepts/POMC%20Derivatives%20and%20Melanocortin%20Signaling.markdown)
 - [Scholar Rx Bricks Scope](../E0%20Scholar%20Rx%20Bricks%20Scope.markdown)
-- [Endo - Lecture Index](../Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](../Lecture%20Index.markdown)
 - [Endo Hub](../../Endo%20Hub.markdown)

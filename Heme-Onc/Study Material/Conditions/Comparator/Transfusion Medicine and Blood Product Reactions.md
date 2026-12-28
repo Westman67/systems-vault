@@ -10,7 +10,7 @@ cssclasses:
 
 # Transfusion Medicine and Blood Product Reactions
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Integration/From Transfusion Reaction Timing to Mechanism and Immediate Action|Transfusion Integration]] · [[Heme-Onc/Lecture/H23 Introduction to Transfusion Medicine - Detailed Notes|H23 Transfusion Medicine]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Integration/From Transfusion Reaction Timing to Mechanism and Immediate Action|Transfusion Integration]] · [[Heme-Onc/Lecture/H23 Introduction to Transfusion Medicine - Detailed Notes|H23 Transfusion Medicine]]
 
 > [!info] How to use this note
 > - Summarizes ABO/Rh compatibility (`forward` vs. `reverse` typing), component therapy (`pRBC`, `FFP`, `Cryo`, `Platelets`), special product modifications (**leukoreduced, irradiated, washed**), and rapid differential of acute and delayed transfusion reactions (`H23`)

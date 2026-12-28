@@ -234,4 +234,4 @@ cssclasses:
 - [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
 - [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]]
 - [[Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]] · [[Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]]
-- [[Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned|Renal Organism Review]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Study Material/Organisms|Renal Organism Review]] · [[Renal/Lecture/Lecture Index|Lecture Index]]

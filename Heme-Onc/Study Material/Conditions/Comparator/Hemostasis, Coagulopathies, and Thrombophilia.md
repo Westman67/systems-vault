@@ -10,7 +10,7 @@ cssclasses:
 
 # Hemostasis, Coagulopathies, and Thrombophilia
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Integration/From Mixing Study and Platelets to Hemostasis Localization|Hemostasis Integration]] · [[Heme-Onc/Lecture/H12 Anticoagulants, Thrombolytics and Antiplatelet Drugs - Detailed Notes|H12 Antithrombotics]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Integration/From Mixing Study and Platelets to Hemostasis Localization|Hemostasis Integration]] · [[Heme-Onc/Lecture/H12 Anticoagulants, Thrombolytics and Antiplatelet Drugs - Detailed Notes|H12 Antithrombotics]]
 
 > [!info] How to use this note
 > - Separates primary platelet/vessel mucocutaneous bleeding from secondary deep-tissue factor bleeding, applies the **50:50 mixing study**, compares **TMAs (`TTP` vs. `HUS` vs. `DIC`)**, and contrasts inherited and acquired **thrombophilias** (`H7`–`H10`, `H12`)
@@ -62,4 +62,4 @@ cssclasses:
 
 ## 5. Related
 
-[[Heme-Onc/Lecture/H7 Coagulation Cascades - Detailed Notes|H7 Coagulation Cascades]] · [[Heme-Onc/Lecture/H8 Primary Hemostasis Disorders - Detailed Notes|H8 Primary Hemostasis]] · [[Heme-Onc/Lecture/H9 Secondary Hemostasis Disorders - Detailed Notes|H9 Secondary Hemostasis]] · [[Heme-Onc/Lecture/H10 Thrombosis and Thrombophilia - Detailed Notes|H10 Thrombophilia]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Cardiovascular/Study Material/Integration/Antithrombotic Therapy - Clot Biology to Drug Target and Reversal|Cardio Antithrombotic Integration]]
+[[Heme-Onc/Lecture/H7 Coagulation Cascades - Detailed Notes|H7 Coagulation Cascades]] · [[Heme-Onc/Lecture/H8 Primary Hemostasis Disorders - Detailed Notes|H8 Primary Hemostasis]] · [[Heme-Onc/Lecture/H9 Secondary Hemostasis Disorders - Detailed Notes|H9 Secondary Hemostasis]] · [[Heme-Onc/Lecture/H10 Thrombosis and Thrombophilia - Detailed Notes|H10 Thrombophilia]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Cardiovascular/Study Material/Integration/Antithrombotic Therapy - Clot Biology to Drug Target and Reversal|Cardio Antithrombotic Integration]]

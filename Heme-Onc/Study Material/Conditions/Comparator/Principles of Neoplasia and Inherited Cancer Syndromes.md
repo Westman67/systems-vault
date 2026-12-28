@@ -10,7 +10,7 @@ cssclasses:
 
 # Principles of Neoplasia and Inherited Cancer Syndromes
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Integration/From Hallmarks of Cancer and Oncogenes to Targeted and Cytotoxic Regimens|Neoplasia Integration]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Integration/From Hallmarks of Cancer and Oncogenes to Targeted and Cytotoxic Regimens|Neoplasia Integration]]
 
 > [!info] How to use this note
 > - Contrasts benign vs. malignant features, **oncogenes vs. tumor suppressors**, **hallmarks of cancer & carcinogenesis** (`H13`, `H16`, `H17`, `H18`), **radiation biology (`4 Rs`)** (`H19`), **paraneoplastic syndromes**, and the **high-yield inherited cancer predisposition syndromes** (`H24`)

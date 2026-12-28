@@ -10,7 +10,7 @@ cssclasses:
 
 # Valvular Heart Disease — Stenosis, Regurgitation, and Endocarditis
 
-[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Cardiovascular - Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Other/Study Material/Organisms/Cardiovascular - Organisms Mentioned|Organisms Mentioned]]
+[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Organisms|Organisms Mentioned]]
 
 > [!info] How to use this note
 > - Compares native stenotic/regurgitant lesions, dynamic murmur maneuvers, infective vs. sterile endocarditis vegetations, and mechanical vs. bioprosthetic valve tradeoffs across `C13`, `C28`, `C31`, `C42`, and `C43`
@@ -66,4 +66,4 @@ flowchart TD
 
 ## 4. Related
 
-[[Cardiovascular/Lecture/C28 Native Valvular Disease Pathology - Detailed Notes|C28 Valve Pathology]] · [[Cardiovascular/Lecture/C31 Lipids, Hypertension and Valvular Disease - Detailed Notes|C31 Valve Repair]] · [[Cardiovascular/Lecture/C42 Cardiology Case Discussion 3 - Detailed Notes|C42 Case 5 (Acute MR/IE)]] · [[Cardiovascular/Lecture/C43 Mystery Patient Case Discussion - Detailed Notes|C43 Mystery Patient (Chronic AR)]] · [[Cardiovascular/Study Material/Concepts/Aortic Stenosis|Aortic Stenosis]] · [[Cardiovascular/Study Material/Concepts/Mitral Stenosis|Mitral Stenosis]] · [[Cardiovascular/Other/Study Material/Organisms/Cardiovascular - Organisms Mentioned|Organisms Mentioned]]
+[[Cardiovascular/Lecture/C28 Native Valvular Disease Pathology - Detailed Notes|C28 Valve Pathology]] · [[Cardiovascular/Lecture/C31 Lipids, Hypertension and Valvular Disease - Detailed Notes|C31 Valve Repair]] · [[Cardiovascular/Lecture/C42 Cardiology Case Discussion 3 - Detailed Notes|C42 Case 5 (Acute MR/IE)]] · [[Cardiovascular/Lecture/C43 Mystery Patient Case Discussion - Detailed Notes|C43 Mystery Patient (Chronic AR)]] · [[Cardiovascular/Study Material/Concepts/Aortic Stenosis|Aortic Stenosis]] · [[Cardiovascular/Study Material/Concepts/Mitral Stenosis|Mitral Stenosis]] · [[Cardiovascular/Study Material/Organisms|Organisms Mentioned]]

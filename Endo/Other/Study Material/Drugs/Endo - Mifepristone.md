@@ -20,4 +20,4 @@ aliases:
 
 ## Related
 
-- [[Endo - Drug Comparator|Endo - Drug Comparator]]
+- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]

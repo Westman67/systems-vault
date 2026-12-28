@@ -4,7 +4,7 @@
 <sub>Cardiovascular</sub>
 
 
-[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Cardiovascular%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Cardiovascular%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Ischemic Heart Disease Integration](../../Integration/Ischemic%20Heart%20Disease%20-%20Supply%20Demand%20to%20Reperfusion.markdown)
+[Cardiovascular Hub](../../../Cardiovascular%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Ischemic Heart Disease Integration](../../Integration/Ischemic%20Heart%20Disease%20-%20Supply%20Demand%20to%20Reperfusion.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

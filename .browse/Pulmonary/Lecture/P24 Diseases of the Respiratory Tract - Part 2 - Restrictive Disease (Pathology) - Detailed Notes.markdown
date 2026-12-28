@@ -166,7 +166,7 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 - Detailed identification of other idiopathic interstitial pneumonias—NSIP, DIP, RB-ILD, and LIP—is not required for this module.
 
 ## Related
-- Organisms: [Pulmonary Organisms Mentioned](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- Organisms: [Pulmonary Organisms Mentioned](../Study%20Material/Organisms.markdown)
 - [P25 radiology](P25%20Radiology%20of%20Restrictive%20Lung%20Disease%20and%20Extras%20-%20Detailed%20Notes.markdown)
 - [Integrated restrictive-disease approach](../Study%20Material/Integration/How%20physiology%20pathology%20and%20imaging%20localize%20restrictive%20lung%20disease.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p24--diseases-of-the-respiratory-tract---part-2---restrictive-disease-pathology)
@@ -183,7 +183,7 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Pulmonary - Mnemonics](../Study%20Material/Mnemonics/Pulmonary%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **SARCOIDS** (Sarcoidosis): Schaumann, Asteroid bodies, Rheumatoid-like arthritis, Calcium elevated, Ocular uveitis, Interstitial fibrosis, vitamin D activation, Skin changes. *(First Aid p.717, Respiratory)*
 - **Silly egg sandwich I found is mine** (Silicosis): Eggshell calcification; sandblasting, foundries, mines. *(First Aid p.718, Respiratory)*

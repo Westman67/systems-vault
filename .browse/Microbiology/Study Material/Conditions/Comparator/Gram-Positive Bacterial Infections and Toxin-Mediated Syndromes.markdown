@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../../Microbiology%20Hub.markdown) · [Condition Comparators](Microbiology%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Microbiology%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Gram Stain & ID Integration](../../Integration/From%20Gram%20Stain%2C%20Culture%20Media%2C%20and%20Catalase-Coagulase%20to%20Bacterial%20Identification.markdown)
+[Microbiology Hub](../../../Microbiology%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Gram Stain & ID Integration](../../Integration/From%20Gram%20Stain%2C%20Culture%20Media%2C%20and%20Catalase-Coagulase%20to%20Bacterial%20Identification.markdown)
 
 ## Gram-Positive Cocci Comparator (`MB6`, `MB8`)
 

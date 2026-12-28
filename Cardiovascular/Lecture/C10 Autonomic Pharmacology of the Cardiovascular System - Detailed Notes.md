@@ -301,7 +301,7 @@ See [[Sympathomimetics]] and [[Alpha-Adrenergic Antagonists]].
 
 ## Related
 
-- Module: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pharmacology - Completed|Autonomic Pharmacology MOC]]
+- Module: [[Cardiovascular/Study Material/Topics/Pharmacology|Autonomic Pharmacology MOC]]
 - Concepts: [[Cardiovascular/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System - Detailed Notes|Autonomic Nervous System Organization]] · [[Muscarinic Receptors]] · [[Cardiovascular/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System - Detailed Notes|Nicotinic Receptors]] ·
   [[Adrenergic Receptor Pharmacology]] · [[Atropine]] · [[Sympathomimetics]] · [[Alpha-Adrenergic Antagonists]] ·
   [[Catecholamines]] · [[Autonomic Control of Heart Rate]] · [[Baroreceptor Reflex]] · [[Vasovagal Syncope]] ·
@@ -316,4 +316,4 @@ See [[Sympathomimetics]] and [[Alpha-Adrenergic Antagonists]].
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

@@ -122,7 +122,7 @@ BCYE plus cysteine/iron and intracellular growth identifies *Legionella*, favori
 ## Not Required
 No explicit negative study guidance was identified.
 ## Related
-- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Study Material/Organisms|Pulmonary Organisms Mentioned]]
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]]

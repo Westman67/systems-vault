@@ -82,10 +82,10 @@ Daily 9-month isoniazid (**`9H`**, `270` doses) cuts progression by `~80%` (plat
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]
-- [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+- [[Microbiology/Lecture/Lecture Index|Lecture Index]]
+- [[Microbiology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Microbiology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Microbiology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 
 ## Lecture visuals
 

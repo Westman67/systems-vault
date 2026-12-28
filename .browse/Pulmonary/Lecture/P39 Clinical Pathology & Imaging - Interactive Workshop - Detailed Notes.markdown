@@ -290,5 +290,5 @@ No explicit “not tested,” “do not memorize,” or “background only” bo
 
 ## Related
 - [P39 clinicopathologic flow](../../../Pulmonary/Study%20Material/Diagrams/P39%20Clinicopathologic%20Image%20Interpretation%20Flow.webp)
-- [Pulmonary organism synthesis](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- [Pulmonary organism synthesis](../Study%20Material/Organisms.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown)

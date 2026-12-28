@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Microbiology%20-%20Drug%20Comparator.markdown) · [Drug Index](Microbiology%20Drug%20Index.markdown) · [Mycobacteria & TB](../Conditions/Comparator/Mycobacteria%2C%20Spirochetes%2C%20Zoonoses%2C%20Vector-Borne%2C%20and%20Atypical%20Bacteria.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [Mycobacteria & TB](../Conditions/Comparator/Mycobacteria%2C%20Spirochetes%2C%20Zoonoses%2C%20Vector-Borne%2C%20and%20Atypical%20Bacteria.markdown)
 
 ## Standard Active `RIPE` Therapy (`2 mo RIPE → 4 mo RI`, `MB10`, `MB11`)
 

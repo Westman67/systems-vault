@@ -122,9 +122,9 @@ Status epilepticus (≥5 min tonic-clonic, ≥10 min focal impaired, 10–15 min
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Neuro-Psych/Lecture/NP2.12 Epilepsy and EEG Principles - Detailed Notes|NP2.12 — Epilepsy and EEG Principles]]
 - [[Neuro-Psych/Lecture/NP2.14 Pediatric Epilepsy Syndromes - Detailed Notes|NP2.14 — Pediatric Epilepsy Syndromes]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders|Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders]]

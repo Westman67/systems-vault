@@ -146,7 +146,7 @@ How each EKG deflection lines up with the ventricular action potential:
 
 ### Related
 
-- Module: [Electrocardiography MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Diagnostics%20-%20Completed.markdown)
+- Module: [Electrocardiography MOC](../Study%20Material/Topics/Diagnostics.markdown)
 - Next: [C11-2 - Introduction to EKG - Rhythms, Ectopy and AV Block](C11.2%20Introduction%20to%20EKG%20-%20Detailed%20Notes.markdown)
 - Concepts: [Electrocardiogram](../Study%20Material/Concepts/Electrocardiogram.markdown) · [EKG Leads and Electrical Axis](../Study%20Material/Concepts/EKG%20Leads%20and%20Electrical%20Axis.markdown) · [EKG Waves and Intervals](../Study%20Material/Concepts/EKG%20Waves%20and%20Intervals.markdown) ·
   [EKG Rate Determination](../Study%20Material/Concepts/EKG%20Rate%20Determination.markdown) · [Cardiac Conduction System](../Study%20Material/Concepts/Cardiac%20Conduction%20System.markdown) · [Ischemia and Hyperkalemia in the Myocardium](../Study%20Material/Concepts/Ischemia%20and%20Hyperkalemia%20in%20the%20Myocardium.markdown)
@@ -296,7 +296,7 @@ distinguish from sinus bradycardia — it needs the EKG.
 
 ### Related
 
-- Module: [Electrocardiography MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Diagnostics%20-%20Completed.markdown)
+- Module: [Electrocardiography MOC](../Study%20Material/Topics/Diagnostics.markdown)
 - Previous: [C11-1 - Introduction to EKG - Fundamentals, Leads and Intervals](C11.2%20Introduction%20to%20EKG%20-%20Detailed%20Notes.markdown)
 - Next: [C20-1 - EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia](C20%20EKG%202%20-%20Chamber%20Enlargement%2C%20Conduction%20Blocks%20and%20Ischemia%20-%20Detailed%20Notes.markdown)
 - Concepts: [Supraventricular Rhythms and Arrhythmias](../Study%20Material/Concepts/Supraventricular%20Rhythms%20and%20Arrhythmias.markdown) · [Ventricular Arrhythmias](../Study%20Material/Concepts/Ventricular%20Arrhythmias.markdown) · [AV Block](../Study%20Material/Concepts/AV%20Block.markdown) ·
@@ -308,4 +308,4 @@ distinguish from sinus bradycardia — it needs the EKG.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

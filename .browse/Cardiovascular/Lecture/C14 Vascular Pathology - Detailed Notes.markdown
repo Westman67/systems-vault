@@ -618,7 +618,7 @@ in its **Immunology** chapter, not Cardiovascular), varicose veins/venous diseas
 
 ## Related
 
-- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown)
+- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Pathology.markdown)
 - Previous: [C12-3 - Cardiovascular Pathology - Myocardial Infarction Pathology and Complications](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown)
 - Concepts: [Vasculitis](../Study%20Material/Concepts/Vasculitis.markdown) · [Atherosclerosis](../Study%20Material/Concepts/Atherosclerosis.markdown) · [Vulnerable Plaque](../Study%20Material/Concepts/Vulnerable%20Plaque.markdown) · [Aortic Dissection](../Study%20Material/Concepts/Aortic%20Dissection.markdown) ·
   [Aneurysm](../Study%20Material/Concepts/Aneurysm.markdown) · [Syphilitic Aortitis](../Study%20Material/Concepts/Syphilitic%20Aortitis.markdown) · [Hypertension](../Study%20Material/Concepts/Hypertension.markdown) · [Diseases of the Veins](C14%20Vascular%20Pathology%20-%20Detailed%20Notes.markdown) ·
@@ -633,11 +633,11 @@ in its **Immunology** chapter, not Cardiovascular), varicose veins/venous diseas
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **A copy cat named Willis** (Atherosclerosis): Abdominal aorta, Coronary, Popliteal, Carotid, circle of Willis (classic relative distribution). *(First Aid p.326, Cardiovascular)*
 - **A ascending;** **B below** (Aortic dissection): Stanford A involves ascending aorta; B excludes ascending aorta. *(First Aid p.328, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

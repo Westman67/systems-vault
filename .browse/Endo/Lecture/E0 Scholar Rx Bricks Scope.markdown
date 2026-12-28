@@ -62,5 +62,5 @@ This is a subdocument of [the E0 detailed note](E0%20Introduction%20to%20the%20E
 ## Related
 
 - [E0 detailed note](E0%20Introduction%20to%20the%20Endocrinology%20Module%20-%20Detailed%20Notes.markdown)
-- [Endo - Quiz 1 Study Map](../Study%20Material/Study%20Guide/Endo%20-%20Quiz%201%20Study%20Map.markdown)
+- [Quiz 1 Study Map](../Study%20Material/Study%20Guide/Quiz%201%20Study%20Map.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)

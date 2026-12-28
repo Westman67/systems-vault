@@ -147,16 +147,16 @@ At the bedside, use the complete inspection, palpation, percussion, and ausculta
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [Pulmonary Organisms Mentioned](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- Organisms: [Pulmonary Organisms Mentioned](../Study%20Material/Organisms.markdown)
 
 - [Running Study Guide — P12](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p12)
 - Topic contributions: [Diagnostics — P12](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown#p12) · [Clinical — P12](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown#p12)
 - Concepts: [How fremitus and percussion distinguish pneumonia from pleural effusion](../Study%20Material/Concepts/How%20fremitus%20and%20percussion%20distinguish%20pneumonia%20from%20pleural%20effusion.markdown)
-- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown)
-- [Pulmonary Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
-- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Pulmonary%20-%20Emphasized%20Exam%20Content.markdown)
+- [Pulmonary Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Pulmonary Lecture Index](Lecture%20Index.markdown)
+- [Cumulative Emphasized Exam Content](../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
 - [Cumulative Not Required](../Other/Study%20Material/Topics/Pulmonary%20-%20Not%20Required.markdown)
-- Completed Topics: [Diagnostics — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Diagnostics%20-%20Completed.markdown) · [Clinical — Completed](../Study%20Material/Topics/Completed/Pulmonary%20-%20Clinical%20-%20Completed.markdown)
+- Completed Topics: [Diagnostics](../Study%20Material/Topics/Diagnostics.markdown) · [Clinical](../Study%20Material/Topics/Clinical.markdown)
 - [Running Study Guide P12](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown#p12-approach-to-pulmonary-abnormalities)
 - [Diagnostics](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown#p12-approach-to-pulmonary-abnormalities)
 - [Clinical](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown#p12-approach-to-pulmonary-abnormalities)

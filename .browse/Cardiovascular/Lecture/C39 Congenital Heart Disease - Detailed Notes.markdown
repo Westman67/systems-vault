@@ -615,7 +615,7 @@ Complete professor visual sequence: C39 Visual Coverage Map.
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - [Congenital Cardiac Shunts](../Study%20Material/Concepts/Congenital%20Cardiac%20Shunts.markdown) · [Fetal Circulation](../Study%20Material/Concepts/Fetal%20Circulation.markdown) · [Cyanosis and the Hyperoxia Test](../Study%20Material/Conditions/Comparator/Congenital%20Heart%20Disease%20and%20Fetal-to-Neonatal%20Shunts.markdown)
 - [Ventricular Septal Defect](../Study%20Material/Concepts/Ventricular%20Septal%20Defect.markdown) · [Atrial Septal Defect](../Study%20Material/Concepts/Atrial%20Septal%20Defect.markdown) · [Patent Ductus Arteriosus](../Study%20Material/Concepts/Patent%20Ductus%20Arteriosus.markdown)
 - [Atrioventricular Canal Defect](C39%20Congenital%20Heart%20Disease%20-%20Detailed%20Notes.markdown) · [Coarctation of the Aorta](../Study%20Material/Concepts/Coarctation%20of%20the%20Aorta.markdown) · [Tetralogy of Fallot](../Study%20Material/Concepts/Tetralogy%20of%20Fallot.markdown)
@@ -629,7 +629,7 @@ Complete professor visual sequence: C39 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Endomethacin ends;** **E1/E2 keep open** (Ductus arteriosus): Indomethacin can close PDA; prostaglandins maintain patency. *(First Aid p.308, Cardiovascular)*
 - **PROV** (Tetralogy of Fallot): Pulmonary stenosis, RVH, Overriding aorta, VSD. *(First Aid p.323, Cardiovascular)*
@@ -639,4 +639,4 @@ Complete professor visual sequence: C39 Visual Coverage Map.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

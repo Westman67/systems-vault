@@ -234,7 +234,7 @@ Complete professor visual sequence: C31 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - [[Cardiovascular/Lecture/C29 Pharmacologic Treatment of Hyperlipidemia - Detailed Notes|C29-1 - Pharmacologic Treatment of Hyperlipidemia]]
 - [[Cardiovascular/Lecture/C35 Practical Management of Hypertension - Detailed Notes|C35-1 - Practical Management of Hypertension]]
 - Concepts: [[Hyperlipidemia and Lipoprotein Metabolism]] · [[Lipid-Lowering Drugs]] · [[Hypertension]] · [[Antihypertensive Pharmacology]] · [[Aortic Stenosis]] · [[Aortic Regurgitation]] · [[Mitral Stenosis]] · [[Mitral Regurgitation]] · [[Cardiovascular/Study Material/Conditions/Comparator/Valvular Heart Disease - Stenosis, Regurgitation, and Endocarditis|Infective Endocarditis]]
@@ -247,7 +247,7 @@ Complete professor visual sequence: C31 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **Ouchy Osler;** **Roth retina** (Endocarditis): Painful nodules; retinal hemorrhages. *(First Aid p.339, Cardiovascular)*
 - **BEAR** (Aortic regurgitation): Bicuspid valve, Endocarditis, Aortic root dilation, Rheumatic fever. *(First Aid p.317, Cardiovascular)*
@@ -256,4 +256,4 @@ Complete professor visual sequence: C31 Visual Coverage Map.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

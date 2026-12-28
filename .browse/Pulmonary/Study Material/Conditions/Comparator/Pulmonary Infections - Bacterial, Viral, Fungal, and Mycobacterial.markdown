@@ -4,7 +4,7 @@
 <sub>Pulmonary</sub>
 
 
-[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Pulmonary%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Pulmonary%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Organisms Mentioned](../../../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown) · [Infection Integration](../../Integration/How%20radiology%20and%20microbiology%20converge%20on%20pulmonary%20infection.markdown)
+[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Organisms Mentioned](../../Organisms.markdown) · [Infection Integration](../../Integration/How%20radiology%20and%20microbiology%20converge%20on%20pulmonary%20infection.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -82,4 +82,4 @@ flowchart TD
 
 ## Related
 
-[Pulmonary Organisms Mentioned](../../../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown) · [Amphotericin B](../../Drugs/Amphotericin%20B.markdown) · [Fluconazole](../../Drugs/Fluconazole.markdown) · [Azithromycin](../../Drugs/Azithromycin.markdown) · [Diagnostic Flowcharts](../../Study%20Guide/Pulmonary%20-%20Diagnostic%20Flowcharts.markdown)
+[Pulmonary Organisms Mentioned](../../Organisms.markdown) · [Amphotericin B](../../Drugs/Amphotericin%20B.markdown) · [Fluconazole](../../Drugs/Fluconazole.markdown) · [Azithromycin](../../Drugs/Azithromycin.markdown) · [Diagnostic Flowcharts](../../Study%20Guide/Diagnostic%20Flowcharts.markdown)

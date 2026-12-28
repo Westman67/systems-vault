@@ -14,31 +14,32 @@ cssclasses:
 
 ## 1. Folder & Naming Layout (`<System>` = e.g., `GI`, `Neuro`, `Heme`)
 
-Every non-unique filename carries the **`<System> - `** prefix so Quick Switcher (`Cmd+O`), Omnisearch, and wikilinks never collide across blocks.
+Keep `<System> Hub.md` prefixed for instant top-level navigation. Inside `<System>/Study Material/` and `<System>/Lecture/Lecture Index.md`, omit redundant `<System> - ` filename prefixes and `Completed` suffixes/subfolders, collapse single-document subfolders directly to `Study Material/<Category>.md` (such as `Concepts.md`, `Mnemonics.md`, `Organisms.md`), add the old prefixed name to frontmatter `aliases:`, and always use full content-root wikilinks (`[[<System>/Study Material/...|Display]]`) whenever a basename is shared across blocks.
 
 ```text
 <System>/
 ├── <System> Hub.md
 ├── Lecture/
-│   ├── <System> - Lecture Index.md         (embeds Vault Lectures.base filtered to this system)
+│   ├── Lecture Index.md                    (embeds Vault Lectures.base filtered to this system)
 │   └── <ID> <Title> - Detailed Notes.md    (flat files; no per-lecture subfolders)
 ├── Study Material/
+│   ├── Concepts.md                         (single-file concept library; use Concepts/ folder only when holding multiple concept notes)
+│   ├── Mnemonics.md                        (promoted directly under Study Material — no 1-file Mnemonics/ subfolder)
+│   ├── Organisms.md                        (promoted directly under Study Material — no 1-file Organisms/ subfolder)
 │   ├── Study Guide/
-│   │   ├── <System> - Comprehensive Study Guide.md
-│   │   ├── <System> - Lectures in One Minute.md
-│   │   ├── <System> - Emphasized Exam Content.md
-│   │   ├── <System> - Quiz 1 Study Map.md
-│   │   └── <System> - Final Study Map.md
+│   │   ├── Comprehensive Study Guide.md
+│   │   ├── Lectures in One Minute.md
+│   │   ├── Emphasized Exam Content.md
+│   │   ├── Quiz 1 Study Map.md
+│   │   └── Final Study Map.md
 │   ├── Conditions/
-│   │   ├── <System> - Condition Comparators.md
-│   │   ├── <System> - Conditions Quick HY Review.md
+│   │   ├── Conditions Quick HY Review.md
 │   │   └── Comparator/
-│   │       └── <System> - <Organ/Subtopic> Disorders.md
+│   │       ├── Condition Comparators.md
+│   │       └── <Organ/Subtopic> Disorders.md
 │   ├── Drugs/
-│   │   ├── <System> - Drug Comparator.md
+│   │   ├── Drug Comparator.md
 │   │   └── <Class Name>.md                 (class-level notes only; no per-drug duplicates)
-│   ├── Concepts/
-│   │   └── <Cross-Lecture Mechanism>.md    (only when synthesizing 2+ lectures)
 │   └── Integration/
 │       └── <Cross-Domain Pathway>.md       (must cover EVERY week/exam unit)
 └── Other/
@@ -58,7 +59,7 @@ Every non-unique filename carries the **`<System> - `** prefix so Quick Switcher
 | Bold formatting | **≤15–20% of text** | Bold only discriminators, thresholds, drug targets, and exam cues — never whole sentences. |
 | Lectures in One Minute | **≤100 words / lecture** | 3–5 razor-sharp bullets per lecture (so 40 lectures = ~4,000 words, readable in ~15 min). |
 | Conditions inventory | **Core + Comparator only** | Skip `Incidental` passing mentions; merge synonyms strictly to one canonical heading. |
-| Drug notes | **Class-level + Comparator** | Every pharmacology lecture MUST route its drug classes into `<System> - Drug Comparator.md` (and class cards if needed). |
+| Drug notes | **Class-level + Comparator** | Every pharmacology lecture MUST route its drug classes into `Study Material/Drugs/Drug Comparator.md` (and class cards if needed). |
 | Vault images | **WebP q85, ≤1,800 px** | Keep lossless PNGs in external Pictures folders; embed WebP copies inside `<System>/Other/Media/`. |
 
 ## 3. Unified Frontmatter Template
@@ -83,7 +84,7 @@ source_manifest: GI/Other/Production/G1 - Esophageal Physiology/lecture-manifest
 ## 4. End-of-Block Validation Gates (No More Silent Green Checks)
 
 Before marking a block complete in [[Medical School Dashboard|Medical School Dashboard]]:
-1. **Pharmacology completeness gate:** Every lecture manifest tagged with pharmacology/drug teaching must have ≥1 routed entry in `<System> - Drug Comparator.md` (or `Drugs/`).
+1. **Pharmacology completeness gate:** Every lecture manifest tagged with pharmacology/drug teaching must have ≥1 routed entry in `Study Material/Drugs/Drug Comparator.md` (or `Drugs/`).
 2. **Integration coverage gate:** Every `exam_unit` / week listed on `<System> Hub.md` must have its integration candidates either built in `Integration/` or explicitly waived with rationale in `integration-resolution.json`. An empty `Integration/` folder **cannot** pass as `validated`.
 3. **Link & media gate:** Zero broken wikilinks, zero ambiguous bare wikilinks, zero unoptimized `.png` > 500 KB inside `Other/Media/`.
 4. **Hub freshness gate:** Update `<System> Hub.md` after every exam unit (never leave Quiz 2 highlighted during Final week).
@@ -99,5 +100,5 @@ Before marking a block complete in [[Medical School Dashboard|Medical School Das
 > [!tip] Shareable, Self-Contained Block Standardization
 > - **Primary goal:** Produce a clean, self-contained Obsidian vault tuned for Step 1 review and easy handoff to another student.
 > - **Zero personal paths in public notes:** Never leave `/Users/...` local filesystem paths in public study notes; external source paths belong strictly in `Other/Production/` manifests.
-> - **Completed-block target surfaces:** `<System> Hub`, flat `Lecture/` notes, `<System> - Comprehensive Study Guide`, `<System> - Lectures in One Minute` (≤100 words/lecture), `<System> - Emphasized Exam Content`, `<System> - Condition Comparators` + `Comparator/` sub-sheets + `<System> - Conditions Quick HY Review`, `<System> - Drug Comparator` (+ optional Hormone/Physiology comparator), and populated `Integration/` pathways. Skip backfilling 50k+ word alphabetical `Conditions Index` / `Conditions Study Review` dumps and old Quiz Maps on completed blocks.
-> - **Vault hygiene:** Zero basename collisions (`<System> - ` prefixes on all generic/shared filenames), `cssclasses: [study-guide]` across all public notes, and WebP media under `<System>/Other/Media/`.
+> - **Completed-block target surfaces:** `<System> Hub`, flat `Lecture/` notes + `Lecture/Lecture Index.md`, `Study Guide/Comprehensive Study Guide.md`, `Study Guide/Lectures in One Minute.md` (≤100 words/lecture), `Study Guide/Emphasized Exam Content.md`, `Conditions/Comparator/Condition Comparators.md` + sub-sheets + `Conditions/Conditions Quick HY Review.md`, `Drugs/Drug Comparator.md` (+ optional `Hormone Comparator.md`), `Integration/` pathways, `Concepts.md` (or `Concepts/`), `Mnemonics.md`, and `Organisms.md`. Skip backfilling 50k+ word alphabetical `Conditions Index` / `Conditions Study Review` dumps and old Quiz Maps on completed blocks.
+> - **Vault hygiene:** Unprefixed clean filenames inside `Study Material/` and `Lecture/Lecture Index.md` with full content-root wikilinks (`[[<System>/...]]`) for all shared basenames, prefixed `aliases:` for Quick Switcher search, no `Completed` suffixes or single-document wrapper folders, `cssclasses: [study-guide]` across all public notes, and WebP media under `<System>/Other/Media/`.

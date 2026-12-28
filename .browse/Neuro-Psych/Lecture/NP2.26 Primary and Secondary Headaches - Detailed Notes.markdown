@@ -92,16 +92,16 @@ Overusing acute OTC analgesics (acetaminophen, ibuprofen, naproxen) **>15 days/m
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **POUND** (Migraine): Pulsatile, One-day duration, Unilateral, Nausea, Disabling. *(First Aid p.555, Neurology and special senses)*
 
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
-- [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [NP2.24 — Trigeminal and Occipital Neuralgia](NP2.24%20Trigeminal%20and%20Occipital%20Neuralgia%20-%20Detailed%20Notes.markdown)
 - [NP2.32 — Core Tenets of Neurocritical Care](NP2.32%20Core%20Tenets%20of%20Neurocritical%20Care%20-%20Detailed%20Notes.markdown)
 - [Epilepsy, Headaches, Neuralgias, Pain, and Sleep Disorders](../Study%20Material/Conditions/Comparator/Epilepsy%2C%20Headaches%2C%20Neuralgias%2C%20Pain%2C%20and%20Sleep%20Disorders.markdown)

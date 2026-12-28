@@ -10,7 +10,7 @@ cssclasses:
 
 # Substance Use Disorders, Intoxication, and Withdrawal Syndromes
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Agitation, Rigidity, or Autonomic Storm to Toxidrome, Withdrawal, and Emergency Reversal|Toxidrome & Withdrawal Integration]] · [[Neuro-Psych/Study Material/Drugs/Substance Use Disorder Pharmacotherapy and Toxicology Antidotes|SUD & Toxicology Drugs]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Agitation, Rigidity, or Autonomic Storm to Toxidrome, Withdrawal, and Emergency Reversal|Toxidrome & Withdrawal Integration]] · [[Neuro-Psych/Study Material/Drugs/Substance Use Disorder Pharmacotherapy and Toxicology Antidotes|SUD & Toxicology Drugs]]
 
 > [!info] How to use this note
 > - Contrasts **Intoxication vs. Withdrawal phenotypes**, **Alcohol withdrawal timeline & Wernicke–Korsakoff prevention (`B1 BEFORE glucose!`)**, **Opioid overdose & buprenorphine precipitation**, **Stimulant / Hallucinogen / Sedative profiles**, and **Serotonin Syndrome vs. NMS vs. Malignant Hyperthermia vs. Anticholinergic toxidromes** (`NP2.2`, `NP2.3`, `NP2.22`, `NP2.33`).

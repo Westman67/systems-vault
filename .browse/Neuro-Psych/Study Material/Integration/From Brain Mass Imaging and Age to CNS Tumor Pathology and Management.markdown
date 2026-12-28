@@ -4,7 +4,7 @@
 <sub>Neuro-Psych · _Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care_ · 🎯 high priority</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Neuro-Oncology Comparator](../Conditions/Comparator/CNS%20Infections%2C%20Demyelination%2C%20Neuro-Oncology%2C%20and%20Neurocritical%20Care.markdown) · [Inherited Cancer Syndromes](../../../Heme-Onc/Study%20Material/Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown) · [Comprehensive Study Guide](../Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Neuro-Oncology Comparator](../Conditions/Comparator/CNS%20Infections%2C%20Demyelination%2C%20Neuro-Oncology%2C%20and%20Neurocritical%20Care.markdown) · [Inherited Cancer Syndromes](../../../Heme-Onc/Study%20Material/Conditions/Comparator/Principles%20of%20Neoplasia%20and%20Inherited%20Cancer%20Syndromes.markdown) · [Comprehensive Study Guide](../Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 
 > [!TIP]
 > **💡 Core reasoning chain (`NP2.30`, `NP2.31`, `NP2.32`, `NP1.3`)**

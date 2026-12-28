@@ -1154,14 +1154,14 @@
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Diagnostics Topic](../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
 - [Clinical Topic](../Other/Study%20Material/Topics/Endo%20-%20Clinical.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [Condition Comparator, Adrenal Disorders](../Study%20Material/Conditions/Comparator/Adrenal%20Disorders.markdown)
 - [E24 Physiology of the Adrenal Glands](E24%20Physiology%20of%20the%20Adrenal%20Glands%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 > [!TIP]
@@ -1173,7 +1173,7 @@
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Rule of 10s** (Pheochromocytoma): Historical approximate figures for malignant, bilateral, extra-adrenal, calcified, childhood tumors; outdated estimates. *(First Aid p.376, Endocrine)*
 - **5 Ps** (Pheochromocytoma): Pressure, Pain/headache, Perspiration, Palpitations, Pallor. *(First Aid p.376, Endocrine)*

@@ -4,7 +4,7 @@
 <sub>Heme-Onc · _Unit 1 - Benign Hematology and Bone Marrow Failure_</sub>
 
 
-[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Heme-Onc Drug Comparator](Heme-Onc%20-%20Drug%20Comparator.markdown) · [Drug Index](Heme-Onc%20Drug%20Index.markdown) · [H6 Bone Marrow Failure](../../Lecture/H6%20Bone%20Marrow%20Failure%20Syndromes%20-%20Detailed%20Notes.markdown) · [H23 Transfusion Medicine](../../Lecture/H23%20Introduction%20to%20Transfusion%20Medicine%20-%20Detailed%20Notes.markdown)
+[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Heme-Onc Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [H6 Bone Marrow Failure](../../Lecture/H6%20Bone%20Marrow%20Failure%20Syndromes%20-%20Detailed%20Notes.markdown) · [H23 Transfusion Medicine](../../Lecture/H23%20Introduction%20to%20Transfusion%20Medicine%20-%20Detailed%20Notes.markdown)
 
 > [!TIP]
 > **💡 Class principle (Lineage stimulation, iron/urate control & sickling rescue)**
@@ -24,4 +24,4 @@
 
 ## Navigation
 
-[Heme-Onc Drug Comparator](Heme-Onc%20-%20Drug%20Comparator.markdown) · [Drug Index](Heme-Onc%20Drug%20Index.markdown)
+[Heme-Onc Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown)

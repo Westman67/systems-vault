@@ -687,7 +687,7 @@ flowchart LR
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Pharmacology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pharmacology.markdown)
@@ -698,16 +698,16 @@ flowchart LR
 - [Weight Regain and Neurohormonal Adaptation](../Other/Study%20Material/Concepts/Weight%20Regain%20and%20Neurohormonal%20Adaptation.markdown)
 - [Appetite Hormones and Hypothalamic Nuclei](../Other/Study%20Material/Concepts/Appetite%20Hormones%20and%20Hypothalamic%20Nuclei.markdown)
 - [POMC Derivatives and Melanocortin Signaling](../Other/Study%20Material/Concepts/POMC%20Derivatives%20and%20Melanocortin%20Signaling.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Condition Comparator, Obesity and Metabolic Comorbidities](../Study%20Material/Conditions/Comparator/Obesity%20and%20Metabolic%20Comorbidities.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite](EX%20RXBricks/EX.12%20Energy%20Homeostasis%2C%20Endocrine%20Pancreas%20and%20Neurohormonal%20Regulation%20of%20Appetite%20-%20Detailed%20Notes.markdown)
 - [E20 Physiology of Energy Homeostasis - Integration of Metabolism](E20%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **GULP = delayed gastric emptying** (GLP-1 receptor agonists): Increase glucose-dependent insulin secretion, slow gastric emptying, increase satiety. *(GuruPrep p.269, Endocrinology)*

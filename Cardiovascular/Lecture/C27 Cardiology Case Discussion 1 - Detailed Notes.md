@@ -349,7 +349,7 @@ criteria, or LVAD/transplant — this session is the vault's most detailed sourc
 
 ## Related
 
-- Module: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- Module: [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - Concepts: [[Myocardial Ischemia and Infarction]] · [[Percutaneous Coronary Intervention]] ·
   [[Acute Coronary Syndrome]] · [[Antiplatelet Drugs]] · [[Heart Failure]] ·
   [[Heart Failure Pharmacotherapy]] · [[NYHA Classification]] · [[Sacubitril-Valsartan]] ·
@@ -369,4 +369,4 @@ criteria, or LVAD/transplant — this session is the vault's most detailed sourc
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

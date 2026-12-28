@@ -287,6 +287,6 @@ No explicit “not tested” or “do not memorize” instruction was identified
 - [Epiglottitis versus croup](../Study%20Material/Concepts/How%20epiglottitis%20and%20croup%20differ.markdown)
 - [Tracheomalacia](../Study%20Material/Concepts/How%20intrinsic%20and%20extrinsic%20tracheomalacia%20differ.markdown)
 - [Invasive fungal integration](../Study%20Material/Integration/How%20host%20status%20and%20vascular%20invasion%20distinguish%20invasive%20fungal%20sinusitis%20from%20pulmonary%20fungal%20disease.markdown)
-- [Pulmonary Diagram Index](../Study%20Material/All%20Diagrams/Pulmonary%20Diagram%20Index.markdown)
+- [Pulmonary Diagram Index](../Study%20Material/All%20Diagrams/Diagram%20Index.markdown)
 - [Budesonide](../Study%20Material/Drugs/Budesonide.markdown) · [Dupilumab](../Study%20Material/Drugs/Dupilumab.markdown) · [Epinephrine](../Study%20Material/Drugs/Epinephrine.markdown) · [Oxymetazoline](../Study%20Material/Drugs/Oxymetazoline.markdown)
 - [Pulmonary - Physiology](../Other/Study%20Material/Topics/Pulmonary%20-%20Physiology.markdown) · [Pulmonary - Pathology](../Other/Study%20Material/Topics/Pulmonary%20-%20Pathology.markdown) · [Pulmonary - Diagnostics](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown) · [Pulmonary - Clinical](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown) · [Pulmonary - Pharmacology](../Other/Study%20Material/Topics/Pulmonary%20-%20Pharmacology.markdown)

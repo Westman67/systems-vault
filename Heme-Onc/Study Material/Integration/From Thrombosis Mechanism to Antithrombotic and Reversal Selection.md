@@ -11,7 +11,7 @@ cssclasses:
 
 # From Thrombosis Mechanism to Antithrombotic and Reversal Selection
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Hemostasis, Coagulopathies, and Thrombophilia|Hemostasis & Thrombophilia Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Cardiovascular/Study Material/Integration/Antithrombotic Therapy - Clot Biology to Drug Target and Reversal|Cardio Antithrombotic Integration]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Hemostasis, Coagulopathies, and Thrombophilia|Hemostasis & Thrombophilia Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Cardiovascular/Study Material/Integration/Antithrombotic Therapy - Clot Biology to Drug Target and Reversal|Cardio Antithrombotic Integration]]
 
 > [!summary] Core reasoning chain (`H7`, `H10`, `H12` ↔ Cardio Bridge)
 > Match thrombus composition (**high-shear arterial `"white thrombus"`** rich in platelets vs. **low-shear venous `"red thrombus"`** rich in fibrin + RBCs) and **Virchow's triad + provoked/unprovoked etiology** to drug class (**antiplatelet vs. parenteral/oral anticoagulant vs. fibrinolytic**), anticipate catastrophic traps (**`HIT`**, **warfarin skin necrosis**, **`AT-III` heparin resistance**, **pregnancy teratogenicity**), and match each life-threatening bleed to its exact antidote.
@@ -64,4 +64,4 @@ flowchart LR
 ## Related Lectures & Notes
 
 - [[Heme-Onc/Lecture/H7 Coagulation Cascades - Detailed Notes|H7 Coagulation Cascades]] · [[Heme-Onc/Lecture/H10 Thrombosis and Thrombophilia - Detailed Notes|H10 Thrombophilia]] · [[Heme-Onc/Lecture/H12 Anticoagulants, Thrombolytics and Antiplatelet Drugs - Detailed Notes|H12 Anticoagulants & Antiplatelets]]
-- [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Cardio Drug Comparator]] · [[Cardiovascular/Study Material/Drugs/Antiplatelet Drugs|Antiplatelet Drugs]] · [[Cardiovascular/Study Material/Drugs/Heparins and Heparin-Induced Thrombocytopenia|Heparins & HIT]] · [[Cardiovascular/Study Material/Drugs/Warfarin|Warfarin]] · [[Cardiovascular/Study Material/Drugs/Direct Oral Anticoagulants|Direct Oral Anticoagulants]] · [[Cardiovascular/Study Material/Drugs/Fibrinolysis and Thrombolytic Drugs|Fibrinolytics]]
+- [[Cardiovascular/Study Material/Drugs/Drug Comparator|Cardio Drug Comparator]] · [[Cardiovascular/Study Material/Drugs/Antiplatelet Drugs|Antiplatelet Drugs]] · [[Cardiovascular/Study Material/Drugs/Heparins and Heparin-Induced Thrombocytopenia|Heparins & HIT]] · [[Cardiovascular/Study Material/Drugs/Warfarin|Warfarin]] · [[Cardiovascular/Study Material/Drugs/Direct Oral Anticoagulants|Direct Oral Anticoagulants]] · [[Cardiovascular/Study Material/Drugs/Fibrinolysis and Thrombolytic Drugs|Fibrinolytics]]

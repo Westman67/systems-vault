@@ -735,7 +735,7 @@ cssclasses:
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
@@ -743,17 +743,17 @@ cssclasses:
 - [[Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]]
 - [[Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid Hormone Transport and Action]]
 - [[Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and Goiter Pathology Compared]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 - [[Thyroid Disorders|Thyroid Disorders Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 Autoimmune Thyroid Disorders, Multinodular Goiter]]
 - [[Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes|E10 Physiology of the Thyroid Gland]]
 - [[EX.6 All About the Thyroid - Detailed Notes|EX.6 All About the Thyroid]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **4 Ps** (Thyroid storm): Propranolol, PTU, Prednisolone/glucocorticoid, Potassium iodide (order matters). *(First Aid p.367, Endocrine)*

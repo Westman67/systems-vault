@@ -214,6 +214,6 @@
 
 - [Renal Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown)
 - [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown)
-- [Renal Organism Review](../Other/Study%20Material/Organisms/Renal%20-%20Organisms%20Mentioned.markdown)
+- [Renal Organism Review](../Study%20Material/Organisms.markdown)
 - [Urinalysis Pattern Localization](../Other/Study%20Material/Concepts/Urinalysis%20Pattern%20Localization.markdown) · [From Urinalysis to Renal Lesion Localization](../Study%20Material/Integration/From%20Urinalysis%20to%20Renal%20Lesion%20Localization.markdown)
-- [Renal Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Renal Lecture Index](Lecture%20Index.markdown)

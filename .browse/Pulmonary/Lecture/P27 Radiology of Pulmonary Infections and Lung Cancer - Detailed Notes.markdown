@@ -188,7 +188,7 @@ No P27 statement met the strict threshold for lecturer-declared exam emphasis. T
 ## Not Required
 No explicit negative study guidance was identified.
 ## Related
-- Organisms: [Pulmonary Organisms Mentioned](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
+- Organisms: [Pulmonary Organisms Mentioned](../Study%20Material/Organisms.markdown)
 - [Pulmonary Running Study Guide](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown)
 - [Pulmonary - Pathology](../Other/Study%20Material/Topics/Pulmonary%20-%20Pathology.markdown)
 - [Pulmonary - Diagnostics](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown)
@@ -197,6 +197,6 @@ No explicit negative study guidance was identified.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Pulmonary - Mnemonics](../Study%20Material/Mnemonics/Pulmonary%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **S squamous/small central smoking** (Lung cancer): Typical central smoking-associated cancers. *(First Aid p.725, Respiratory)*

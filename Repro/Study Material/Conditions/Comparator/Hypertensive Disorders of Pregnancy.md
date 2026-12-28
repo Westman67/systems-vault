@@ -10,7 +10,7 @@ cssclasses:
 
 # Hypertensive Disorders of Pregnancy
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 
 > [!info] How to use this note
 > Compare the four hypertension types, the severity of preeclampsia, and the drugs that treat them as taught in R21
@@ -205,7 +205,7 @@ flowchart TD
 
 ## Related
 
-- [[Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators hub]]
 - [[Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy]] for the placental pathology
-- [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
+- [[Repro/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]

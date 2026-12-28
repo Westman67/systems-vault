@@ -432,14 +432,14 @@ cssclasses:
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy Condition Comparator]]
-- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
-- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Study Material/Conditions/Comparator/Reproductive Cancers|Cancer Condition Comparator]]
+- [[Repro/Study Material/Organisms|Organism Review]]
 - [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
 - [[Repro/Other/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Complete Versus Partial Hydatidiform Mole]]
 - [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 GU Gyn Anatomy Physiology Through Imaging]]
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
 > [!tip]- Clinical pattern supplement (External: FA Cases)
@@ -449,6 +449,6 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro/Study Material/Mnemonics|Mnemonics]].
 
 - **Cannonball metastases** (Choriocarcinoma): Hematogenous lung nodules. *(First Aid p.682, Reproductive)*

@@ -407,7 +407,7 @@ Cross-links [[Coronary Circulation]].
 
 ## Related
 
-- Module: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Diagnostics - Completed|Electrocardiography MOC]]
+- Module: [[Cardiovascular/Study Material/Topics/Diagnostics|Electrocardiography MOC]]
 - Previous: [[Cardiovascular/Lecture/C11.2 Introduction to EKG - Detailed Notes|C11-2 - Introduction to EKG - Rhythms, Ectopy and AV Block]]
 - Concepts: [[Chamber Enlargement and Hypertrophy on EKG]] · [[Bundle Branch Block]] ·
   [[ST Segment and T Wave Changes]] · [[Myocardial Ischemia and Infarction]] · [[Coronary Circulation]] ·
@@ -424,4 +424,4 @@ Cross-links [[Coronary Circulation]].
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

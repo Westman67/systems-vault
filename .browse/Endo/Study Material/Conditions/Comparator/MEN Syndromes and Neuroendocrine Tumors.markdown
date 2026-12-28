@@ -4,7 +4,7 @@
 <sub>Endo</sub>
 
 
-[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Endo - Conditions Study Review](../Endo%20-%20Conditions%20Study%20Review.markdown) · [Endo - Hormone Comparator](../../Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -101,4 +101,4 @@ flowchart TD
 
 ## Related
 
-[Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [MEN Syndromes and Neuroendocrine Tumors Compared](../../../Other/Study%20Material/Concepts/MEN%20Syndromes%20and%20Neuroendocrine%20Tumors%20Compared.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)
+[Condition Comparators](Condition%20Comparators.markdown) · [MEN Syndromes and Neuroendocrine Tumors Compared](../../../Other/Study%20Material/Concepts/MEN%20Syndromes%20and%20Neuroendocrine%20Tumors%20Compared.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Endo Hub](../../../Endo%20Hub.markdown)

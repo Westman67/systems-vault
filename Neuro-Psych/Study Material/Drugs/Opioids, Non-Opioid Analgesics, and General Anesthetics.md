@@ -10,7 +10,7 @@ cssclasses:
 
 # Opioids, Non-Opioid Analgesics, and General Anesthetics
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Lecture/NP2.33 Opioid Pharmacology and Analgesics - Detailed Notes|NP2.33 Opioids]] · [[Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes|NP1.4 Anesthetics]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Lecture/NP2.33 Opioid Pharmacology and Analgesics - Detailed Notes|NP2.33 Opioids]] · [[Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes|NP1.4 Anesthetics]]
 
 > [!summary] Core pharmacologic rules (`NP1.4`, `NP2.25`, `NP2.33`)
 > - **Opioid `Gi`-coupled (`μ, κ, δ`) signaling:** Opens postsynaptic **`K⁺` efflux (`hyperpolarization`)** and closes presynaptic **voltage-gated `Ca²⁺` channels (`↓neurotransmitter release`)**. Tolerance develops to **analgesia, euphoria, sedation, respiratory depression** — **tolerance does NOT develop to `miosis` or `constipation`!**

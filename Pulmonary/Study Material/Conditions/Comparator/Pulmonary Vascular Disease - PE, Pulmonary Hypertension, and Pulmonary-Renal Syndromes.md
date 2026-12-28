@@ -10,7 +10,7 @@ cssclasses:
 
 # Pulmonary Vascular Disease — PE, Pulmonary Hypertension, and Pulmonary-Renal Syndromes
 
-[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]] · [[Renal/Study Material/Conditions/Comparator/Glomerular Diseases - Nephritic vs Nephrotic|Renal Glomerular Comparator]]
+[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Renal/Study Material/Conditions/Comparator/Glomerular Diseases - Nephritic vs Nephrotic|Renal Glomerular Comparator]]
 
 > [!info] How to use this note
 > - It compares thromboembolic VTE/PE/CTEPH, the 5 WHO pulmonary hypertension groups (pre- vs. post-capillary RHC hemodynamics), Heath–Edwards remodeling, and Goodpasture vs. GPA

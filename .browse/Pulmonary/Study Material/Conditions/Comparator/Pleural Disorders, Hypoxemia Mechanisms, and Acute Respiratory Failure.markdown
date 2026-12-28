@@ -4,7 +4,7 @@
 <sub>Pulmonary</sub>
 
 
-[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Pulmonary%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Pulmonary%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Diagnostic Flowcharts](../../Study%20Guide/Pulmonary%20-%20Diagnostic%20Flowcharts.markdown) · [ARF Localization Integration](../../Integration/How%20controller%20pump%20and%20gas%20exchanger%20failure%20localize%20acute%20respiratory%20failure.markdown)
+[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Diagnostic Flowcharts](../../Study%20Guide/Diagnostic%20Flowcharts.markdown) · [ARF Localization Integration](../../Integration/How%20controller%20pump%20and%20gas%20exchanger%20failure%20localize%20acute%20respiratory%20failure.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

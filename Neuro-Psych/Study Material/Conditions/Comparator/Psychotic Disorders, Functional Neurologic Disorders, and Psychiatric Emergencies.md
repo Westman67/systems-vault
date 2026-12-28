@@ -10,7 +10,7 @@ cssclasses:
 
 # Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|Psychiatry Integration]] · [[Neuro-Psych/Study Material/Drugs/Antipsychotics, EPS, NMS, and Movement Disorder Pharmacology|Antipsychotic Pharmacology]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|Psychiatry Integration]] · [[Neuro-Psych/Study Material/Drugs/Antipsychotics, EPS, NMS, and Movement Disorder Pharmacology|Antipsychotic Pharmacology]]
 
 > [!info] How to use this note
 > - Contrasts the **Schizophrenia Spectrum timelines**, **Functional Neurologic Disorder (`Conversion`) vs. Somatic Symptom / Illness Anxiety / Factitious / Malingering**, **Suicide Risk Assessment**, **Violence / Tarasoff duty to warn**, and **Medical-Legal Decision-Making Capacity & Consent** (`NP2.4`, `NP2.16`, `NP2.18`, `NP2.19`, `NP2.23`, `NP2.28`).

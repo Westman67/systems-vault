@@ -329,7 +329,7 @@ See C21 Professor Slide Visual Atlas for all 41 meaningful professor pages in so
 ## Related
 
 [Cardiomyopathies](../Study%20Material/Concepts/Cardiomyopathies.markdown) ·
-[C12-1 - Cardiovascular Pathology - Heart Failure](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown) · C21 Professor Slide Visual Atlas · [Cardiovascular Pathology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown)
+[C12-1 - Cardiovascular Pathology - Heart Failure](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown) · C21 Professor Slide Visual Atlas · [Cardiovascular Pathology MOC](../Study%20Material/Topics/Pathology.markdown)
 
 ---
 
@@ -343,11 +343,11 @@ See C21 Professor Slide Visual Atlas for all 41 meaningful professor pages in so
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **PLEASE Help** (Restrictive cardiomyopathy): Postradiation, Löffler, Endocardial fibroelastosis, Amyloid, Sarcoid, Hemochromatosis. *(First Aid p.336, Cardiovascular)*
 - **ABCCCDD** (Dilated cardiomyopathy): Alcohol, Beriberi, Coxsackievirus, Cocaine, Chagas, Daunorubicin, Doxorubicin. *(GuruPrep p.187, Cardiology)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

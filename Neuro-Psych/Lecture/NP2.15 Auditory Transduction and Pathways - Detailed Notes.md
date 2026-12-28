@@ -95,9 +95,9 @@ The receptor potential is a nonlinear (sigmoidal) function of bundle displacemen
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Neuro-Psych/Lecture/NP2.17 Vestibular System and Vertigo - Detailed Notes|NP2.17 — Vestibular System and Vertigo]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes|Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes]]
 - [[Neuro-Psych/Study Material/Integration/From Vertigo, Hearing Loss, or Diplopia to Peripheral vs Central Localization|From Vertigo, Hearing Loss, or Diplopia to Peripheral vs Central Localization]]

@@ -126,14 +126,14 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **SUPERior** (Superego): Moral standards and conscience. *(GuruPrep p.128, Psychiatry)*
 - **Schiz-oid likes to av-oid others** (Schizoid vs schizotypal): Schizoid personality disorder features voluntary social withdrawal and avoidance of relationships without the eccentric or magical thinking of schizotypal. *(FA CPR Pysch p.64)*
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Previous Lecture: [NP1.9 Psychiatric Interview, Mental Status Exam, Development, ASD, and ADHD](NP1.9%20Psychiatric%20Interview%2C%20Mental%20Status%20Exam%2C%20Development%2C%20ASD%2C%20and%20ADHD%20-%20Detailed%20Notes.markdown)
 - Conditions, Drugs & Integration: [Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders](../Study%20Material/Conditions/Comparator/Mood%2C%20Anxiety%2C%20Trauma%2C%20Personality%2C%20and%20Neurodevelopmental%20Disorders.markdown) · [Antidepressants, Anxiolytics, and Mood Stabilizers](../Study%20Material/Drugs/Antidepressants%2C%20Anxiolytics%2C%20and%20Mood%20Stabilizers.markdown) · [From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology](../Study%20Material/Integration/From%20Mood%2C%20Psychosis%2C%20or%20Trauma%20Timeline%20to%20DSM-5-TR%20Diagnosis%20and%20Psychopharmacology.markdown)

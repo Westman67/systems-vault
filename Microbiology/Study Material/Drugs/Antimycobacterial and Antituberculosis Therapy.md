@@ -10,7 +10,7 @@ cssclasses:
 
 # Antimycobacterial and Antituberculosis Therapy
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Mycobacteria, Spirochetes, Zoonoses, Vector-Borne, and Atypical Bacteria|Mycobacteria & TB]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Drug Index|Drug Index]] · [[Microbiology/Study Material/Conditions/Comparator/Mycobacteria, Spirochetes, Zoonoses, Vector-Borne, and Atypical Bacteria|Mycobacteria & TB]]
 
 ## Standard Active `RIPE` Therapy (`2 mo RIPE → 4 mo RI`, `MB10`, `MB11`)
 

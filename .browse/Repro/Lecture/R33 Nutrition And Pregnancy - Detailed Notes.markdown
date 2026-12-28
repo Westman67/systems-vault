@@ -479,4 +479,4 @@
 - [Doxylamine and Pyridoxine](../Other/Study%20Material/Drugs/Doxylamine%20and%20Pyridoxine.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Repro Clinical topic](../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown), [Repro Physiology topic](../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown), and [Repro Pharmacology topic](../Other/Study%20Material/Topics/Repro%20-%20Pharmacology.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)

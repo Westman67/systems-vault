@@ -585,7 +585,7 @@ stepwise stable-ischemic-heart-disease treatment algorithm. **Follow the lecture
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - Next: [C19-1 - RAAS Pharmacology](C19%20Renin-Angiotensin%20Pharmacology%20-%20Detailed%20Notes.markdown)
 - Concepts: [Calcium Channel Blockers](../Study%20Material/Drugs/Calcium%20Channel%20Blockers.markdown) · [Organic Nitrates](../Study%20Material/Drugs/Organic%20Nitrates.markdown) · [Beta Blockers](../Study%20Material/Drugs/Beta%20Blockers.markdown) ·
   [Ranolazine](../Study%20Material/Drugs/Ranolazine.markdown) · [Myocardial Oxygen Supply and Demand](../Study%20Material/Concepts/Myocardial%20Oxygen%20Supply%20and%20Demand.markdown) · [Stable Angina](../Study%20Material/Concepts/Stable%20Angina.markdown) ·
@@ -601,11 +601,11 @@ stepwise stable-ischemic-heart-disease treatment algorithm. **Follow the lecture
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Donate NO** (Nitrates): Nitric oxide → increased cGMP → smooth muscle relaxation. *(GuruPrep p.168, Cardiology)*
 - **CARD** (Oxygen demand): Contractility, Afterload, heart Rate, ventricular Diameter. *(First Aid p.310, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

@@ -85,15 +85,15 @@
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **MMA fighter kicked in the head** (Vitamin B12 deficiency): Increased methylmalonic acid and neurologic abnormalities in B12 deficiency. *(GuruPrep p.317, Hematology)*
 
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)
-- [Heme-Onc - Lecture Index](Heme-Onc%20-%20Lecture%20Index.markdown)
-- [Heme-Onc - Lectures in One Minute](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown)
-- [Heme-Onc - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - [Condition Comparator: Anemias & BMF](../Study%20Material/Conditions/Comparator/Anemias%20and%20Bone%20Marrow%20Failure%20Syndromes.markdown)
 - [Integration: MCV & Reticulocytes to Anemia Mechanism](../Study%20Material/Integration/From%20MCV%20and%20Reticulocytes%20to%20Anemia%20Mechanism%20and%20Therapy.markdown)

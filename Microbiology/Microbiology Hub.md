@@ -12,14 +12,14 @@ cssclasses:
 
 > [!info] Module setup
 > The `Microbiology` module unites **bacteriology, antimicrobial pharmacology & resistance, clinical microbiology labs (`Labs 2–6`), mycology, parasitology, virology, antivirals, STIs, and integrated infectious diseases (`MB1`–`MB38`)** distilled from Year 1 Semester 2 `ID&HD`. All **38 canonical notes**, **7 Condition Comparators**, **6 Class Drug Cards**, **8 Integration Pathways**, **22 WebP diagrams**, and **38 SHA-256 manifests** live inside `Microbiology/`.
-- **Mnemonics (First Aid 2023 + GuruPrep):** [[Microbiology/Study Material/Mnemonics/Microbiology - Mnemonics|Microbiology Mnemonics]]
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Microbiology/Study Material/Mnemonics|Microbiology Mnemonics]]
 
 ## Start here (Step 1 & Cumulative Review)
 
-[[Microbiology/Study Material/Concepts/Microbiology - Concept Library|Concept Library]]
+[[Microbiology/Study Material/Concepts|Concept Library]] · [[Microbiology/Study Material/Organisms|Organisms]]
 
-- **High-yield review:** [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]] · [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
-- **Side-by-side comparators & quick review:** [[Microbiology/Study Material/Conditions/Comparator/Microbiology - Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Microbiology - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Drug Index]]
+- **High-yield review:** [[Microbiology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Microbiology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]] · [[Microbiology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators & quick review:** [[Microbiology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Microbiology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Drug Index|Drug Index]]
 - **7 Condition Comparator sheets:**
   - [[Microbiology/Study Material/Conditions/Comparator/Gram-Positive Bacterial Infections and Toxin-Mediated Syndromes|Gram-Positive Bacterial Infections and Toxin-Mediated Syndromes]]
   - [[Microbiology/Study Material/Conditions/Comparator/Gram-Negative Enteric, Respiratory, and Non-Fermenter Infections|Gram-Negative Enteric, Respiratory, and Non-Fermenter Infections]]
@@ -46,7 +46,7 @@ cssclasses:
   - [[Microbiology/Study Material/Integration/From Syndrome Presentation (Meningitis, STI, Diarrhea, Congenital) to Pathogen Differential|From Syndrome Presentation (Meningitis, STI, Diarrhea, Congenital) to Pathogen Differential]]
 
 > [!note]- Reference & archive layers
-> - [[Microbiology/Lecture/Microbiology - Lecture Index|Microbiology Lecture Index (`MB1`–`MB38`)]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Microbiology Drug Index]]
+> - [[Microbiology/Lecture/Lecture Index|Microbiology Lecture Index (`MB1`–`MB38`)]] · [[Microbiology/Study Material/Drugs/Drug Index|Microbiology Drug Index]]
 > - `Microbiology/Other/Media/` holds **22 WebP diagrams** (`Bacterial-Meningitis-Causes-by-Age.webp` + `21` unique Sketchy Micro visual maps).
 > - `Microbiology/Other/Production/` holds all **38 `lecture-manifest.json`** provenance files with SHA-256 checksums.
 

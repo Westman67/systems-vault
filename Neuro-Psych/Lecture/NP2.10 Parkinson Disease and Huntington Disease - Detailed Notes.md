@@ -103,7 +103,7 @@ Because HD involves excessive striatal dopaminergic signaling, chorea treatment 
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych/Study Material/Mnemonics|Mnemonics]].
 
 - **TRAP;** **Parkinsynuclein** (Parkinson disease): Tremor, Rigidity, Akinesia/bradykinesia, Postural instability; α-synuclein. *(First Aid p.557, Neurology and special senses)*
 - **Hunt four letters;** **CAG** (Huntington disease): Chr4 HTT; caudate loss of ACh and GABA. *(First Aid p.557, Neurology and special senses)*
@@ -113,9 +113,9 @@ Because HD involves excessive striatal dopaminergic signaling, chorea treatment 
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]]
-- [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Neuro-Psych/Lecture/NP2.9 Extrapyramidal Motor Function and Basal Ganglia - Detailed Notes|NP2.9 — Extrapyramidal Motor Function and Basal Ganglia]]
 - [[Neuro-Psych/Lecture/NP2.11 Parkinson and Neurodegenerative Pharmacology - Detailed Notes|NP2.11 — Parkinson and Neurodegenerative Pharmacology]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Neurodegenerative Disorders, Dementias, and Movement Disorders|Neurodegenerative Disorders, Dementias, and Movement Disorders]]

@@ -49,7 +49,7 @@
 
 ## Related
 
-- [Endo - Drug Comparator](../../../Study%20Material/Drugs/Endo%20-%20Drug%20Comparator.markdown)
+- [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown)
 - [Endo Drug Index](Endo%20Drug%20Index.markdown)
 - [Type 1 Versus Type 2 Diabetes Mellitus](../Concepts/Type%201%20Versus%20Type%202%20Diabetes%20Mellitus.markdown)
 - [Pharmacology Topic](../Topics/Endo%20-%20Pharmacology.markdown)

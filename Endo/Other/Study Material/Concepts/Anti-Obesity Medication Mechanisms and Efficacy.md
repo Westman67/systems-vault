@@ -50,4 +50,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 detailed note]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]] · [[Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]]
+[[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 detailed note]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]] · [[Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]]

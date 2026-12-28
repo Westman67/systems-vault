@@ -199,7 +199,7 @@ Because active muscle tension and length vary independently during isometric con
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Rule of 4s;** **factors of 12 except 1 and 2** (Brainstem): 4 CN above pons (I–IV), 4 in pons region (V–VIII), 4 medulla region (IX–XII); medial nuclei III, IV, VI, XII. *(First Aid p.537, Neurology and special senses)*
 - **VPL vibration pain pressure proprioception light touch** (Thalamus): Somatic sensory relay from body. *(First Aid p.530, Neurology and special senses)*
@@ -209,7 +209,7 @@ Because active muscle tension and length vary independently during isometric con
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Next Lecture: [NP1.2 Spinal Cord Syndromes and Adult-Pediatric PNS Disorders](NP1.2%20Spinal%20Cord%20Syndromes%20and%20Adult-Pediatric%20PNS%20Disorders%20-%20Detailed%20Notes.markdown)
 - Conditions & Integration: [Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes](../Study%20Material/Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization](../Study%20Material/Integration/From%20Neurologic%20Deficit%20to%20Spinal%20Cord%2C%20Brainstem%2C%20and%20Cortical%20Localization.markdown)

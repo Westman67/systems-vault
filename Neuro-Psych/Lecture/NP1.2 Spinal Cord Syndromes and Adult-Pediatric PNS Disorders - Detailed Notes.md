@@ -134,14 +134,14 @@ The **motor unit** comprises one anterior horn alpha motor neuron plus all skele
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych/Study Material/Mnemonics|Mnemonics]].
 
 - **Five Ds** (Botulism): Dysarthria, Descending flaccid paralysis, Dysphagia, Deep tendon reflexes absent, Diplopia. *(GuruPrep p.110, Neurology & special senses)*
 - **Glove and stocking** (Polyneuropathy): Distal symmetric sensory distribution. *(GuruPrep p.107, Neurology & special senses)*
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Sibling Lectures: [[Neuro-Psych/Lecture/NP1.1 Neurologic Exam, Neuroanatomy, and Spinal Cord Pathways - Detailed Notes|NP1.1 Neurologic Exam, Neuroanatomy, and Spinal Cord Pathways]] · [[Neuro-Psych/Lecture/NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies - Detailed Notes|NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies]]
 - Conditions & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes|Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes]] · [[Neuro-Psych/Study Material/Integration/From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization|From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization]]

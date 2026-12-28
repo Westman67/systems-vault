@@ -92,9 +92,9 @@
 ## Related
 
 - [Endo - Running Study Guide](../../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Endocrine Gland Histology Recognition](../../Other/Study%20Material/Concepts/Endocrine%20Gland%20Histology%20Recognition.markdown)
 - [Scholar Rx Bricks Scope](../E0%20Scholar%20Rx%20Bricks%20Scope.markdown)
-- [Endo - Lecture Index](../Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](../Lecture%20Index.markdown)
 - [Endo Hub](../../Endo%20Hub.markdown)

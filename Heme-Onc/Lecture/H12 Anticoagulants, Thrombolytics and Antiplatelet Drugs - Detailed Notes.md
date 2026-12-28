@@ -103,7 +103,7 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc/Study Material/Mnemonics|Mnemonics]].
 
 - **AspIRin = IRreversible COX** (Aspirin): Irreversibly acetylates COX, reducing platelet thromboxane A2. *(GuruPrep p.321, Hematology)*
 - **Cut this clot PLeASE** (Thrombolytics): –plase drugs activate plasminogen to plasmin. *(GuruPrep p.321, Hematology)*
@@ -113,9 +113,9 @@ cssclasses:
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]
-- [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Heme-Onc - Lectures in One Minute]]
-- [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc - Drug Comparator]]
+- [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]
+- [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Heme-Onc/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - [[Heme-Onc/Lecture/H7 Coagulation Cascades - Detailed Notes|H7 — Coagulation Cascades]]
 - [[Heme-Onc/Lecture/H8 Primary Hemostasis Disorders - Detailed Notes|H8 — Primary Hemostasis Disorders]]
 - [[Heme-Onc/Lecture/H10 Thrombosis and Thrombophilia - Detailed Notes|H10 — Thrombosis and Thrombophilia]]

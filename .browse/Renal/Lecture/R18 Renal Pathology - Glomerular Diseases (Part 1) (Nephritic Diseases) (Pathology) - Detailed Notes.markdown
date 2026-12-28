@@ -173,10 +173,10 @@
 
 ## Related
 
-- [R14 intro pathology](R14%20Intro%20to%20Renal%20Pathology%20-%20Detailed%20Notes.markdown) · [R15 urinalysis](R15%20Urinalysis%20-%20Detailed%20Notes.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Organism review](../Other/Study%20Material/Organisms/Renal%20-%20Organisms%20Mentioned.markdown)
+- [R14 intro pathology](R14%20Intro%20to%20Renal%20Pathology%20-%20Detailed%20Notes.markdown) · [R15 urinalysis](R15%20Urinalysis%20-%20Detailed%20Notes.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Organism review](../Study%20Material/Organisms.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Wire Loopus** (Lupus nephritis): Wire-loop capillary loops from subendothelial immune-complex deposits in proliferative lupus nephritis. *(GuruPrep p.235, Nephrology)*

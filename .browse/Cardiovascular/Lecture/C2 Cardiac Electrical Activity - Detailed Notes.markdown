@@ -391,7 +391,7 @@ nodes."*
 
 ### Related
 
-- Module index: [Cardiac Electrical Activity MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac Electrical Activity MOC](../Study%20Material/Topics/Physiology.markdown)
 - Next lecture: [C2-2 - Properties of the Action Potential](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
 - Objectives: [Cardiac Electrical Activity Learning Objectives and Study Guide](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
 - Practice: Cardiac Electrophysiology Practice Questions
@@ -693,7 +693,7 @@ Torsades is also precipitated by **↓K⁺, ↓Mg²⁺, ↓Ca²⁺**; treatment 
 
 ### Related
 
-- Module index: [Cardiac Electrical Activity MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac Electrical Activity MOC](../Study%20Material/Topics/Physiology.markdown)
 - Previous lecture: [C2-1 - Introduction and Excitability of Cardiac Cells](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
 - Next lecture: [C2-3 - Automaticity](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
 - Objectives: [Cardiac Electrical Activity Learning Objectives and Study Guide](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
@@ -1064,7 +1064,7 @@ The figure also names **I<sub>Ca</sub>(T-type)** alongside I<sub>f</sub> in phas
 
 ### Related
 
-- Module index: [Cardiac Electrical Activity MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac Electrical Activity MOC](../Study%20Material/Topics/Physiology.markdown)
 - Previous lecture: [C2-2 - Properties of the Action Potential](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
 - Next lecture: [C2-4 - Conduction of the Electrical Impulse and Basis of the ECG](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
 - Objectives: [Cardiac Electrical Activity Learning Objectives and Study Guide](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
@@ -1500,7 +1500,7 @@ opening; the **AV node** in the **interatrial septum near the coronary sinus ope
 
 ### Related
 
-- Module index: [Cardiac Electrical Activity MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac Electrical Activity MOC](../Study%20Material/Topics/Physiology.markdown)
 - Previous lecture: [C2-3 - Automaticity](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
 - Objectives: [Cardiac Electrical Activity Learning Objectives and Study Guide](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown)
 - Practice: Cardiac Electrophysiology Practice Questions
@@ -1523,10 +1523,10 @@ opening; the **AV node** in the **interatrial septum near the coronary sinus ope
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Ca opens firsT** (Pacemaker action potential): T-type calcium channels contribute to early pacemaker depolarization; L-type channels drive phase 0. *(GuruPrep p.176, Cardiology)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

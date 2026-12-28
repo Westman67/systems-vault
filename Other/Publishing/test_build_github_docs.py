@@ -87,6 +87,24 @@ class LocalPathPreflightTests(unittest.TestCase):
             self.assertIn("Sample/Sample Hub.md:", log.getvalue())
             self.assertNotIn("/Users/alex/private/lecture.pdf", log.getvalue())
 
+    def test_ambiguous_bare_basename_returns_none_while_full_path_resolves(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for sys_name in ("Cardiovascular", "Renal"):
+                p = root / sys_name / "Study Material" / "Mnemonics.md"
+                p.parent.mkdir(parents=True)
+                p.write_text(f"# Mnemonics\n", encoding="utf-8")
+            index = build_github_docs.Index(str(root), only=None)
+            self.assertIsNone(index.note("Mnemonics"))
+            self.assertEqual(
+                index.note("Cardiovascular/Study Material/Mnemonics"),
+                "Cardiovascular/Study Material/Mnemonics.md",
+            )
+            self.assertEqual(
+                index.note("Renal/Study Material/Mnemonics"),
+                "Renal/Study Material/Mnemonics.md",
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

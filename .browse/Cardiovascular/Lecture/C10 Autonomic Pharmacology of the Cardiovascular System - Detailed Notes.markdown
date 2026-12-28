@@ -308,7 +308,7 @@ See [Sympathomimetics](../Study%20Material/Drugs/Sympathomimetics.markdown) and 
 
 ## Related
 
-- Module: [Autonomic Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- Module: [Autonomic Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - Concepts: [Autonomic Nervous System Organization](C10%20Autonomic%20Pharmacology%20of%20the%20Cardiovascular%20System%20-%20Detailed%20Notes.markdown) · [Muscarinic Receptors](../Study%20Material/Concepts/Muscarinic%20Receptors.markdown) · [Nicotinic Receptors](C10%20Autonomic%20Pharmacology%20of%20the%20Cardiovascular%20System%20-%20Detailed%20Notes.markdown) ·
   [Adrenergic Receptor Pharmacology](../Study%20Material/Concepts/Adrenergic%20Receptor%20Pharmacology.markdown) · [Atropine](../Study%20Material/Drugs/Atropine.markdown) · [Sympathomimetics](../Study%20Material/Drugs/Sympathomimetics.markdown) · [Alpha-Adrenergic Antagonists](../Study%20Material/Concepts/Alpha-Adrenergic%20Antagonists.markdown) ·
   [Catecholamines](../Study%20Material/Concepts/Catecholamines.markdown) · [Autonomic Control of Heart Rate](../Study%20Material/Concepts/Autonomic%20Control%20of%20Heart%20Rate.markdown) · [Baroreceptor Reflex](../Study%20Material/Concepts/Baroreceptor%20Reflex.markdown) · [Vasovagal Syncope](../Study%20Material/Concepts/Vasovagal%20Syncope.markdown) ·
@@ -323,4 +323,4 @@ See [Sympathomimetics](../Study%20Material/Drugs/Sympathomimetics.markdown) and 
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

@@ -10,7 +10,7 @@ cssclasses:
 
 # Acid-Base Disorders and Renal Tubular Acidosis
 
-[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]] · [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]]
+[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]] · [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]]
 
 > [!info] How to use this note
 > - It integrates the 4-step ABG algorithm, all compensation equations, high- vs. normal-gap metabolic acidosis, Cl-responsive vs. Cl-resistant alkalosis, RTA Types 1/2/4, and Bartter/Gitelman/Liddle

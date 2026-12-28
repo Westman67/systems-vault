@@ -11,7 +11,7 @@ cssclasses:
 
 # From Acute Focal Deficit or Headache to Stroke, Hemorrhage, and Neurocritical Care
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes|Stroke & ICH Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care|Neurocritical Care Comparator]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes|Stroke & ICH Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/CNS Infections, Demyelination, Neuro-Oncology, and Neurocritical Care|Neurocritical Care Comparator]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 
 > [!summary] Core reasoning chain (`NP1.3`, `NP1.8`, `NP2.26`, `NP2.32`)
 > Every acute focal neurologic deficit or **"worst headache of life"** follows one non-negotiable triage sequence: **stabilize ABCs & fingerstick glucose (exclude hypoglycemia stroke mimic!) → STAT non-contrast head CT FIRST (exclude hemorrhage before antithrombotics!) → localize vascular/meningeal compartment → execute time-window intervention (`tPA ≤4.5 h`, thrombectomy ≤24 h, nimodipine/coiling in SAH, or ICP/herniation rescue)**.
@@ -59,4 +59,4 @@ flowchart LR
 
 ## Related Lectures & Notes
 
-- [[Neuro-Psych/Lecture/NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies - Detailed Notes|NP1.3 Neurosurgical Emergencies]] · [[Neuro-Psych/Lecture/NP1.8 Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage - Detailed Notes|NP1.8 Stroke & ICH]] · [[Neuro-Psych/Lecture/NP2.26 Primary and Secondary Headaches - Detailed Notes|NP2.26 Headaches]] · [[Neuro-Psych/Lecture/NP2.32 Core Tenets of Neurocritical Care - Detailed Notes|NP2.32 Neurocritical Care]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Antithrombotic Reversal]]
+- [[Neuro-Psych/Lecture/NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies - Detailed Notes|NP1.3 Neurosurgical Emergencies]] · [[Neuro-Psych/Lecture/NP1.8 Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage - Detailed Notes|NP1.8 Stroke & ICH]] · [[Neuro-Psych/Lecture/NP2.26 Primary and Secondary Headaches - Detailed Notes|NP2.26 Headaches]] · [[Neuro-Psych/Lecture/NP2.32 Core Tenets of Neurocritical Care - Detailed Notes|NP2.32 Neurocritical Care]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Antithrombotic Reversal]]

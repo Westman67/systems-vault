@@ -85,17 +85,17 @@ Cephalosporins replace the 5-membered penicillin ring with a **6-membered sulfur
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology/Study Material/Mnemonics|Mnemonics]].
 
 - **CAMPFIRE** (Antipseudomonal drugs): Carbapenems, Aminoglycosides, Monobactams, Polymyxins, Fluoroquinolones, thIrd- and fouRth-generation cephalosporins, Extended-spectrum penicillins. *(FA Cases Immuno p.29-30)*
 
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]
-- [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
-- [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+- [[Microbiology/Lecture/Lecture Index|Lecture Index]]
+- [[Microbiology/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Microbiology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
+- [[Microbiology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 
 ## Lecture visuals
 

@@ -8,14 +8,15 @@
 > **📘 Module setup**
 >
 > The Hematology and Neoplasia (`Heme-Onc`) module is a Year 1 Semester 2 foundational–clinical block sequencing benign hematology before hematologic and solid-tumor malignancy. It spans CBC/anemia diagnostics, bone marrow failure syndromes, primary and secondary hemostasis, thrombophilia and antithrombotics, transfusion medicine, leukemias, lymphomas, plasma cell dyscrasias, myeloproliferative neoplasms, carcinogenesis, radiobiology, inherited cancer predisposition syndromes, and oncology pharmacology. All **26 sessions (`H1`–`H26`)** live in `Heme-Onc/Lecture/` alongside **6 Condition Comparators**, **5 Class Drug Cards**, **6 Integration Pathways**, **27 WebP diagrams**, and **26 SHA-256 manifests** (*History of Medicine / `HoM` excluded by vault scope*).
-- **Mnemonics (First Aid 2023 + GuruPrep):** [Heme-Onc Mnemonics](Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown)
+- **Mnemonics (First Aid 2023 + GuruPrep):** [Heme-Onc Mnemonics](Study%20Material/Mnemonics.markdown)
 
 ## Start here (NBME & Step 1 Review)
 
-[Concept Library](Study%20Material/Concepts/Heme-Onc%20-%20Concept%20Library.markdown)
+[Concept Library](Study%20Material/Concepts.markdown)
 
-- **High-yield review:** [Comprehensive Study Guide](Study%20Material/Study%20Guide/Heme-Onc%20-%20Comprehensive%20Study%20Guide.markdown) · [Emphasized Exam Content](Study%20Material/Study%20Guide/Heme-Onc%20-%20Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Study%20Material/Study%20Guide/Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown)
-- **Side-by-side comparators & quick review:** [Condition Comparators](Study%20Material/Conditions/Comparator/Heme-Onc%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](Study%20Material/Conditions/Heme-Onc%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Drug Comparator](Study%20Material/Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown) · [Drug Index](Study%20Material/Drugs/Heme-Onc%20Drug%20Index.markdown)
+- **High-yield review:** [Comprehensive Study Guide](Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Emphasized Exam Content](Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- **Side-by-side comparators & quick review:** [Condition Comparators](Study%20Material/Conditions/Comparator/Condition%20Comparators.markdown) · [Conditions Quick HY Review](Study%20Material/Conditions/Conditions%20Quick%20HY%20Review.markdown) · [Drug Comparator](Study%20Material/Drugs/Drug%20Comparator.markdown) · [Drug Index](Study%20Material/Drugs/Drug%20Index.markdown)
+- **Organism review:** [Organisms](Study%20Material/Organisms.markdown)
 - **6 Condition Comparator sheets:**
   - [Anemias and Bone Marrow Failure Syndromes](Study%20Material/Conditions/Comparator/Anemias%20and%20Bone%20Marrow%20Failure%20Syndromes.markdown)
   - [Hemostasis, Coagulopathies, and Thrombophilia](Study%20Material/Conditions/Comparator/Hemostasis%2C%20Coagulopathies%2C%20and%20Thrombophilia.markdown)
@@ -29,7 +30,7 @@
   - [Microtubule, Topoisomerase, and Antitumor Antibiotic Agents](Study%20Material/Drugs/Microtubule%2C%20Topoisomerase%2C%20and%20Antitumor%20Antibiotic%20Agents.markdown)
   - [Targeted Small-Molecule and Monoclonal Antibody Therapies](Study%20Material/Drugs/Targeted%20Small-Molecule%20and%20Monoclonal%20Antibody%20Therapies.markdown)
   - [Hematopoietic Growth Factors and Transfusion Adjuncts](Study%20Material/Drugs/Hematopoietic%20Growth%20Factors%20and%20Transfusion%20Adjuncts.markdown)
-  - *(Antithrombotic, antiplatelet, and thrombolytic cards live in [Cardiovascular Drug Comparator](../Cardiovascular/Study%20Material/Drugs/Cardiovascular%20-%20Drug%20Comparator.markdown) and are bridged in [Heme-Onc Drug Comparator](Study%20Material/Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown).)*
+  - *(Antithrombotic, antiplatelet, and thrombolytic cards live in [Cardiovascular Drug Comparator](../Cardiovascular/Study%20Material/Drugs/Drug%20Comparator.markdown) and are bridged in [Heme-Onc Drug Comparator](Study%20Material/Drugs/Drug%20Comparator.markdown).)*
 - **6 Integration pathways:**
   - [From MCV and Reticulocytes to Anemia Mechanism and Therapy](Study%20Material/Integration/From%20MCV%20and%20Reticulocytes%20to%20Anemia%20Mechanism%20and%20Therapy.markdown)
   - [From Mixing Study and Platelets to Hemostasis Localization](Study%20Material/Integration/From%20Mixing%20Study%20and%20Platelets%20to%20Hemostasis%20Localization.markdown)
@@ -41,7 +42,7 @@
 > [!NOTE]
 > **📘 Reference & archive layers**
 >
-> - [Heme-Onc Lecture Index (`H1`–`H26`)](Lecture/Heme-Onc%20-%20Lecture%20Index.markdown) · [Heme-Onc Drug Index](Study%20Material/Drugs/Heme-Onc%20Drug%20Index.markdown)
+> - [Heme-Onc Lecture Index (`H1`–`H26`)](Lecture/Lecture%20Index.markdown) · [Heme-Onc Drug Index](Study%20Material/Drugs/Drug%20Index.markdown)
 > - `Heme-Onc/Other/Media/` holds **27 WebP diagrams** converted from the module picture library.
 > - `Heme-Onc/Other/Production/` holds all **26 `lecture-manifest.json`** provenance files (`History of Medicine / HoM` excluded).
 

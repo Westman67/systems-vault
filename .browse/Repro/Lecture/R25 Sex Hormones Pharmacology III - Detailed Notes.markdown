@@ -248,18 +248,18 @@
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Conditions Index](../Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown)
 - [Drug Index](../Other/Study%20Material/Drugs/Repro%20Drug%20Index.markdown)
-- [Drug Comparator](../Study%20Material/Drugs/Repro%20-%20Drug%20Comparator.markdown)
-- [Hormone Comparator](../Study%20Material/Drugs/Repro%20-%20Hormone%20Comparator.markdown)
+- [Drug Comparator](../Study%20Material/Drugs/Drug%20Comparator.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Pharmacology Topic](../Other/Study%20Material/Topics/Repro%20-%20Pharmacology.markdown)
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
 - [R20 Sex Hormones Pharm](R20%20Sex%20Hormones%20Pharm%20-%20Detailed%20Notes.markdown)
 - [R24 Pharmacology Therapy for GU Disorders](R24%20Pharmacology%20Therapy%20for%20GU%20Disorders%20-%20Detailed%20Notes.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Estradiol two ovaries** (Estrogen): Estradiol primary ovarian estrogen. *(First Aid p.670, Reproductive)*
 - **Progesterone pro-gestation;** **prolactin pro-lactation** (Hormones): Progesterone supports gestation; prolactin stimulates milk synthesis. *(First Aid p.670, Reproductive)*

@@ -143,11 +143,11 @@ The following questions appear in the supplied Brick capture with `"Explanation 
 ## Related
 
 - [Endo - Running Study Guide](../../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown), [Pathology Topic](../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown), and [Diagnostics Topic](../../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
 - [Thyroid Function Test and Uptake Patterns](../../Other/Study%20Material/Concepts/Thyroid%20Function%20Test%20and%20Uptake%20Patterns.markdown)
 - [Thyroid Hormone Synthesis and Its Interference](../../Other/Study%20Material/Concepts/Thyroid%20Hormone%20Synthesis%20and%20Its%20Interference.markdown)
 - [Thyroid Cancer Types and Molecular Genetics](../../Other/Study%20Material/Concepts/Thyroid%20Cancer%20Types%20and%20Molecular%20Genetics.markdown)
 - [Scholar Rx Bricks Scope](../E0%20Scholar%20Rx%20Bricks%20Scope.markdown)
-- [Endo - Lecture Index](../Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](../Lecture%20Index.markdown)
 - [Endo Hub](../../Endo%20Hub.markdown)

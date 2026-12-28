@@ -115,7 +115,7 @@ FDA-approved in late 2024, **xanomeline + trospium** targets muscarinic acetylch
 
 ## Navigation
 
-- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]
-- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
+- Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]
+- Study Guides: [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - Related Lectures: [[Neuro-Psych/Lecture/NP2.19 Violence Assessment and Behavioral Emergencies - Detailed Notes|NP2.19 — Violence Assessment and Behavioral Emergencies]] · [[Neuro-Psych/Lecture/NP2.23 Schizophrenia and Psychotic Disorders - Detailed Notes|NP2.23 — Schizophrenia and Psychotic Disorders]]
 - Drugs & Integration: [[Neuro-Psych/Study Material/Drugs/Antipsychotics, EPS, NMS, and Movement Disorder Pharmacology|Antipsychotics, EPS, NMS, and Movement Disorder Pharmacology]] · [[Neuro-Psych/Study Material/Drugs/CNS Neurotransmitters, Receptor Pharmacology, and Toxidromes|CNS Neurotransmitters, Receptor Pharmacology, and Toxidromes]] · [[Neuro-Psych/Study Material/Integration/From Agitation, Rigidity, or Autonomic Storm to Toxidrome, Withdrawal, and Emergency Reversal|From Agitation, Rigidity, or Autonomic Storm to Toxidrome, Withdrawal, and Emergency Reversal]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology]]

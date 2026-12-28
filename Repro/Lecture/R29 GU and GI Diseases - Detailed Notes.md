@@ -415,10 +415,10 @@ flowchart TD
 
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
+- [[Repro/Study Material/Conditions/Comparator/Reproductive Cancers|Cancer Condition Comparator]]
 - [[Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions Comparator]]
 - [[Uterine and Ovarian Conditions|Uterine and Ovarian Conditions Comparator]]
-- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Study Material/Organisms|Organism Review]]
 - [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
 - [[Repro/Other/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade|Prostate Cancer Risk Stratification and Gleason Grade]]
@@ -428,11 +428,11 @@ flowchart TD
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
 - [[R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro/Study Material/Mnemonics|Mnemonics]].
 
 - **Powder burns, chocolate cysts** (Endometriosis): Dark pelvic implants and ovarian endometriomas. *(First Aid p.688, Reproductive)*

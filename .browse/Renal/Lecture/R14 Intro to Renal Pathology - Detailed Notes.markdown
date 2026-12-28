@@ -165,4 +165,4 @@
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Diagnostics Topic](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Clinical Topic](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown)
 - [Renal Biopsy Modalities](../Other/Study%20Material/Concepts/Renal%20Biopsy%20Modalities.markdown) · [Nephritic versus Nephrotic Presentations](../Other/Study%20Material/Concepts/Nephritic%20versus%20Nephrotic%20Presentations.markdown)
-- [Renal Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Renal Lecture Index](Lecture%20Index.markdown)

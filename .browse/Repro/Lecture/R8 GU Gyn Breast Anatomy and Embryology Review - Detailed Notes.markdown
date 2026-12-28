@@ -1210,7 +1210,7 @@ flowchart TD
 ## Related
 
 - [Repro Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Ureteric Bud and Metanephric Mesenchyme Induction](../Other/Study%20Material/Concepts/Ureteric%20Bud%20and%20Metanephric%20Mesenchyme%20Induction.markdown)
 - [Alternative Androgen Pathway and CAH](../Other/Study%20Material/Concepts/Alternative%20Androgen%20Pathway%20and%20CAH.markdown)
 - [Phenotypic Sex Determination](../Other/Study%20Material/Concepts/Phenotypic%20Sex%20Determination.markdown)

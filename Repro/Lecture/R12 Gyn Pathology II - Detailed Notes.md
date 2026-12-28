@@ -1506,14 +1506,14 @@ flowchart TD
 
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
-- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Study Material/Conditions/Comparator/Reproductive Cancers|Cancer Condition Comparator]]
+- [[Repro/Study Material/Organisms|Organism Review]]
 - [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
 - [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
 - [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R10 Gyn Pathology I - Detailed Notes|R10 Gyn Pathology I]]
 - [[R9 Reproductive Histology - Detailed Notes|R9 Reproductive Histology]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
 > [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
@@ -1523,7 +1523,7 @@ flowchart TD
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro/Study Material/Mnemonics|Mnemonics]].
 
 - **Fried egg** (Dysgerminoma): Large cells with clear cytoplasm. *(First Aid p.687, Reproductive)*
 - **Powder burns, chocolate cysts** (Endometriosis): Dark pelvic implants and ovarian endometriomas. *(First Aid p.688, Reproductive)*

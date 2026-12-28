@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../Immunology%20Hub.markdown) · [PIDs & Complement](../Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) · [Comprehensive Study Guide](../Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown) · [Lecture Index](../../Lecture/Immunology%20-%20Lecture%20Index.markdown)
+[Immunology Hub](../../Immunology%20Hub.markdown) · [PIDs & Complement](../Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) · [Comprehensive Study Guide](../Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Mechanistic Triage Pathway
 

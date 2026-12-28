@@ -737,7 +737,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
@@ -747,17 +747,17 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - [[Endo/Other/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and Polydipsia Workup]]
 - [[Endo/Other/Study Material/Concepts/Postoperative Triphasic AVP Response|Postoperative Triphasic AVP Response]]
 - [[Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone Processing and Surrogate Markers]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 - [[Pituitary and Water Balance Disorders|Pituitary and Water Balance Condition Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH]]
 - [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 Medical Treatment of Pituitary Disorders]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **Anti-OXYdant** (Posterior pituitary hormones): ANTIdiuretic hormone and OXYtocin. *(GuruPrep p.251, Endocrinology)*
 - **Low to high, pons will die / High to low, brain will blow** (Sodium correction): Rapid hyponatremia correction risks osmotic demyelination (central pontine myelinolysis). Rapid hypernatremia correction risks cerebral edema. *(FA Cases Endo p.45)*

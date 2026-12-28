@@ -447,7 +447,7 @@ beyond the Step 1 index.
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - [C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure](C15%20Heart%20Failure%20Introduction%20and%20Pathophysiology%20-%20Detailed%20Notes.markdown)
 - [C22-1 - Pharmacologic Treatment of Heart Failure](C22%20Pharmacologic%20Treatment%20of%20Heart%20Failure%20-%20Detailed%20Notes.markdown)
 - [C27-1 - Clinical Cardiology - Cardiology Case Discussion 1](C27%20Cardiology%20Case%20Discussion%201%20-%20Detailed%20Notes.markdown)
@@ -460,11 +460,11 @@ beyond the Step 1 index.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **ABCCCDD** (Dilated cardiomyopathy): Alcohol, Beriberi, Coxsackievirus, Cocaine, Chagas, Daunorubicin, Doxorubicin. *(GuruPrep p.187, Cardiology)*
 - **IV = phase IV** (Ivabradine): Inhibits funny current, slows pacemaker depolarization. *(First Aid p.349, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

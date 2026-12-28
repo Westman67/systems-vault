@@ -10,7 +10,7 @@ cssclasses:
 
 # Fluid, Sodium, and Potassium Disorders
 
-[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]] · [[Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup|Endo Water Balance Workup]]
+[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]] · [[Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup|Endo Water Balance Workup]]
 
 > [!info] How to use this note
 > - It connects fluid-compartment shifts, EABV, tonicity, hypo/hypernatremia workups, and potassium disorders by mechanism

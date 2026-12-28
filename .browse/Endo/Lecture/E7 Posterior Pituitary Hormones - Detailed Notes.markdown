@@ -732,7 +732,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Diagnostics Topic](../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
@@ -742,17 +742,17 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - [Polyuria and Polydipsia Workup](../Other/Study%20Material/Concepts/Polyuria%20and%20Polydipsia%20Workup.markdown)
 - [Postoperative Triphasic AVP Response](../Other/Study%20Material/Concepts/Postoperative%20Triphasic%20AVP%20Response.markdown)
 - [Prohormone Processing and Surrogate Markers](../Other/Study%20Material/Concepts/Prohormone%20Processing%20and%20Surrogate%20Markers.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Pituitary and Water Balance Condition Comparator](../Study%20Material/Conditions/Comparator/Pituitary%20and%20Water%20Balance%20Disorders.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH](EX%20RXBricks/EX.5%20Posterior%20Pituitary%20Hormones%2C%20Water%20Balance%2C%20AVP%20Deficiency%2C%20and%20SIADH%20-%20Detailed%20Notes.markdown)
 - [E6 Medical Treatment of Pituitary Disorders](E6%20Medical%20Treatment%20of%20Pituitary%20Disorders%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Anti-OXYdant** (Posterior pituitary hormones): ANTIdiuretic hormone and OXYtocin. *(GuruPrep p.251, Endocrinology)*
 - **Low to high, pons will die / High to low, brain will blow** (Sodium correction): Rapid hyponatremia correction risks osmotic demyelination (central pontine myelinolysis). Rapid hypernatremia correction risks cerebral edema. *(FA Cases Endo p.45)*

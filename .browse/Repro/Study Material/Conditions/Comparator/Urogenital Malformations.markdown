@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -482,7 +482,7 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Ureteric Bud and Metanephric Mesenchyme Induction](../../../Other/Study%20Material/Concepts/Ureteric%20Bud%20and%20Metanephric%20Mesenchyme%20Induction.markdown)
 - [Mullerian Duct Anomalies and Their Clinical Consequences](../../../Other/Study%20Material/Concepts/Mullerian%20Duct%20Anomalies%20and%20Their%20Clinical%20Consequences.markdown)
 - [Clinical Topic](../../../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)

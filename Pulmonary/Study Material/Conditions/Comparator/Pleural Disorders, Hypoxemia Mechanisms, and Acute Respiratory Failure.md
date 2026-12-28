@@ -10,7 +10,7 @@ cssclasses:
 
 # Pleural Disorders, Hypoxemia Mechanisms, and Acute Respiratory Failure
 
-[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Study Guide/Pulmonary - Diagnostic Flowcharts|Diagnostic Flowcharts]] · [[Pulmonary/Study Material/Integration/How controller pump and gas exchanger failure localize acute respiratory failure|ARF Localization Integration]]
+[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Study Guide/Diagnostic Flowcharts|Diagnostic Flowcharts]] · [[Pulmonary/Study Material/Integration/How controller pump and gas exchanger failure localize acute respiratory failure|ARF Localization Integration]]
 
 > [!info] How to use this note
 > - It integrates the **5 mechanisms of hypoxemia (`A-a` gradient + O₂ response)**, **Light's criteria & parapneumonic/empyema drainage**, **pneumothorax/atelectasis mediastinal shifts**, and **Type 1 vs. Type 2 ARF & ARDS**

@@ -11,7 +11,7 @@ cssclasses:
 
 # From Hallmarks of Cancer and Oncogenes to Targeted and Cytotoxic Regimens
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Principles of Neoplasia and Inherited Cancer Syndromes|Neoplasia & Inherited Syndromes Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Principles of Neoplasia and Inherited Cancer Syndromes|Neoplasia & Inherited Syndromes Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 
 > [!summary] Core reasoning chain (`H13`, `H16`–`H19`, `H24`–`H25`)
 > Connect **hallmark molecular drivers** (constitutive growth signaling, G1/S checkpoint loss via **`RB`/`TP53`**, apoptosis evasion via **`BCL2`**, DNA repair loss via **`BRCA`/`MMR`**, angiogenesis via **`VEGF`**, and immune checkpoint evasion via **`PD-1/CTLA-4`**) directly to whether a tumor responds to **cell-cycle cytotoxic chemotherapy**, **fractionated radiation**, **synthetic-lethality targeted `-ibs`/`-mabs`**, or **checkpoint immunotherapy**.

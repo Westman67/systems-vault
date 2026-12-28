@@ -323,7 +323,7 @@ this exercise is the vault's primary source for that material.
 
 ## Related
 
-- Module: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pathology - Completed|Cardiovascular Pathology MOC]]
+- Module: [[Cardiovascular/Study Material/Topics/Pathology|Cardiovascular Pathology MOC]]
 - Concepts: [[Cardiovascular/Study Material/Conditions/Comparator/Valvular Heart Disease - Stenosis, Regurgitation, and Endocarditis|Infective Endocarditis]] · [[Rheumatic Fever]] · [[Mitral Stenosis]] ·
   [[Myocardial Infarction Pathology]] · [[Complications of Myocardial Infarction]] ·
   [[Myocardial Ischemia and Infarction]]
@@ -345,4 +345,4 @@ Complete original-page sequence: C34 Visual Coverage Map.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

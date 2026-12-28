@@ -11,11 +11,11 @@ cssclasses:
 
 *Drugs are grouped by the endocrine problem they treat. Each note links to the lecture that taught it.*
 
-The [[Endo - Hormone Comparator|Endo - Hormone Comparator]] lists the hormones, enzymes, and drug targets taught across the Endocrine module.
+The [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] lists the hormones, enzymes, and drug targets taught across the Endocrine module.
 
-The [[Endo - Drug Comparator|Endo - Drug Comparator]] puts related adrenal and antidiabetic drugs side by side by target, direction, and exam clues.
+The [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] puts related adrenal and antidiabetic drugs side by side by target, direction, and exam clues.
 
-Return to [[Endo/Endo Hub|Endo Hub]] or the [[Endo - Lecture Index|Endo - Lecture Index]].
+Return to [[Endo/Endo Hub|Endo Hub]] or the [[Endo/Lecture/Lecture Index|Lecture Index]].
 
 ## Adrenal and cortisol-lowering drugs
 

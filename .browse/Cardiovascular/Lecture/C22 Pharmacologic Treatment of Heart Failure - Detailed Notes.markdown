@@ -442,7 +442,7 @@ lecture for these.
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - [C12-1 - Cardiovascular Pathology - Heart Failure](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown)
 - [C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure](C15%20Heart%20Failure%20Introduction%20and%20Pathophysiology%20-%20Detailed%20Notes.markdown)
 - [C19-1 - RAAS Pharmacology](C19%20Renin-Angiotensin%20Pharmacology%20-%20Detailed%20Notes.markdown)
@@ -458,11 +458,11 @@ lecture for these.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **IV = phase IV** (Ivabradine): Inhibits funny current, slows pacemaker depolarization. *(First Aid p.349, Cardiovascular)*
 - **Hydralazine arterial afterload** (Afterload): Arteriolar dilation. *(First Aid p.310, Cardiovascular)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

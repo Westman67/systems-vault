@@ -7,14 +7,14 @@
 > [!NOTE]
 > **📘 Module setup**
 >
-> The Endocrine module is the third module of the Renal-Reproduction-Endocrine course, Academic Year 2026–27, and runs Nov 15 to Dec 17, 2026. It covers the hypothalamic-pituitary axis, thyroid and parathyroid, calcium and vitamin D, energy balance and obesity, adrenal, and the endocrine pancreas and diabetes. The hypothalamic-pituitary-ovarian axis was taught in Repro. All **47 processed units** — lectures **E0–E25**, **E27–E32**, **E34–E36** (no E26 or E33 assigned) and all 12 Scholar Rx Bricks (**EX.1–EX.12**) — are source-verified and integrated into the Comprehensive Study Guide, Completed layers, and comparators.
+> The Endocrine module is the third module of the Renal-Reproduction-Endocrine course, Academic Year 2026–27, and runs Nov 15 to Dec 17, 2026. It covers the hypothalamic-pituitary axis, thyroid and parathyroid, calcium and vitamin D, energy balance and obesity, adrenal, and the endocrine pancreas and diabetes. The hypothalamic-pituitary-ovarian axis was taught in Repro. All **47 processed units** — lectures **E0–E25**, **E27–E32**, **E34–E36** (no E26 or E33 assigned) and all 12 Scholar Rx Bricks (**EX.1–EX.12**) — are source-verified and integrated into the Comprehensive Study Guide, Topic/Concept/Drug reviews, and comparators.
 
 ## Start here (Step 1 & Cumulative Review)
 
-- **High-yield final review:** [Comprehensive Study Guide](Study%20Material/Study%20Guide/Endo%20-%20Comprehensive%20Study%20Guide.markdown) · [Emphasized Exam Content](Study%20Material/Study%20Guide/Endo%20-%20Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
-- **Side-by-side comparators:** [Condition Comparators](Study%20Material/Conditions/Comparator/Endo%20-%20Condition%20Comparators.markdown) · [Drug Comparator](Study%20Material/Drugs/Endo%20-%20Drug%20Comparator.markdown) · [Hormone Comparator](Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown) · [Conditions Quick HY Review](Study%20Material/Conditions/Endo%20-%20Conditions%20Quick%20HY%20Review.markdown)
-- **Mnemonics (First Aid 2023 + GuruPrep):** [Endo Mnemonics](Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown)
-- **Completed topic & concept roll-ups:** [Physiology](Study%20Material/Topics/Completed/Endo%20-%20Physiology%20-%20Completed.markdown) · [Pathology](Study%20Material/Topics/Completed/Endo%20-%20Pathology%20-%20Completed.markdown) · [Pharmacology](Study%20Material/Topics/Completed/Endo%20-%20Pharmacology%20-%20Completed.markdown) · [Diagnostics](Study%20Material/Topics/Completed/Endo%20-%20Diagnostics%20-%20Completed.markdown) · [Clinical](Study%20Material/Topics/Completed/Endo%20-%20Clinical%20-%20Completed.markdown) · [Completed Concepts](Study%20Material/Concepts/Completed/Endo%20Concepts%20-%20Completed.markdown) · [Completed Drugs](Study%20Material/Drugs/Completed/Endo%20Drugs%20-%20Completed.markdown)
+- **High-yield final review:** [Comprehensive Study Guide](Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown) · [Emphasized Exam Content](Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
+- **Side-by-side comparators:** [Condition Comparators](Study%20Material/Conditions/Comparator/Condition%20Comparators.markdown) · [Drug Comparator](Study%20Material/Drugs/Drug%20Comparator.markdown) · [Hormone Comparator](Study%20Material/Drugs/Hormone%20Comparator.markdown) · [Conditions Quick HY Review](Study%20Material/Conditions/Conditions%20Quick%20HY%20Review.markdown)
+- **Mnemonics (First Aid 2023 + GuruPrep):** [Endo Mnemonics](Study%20Material/Mnemonics.markdown)
+- **Topic & concept roll-ups:** [Physiology](Study%20Material/Topics/Physiology.markdown) · [Pathology](Study%20Material/Topics/Pathology.markdown) · [Pharmacology](Study%20Material/Topics/Pharmacology.markdown) · [Diagnostics](Study%20Material/Topics/Diagnostics.markdown) · [Clinical](Study%20Material/Topics/Clinical.markdown) · [Concepts](Study%20Material/Concepts.markdown) · [Drug Review](Study%20Material/Drugs/Drug%20Review.markdown)
 - **Integration pathways (Weeks 2–4):**
   - [SIADH, Diabetes Insipidus, and Water Balance Workup](Study%20Material/Integration/SIADH%2C%20Diabetes%20Insipidus%2C%20and%20Water%20Balance%20Workup.markdown)
   - [Hypercalcemia and Calcium-Phosphate Workup](Study%20Material/Integration/Hypercalcemia%20and%20Calcium-Phosphate%20Workup.markdown)
@@ -23,16 +23,16 @@
   - [Cushing Syndrome and Adrenal Insufficiency Workup](Study%20Material/Integration/Cushing%20Syndrome%20and%20Adrenal%20Insufficiency%20Workup.markdown)
   - [DKA, HHS, and Diabetes Therapy Escalation](Study%20Material/Integration/DKA%2C%20HHS%2C%20and%20Diabetes%20Therapy%20Escalation.markdown)
   - [MEN Syndromes and Neuroendocrine Tumor Pathways](Study%20Material/Integration/MEN%20Syndromes%20and%20Neuroendocrine%20Tumor%20Pathways.markdown)
-  - *Note:* Use [Drug Comparator](Study%20Material/Drugs/Endo%20-%20Drug%20Comparator.markdown) and [Hormone Comparator](Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown) for cross-class drug lookups (19 standalone drug notes live in `Endo/Other/Study Material/Drugs/`).
+  - *Note:* Use [Drug Comparator](Study%20Material/Drugs/Drug%20Comparator.markdown) and [Hormone Comparator](Study%20Material/Drugs/Hormone%20Comparator.markdown) for cross-class drug lookups (19 standalone drug notes live in `Endo/Other/Study Material/Drugs/`).
 
 > [!NOTE]
 > **📘 Reference, earlier quiz maps & archive layers**
 >
-> - [Lecture Index](Lecture/Endo%20-%20Lecture%20Index.markdown) · [Concept Index](Other/Study%20Material/Concepts/Endo%20Concept%20Index.markdown) · [Drug Index](Other/Study%20Material/Drugs/Endo%20Drug%20Index.markdown) · [Topics Index](Other/Study%20Material/Topics/Endo%20Topics%20Index.markdown)
-> - [Quiz 1 Study Map](Study%20Material/Study%20Guide/Endo%20-%20Quiz%201%20Study%20Map.markdown) · [Quiz 2 Study Map](Study%20Material/Study%20Guide/Endo%20-%20Quiz%202%20Study%20Map.markdown) · [Running Study Guide](Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-> - [Completed Integration](Study%20Material/Integration/Completed/Endo%20Integration%20-%20Completed.markdown)
-> - [Conditions Index](Other/Study%20Material/Conditions/Endo%20-%20Conditions%20Index.markdown) · [Conditions Study Review](Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
-> - [Organism Review](Other/Study%20Material/Organisms/Endo%20-%20Organisms%20Mentioned.markdown)
+> - [Lecture Index](Lecture/Lecture%20Index.markdown) · [Concept Index](Other/Study%20Material/Concepts/Endo%20Concept%20Index.markdown) · [Drug Index](Other/Study%20Material/Drugs/Endo%20Drug%20Index.markdown) · [Topics Index](Other/Study%20Material/Topics/Endo%20Topics%20Index.markdown)
+> - [Quiz 1 Study Map](Study%20Material/Study%20Guide/Quiz%201%20Study%20Map.markdown) · [Quiz 2 Study Map](Study%20Material/Study%20Guide/Quiz%202%20Study%20Map.markdown) · [Running Study Guide](Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
+> - [Integration Review](Study%20Material/Integration/Integration%20Review.markdown)
+> - [Conditions Index](Other/Study%20Material/Conditions/Endo%20-%20Conditions%20Index.markdown) · [Conditions Study Review](Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
+> - [Organism Review](Study%20Material/Organisms.markdown)
 > - `Endo/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures
@@ -95,8 +95,8 @@ Source *E0 Syllabus pp. 7–8, Roadmap RLS p. 12*
 
 | Assessment | Date | Weight | Format |
 |---|---|---:|---|
-| **Quiz 1** | Mon Nov 30, 1:00–1:45 pm | 5% | Open book, in person at the small-group tables, 30 questions, covers Nov 20 to 25 — see [Quiz 1 Study Map](Study%20Material/Study%20Guide/Endo%20-%20Quiz%201%20Study%20Map.markdown) |
-| **Quiz 2** | Mon Dec 7, 9:00–9:45 am | 25% | Proctored in person, 30 questions, covers Nov 30 to Dec 4 — see [Quiz 2 Study Map](Study%20Material/Study%20Guide/Endo%20-%20Quiz%202%20Study%20Map.markdown) |
+| **Quiz 1** | Mon Nov 30, 1:00–1:45 pm | 5% | Open book, in person at the small-group tables, 30 questions, covers Nov 20 to 25 — see [Quiz 1 Study Map](Study%20Material/Study%20Guide/Quiz%201%20Study%20Map.markdown) |
+| **Quiz 2** | Mon Dec 7, 9:00–9:45 am | 25% | Proctored in person, 30 questions, covers Nov 30 to Dec 4 — see [Quiz 2 Study Map](Study%20Material/Study%20Guide/Quiz%202%20Study%20Map.markdown) |
 | **Final exam** | Thu Dec 17, 9:00–11:30 am | 70% | Proctored in person, 100 questions, cumulative, **65% required to pass** |
 
 Exam-scope cues from the introduction and roadmap are in [E0](Lecture/E0%20Introduction%20to%20the%20Endocrinology%20Module%20-%20Detailed%20Notes.markdown). The Brick practice questions are quizzed and the boxed supplementary material is not, cell signaling and thyroid cancer details are not tested but the basics are, only material presented in the Endocrine module is examined, and a good share of the final focuses on the adrenal, the pancreas, and the topics after Dec 4.
@@ -128,7 +128,7 @@ Course sources stay outside the vault and read-only (exact local paths live in `
 
 ## Week 4 integration coverage note
 
-All 7 Week 2–4 integration candidates now have standalone pathways in `Endo/Study Material/Integration/` (and are rolled into [Completed Integration](Study%20Material/Integration/Completed/Endo%20Integration%20-%20Completed.markdown)), paired with the organ-grouped [Condition Comparators](Study%20Material/Conditions/Comparator/Endo%20-%20Condition%20Comparators.markdown).
+All 7 Week 2–4 integration candidates now have standalone pathways in `Endo/Study Material/Integration/` (and are rolled into [Integration Review](Study%20Material/Integration/Integration%20Review.markdown)), paired with the organ-grouped [Condition Comparators](Study%20Material/Conditions/Comparator/Condition%20Comparators.markdown).
 
 ## Cross-system integration priorities
 

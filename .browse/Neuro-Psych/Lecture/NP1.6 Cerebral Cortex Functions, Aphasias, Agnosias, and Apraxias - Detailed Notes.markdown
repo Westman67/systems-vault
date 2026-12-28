@@ -133,7 +133,7 @@ Under Hugo Liepmann's model, dominant parietal **motor engrams** travel to left 
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Next Lecture: [NP1.7 CNS Infections, Autoimmune Demyelination, and Encephalitis](NP1.7%20CNS%20Infections%2C%20Autoimmune%20Demyelination%2C%20and%20Encephalitis%20-%20Detailed%20Notes.markdown)
 - Conditions & Integration: [Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes](../Study%20Material/Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization](../Study%20Material/Integration/From%20Neurologic%20Deficit%20to%20Spinal%20Cord%2C%20Brainstem%2C%20and%20Cortical%20Localization.markdown)

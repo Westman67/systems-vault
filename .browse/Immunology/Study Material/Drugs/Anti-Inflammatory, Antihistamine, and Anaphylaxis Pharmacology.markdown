@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../Immunology%20Hub.markdown) · [Drug Comparator](Immunology%20-%20Drug%20Comparator.markdown) · [Drug Index](Immunology%20Drug%20Index.markdown) · [Hypersensitivity & Drug Allergies](../Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown)
+[Immunology Hub](../../Immunology%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [Hypersensitivity & Drug Allergies](../Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown)
 
 <img src="../../../../Immunology/Other/Media/Arachidonic-Acid-Pathways.webp" width="720" alt="Arachidonic-Acid-Pathways">
 

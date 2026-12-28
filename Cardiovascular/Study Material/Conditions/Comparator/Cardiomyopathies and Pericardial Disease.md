@@ -10,7 +10,7 @@ cssclasses:
 
 # Cardiomyopathies and Pericardial Disease
 
-[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Cardiovascular - Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Integration/Cardiomyopathy Patterns - Structure to Hemodynamics|Cardiomyopathy Integration]]
+[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Integration/Cardiomyopathy Patterns - Structure to Hemodynamics|Cardiomyopathy Integration]]
 
 > [!info] How to use this note
 > - Separates primary/infiltrative cardiomyopathies (`C21`, `C37`, `C42`) and discriminates acute pericarditis, pericardial effusion, cardiac tamponade, and constrictive pericarditis (`C38`) vs. restrictive cardiomyopathy

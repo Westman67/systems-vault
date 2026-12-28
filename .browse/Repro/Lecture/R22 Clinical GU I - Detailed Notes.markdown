@@ -511,13 +511,13 @@
 
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Conditions Index](../Other/Study%20Material/Conditions/Repro%20-%20Conditions%20Index.markdown)
-- [Cancer Condition Comparator](../Study%20Material/Conditions/Comparator/Repro%20-%20Reproductive%20Cancers.markdown)
+- [Cancer Condition Comparator](../Study%20Material/Conditions/Comparator/Reproductive%20Cancers.markdown)
 - [Scrotal and Testicular Conditions Comparator](../Study%20Material/Conditions/Comparator/Scrotal%20and%20Testicular%20Conditions.markdown)
-- [Organism Review](../Other/Study%20Material/Organisms/Repro%20-%20Organisms%20Mentioned.markdown)
+- [Organism Review](../Study%20Material/Organisms.markdown)
 - [Clinical Topic](../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)
 - [Concept Index](../Other/Study%20Material/Concepts/Repro%20Concept%20Index.markdown)
 - [R16 GU Pathology II](R16%20GU%20Pathology%20II%20-%20Detailed%20Notes.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
 
 > [!TIP]
@@ -529,6 +529,6 @@
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Gleason glandular** (Prostate cancer): Gleason grade based on gland architecture. *(First Aid p.694, Reproductive)*

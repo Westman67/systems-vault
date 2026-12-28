@@ -11,13 +11,13 @@ cssclasses:
 
 > [!info] Module setup
 > The Reproductive module is the second module of the Renal–Reproduction–Endocrine course (Academic Year 2026–27) and runs Oct 28 to Nov 19, 2026. It covers female and male HPG physiology, menstrual cycle and menopause, pregnancy and neonatal transition, GU/GYN/breast embryology and histology, GYN/GU/placental/breast pathology, primary and secondary amenorrhea, hypertension in pregnancy, reproductive and urologic pharmacology, GYN/GU oncology, and GU radiology. All **36 processed units** (`R0`–`R33` including `R14.1` and `R14.2`, plus `RX`) are source-verified and integrated across the Comprehensive Study Guide, Condition Comparators, Drug/Hormone Comparators, Emphasized Exam Content, and Integration layers.
-- **Mnemonics (First Aid 2023 + GuruPrep):** [[Repro/Study Material/Mnemonics/Repro - Mnemonics|Repro Mnemonics]]
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Repro/Study Material/Mnemonics|Repro Mnemonics]]
 
 ## Start here (Step 1 & Cumulative Review)
 
-- **High-yield review:** [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Repro/Study Material/Study Guide/Repro - Emphasized Exam Content|Emphasized Exam Content]] · [[Repro/Study Material/Study Guide/Repro - Lectures in One Minute|Lectures in One Minute]]
-- **Side-by-side comparators:** [[Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] · [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] · [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Repro/Study Material/Conditions/Repro - All Flowcharts|All Flowcharts]]
-- **Completed topic & concept roll-ups:** [[Repro/Study Material/Topics/Completed/Repro - Physiology - Completed|Physiology]] · [[Repro/Study Material/Topics/Completed/Repro - Pathology - Completed|Pathology]] · [[Repro/Study Material/Topics/Completed/Repro - Pharmacology - Completed|Pharmacology]] · [[Repro/Study Material/Topics/Completed/Repro - Clinical - Completed|Clinical]] · [[Repro/Study Material/Concepts/Completed/Repro Concepts - Completed|Completed Concepts]] · [[Repro/Study Material/Drugs/Completed/Repro Drugs - Completed|Completed Drugs]]
+- **High-yield review:** [[Repro/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Repro/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]] · [[Repro/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators:** [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Repro/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Repro/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Repro/Study Material/Conditions/All Flowcharts|All Flowcharts]]
+- **Topic & concept roll-ups:** [[Repro/Study Material/Topics/Physiology|Physiology]] · [[Repro/Study Material/Topics/Pathology|Pathology]] · [[Repro/Study Material/Topics/Pharmacology|Pharmacology]] · [[Repro/Study Material/Topics/Clinical|Clinical]] · [[Repro/Study Material/Concepts|Concepts]] · [[Repro/Study Material/Drugs/Drug Review|Drug Review]]
 - **Integration pathways (6 cross-lecture chains):**
   - [[Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup|HPO Axis, Amenorrhea, and Menstrual-Menopause Workup]]
   - [[Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways|Sex Differentiation, DSD, and Puberty Pathways]]
@@ -27,10 +27,10 @@ cssclasses:
   - [[Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology|Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology]]
 
 > [!note]- Reference & archive layers
-> - [[Repro/Lecture/Repro - Lecture Index|Lecture Index]] · [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]
-> - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]] · [[Repro/Study Material/Integration/Completed/Repro Integration - Completed|Completed Integration]]
-> - [[Repro/Study Material/Conditions/Comparator/Repro - Cancer Molecular Markers Chart|Cancer Molecular Markers Chart]] · [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
-> - [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+> - [[Repro/Lecture/Lecture Index|Lecture Index]] · [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]
+> - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]] · [[Repro/Study Material/Integration/Integration Review|Integration Review]]
+> - [[Repro/Study Material/Conditions/Comparator/Cancer Molecular Markers Chart|Cancer Molecular Markers Chart]] · [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+> - [[Repro/Study Material/Organisms|Organism Review]]
 > - `Repro/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures

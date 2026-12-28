@@ -162,4 +162,4 @@ cssclasses:
 - [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]]
 - [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]
 - [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 physiology review]]
-- [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Lecture/Lecture Index|Lecture Index]]

@@ -10,7 +10,7 @@ cssclasses:
 
 # Antipsychotics, EPS, NMS, and Movement Disorder Pharmacology
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neurodegenerative Disorders, Dementias, and Movement Disorders|PD & HD Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies|Psychosis Comparator]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neurodegenerative Disorders, Dementias, and Movement Disorders|PD & HD Comparator]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies|Psychosis Comparator]]
 
 > [!summary] Core pharmacologic rules (`NP2.10`, `NP2.11`, `NP2.19`, `NP2.22`)
 > - **All antipsychotics block `D2`** (`alleviates positive mesolimbic symptoms`); **atypicals (`SGAs`) also block `5-HT2A`** (`preserves DA in mesocortical/nigrostriatal/tuberoinfundibular pathways → ↓EPS & better negative symptoms`, at the cost of metabolic syndrome).

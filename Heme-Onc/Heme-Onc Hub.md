@@ -12,14 +12,15 @@ cssclasses:
 
 > [!info] Module setup
 > The Hematology and Neoplasia (`Heme-Onc`) module is a Year 1 Semester 2 foundational–clinical block sequencing benign hematology before hematologic and solid-tumor malignancy. It spans CBC/anemia diagnostics, bone marrow failure syndromes, primary and secondary hemostasis, thrombophilia and antithrombotics, transfusion medicine, leukemias, lymphomas, plasma cell dyscrasias, myeloproliferative neoplasms, carcinogenesis, radiobiology, inherited cancer predisposition syndromes, and oncology pharmacology. All **26 sessions (`H1`–`H26`)** live in `Heme-Onc/Lecture/` alongside **6 Condition Comparators**, **5 Class Drug Cards**, **6 Integration Pathways**, **27 WebP diagrams**, and **26 SHA-256 manifests** (*History of Medicine / `HoM` excluded by vault scope*).
-- **Mnemonics (First Aid 2023 + GuruPrep):** [[Heme-Onc/Study Material/Mnemonics/Heme-Onc - Mnemonics|Heme-Onc Mnemonics]]
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Heme-Onc/Study Material/Mnemonics|Heme-Onc Mnemonics]]
 
 ## Start here (NBME & Step 1 Review)
 
-[[Heme-Onc/Study Material/Concepts/Heme-Onc - Concept Library|Concept Library]]
+[[Heme-Onc/Study Material/Concepts|Concept Library]]
 
-- **High-yield review:** [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Emphasized Exam Content|Emphasized Exam Content]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Lectures in One Minute]]
-- **Side-by-side comparators & quick review:** [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]]
+- **High-yield review:** [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Heme-Onc/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]] · [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators & quick review:** [[Heme-Onc/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]]
+- **Organism review:** [[Heme-Onc/Study Material/Organisms|Organisms]]
 - **6 Condition Comparator sheets:**
   - [[Heme-Onc/Study Material/Conditions/Comparator/Anemias and Bone Marrow Failure Syndromes|Anemias and Bone Marrow Failure Syndromes]]
   - [[Heme-Onc/Study Material/Conditions/Comparator/Hemostasis, Coagulopathies, and Thrombophilia|Hemostasis, Coagulopathies, and Thrombophilia]]
@@ -33,7 +34,7 @@ cssclasses:
   - [[Heme-Onc/Study Material/Drugs/Microtubule, Topoisomerase, and Antitumor Antibiotic Agents|Microtubule, Topoisomerase, and Antitumor Antibiotic Agents]]
   - [[Heme-Onc/Study Material/Drugs/Targeted Small-Molecule and Monoclonal Antibody Therapies|Targeted Small-Molecule and Monoclonal Antibody Therapies]]
   - [[Heme-Onc/Study Material/Drugs/Hematopoietic Growth Factors and Transfusion Adjuncts|Hematopoietic Growth Factors and Transfusion Adjuncts]]
-  - *(Antithrombotic, antiplatelet, and thrombolytic cards live in [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Cardiovascular Drug Comparator]] and are bridged in [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]].)*
+  - *(Antithrombotic, antiplatelet, and thrombolytic cards live in [[Cardiovascular/Study Material/Drugs/Drug Comparator|Cardiovascular Drug Comparator]] and are bridged in [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]].)*
 - **6 Integration pathways:**
   - [[Heme-Onc/Study Material/Integration/From MCV and Reticulocytes to Anemia Mechanism and Therapy|From MCV and Reticulocytes to Anemia Mechanism and Therapy]]
   - [[Heme-Onc/Study Material/Integration/From Mixing Study and Platelets to Hemostasis Localization|From Mixing Study and Platelets to Hemostasis Localization]]
@@ -43,7 +44,7 @@ cssclasses:
   - [[Heme-Onc/Study Material/Integration/From Hallmarks of Cancer and Oncogenes to Targeted and Cytotoxic Regimens|From Hallmarks of Cancer and Oncogenes to Targeted and Cytotoxic Regimens]]
 
 > [!note]- Reference & archive layers
-> - [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc Lecture Index (`H1`–`H26`)]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Heme-Onc Drug Index]]
+> - [[Heme-Onc/Lecture/Lecture Index|Heme-Onc Lecture Index (`H1`–`H26`)]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Heme-Onc Drug Index]]
 > - `Heme-Onc/Other/Media/` holds **27 WebP diagrams** converted from the module picture library.
 > - `Heme-Onc/Other/Production/` holds all **26 `lecture-manifest.json`** provenance files (`History of Medicine / HoM` excluded).
 

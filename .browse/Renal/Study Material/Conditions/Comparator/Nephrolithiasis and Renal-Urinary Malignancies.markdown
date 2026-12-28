@@ -4,7 +4,7 @@
 <sub>Renal</sub>
 
 
-[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Renal%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Renal%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Stone Type and Urine Chemistry](../../../Other/Study%20Material/Concepts/Stone%20Type%20and%20Urine%20Chemistry.markdown) · [Drug Comparator](../../Drugs/Renal%20-%20Drug%20Comparator.markdown)
+[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Stone Type and Urine Chemistry](../../../Other/Study%20Material/Concepts/Stone%20Type%20and%20Urine%20Chemistry.markdown) · [Drug Comparator](../../Drugs/Drug%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

@@ -4,7 +4,7 @@
 <sub>Neuro-Psych · _Exam 1 Unit 2 - Brainstem, Cortex, Vascular, Infectious, and Autoimmune Neuro_ · 🎯 high priority</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Stroke & ICH Comparator](../Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [Neurocritical Care Comparator](../Conditions/Comparator/CNS%20Infections%2C%20Demyelination%2C%20Neuro-Oncology%2C%20and%20Neurocritical%20Care.markdown) · [Comprehensive Study Guide](../Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Stroke & ICH Comparator](../Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [Neurocritical Care Comparator](../Conditions/Comparator/CNS%20Infections%2C%20Demyelination%2C%20Neuro-Oncology%2C%20and%20Neurocritical%20Care.markdown) · [Comprehensive Study Guide](../Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 
 > [!TIP]
 > **💡 Core reasoning chain (`NP1.3`, `NP1.8`, `NP2.26`, `NP2.32`)**
@@ -54,4 +54,4 @@ flowchart LR
 
 ## Related Lectures & Notes
 
-- [NP1.3 Neurosurgical Emergencies](../../Lecture/NP1.3%20Neurodevelopment%2C%20Critical%20Periods%2C%20Malformations%2C%20and%20Neurosurgical%20Emergencies%20-%20Detailed%20Notes.markdown) · [NP1.8 Stroke & ICH](../../Lecture/NP1.8%20Cerebrovascular%20Anatomy%2C%20Ischemic%20Stroke%2C%20and%20Intracranial%20Hemorrhage%20-%20Detailed%20Notes.markdown) · [NP2.26 Headaches](../../Lecture/NP2.26%20Primary%20and%20Secondary%20Headaches%20-%20Detailed%20Notes.markdown) · [NP2.32 Neurocritical Care](../../Lecture/NP2.32%20Core%20Tenets%20of%20Neurocritical%20Care%20-%20Detailed%20Notes.markdown) · [Heme-Onc Antithrombotic Reversal](../../../Heme-Onc/Study%20Material/Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown)
+- [NP1.3 Neurosurgical Emergencies](../../Lecture/NP1.3%20Neurodevelopment%2C%20Critical%20Periods%2C%20Malformations%2C%20and%20Neurosurgical%20Emergencies%20-%20Detailed%20Notes.markdown) · [NP1.8 Stroke & ICH](../../Lecture/NP1.8%20Cerebrovascular%20Anatomy%2C%20Ischemic%20Stroke%2C%20and%20Intracranial%20Hemorrhage%20-%20Detailed%20Notes.markdown) · [NP2.26 Headaches](../../Lecture/NP2.26%20Primary%20and%20Secondary%20Headaches%20-%20Detailed%20Notes.markdown) · [NP2.32 Neurocritical Care](../../Lecture/NP2.32%20Core%20Tenets%20of%20Neurocritical%20Care%20-%20Detailed%20Notes.markdown) · [Heme-Onc Antithrombotic Reversal](../../../Heme-Onc/Study%20Material/Drugs/Drug%20Comparator.markdown)

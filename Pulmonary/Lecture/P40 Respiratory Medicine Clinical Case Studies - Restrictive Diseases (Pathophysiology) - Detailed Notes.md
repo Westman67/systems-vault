@@ -147,4 +147,4 @@ cssclasses:
 
 - [[Pulmonary/Study Material/Conditions/Comparator/Restrictive and Interstitial Lung Diseases|Restrictive and Interstitial Lung Diseases]] · [[Pulmonary/Study Material/Conditions/Comparator/Upper Airway, Sleep-Disordered Breathing, and Congenital Lung Anomalies|Upper Airway & Sleep-Disordered Breathing]]
 - [[Pulmonary/Study Material/Integration/How physiology pathology and imaging localize restrictive lung disease|Restrictive Lung Disease Integration]] · [[Pulmonary/Study Material/Integration/How sleep-disordered breathing connects airway anatomy to ventilatory control|Sleep-Disordered Breathing Integration]]
-- [[Pulmonary/Lecture/Pulmonary - Lecture Index|Pulmonary - Lecture Index]]
+- [[Pulmonary/Lecture/Lecture Index|Lecture Index]]

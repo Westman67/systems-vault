@@ -10,7 +10,7 @@ cssclasses:
 
 # From Fungal Morphology, Dimorphism, and Host Immunity to Antifungal Therapy
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Superficial, Dimorphic, and Opportunistic Fungal Mycoses|Fungal Mycoses]] · [[Microbiology/Study Material/Drugs/Antifungal Pharmacology and Toxicity Profiles|Antifungal Pharmacology]] · [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Superficial, Dimorphic, and Opportunistic Fungal Mycoses|Fungal Mycoses]] · [[Microbiology/Study Material/Drugs/Antifungal Pharmacology and Toxicity Profiles|Antifungal Pharmacology]] · [[Microbiology/Lecture/Lecture Index|Lecture Index]]
 
 ## Morphology & Host-Defect Triage Algorithm (`MB20`–`MB22`)
 

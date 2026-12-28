@@ -474,11 +474,11 @@ cssclasses:
 - [[Repro/Other/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis]]
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Topics/Repro - Pathology|Repro Pathology topic]], [[Repro/Other/Study Material/Topics/Repro - Clinical|Repro Clinical topic]], and [[Repro/Other/Study Material/Topics/Repro - Physiology|Repro Physiology topic]]
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro/Study Material/Mnemonics|Mnemonics]].
 
 - **TERRORtoma** (Teratoma): Tumor can contain tissues derived from multiple germ layers. *(GuruPrep p.76, Reproduction)*
 - **Powder burns, chocolate cysts** (Endometriosis): Dark pelvic implants and ovarian endometriomas. *(First Aid p.688, Reproductive)*

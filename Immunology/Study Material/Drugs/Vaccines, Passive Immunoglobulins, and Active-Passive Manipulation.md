@@ -10,7 +10,7 @@ cssclasses:
 
 # Vaccines, Passive Immunoglobulins, and Active-Passive Manipulation
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Drugs/Immunology - Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Immunology Drug Index|Drug Index]] · [[Immunology/Study Material/Conditions/Comparator/Primary Immunodeficiencies and Complement Deficiencies|PIDs & Complement]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Drug Index|Drug Index]] · [[Immunology/Study Material/Conditions/Comparator/Primary Immunodeficiencies and Complement Deficiencies|PIDs & Complement]]
 
 ![[Immunology/Other/Media/Immune-Response-to-Vaccines.webp|720]]
 

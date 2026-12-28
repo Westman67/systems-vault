@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Microbiology%20-%20Drug%20Comparator.markdown) · [Drug Index](Microbiology%20Drug%20Index.markdown) · [Fungal Mycoses](../Conditions/Comparator/Superficial%2C%20Dimorphic%2C%20and%20Opportunistic%20Fungal%20Mycoses.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [Fungal Mycoses](../Conditions/Comparator/Superficial%2C%20Dimorphic%2C%20and%20Opportunistic%20Fungal%20Mycoses.markdown)
 
 ## Antifungal Target Sites & Drug Selection (`MB22`)
 

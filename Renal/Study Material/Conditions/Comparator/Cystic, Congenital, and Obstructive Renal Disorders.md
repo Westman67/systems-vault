@@ -10,7 +10,7 @@ cssclasses:
 
 # Cystic, Congenital, and Obstructive Renal Disorders
 
-[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]] · [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|From Vesicoureteral Reflux to Renal Scarring]]
+[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]] · [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|From Vesicoureteral Reflux to Renal Scarring]]
 
 > [!info] How to use this note
 > - It compares inherited vs. acquired cystic kidney diseases, congenital anomalies (CAKUT), obstructive uropathy, neurogenic bladder phenotypes, and renal imaging selection

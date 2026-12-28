@@ -463,22 +463,22 @@ flowchart TD
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]]
 - [[Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback|Receptor Signaling Integration Amplification and Feedback]]
 - [[Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy|Receptor Signaling Dysregulation and Targeted Therapy]]
 - [[Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]]
-- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 General Principles Brick]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **GET a JAKed PIG** (JAK-STAT): G-CSF, EPO, TPO, Prolactin, Immunomodulatory cytokines, GH. *(First Aid p.362, Endocrine)*
 - **GROWTH** (Receptor tyrosine kinases): Growth factors (e.g., EGF, PDGF, VEGF) and insulin. *(GuruPrep p.250, Endocrinology)*

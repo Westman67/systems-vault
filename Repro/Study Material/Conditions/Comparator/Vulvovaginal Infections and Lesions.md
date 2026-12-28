@@ -10,7 +10,7 @@ cssclasses:
 
 # Vulvovaginal Infections and Lesions
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 
 > [!info] How to use this note
 > Compare the genital infections and the vulvar and vaginal lesions taught in R10 by the recognition clue the lecturer gives for each
@@ -412,7 +412,7 @@ flowchart TD
 
 ## Related
 
-- [[Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators hub]]
 - [[Repro/Other/Study Material/Concepts/Vaginitis and Genital Infection Discriminators|Vaginitis and Genital Infection Discriminators]]
 - [[Repro/Other/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia|HPV-Positive and HPV-Negative Vulvar Neoplasia]]
 - [[Repro/Other/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility|Cervical Transformation Zone and HPV Susceptibility]]

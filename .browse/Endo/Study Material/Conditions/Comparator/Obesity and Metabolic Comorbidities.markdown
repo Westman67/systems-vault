@@ -4,7 +4,7 @@
 <sub>Endo</sub>
 
 
-[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Endo - Conditions Study Review](../Endo%20-%20Conditions%20Study%20Review.markdown) · [Endo - Hormone Comparator](../../Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+[Endo Hub](../../../Endo%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown) · [Hormone Comparator](../../Drugs/Hormone%20Comparator.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -199,4 +199,4 @@ flowchart LR
 
 ## Related
 
-[Condition Comparators](Endo%20-%20Condition%20Comparators.markdown) · [Obesity Evaluation and Clinical Staging](../../../Other/Study%20Material/Concepts/Obesity%20Evaluation%20and%20Clinical%20Staging.markdown) · [Anti-Obesity Medication Mechanisms and Efficacy](../../../Other/Study%20Material/Concepts/Anti-Obesity%20Medication%20Mechanisms%20and%20Efficacy.markdown) · [BMI Limits and Body Composition](../../../Other/Study%20Material/Concepts/BMI%20Limits%20and%20Body%20Composition.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Diabetes Mellitus comparator](Diabetes%20Mellitus.markdown) · [Adrenal Disorders comparator](Adrenal%20Disorders.markdown)
+[Condition Comparators](Condition%20Comparators.markdown) · [Obesity Evaluation and Clinical Staging](../../../Other/Study%20Material/Concepts/Obesity%20Evaluation%20and%20Clinical%20Staging.markdown) · [Anti-Obesity Medication Mechanisms and Efficacy](../../../Other/Study%20Material/Concepts/Anti-Obesity%20Medication%20Mechanisms%20and%20Efficacy.markdown) · [BMI Limits and Body Composition](../../../Other/Study%20Material/Concepts/BMI%20Limits%20and%20Body%20Composition.markdown) · [Pathology Topic](../../../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown) · [Diabetes Mellitus comparator](Diabetes%20Mellitus.markdown) · [Adrenal Disorders comparator](Adrenal%20Disorders.markdown)

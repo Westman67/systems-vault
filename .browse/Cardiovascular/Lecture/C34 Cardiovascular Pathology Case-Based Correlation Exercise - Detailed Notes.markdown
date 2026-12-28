@@ -320,7 +320,7 @@ this exercise is the vault's primary source for that material.
 
 ## Related
 
-- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pathology%20-%20Completed.markdown)
+- Module: [Cardiovascular Pathology MOC](../Study%20Material/Topics/Pathology.markdown)
 - Concepts: [Infective Endocarditis](../Study%20Material/Conditions/Comparator/Valvular%20Heart%20Disease%20-%20Stenosis%2C%20Regurgitation%2C%20and%20Endocarditis.markdown) · [Rheumatic Fever](../Study%20Material/Concepts/Rheumatic%20Fever.markdown) · [Mitral Stenosis](../Study%20Material/Concepts/Mitral%20Stenosis.markdown) ·
   [Myocardial Infarction Pathology](../Study%20Material/Concepts/Myocardial%20Infarction%20Pathology.markdown) · [Complications of Myocardial Infarction](../Study%20Material/Concepts/Complications%20of%20Myocardial%20Infarction.markdown) ·
   [Myocardial Ischemia and Infarction](../Study%20Material/Concepts/Myocardial%20Ischemia%20and%20Infarction.markdown)
@@ -342,4 +342,4 @@ Complete original-page sequence: C34 Visual Coverage Map.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

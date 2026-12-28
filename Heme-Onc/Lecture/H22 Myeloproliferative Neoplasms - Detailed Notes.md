@@ -124,16 +124,16 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc/Study Material/Mnemonics|Mnemonics]].
 
 - **Bone marrow cries** (Myelofibrosis): Teardrop erythrocytes. *(First Aid p.459, Hematology and oncology)*
 
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]
-- [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Heme-Onc - Lecture Index]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Heme-Onc - Lectures in One Minute]]
-- [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Heme-Onc - Comprehensive Study Guide]]
+- [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]
+- [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Heme-Onc/Study Material/Conditions/Comparator/Acute and Chronic Leukemias and Myeloproliferative Neoplasms|Acute and Chronic Leukemias and Myeloproliferative Neoplasms]]
-- [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc - Drug Comparator]]
+- [[Heme-Onc/Study Material/Drugs/Drug Comparator|Drug Comparator]]
 - Sibling notes: [[Heme-Onc/Lecture/H6 Bone Marrow Failure Syndromes - Detailed Notes|H6 — Bone Marrow Failure Syndromes]] · [[Heme-Onc/Lecture/H14 Pathology of Malignant Hematology - Detailed Notes|H14 — Pathology of Malignant Hematology]] · [[Heme-Onc/Lecture/H20 Leukemias and Lymphomas - Detailed Notes|H20 — Leukemias and Lymphomas]] · [[Heme-Onc/Lecture/H21 Plasma Cell Dyscrasias - Detailed Notes|H21 — Plasma Cell Dyscrasias]]

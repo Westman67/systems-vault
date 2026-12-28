@@ -4,7 +4,7 @@
 <sub>Pulmonary</sub>
 
 
-[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Pulmonary%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Pulmonary%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Diagram Index](../../All%20Diagrams/Pulmonary%20Diagram%20Index.markdown)
+[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Diagram Index](../../All%20Diagrams/Diagram%20Index.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

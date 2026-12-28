@@ -445,7 +445,7 @@ Cross-links [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circu
 
 ## Related
 
-- Module: [Electrocardiography MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Diagnostics%20-%20Completed.markdown)
+- Module: [Electrocardiography MOC](../Study%20Material/Topics/Diagnostics.markdown)
 - Previous: [C11-2 - Introduction to EKG - Rhythms, Ectopy and AV Block](C11.2%20Introduction%20to%20EKG%20-%20Detailed%20Notes.markdown)
 - Concepts: [Chamber Enlargement and Hypertrophy on EKG](../Study%20Material/Concepts/Chamber%20Enlargement%20and%20Hypertrophy%20on%20EKG.markdown) · [Bundle Branch Block](../Study%20Material/Concepts/Bundle%20Branch%20Block.markdown) ·
   [ST Segment and T Wave Changes](../Study%20Material/Concepts/ST%20Segment%20and%20T%20Wave%20Changes.markdown) · [Myocardial Ischemia and Infarction](../Study%20Material/Concepts/Myocardial%20Ischemia%20and%20Infarction.markdown) · [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circulation.markdown) ·
@@ -462,4 +462,4 @@ Cross-links [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circu
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

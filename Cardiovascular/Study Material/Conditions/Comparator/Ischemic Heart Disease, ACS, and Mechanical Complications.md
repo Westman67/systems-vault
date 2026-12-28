@@ -10,7 +10,7 @@ cssclasses:
 
 # Ischemic Heart Disease, ACS, and Mechanical Complications
 
-[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Cardiovascular - Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Integration/Ischemic Heart Disease - Supply Demand to Reperfusion|Ischemic Heart Disease Integration]]
+[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Integration/Ischemic Heart Disease - Supply Demand to Reperfusion|Ischemic Heart Disease Integration]]
 
 > [!info] How to use this note
 > - Contrasts chronic coronary syndromes, UA/NSTEMI/STEMI pathways (`C12`, `C17`, `C27`, `C34`), MI histologic evolution, post-MI mechanical complications, and PCI vs. CABG revascularization (`C17`, `C37`)

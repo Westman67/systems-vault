@@ -783,11 +783,11 @@
 - [Leuprolide](../Other/Study%20Material/Drugs/Leuprolide.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Repro Pathology topic](../Other/Study%20Material/Topics/Repro%20-%20Pathology.markdown) and [Repro Clinical topic](../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)
-- [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Fried egg** (Seminoma): Clear cytoplasm and central nuclei. *(First Aid p.693, Reproductive)*
 - **Gleason glandular** (Prostate cancer): Gleason grade based on gland architecture. *(First Aid p.694, Reproductive)*

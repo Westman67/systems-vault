@@ -292,7 +292,7 @@ constant at ~**5 L/min** (≈ 83 mL/s) throughout.)*
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Hemodynamics MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Hemodynamics MOC]]
 - **Next:** [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes|C5-2 - Hemodynamics - Ohms Law, Blood Flow and Blood Pressure]]
 - Study guide: [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes|Hemodynamics Lecture Notes and Study Guide]]
 - Practice: Hemodynamics Practice Questions
@@ -641,7 +641,7 @@ Reference point = the heart. **Arterial pressure at heart level = 95 mmHg; CVP =
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Hemodynamics MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Hemodynamics MOC]]
 - **Previous:** [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes|C5-1 - Hemodynamics - General Information and Flow-Velocity]]
 - **Next:** [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes|C5-3 - Hemodynamics - Flow Resistance and Vessel Arrangement]]
 - **New concepts:** [[Laminar and Turbulent Flow]] · [[Reynolds Number]] · [[Blood Pressure Measurement]] ·
@@ -895,7 +895,7 @@ $$\frac{1}{R_t} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} \qquad Q_t = Q_1
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Hemodynamics MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Hemodynamics MOC]]
 - **Previous:** [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes|C5-2 - Hemodynamics - Ohms Law, Blood Flow and Blood Pressure]]
 - **Next:** [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes|C5-4 - Hemodynamics - Compliance and Pulse Pressure]]
 - **New concepts:** [[Poiseuilles Law]] · [[Blood Viscosity]] · [[Series and Parallel Resistance]]
@@ -1114,7 +1114,7 @@ Two distinct aging effects, which the notes separate:
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Hemodynamics MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Hemodynamics MOC]]
 - **Previous:** [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes|C5-3 - Hemodynamics - Flow Resistance and Vessel Arrangement]]
 - Study guide: [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes|Hemodynamics Lecture Notes and Study Guide]]
 - Practice: Hemodynamics Practice Questions
@@ -1133,4 +1133,4 @@ except where a clearly-labelled summary block says otherwise.*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

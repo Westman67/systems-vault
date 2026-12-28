@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Neuro-Psych%20-%20Drug%20Comparator.markdown) · [SUD & Withdrawal Comparator](../Conditions/Comparator/Substance%20Use%20Disorders%2C%20Intoxication%2C%20and%20Withdrawal%20Syndromes.markdown) · [NP2.3 SUD Treatments](../../Lecture/NP2.3%20Substance%20Use%20Disorder%20Treatments%20-%20Detailed%20Notes.markdown)
+[Neuro-Psych Hub](../../Neuro-Psych%20Hub.markdown) · [Drug Comparator](Drug%20Comparator.markdown) · [SUD & Withdrawal Comparator](../Conditions/Comparator/Substance%20Use%20Disorders%2C%20Intoxication%2C%20and%20Withdrawal%20Syndromes.markdown) · [NP2.3 SUD Treatments](../../Lecture/NP2.3%20Substance%20Use%20Disorder%20Treatments%20-%20Detailed%20Notes.markdown)
 
 > [!TIP]
 > **💡 Core pharmacologic rules (`NP2.2`, `NP2.3`, `NP2.33`)**

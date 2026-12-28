@@ -10,7 +10,7 @@ cssclasses:
 
 # Protozoan and Helminthic Parasitic Infections
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Microbiology - Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Drugs/Antiparasitic Agents for Protozoa and Helminths|Antiparasitic Pharmacology]] · [[Microbiology/Study Material/Integration/From Stool, Blood Smear, or Tissue Cyst to Protozoan and Helminth Diagnosis|Parasitology Integration]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Drugs/Antiparasitic Agents for Protozoa and Helminths|Antiparasitic Pharmacology]] · [[Microbiology/Study Material/Integration/From Stool, Blood Smear, or Tissue Cyst to Protozoan and Helminth Diagnosis|Parasitology Integration]]
 
 ## Protozoan Infections Comparator (`MB23`)
 

@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -304,8 +304,8 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Neonatal and Menopausal Conditions](Neonatal%20and%20Menopausal%20Conditions.markdown) for thyroid autoimmunity
-- [Cancer](Repro%20-%20Reproductive%20Cancers.markdown) for breast carcinoma
+- [Cancer](Reproductive%20Cancers.markdown) for breast carcinoma
 - [Clinical Topic](../../../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)
 - [Pathology Topic](../../../Other/Study%20Material/Topics/Repro%20-%20Pathology.markdown)

@@ -114,7 +114,7 @@ wavelength (higher frequency) → better resolution.**
 
 ### Related
 
-- Module: [Echocardiography MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Diagnostics%20-%20Completed.markdown)
+- Module: [Echocardiography MOC](../Study%20Material/Topics/Diagnostics.markdown)
 - Next: [Echo-2 - Echocardiography - Imaging, Doppler and Clinical Cases](C11.1%20Introduction%20to%20Echocardiography%20-%20Detailed%20Notes.markdown)
 - Concepts: [Echocardiography](../Study%20Material/Concepts/Echocardiography.markdown) · [Ultrasound Transducer and Piezoelectric Effect](../Study%20Material/Concepts/Ultrasound%20Transducer%20and%20Piezoelectric%20Effect.markdown) · [Ultrasound Physics](../Study%20Material/Concepts/Ultrasound%20Physics.markdown) ·
   [Echo Image Generation and Gray Scale](../Study%20Material/Concepts/Echo%20Image%20Generation%20and%20Gray%20Scale.markdown) · [Ultrasound Resolution](../Study%20Material/Concepts/Ultrasound%20Resolution.markdown)
@@ -244,7 +244,7 @@ severe pulmonic stenosis. **PGE₁ started to maintain PDA patency** (ductal-dep
 
 ### Related
 
-- Module: [Echocardiography MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Diagnostics%20-%20Completed.markdown)
+- Module: [Echocardiography MOC](../Study%20Material/Topics/Diagnostics.markdown)
 - Previous: [Echo-1 - Echocardiography - Physics and Instrumentation](C11.1%20Introduction%20to%20Echocardiography%20-%20Detailed%20Notes.markdown)
 - Concepts: [Echocardiographic Views](../Study%20Material/Concepts/Echocardiographic%20Views.markdown) · [Doppler Echocardiography](../Study%20Material/Concepts/Doppler%20Echocardiography.markdown) · [Ejection Fraction](../Study%20Material/Concepts/Ejection%20Fraction.markdown) ·
   [Atrial Septal Defect](../Study%20Material/Concepts/Atrial%20Septal%20Defect.markdown) · [Tetralogy of Fallot](../Study%20Material/Concepts/Tetralogy%20of%20Fallot.markdown) · [Ventricular Septal Defect](../Study%20Material/Concepts/Ventricular%20Septal%20Defect.markdown) · [Cardiac Valves](../Study%20Material/Concepts/Cardiac%20Valves.markdown)
@@ -256,11 +256,11 @@ severe pulmonic stenosis. **PGE₁ started to maintain PDA patency** (ductal-dep
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **PROV** (Tetralogy of Fallot): Pulmonary stenosis, RVH, Overriding aorta, VSD. *(First Aid p.323, Cardiovascular)*
 - **PROVe** (Tetralogy of Fallot): Pulmonary stenosis, Right ventricular hypertrophy, Overriding aorta, Ventricular septal defect. *(GuruPrep p.164, Cardiology)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

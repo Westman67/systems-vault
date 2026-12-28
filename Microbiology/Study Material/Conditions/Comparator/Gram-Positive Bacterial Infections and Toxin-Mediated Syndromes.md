@@ -10,7 +10,7 @@ cssclasses:
 
 # Gram-Positive Bacterial Infections and Toxin-Mediated Syndromes
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Microbiology - Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Microbiology - Conditions Quick HY Review|Quick HY Review]] · [[Microbiology/Study Material/Integration/From Gram Stain, Culture Media, and Catalase-Coagulase to Bacterial Identification|Gram Stain & ID Integration]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Microbiology/Study Material/Integration/From Gram Stain, Culture Media, and Catalase-Coagulase to Bacterial Identification|Gram Stain & ID Integration]]
 
 ## Gram-Positive Cocci Comparator (`MB6`, `MB8`)
 

@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../../Immunology%20Hub.markdown) · [Condition Comparators](Immunology%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Immunology%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Inflammation & Repair Integration](../../Integration/From%20Tissue%20Injury%20to%20Acute%20Inflammation%2C%20Chronic%20Granuloma%2C%20and%20Wound%20Healing.markdown)
+[Immunology Hub](../../../Immunology%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Inflammation & Repair Integration](../../Integration/From%20Tissue%20Injury%20to%20Acute%20Inflammation%2C%20Chronic%20Granuloma%2C%20and%20Wound%20Healing.markdown)
 
 ## Acute vs. Chronic Inflammation & Morphologic Patterns (`IM6`, `IM7`, `IM8`)
 

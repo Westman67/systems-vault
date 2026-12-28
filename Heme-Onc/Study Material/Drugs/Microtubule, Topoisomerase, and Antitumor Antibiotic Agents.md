@@ -10,7 +10,7 @@ cssclasses:
 
 # Microtubule, Topoisomerase, and Antitumor Antibiotic Agents
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25 Cancer Chemotherapy]]
 
 > [!summary] Class principle (Natural-product mitotic spindle, DNA topology & free-radical cytotoxins)
 > Separates **`M`-phase microtubule binders** (`Vinca` block assembly vs. `Taxanes` block disassembly), **`Topoisomerase I vs. II` poisons** (`S/G2`), and **free-radical DNA-damaging antibiotics** (`Anthracyclines` vs. `G2`-phase `Bleomycin`) (`H25`).
@@ -28,4 +28,4 @@ cssclasses:
 
 ## Navigation
 
-[[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]]
+[[Heme-Onc/Study Material/Drugs/Drug Comparator|Heme-Onc Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]]

@@ -1278,21 +1278,21 @@
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Diagnostics Topic](../Other/Study%20Material/Topics/Endo%20-%20Diagnostics.markdown)
 - [Pituitary Neuroendocrine Tumors and Hypopituitarism](../Other/Study%20Material/Concepts/Pituitary%20Neuroendocrine%20Tumors%20and%20Hypopituitarism.markdown)
 - [Hypothalamic Nuclei and Lesion Syndromes](../Other/Study%20Material/Concepts/Hypothalamic%20Nuclei%20and%20Lesion%20Syndromes.markdown)
 - [AVP Deficiency Versus SIADH](../Other/Study%20Material/Concepts/AVP%20Deficiency%20Versus%20SIADH.markdown)
 - [Primary Secondary and Tertiary Endocrine Disorders](../Other/Study%20Material/Concepts/Primary%20Secondary%20and%20Tertiary%20Endocrine%20Disorders.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [EX.4 Hypothalamic-Pituitary Axis Brick](EX%20RXBricks/EX.4%20Hypothalamic-Pituitary%20Axis%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Hypoperfused pituitary after hemorrhage** (Sheehan syndrome): Postpartum anterior pituitary ischemia. *(GuruPrep p.252, Endocrinology)*

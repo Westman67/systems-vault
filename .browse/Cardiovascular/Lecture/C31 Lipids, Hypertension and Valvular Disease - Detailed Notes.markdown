@@ -233,7 +233,7 @@ Complete professor visual sequence: C31 Visual Coverage Map.
 
 ## Related
 
-- [Clinical Cardiology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Clinical%20-%20Completed.markdown)
+- [Clinical Cardiology MOC](../Study%20Material/Topics/Clinical.markdown)
 - [C29-1 - Pharmacologic Treatment of Hyperlipidemia](C29%20Pharmacologic%20Treatment%20of%20Hyperlipidemia%20-%20Detailed%20Notes.markdown)
 - [C35-1 - Practical Management of Hypertension](C35%20Practical%20Management%20of%20Hypertension%20-%20Detailed%20Notes.markdown)
 - Concepts: [Hyperlipidemia and Lipoprotein Metabolism](../Study%20Material/Concepts/Hyperlipidemia%20and%20Lipoprotein%20Metabolism.markdown) · [Lipid-Lowering Drugs](../Study%20Material/Drugs/Lipid-Lowering%20Drugs.markdown) · [Hypertension](../Study%20Material/Concepts/Hypertension.markdown) · [Antihypertensive Pharmacology](../Study%20Material/Drugs/Antihypertensive%20Pharmacology.markdown) · [Aortic Stenosis](../Study%20Material/Concepts/Aortic%20Stenosis.markdown) · [Aortic Regurgitation](../Study%20Material/Concepts/Aortic%20Regurgitation.markdown) · [Mitral Stenosis](../Study%20Material/Concepts/Mitral%20Stenosis.markdown) · [Mitral Regurgitation](../Study%20Material/Concepts/Mitral%20Regurgitation.markdown) · [Infective Endocarditis](../Study%20Material/Conditions/Comparator/Valvular%20Heart%20Disease%20-%20Stenosis%2C%20Regurgitation%2C%20and%20Endocarditis.markdown)
@@ -246,7 +246,7 @@ Complete professor visual sequence: C31 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Ouchy Osler;** **Roth retina** (Endocarditis): Painful nodules; retinal hemorrhages. *(First Aid p.339, Cardiovascular)*
 - **BEAR** (Aortic regurgitation): Bicuspid valve, Endocarditis, Aortic root dilation, Rheumatic fever. *(First Aid p.317, Cardiovascular)*
@@ -255,4 +255,4 @@ Complete professor visual sequence: C31 Visual Coverage Map.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

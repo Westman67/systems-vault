@@ -271,7 +271,7 @@ this lecture's protein list rewritten as arrows: **PKA → phospholamban phospho
 the [SR](../Study%20Material/Concepts/Sarcoplasmic%20Reticulum.markdown) / [TnC](../Study%20Material/Concepts/Troponin%20Complex.markdown) relationships built here.
 
 ### Related
-- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Physiology.markdown)
 - Next lectures: [C1-CM2 - Regulation of Contractile Force - Preload](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown) ·
   [C1-CM3 - Regulation of Contractile Force - Contractility](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown)
 - Full handout: [Cardiac Muscle Lesson Notes and Study Guide](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown)
@@ -540,7 +540,7 @@ inhibitors and ARBs lower **both**.)
 mirror of this lecture's passive-tension material — the same protein, seen from the disease end.
 
 ### Related
-- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Physiology.markdown)
 - Previous: [C1-CM1 - Cardiac Muscle Structure and EC Coupling](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown) ·
   Next: [C1-CM3 - Regulation of Contractile Force - Contractility](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown)
 - Full handout: [Cardiac Muscle Lesson Notes and Study Guide](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown)
@@ -833,7 +833,7 @@ vagus nerve → ↓HR**. What the lecture does not cover and First Aid does:
 > binding and toxicity — which is exactly why the antidote begins with normalising K⁺.
 
 ### Related
-- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Physiology.markdown)
 - Previous: [C1-CM2 - Regulation of Contractile Force - Preload](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown)
 - Full handout: [Cardiac Muscle Lesson Notes and Study Guide](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown)
 - Practice: Cardiac Muscle Practice Questions
@@ -1085,7 +1085,7 @@ smooth-muscle signalling diagram.
 > source.** That is not a gap in these notes; it is what the chapter is for.
 
 ### Related
-- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Physiology.markdown)
 - Next lecture: [C1-VSM2 - Regulation of VSM Tone](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown)
 - Practice: Vascular Smooth Muscle Practice Questions
 - Core concepts: [Smooth Muscle Contractile Apparatus](../Study%20Material/Concepts/Smooth%20Muscle%20Contractile%20Apparatus.markdown) · [Types of Smooth Muscle](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown) ·
@@ -1409,7 +1409,7 @@ alone respond to **hypoxia with vasoconstriction**; heart and brain by **local m
 Lactate, K⁺); **skin by sympathetic vasoconstriction for temperature control.**
 
 ### Related
-- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Physiology%20-%20Completed.markdown)
+- Module index: [Cardiac and Vascular Muscle MOC](../Study%20Material/Topics/Physiology.markdown)
 - Previous lecture: [C1-VSM1 - VSM Excitation-Contraction Coupling](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown)
 - Practice: Vascular Smooth Muscle Practice Questions
 - Core concepts: [Adrenergic Receptors in Vascular Smooth Muscle](../Study%20Material/Concepts/Adrenergic%20Receptors%20in%20Vascular%20Smooth%20Muscle.markdown) ·
@@ -1422,4 +1422,4 @@ Lactate, K⁺); **skin by sympathetic vasoconstriction for temperature control.*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

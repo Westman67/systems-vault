@@ -13,20 +13,20 @@ See `Other/Next-Block Blueprint.md` for full templates. Avoid duplicating conten
    - **Word budget:** target **≤3,500 words** per lecture (dense, exam-focused synthesis; omit speaker bios, learning-objective lists, and meta-commentary about deck revisions).
    - **Bolding budget:** **≤15–20% of text** — bold only key terms, thresholds, discriminators, and high-yield exam cues (never full 30-word sentences).
 2. **Exam Maps & Fast Review** (`<System>/Study Material/Study Guide/`):
-   - `<System> - Lectures in One Minute.md` (**strictly ≤100 words / 3–5 bullets per lecture**).
-   - `<System> - Quiz N Study Map.md` & `<System> - Final Study Map.md` (scoped by `exam_unit` + lecturer emphasis ledgers).
-   - `<System> - Emphasized Exam Content.md`.
+   - `Lectures in One Minute.md` (**strictly ≤100 words / 3–5 bullets per lecture**).
+   - `Quiz N Study Map.md` & `Final Study Map.md` (scoped by `exam_unit` + lecturer emphasis ledgers).
+   - `Emphasized Exam Content.md`.
 3. **Side-by-Side Comparators** (`<System>/Study Material/Conditions/` & `Drugs/`):
-   - Organ-grouped `<System> - Condition Comparators.md` + sub-sheets and `<System> - Conditions Quick HY Review.md`.
+   - Organ-grouped `Conditions/Comparator/Condition Comparators.md` + sub-sheets and `Conditions/Conditions Quick HY Review.md`.
    - **Conditions scope:** Inventory **`Core` and `Comparator` conditions only** (exclude `Incidental` passing mentions and deduplicate synonyms to one canonical entry). Do not generate 50k+ word alphabetical encyclopedia dumps.
-   - `<System> - Drug Comparator.md` (+ optional `<System> - Hormone/Physiology Comparator.md`). Prefer **class-level drug entries** over near-identical per-drug copies; every pharmacology lecture must route into the Drug layer.
+   - `Drugs/Drug Comparator.md` (+ optional `Hormone Comparator.md`). Prefer **class-level drug entries** over near-identical per-drug copies; every pharmacology lecture must route into the Drug layer.
 4. **Curated Integration Pathways** (`<System>/Study Material/Integration/`):
    - Cross-lecture reasoning pathways covering **every exam unit/week** (especially late-block/final-heavy weeks). Empty Integration folders or unresolved hub candidates **fail** end-of-block validation.
-5. **Final Comprehensive Study Guide** (`<System> - Comprehensive Study Guide.md`):
+5. **Final Comprehensive Study Guide** (`<System>/Study Material/Study Guide/Comprehensive Study Guide.md`):
    - Built once at end of block (deduplicated, topic-organized). Do not keep parallel stale `Running` + `Completed` duplicates across Topics/Concepts/Drugs unless explicitly requested.
 
 ## Naming, frontmatter & media standards
-- **Zero basename collisions:** Prefix every non-unique file with `<System> - ` (e.g., `GI - Lecture Index.md`, `GI - Comprehensive Study Guide.md`, `GI - Drug Comparator.md`, `GI - Pharmacology.md`). Never create bare `Physiology.md` or `Lecture Index.md` in new blocks.
+- **Clean unprefixed study filenames & explicit full-path wikilinks:** Keep `<System> Hub.md` prefixed for top-level navigation, and keep `Other/` archive files intact. Inside `<System>/Study Material/` and `<System>/Lecture/Lecture Index.md`, omit redundant `<System> - ` prefixes and `Completed` suffixes/subfolders, collapse single-document subfolders directly to `Study Material/<Category>.md` (such as `Concepts.md`, `Mnemonics.md`, `Organisms.md`), add the legacy prefixed title under frontmatter `aliases:` for Quick Switcher search, and link to any shared-basename note using its full content-root path (`[[<System>/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]`, using `\|` inside Markdown tables).
 - **Unified frontmatter** (registered in `.obsidian/types.json`):
   `title`, `type`, `system`, `lecture_id`, `status`, `exam_unit`, `exam_priority`, `cssclasses: [study-guide]`, `source_manifest`.
 - **CSS:** Use `cssclasses: [study-guide]` (supported by `.obsidian/snippets/study-guide.css`, which remains backward-compatible with legacy `renal-guide`).
@@ -42,7 +42,7 @@ See `Other/Next-Block Blueprint.md` for full templates. Avoid duplicating conten
 - See `Other/Production/Skill Integration/Skillshare Patch and Consolidation Guide.md` for global skill alignment.
 
 ## Mnemonics & Clinical Pattern Supplements
-- Full First Aid 2023, GuruPrep, and First Aid CPR / Cases mnemonic lists live in `<System>/Study Material/Mnemonics/<System> - Mnemonics.md` (and `Other/Mnemonics/Vault - Mnemonics - General Topics.md` for topics with no system folder). Every row has a source tag.
+- Full First Aid 2023, GuruPrep, and First Aid CPR / Cases mnemonic lists live in `<System>/Study Material/Mnemonics.md` (and `Other/Mnemonics/Vault - Mnemonics - General Topics.md` for topics with no system folder). Every row has a source tag.
 - Lecture notes may carry a `## Mnemonics` section (≤5 entries, source-tagged) and an optional collapsed `> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)` callout (≤4 bullets) ONLY when the supplement strictly adds non-redundant exam pattern value and **never contradicts professor lecture sources**. Source library: `~/Desktop/Everything Else/USMLE Step 1 Mneumonics/` (`Step_1_Mnemonics_GuruPrep.csv`, `Step_1_Mnemonics_First_Aid_2023.csv`, `Step_1_Mnemonics_FA_CPR_and_Cases.csv`, `Clinical_Patterns_and_Cases_Index.json`, read-only).
 
 ## Git & Obsidian boundaries

@@ -180,7 +180,7 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Lecture/Lecture Index|Lecture Index]]
 
 > [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
 > Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
@@ -190,7 +190,7 @@ cssclasses:
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal - Mnemonics]].
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal/Study Material/Mnemonics|Mnemonics]].
 
 - **MUDPILES** (High anion gap metabolic acidosis): Methanol, Uremia, Diabetic/alcoholic ketoacidosis, Propylene glycol/Paraldehyde (or Phenformin), Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates. *(FA CPR Renal p.100, FA Cases Renal p.45)*
 - **HARDASS** (Normal anion gap metabolic acidosis): Hyperalimentation, Addison disease, Renal tubular acidosis, Diarrhea, Acetazolamide, Spironolactone, Saline infusion. *(FA CPR Renal p.101, FA Cases Renal p.45)*

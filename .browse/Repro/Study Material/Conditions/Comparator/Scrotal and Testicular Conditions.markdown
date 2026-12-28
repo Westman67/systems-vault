@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Repro%20-%20Condition%20Comparators.markdown) · [Conditions Study Review](../Repro%20-%20Conditions%20Study%20Review.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Study Review](../Conditions%20Study%20Review.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -370,7 +370,7 @@ flowchart TD
 
 ## Related
 
-- [Condition Comparators hub](Repro%20-%20Condition%20Comparators.markdown)
+- [Condition Comparators hub](Condition%20Comparators.markdown)
 - [Testicular Descent and Torsion](../../../Other/Study%20Material/Concepts/Testicular%20Descent%20and%20Torsion.markdown)
 - [Disorders of Sex Development](Disorders%20of%20Sex%20Development.markdown) for AIS and 5α-reductase deficiency
 - [Clinical Topic](../../../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown)

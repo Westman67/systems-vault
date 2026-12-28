@@ -4,7 +4,7 @@
 <sub>Pulmonary</sub>
 
 
-[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Pulmonary%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Pulmonary%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Restrictive Localization Integration](../../Integration/How%20physiology%20pathology%20and%20imaging%20localize%20restrictive%20lung%20disease.markdown)
+[Pulmonary Hub](../../../Pulmonary%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Restrictive Localization Integration](../../Integration/How%20physiology%20pathology%20and%20imaging%20localize%20restrictive%20lung%20disease.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

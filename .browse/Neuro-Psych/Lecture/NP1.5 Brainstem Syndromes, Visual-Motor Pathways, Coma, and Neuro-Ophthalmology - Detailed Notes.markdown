@@ -141,14 +141,14 @@ Visible light (300–800 nm) traverses cornea -> iris/pupil -> lens -> vitreous 
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Rule of 4s;** **factors of 12 except 1 and 2** (Brainstem): 4 CN above pons (I–IV), 4 in pons region (V–VIII), 4 medulla region (IX–XII); medial nuclei III, IV, VI, XII. *(First Aid p.537, Neurology and special senses)*
 - **PAM** (Horner syndrome triad): Ptosis, Anhidrosis, Miosis (oculosympathetic pathway disruption). *(FA Cases Neuro p.41)*
 
 ## Navigation
 
-- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)
-- Study Guides: [Neuro-Psych - Lectures in One Minute](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Lectures%20in%20One%20Minute.markdown) · [Neuro-Psych - Comprehensive Study Guide](../Study%20Material/Study%20Guide/Neuro-Psych%20-%20Comprehensive%20Study%20Guide.markdown)
+- Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
+- Study Guides: [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)
 - Previous Lecture: [NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics](NP1.4%20Receptor%20Theory%2C%20Neurotransmitters%2C%20Reticular%20Formation%2C%20and%20Anesthetics%20-%20Detailed%20Notes.markdown)
 - Conditions & Integration: [Spinal Cord, Brainstem, and Cerebrovascular Localization Syndromes](../Study%20Material/Conditions/Comparator/Spinal%20Cord%2C%20Brainstem%2C%20and%20Cerebrovascular%20Localization%20Syndromes.markdown) · [Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes](../Study%20Material/Conditions/Comparator/Auditory%2C%20Vestibular%2C%20Neuro-Ophthalmology%2C%20and%20Autonomic-Bladder%20Syndromes.markdown) · [From Neurologic Deficit to Spinal Cord, Brainstem, and Cortical Localization](../Study%20Material/Integration/From%20Neurologic%20Deficit%20to%20Spinal%20Cord%2C%20Brainstem%2C%20and%20Cortical%20Localization.markdown) · [From Vertigo, Hearing Loss, or Diplopia to Peripheral vs Central Localization](../Study%20Material/Integration/From%20Vertigo%2C%20Hearing%20Loss%2C%20or%20Diplopia%20to%20Peripheral%20vs%20Central%20Localization.markdown)

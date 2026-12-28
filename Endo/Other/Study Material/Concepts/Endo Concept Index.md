@@ -125,4 +125,4 @@ cssclasses:
 - [[BMI Limits and Body Composition|BMI Limits and Body Composition]] · BMI as a screen, sarcopenic and hypermuscular obesity, and fat distribution
 - [[Energy Expenditure and Weight Loss Arithmetic|Energy Expenditure and Weight Loss Arithmetic]] · expenditure components, the 3500 kcal rule, and why exercise alone fails
 
-Return to [[Endo/Endo Hub|Endo Hub]] or the [[Endo - Lecture Index|Endo - Lecture Index]].
+Return to [[Endo/Endo Hub|Endo Hub]] or the [[Endo/Lecture/Lecture Index|Lecture Index]].

@@ -4,7 +4,7 @@
 <sub>Heme-Onc</sub>
 
 
-[Heme-Onc Hub](../../../Heme-Onc%20Hub.markdown) · [Condition Comparators](Heme-Onc%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Heme-Onc%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Hemostasis Integration](../../Integration/From%20Mixing%20Study%20and%20Platelets%20to%20Hemostasis%20Localization.markdown) · [H12 Antithrombotics](../../../Lecture/H12%20Anticoagulants%2C%20Thrombolytics%20and%20Antiplatelet%20Drugs%20-%20Detailed%20Notes.markdown)
+[Heme-Onc Hub](../../../Heme-Onc%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Hemostasis Integration](../../Integration/From%20Mixing%20Study%20and%20Platelets%20to%20Hemostasis%20Localization.markdown) · [H12 Antithrombotics](../../../Lecture/H12%20Anticoagulants%2C%20Thrombolytics%20and%20Antiplatelet%20Drugs%20-%20Detailed%20Notes.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**
@@ -58,4 +58,4 @@
 
 ## 5. Related
 
-[H7 Coagulation Cascades](../../../Lecture/H7%20Coagulation%20Cascades%20-%20Detailed%20Notes.markdown) · [H8 Primary Hemostasis](../../../Lecture/H8%20Primary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown) · [H9 Secondary Hemostasis](../../../Lecture/H9%20Secondary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown) · [H10 Thrombophilia](../../../Lecture/H10%20Thrombosis%20and%20Thrombophilia%20-%20Detailed%20Notes.markdown) · [Heme-Onc Drug Comparator](../../Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown) · [Cardio Antithrombotic Integration](../../../../Cardiovascular/Study%20Material/Integration/Antithrombotic%20Therapy%20-%20Clot%20Biology%20to%20Drug%20Target%20and%20Reversal.markdown)
+[H7 Coagulation Cascades](../../../Lecture/H7%20Coagulation%20Cascades%20-%20Detailed%20Notes.markdown) · [H8 Primary Hemostasis](../../../Lecture/H8%20Primary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown) · [H9 Secondary Hemostasis](../../../Lecture/H9%20Secondary%20Hemostasis%20Disorders%20-%20Detailed%20Notes.markdown) · [H10 Thrombophilia](../../../Lecture/H10%20Thrombosis%20and%20Thrombophilia%20-%20Detailed%20Notes.markdown) · [Heme-Onc Drug Comparator](../../Drugs/Drug%20Comparator.markdown) · [Cardio Antithrombotic Integration](../../../../Cardiovascular/Study%20Material/Integration/Antithrombotic%20Therapy%20-%20Clot%20Biology%20to%20Drug%20Target%20and%20Reversal.markdown)

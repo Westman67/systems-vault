@@ -173,4 +173,4 @@
 - [Renal Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown)
 - [Renal Acid-Base Handling](../Other/Study%20Material/Concepts/Renal%20Acid-Base%20Handling.markdown) · [Anion Gap Interpretation](../Other/Study%20Material/Concepts/Anion%20Gap%20Interpretation.markdown)
 - [Acid-Base and Potassium Reasoning](../Study%20Material/Integration/Acid-Base%20and%20Potassium%20Reasoning.markdown)
-- [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)

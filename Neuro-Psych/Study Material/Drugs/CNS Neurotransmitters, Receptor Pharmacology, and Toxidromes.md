@@ -10,7 +10,7 @@ cssclasses:
 
 # CNS Neurotransmitters, Receptor Pharmacology, and Toxidromes
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes|NP1.4 Receptor Theory & NTs]] · [[Cardiovascular/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System - Detailed Notes|Cardio C10 Autonomic Bridge]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes|NP1.4 Receptor Theory & NTs]] · [[Cardiovascular/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System - Detailed Notes|Cardio C10 Autonomic Bridge]]
 
 > [!summary] Core pharmacologic rules (`NP1.4`, `NP2.22`)
 > - **Dose-response curves:** **Potency (`EC50`)** shifts **left/right** along the x-axis; **Efficacy (`Emax`)** changes **vertical ceiling height** (`partial agonist < full agonist` and **acts as competitive antagonist when co-administered with full agonist!**). **Competitive antagonist** shifts curve **right (`↑EC50`, unchanged `Emax`)**; **noncompetitive (`irreversible`) antagonist** drops **`Emax`** (**no change or complex `EC50`**, cannot be overcome!).
@@ -41,4 +41,4 @@ cssclasses:
 
 ## 3. Related
 
-[[Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes|NP1.4 Receptor Theory & NTs]] · [[Neuro-Psych/Lecture/NP2.22 Antipsychotic Medications - Detailed Notes|NP2.22 Antipsychotics]] · [[Neuro-Psych/Study Material/Integration/From Agitation, Rigidity, or Autonomic Storm to Toxidrome, Withdrawal, and Emergency Reversal|Toxidrome Integration]] · [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Cardio Autonomic Bridge]]
+[[Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes|NP1.4 Receptor Theory & NTs]] · [[Neuro-Psych/Lecture/NP2.22 Antipsychotic Medications - Detailed Notes|NP2.22 Antipsychotics]] · [[Neuro-Psych/Study Material/Integration/From Agitation, Rigidity, or Autonomic Storm to Toxidrome, Withdrawal, and Emergency Reversal|Toxidrome Integration]] · [[Cardiovascular/Study Material/Drugs/Drug Comparator|Cardio Autonomic Bridge]]

@@ -4,7 +4,15 @@
 <sub>Pulmonary</sub>
 
 
-## Running Topics
+## Active Topic Reviews
+
+- [Physiology](../../../Study%20Material/Topics/Physiology.markdown)
+- [Pathology](../../../Study%20Material/Topics/Pathology.markdown)
+- [Pharmacology](../../../Study%20Material/Topics/Pharmacology.markdown)
+- [Diagnostics](../../../Study%20Material/Topics/Diagnostics.markdown)
+- [Clinical](../../../Study%20Material/Topics/Clinical.markdown)
+
+## Archived Running Topics
 
 Lecture-ordered source and audit surfaces:
 
@@ -18,5 +26,5 @@ Lecture-ordered source and audit surfaces:
 
 These are standalone cumulative surfaces; the same verified items remain visible inside their routed Topic notes.
 
-- [Emphasized Exam Content](../../../Study%20Material/Study%20Guide/Pulmonary%20-%20Emphasized%20Exam%20Content.markdown)
+- [Emphasized Exam Content](../../../Study%20Material/Study%20Guide/Emphasized%20Exam%20Content.markdown)
 - [Not Required](Pulmonary%20-%20Not%20Required.markdown)

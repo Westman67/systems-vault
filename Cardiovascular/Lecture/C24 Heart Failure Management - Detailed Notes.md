@@ -433,7 +433,7 @@ beyond the Step 1 index.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - [[Cardiovascular/Lecture/C15 Heart Failure Introduction and Pathophysiology - Detailed Notes|C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure]]
 - [[Cardiovascular/Lecture/C22 Pharmacologic Treatment of Heart Failure - Detailed Notes|C22-1 - Pharmacologic Treatment of Heart Failure]]
 - [[Cardiovascular/Lecture/C27 Cardiology Case Discussion 1 - Detailed Notes|C27-1 - Clinical Cardiology - Cardiology Case Discussion 1]]
@@ -446,11 +446,11 @@ beyond the Step 1 index.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **ABCCCDD** (Dilated cardiomyopathy): Alcohol, Beriberi, Coxsackievirus, Cocaine, Chagas, Daunorubicin, Doxorubicin. *(GuruPrep p.187, Cardiology)*
 - **IV = phase IV** (Ivabradine): Inhibits funny current, slows pacemaker depolarization. *(First Aid p.349, Cardiovascular)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

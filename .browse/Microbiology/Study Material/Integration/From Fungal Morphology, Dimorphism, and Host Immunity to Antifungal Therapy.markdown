@@ -4,7 +4,7 @@
 <sub>Microbiology</sub>
 
 
-[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Fungal Mycoses](../Conditions/Comparator/Superficial%2C%20Dimorphic%2C%20and%20Opportunistic%20Fungal%20Mycoses.markdown) · [Antifungal Pharmacology](../Drugs/Antifungal%20Pharmacology%20and%20Toxicity%20Profiles.markdown) · [Lecture Index](../../Lecture/Microbiology%20-%20Lecture%20Index.markdown)
+[Microbiology Hub](../../Microbiology%20Hub.markdown) · [Fungal Mycoses](../Conditions/Comparator/Superficial%2C%20Dimorphic%2C%20and%20Opportunistic%20Fungal%20Mycoses.markdown) · [Antifungal Pharmacology](../Drugs/Antifungal%20Pharmacology%20and%20Toxicity%20Profiles.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
 
 ## Morphology & Host-Defect Triage Algorithm (`MB20`–`MB22`)
 

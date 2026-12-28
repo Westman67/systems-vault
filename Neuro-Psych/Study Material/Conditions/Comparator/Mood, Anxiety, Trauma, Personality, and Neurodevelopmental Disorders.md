@@ -10,7 +10,7 @@ cssclasses:
 
 # Mood, Anxiety, Trauma, Personality, and Neurodevelopmental Disorders
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|Psychiatry Timeline Integration]] · [[Neuro-Psych/Study Material/Drugs/Antidepressants, Anxiolytics, and Mood Stabilizers|Mood Pharmacology]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|Psychiatry Timeline Integration]] · [[Neuro-Psych/Study Material/Drugs/Antidepressants, Anxiolytics, and Mood Stabilizers|Mood Pharmacology]]
 
 > [!info] How to use this note
 > - Compares **DSM-5-TR timelines** for **Mood (`MDD, Persistent, Bipolar I/II, Cyclothymia`)**, **Anxiety/OCD**, **Trauma (`ASD vs PTSD vs Adjustment`)**, **Clusters A/B/C Personality Disorders**, **Mature vs. Immature Defense Mechanisms**, and **Pediatric Neurodevelopmental (`ASD, Rett, ADHD, Tourette, Conduct/ODD`)** (`NP1.9`, `NP1.10`, `NP2.1`, `NP2.27`).

@@ -4,7 +4,7 @@
 <sub>Neuro-Psych</sub>
 
 
-[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Neuro-Psych%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Neuro-Psych%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Epilepsy Integration](../../Integration/From%20Seizure%20Semiology%20and%20EEG%20Pattern%20to%20Age-Specific%20ASM%20Selection.markdown) · [ASM Pharmacology](../../Drugs/Antiseizure%20Medications%20and%20Status%20Epilepticus%20Pharmacology.markdown)
+[Neuro-Psych Hub](../../../Neuro-Psych%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Epilepsy Integration](../../Integration/From%20Seizure%20Semiology%20and%20EEG%20Pattern%20to%20Age-Specific%20ASM%20Selection.markdown) · [ASM Pharmacology](../../Drugs/Antiseizure%20Medications%20and%20Status%20Epilepticus%20Pharmacology.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

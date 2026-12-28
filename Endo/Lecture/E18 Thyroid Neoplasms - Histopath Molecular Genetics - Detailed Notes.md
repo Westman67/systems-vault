@@ -721,7 +721,7 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 ## Related
 
 - [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
-- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 - [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
@@ -730,12 +730,12 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 - [[Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]]
 - [[Thyroid Disorders|Thyroid Disorders Comparator]]
 - [[MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors Comparator]]
-- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 Autoimmune Thyroid Disorders, Multinodular Goiter]]
 - [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 Parathyroid Pathology and MEN 1 Syndrome]]
 - [[EX.6 All About the Thyroid - Detailed Notes|EX.6 All About the Thyroid]]
 - [[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors]]
-- [[Endo - Lecture Index|Endo - Lecture Index]]
+- [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
 > [!tip]- Clinical pattern supplement (External: FA Cases)
@@ -745,7 +745,7 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo/Study Material/Mnemonics|Mnemonics]].
 
 - **3 Cs** (Medullary thyroid carcinoma): C cells, Calcitonin, Congo red amyloid. *(First Aid p.368, Endocrine)*
 - **MENACED** (Medullary thyroid carcinoma): MEN2 association, C-cell origin, calcitonin/amyloid; RET alterations. *(GuruPrep p.258, Endocrinology)*

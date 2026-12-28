@@ -379,7 +379,7 @@ nodes."*
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Electrical Activity MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Electrical Activity MOC]]
 - Next lecture: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|C2-2 - Properties of the Action Potential]]
 - Objectives: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|Cardiac Electrical Activity Learning Objectives and Study Guide]]
 - Practice: Cardiac Electrophysiology Practice Questions
@@ -655,7 +655,7 @@ Torsades is also precipitated by **↓K⁺, ↓Mg²⁺, ↓Ca²⁺**; treatment 
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Electrical Activity MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Electrical Activity MOC]]
 - Previous lecture: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|C2-1 - Introduction and Excitability of Cardiac Cells]]
 - Next lecture: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|C2-3 - Automaticity]]
 - Objectives: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|Cardiac Electrical Activity Learning Objectives and Study Guide]]
@@ -1002,7 +1002,7 @@ The figure also names **I<sub>Ca</sub>(T-type)** alongside I<sub>f</sub> in phas
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Electrical Activity MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Electrical Activity MOC]]
 - Previous lecture: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|C2-2 - Properties of the Action Potential]]
 - Next lecture: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|C2-4 - Conduction of the Electrical Impulse and Basis of the ECG]]
 - Objectives: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|Cardiac Electrical Activity Learning Objectives and Study Guide]]
@@ -1404,7 +1404,7 @@ opening; the **AV node** in the **interatrial septum near the coronary sinus ope
 
 ### Related
 
-- Module index: [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Physiology - Completed|Cardiac Electrical Activity MOC]]
+- Module index: [[Cardiovascular/Study Material/Topics/Physiology|Cardiac Electrical Activity MOC]]
 - Previous lecture: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|C2-3 - Automaticity]]
 - Objectives: [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes|Cardiac Electrical Activity Learning Objectives and Study Guide]]
 - Practice: Cardiac Electrophysiology Practice Questions
@@ -1427,10 +1427,10 @@ opening; the **AV node** in the **interatrial septum near the coronary sinus ope
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **Ca opens firsT** (Pacemaker action potential): T-type calcium channels contribute to early pacemaker depolarization; L-type channels drive phase 0. *(GuruPrep p.176, Cardiology)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

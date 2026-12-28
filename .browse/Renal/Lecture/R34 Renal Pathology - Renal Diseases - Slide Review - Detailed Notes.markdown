@@ -270,4 +270,4 @@
 
 ## Related
 
-- [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Glomerular Biopsy Pattern Logic](../Other/Study%20Material/Concepts/Glomerular%20Biopsy%20Pattern%20Logic.markdown) · [bevacizumab](../Other/Study%20Material/Drugs/Bevacizumab.markdown) · [Conditions Study Review](../Study%20Material/Conditions/Renal%20-%20Conditions%20Study%20Review.markdown)
+- [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Glomerular Biopsy Pattern Logic](../Other/Study%20Material/Concepts/Glomerular%20Biopsy%20Pattern%20Logic.markdown) · [bevacizumab](../Other/Study%20Material/Drugs/Bevacizumab.markdown) · [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)

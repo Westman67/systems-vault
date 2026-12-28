@@ -4,7 +4,7 @@
 <sub>Renal</sub>
 
 
-[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Renal%20-%20Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Renal%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Cystic Kidney Contour and Functional Imaging](../../Integration/Cystic%20Kidney%20Contour%20and%20Functional%20Imaging.markdown) · [From Vesicoureteral Reflux to Renal Scarring](../../Integration/From%20Vesicoureteral%20Reflux%20to%20Renal%20Scarring.markdown)
+[Renal Hub](../../../Renal%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Cystic Kidney Contour and Functional Imaging](../../Integration/Cystic%20Kidney%20Contour%20and%20Functional%20Imaging.markdown) · [From Vesicoureteral Reflux to Renal Scarring](../../Integration/From%20Vesicoureteral%20Reflux%20to%20Renal%20Scarring.markdown)
 
 > [!NOTE]
 > **📘 How to use this note**

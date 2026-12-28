@@ -142,4 +142,4 @@
 
 - [Restrictive and Interstitial Lung Diseases](../Study%20Material/Conditions/Comparator/Restrictive%20and%20Interstitial%20Lung%20Diseases.markdown) · [Upper Airway & Sleep-Disordered Breathing](../Study%20Material/Conditions/Comparator/Upper%20Airway%2C%20Sleep-Disordered%20Breathing%2C%20and%20Congenital%20Lung%20Anomalies.markdown)
 - [Restrictive Lung Disease Integration](../Study%20Material/Integration/How%20physiology%20pathology%20and%20imaging%20localize%20restrictive%20lung%20disease.markdown) · [Sleep-Disordered Breathing Integration](../Study%20Material/Integration/How%20sleep-disordered%20breathing%20connects%20airway%20anatomy%20to%20ventilatory%20control.markdown)
-- [Pulmonary - Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)

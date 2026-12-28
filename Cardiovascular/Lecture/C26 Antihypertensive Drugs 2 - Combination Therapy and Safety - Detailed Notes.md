@@ -165,7 +165,7 @@ Complete professor visual sequence: C25-C26 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Pharmacology - Completed|Cardiovascular Pharmacology MOC]]
+- [[Cardiovascular/Study Material/Topics/Pharmacology|Cardiovascular Pharmacology MOC]]
 - [[Cardiovascular/Lecture/C25 Antihypertensive Drugs 1 - Foundations, Diuretics and RAAS - Detailed Notes|C25-1 - Antihypertensive Drugs 1 - Foundations Diuretics and RAAS]]
 - Concepts: [[Antihypertensive Pharmacology]] · [[Hypertension]] · [[ACE Inhibitors]] · [[Angiotensin Receptor Blockers]] · [[Renin-Angiotensin-Aldosterone System]]
 
@@ -176,4 +176,4 @@ Complete professor visual sequence: C25-C26 Visual Coverage Map.
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

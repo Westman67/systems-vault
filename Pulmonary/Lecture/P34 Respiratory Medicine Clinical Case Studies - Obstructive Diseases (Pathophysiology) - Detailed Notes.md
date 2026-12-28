@@ -289,4 +289,4 @@ No explicit “not tested,” “do not memorize,” or “background only” in
 - [[Pulmonary/Study Material/Diagrams/Obstructive Disease Pathology to Drug Strategy Flow.webp|Obstructive pathology-to-drug diagram]]
 - [[Albuterol]] · [[Tiotropium]] · [[Omalizumab]] · [[Reslizumab]] · [[Tezepelumab]] · [[Depemokimab]] · [[Ensifentrine]] · [[Roflumilast]] · [[Azithromycin]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
-- [[Pulmonary - Lecture Index|Pulmonary - Lecture Index]]
+- [[Pulmonary/Lecture/Lecture Index|Lecture Index]]

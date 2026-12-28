@@ -308,7 +308,7 @@ Complete professor visual sequence: C35 Visual Coverage Map.
 
 ## Related
 
-- [[Cardiovascular/Study Material/Topics/Completed/Cardiovascular - Clinical - Completed|Clinical Cardiology MOC]]
+- [[Cardiovascular/Study Material/Topics/Clinical|Clinical Cardiology MOC]]
 - [[Cardiovascular/Lecture/C25 Antihypertensive Drugs 1 - Foundations, Diuretics and RAAS - Detailed Notes|C25-1 - Antihypertensive Drugs 1 - Foundations Diuretics and RAAS]]
 - [[Cardiovascular/Lecture/C26 Antihypertensive Drugs 2 - Combination Therapy and Safety - Detailed Notes|C26-1 - Antihypertensive Drugs 2 - Combination Therapy and Safety]]
 - [[Cardiovascular/Lecture/C31 Lipids, Hypertension and Valvular Disease - Detailed Notes|C31-1 - Clinical Cardiology - Lipids Hypertension and Valvular Disease]]
@@ -322,10 +322,10 @@ Complete professor visual sequence: C35 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular/Study Material/Mnemonics|Mnemonics]].
 
 - **String of beads** (Fibromuscular dysplasia): Alternating stenosis/dilatation. *(First Aid p.325, Cardiovascular)*
 
 ## Navigation
 
-- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]
+- [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Lecture Index|Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]

@@ -353,7 +353,7 @@ comparisons, and antifibrinolytics. Follow the lecture for these.
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - [C17-1 - Clinical Cardiology - Ischemia and Coronary Artery Disease](C17%20Ischemia%20and%20Coronary%20Artery%20Disease%20-%20Detailed%20Notes.markdown)
 - [Antithrombotic Therapy - Clot Biology to Drug Target and Reversal](../Study%20Material/Integration/Antithrombotic%20Therapy%20-%20Clot%20Biology%20to%20Drug%20Target%20and%20Reversal.markdown)
 - [Acute Coronary Syndrome](../Study%20Material/Concepts/Acute%20Coronary%20Syndrome.markdown)
@@ -369,10 +369,10 @@ comparison and First Aid p. 315 supplement.*
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown) and [Heme-Onc - Mnemonics](../../Heme-Onc/Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown) and [Heme-Onc — Mnemonics](../../Heme-Onc/Study%20Material/Mnemonics.markdown).
 
 - **WEPT** (Warfarin monitoring): Warfarin affects the Extrinsic pathway, increasing PT (monitored via PT/INR). *(FA Cases HO p.113)*
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

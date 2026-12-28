@@ -449,14 +449,14 @@ Read approximately from the graph, blood glucose starts near 90 mg/dL, cortisol 
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Hormone Integration in Exercise and Fuel Switching](../Other/Study%20Material/Concepts/Hormone%20Integration%20in%20Exercise%20and%20Fuel%20Switching.markdown)
 - [Fuel Use in Fed Fasting and Exercise States](../Other/Study%20Material/Concepts/Fuel%20Use%20in%20Fed%20Fasting%20and%20Exercise%20States.markdown)
 - [GH IGF-1 Growth and Metabolic Actions](../Other/Study%20Material/Concepts/GH%20IGF-1%20Growth%20and%20Metabolic%20Actions.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite](EX%20RXBricks/EX.12%20Energy%20Homeostasis%2C%20Endocrine%20Pancreas%20and%20Neurohormonal%20Regulation%20of%20Appetite%20-%20Detailed%20Notes.markdown)
 - [E8 Physiology of Growth Hormone and Prolactin](E8%20Physiology%20of%20Growth%20Hormone%20and%20Prolactin%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)

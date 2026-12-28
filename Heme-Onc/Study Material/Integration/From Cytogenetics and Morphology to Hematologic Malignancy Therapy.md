@@ -11,7 +11,7 @@ cssclasses:
 
 # From Cytogenetics and Morphology to Hematologic Malignancy Therapy
 
-[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Acute and Chronic Leukemias and Myeloproliferative Neoplasms|Leukemias & MPNs Comparator]] · [[Heme-Onc/Study Material/Conditions/Comparator/Lymphomas and Plasma Cell Dyscrasias|Lymphomas & Plasma Cell Comparator]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Conditions/Comparator/Acute and Chronic Leukemias and Myeloproliferative Neoplasms|Leukemias & MPNs Comparator]] · [[Heme-Onc/Study Material/Conditions/Comparator/Lymphomas and Plasma Cell Dyscrasias|Lymphomas & Plasma Cell Comparator]] · [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]]
 
 > [!summary] Core diagnostic chain (`H14`, `H20`–`H22`)
 > Modern hematopathology (`H14`) diagnoses malignancy using **four integrated pillars (`morphology + immunophenotype/flow + cytogenetics/FISH + molecular NGS`)**, directly driving life-saving targeted interventions (`ATRA`, `imatinib`, `rituximab`, `ruxolitinib`, `bortezomib`, and `TLS` prophylaxis).

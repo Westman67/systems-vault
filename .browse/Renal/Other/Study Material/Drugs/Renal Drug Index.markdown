@@ -6,8 +6,8 @@
 
 *Drugs are grouped by the problem they treat or the nephron site they act on. Each note links to the lecture pages that taught it.*
 
-- [Renal - Drug Comparator](../../../Study%20Material/Drugs/Renal%20-%20Drug%20Comparator.markdown) · side-by-side matrix of all 24 drugs, diuretic nephron sites, CKD/electrolyte rescue, and nephrotoxin patterns
-- [Renal Drugs - Completed](../../../Study%20Material/Drugs/Completed/Renal%20Drugs%20-%20Completed.markdown) · full consolidated drug reference
+- [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown) · side-by-side matrix of all 24 drugs, diuretic nephron sites, CKD/electrolyte rescue, and nephrotoxin patterns
+- [Renal Drugs](../../../Study%20Material/Drugs/Drug%20Review.markdown) · full consolidated drug reference
 
 ## Diuretics by nephron site
 

@@ -37,7 +37,7 @@ def stats(system):
     comp = count(f"{system}/Study Material/Conditions/Comparator/*.md")
     integ = sum(
         1 for p in glob.glob(os.path.join(ROOT, f"{system}/Study Material/Integration/*.md"))
-        if not os.path.basename(p).endswith("Index.md")
+        if not os.path.basename(p).endswith(("Index.md", "Review.md"))
     )
     drugs = count(f"{system}/Study Material/Drugs/*.md")
     return dict(lectures=lect, notes=notes, images=imgs, comparators=comp, integration=integ, drugs=drugs)
@@ -147,8 +147,8 @@ def main():
         tn += s["notes"]
         ti += s["images"]
         hub = first_existing(f".browse/{name}/{name} Hub.markdown")
-        guide = first_existing(f".browse/{name}/Study Material/Study Guide/{name} - Comprehensive Study Guide.markdown")
-        idx = first_existing(f".browse/{name}/Lecture/{name} - Lecture Index.markdown")
+        guide = first_existing(f".browse/{name}/Study Material/Study Guide/Comprehensive Study Guide.markdown")
+        idx = first_existing(f".browse/{name}/Lecture/Lecture Index.markdown")
         cells = []
         for label, p in (("Hub", hub), ("Study Guide", guide), ("Lectures", idx)):
             cells.append(f"[{label}]({link(p)})" if p else "—")
@@ -245,36 +245,9 @@ The repository includes portable Obsidian settings for automatic link updates, f
 └── .browse/                  # generated GitHub-readable copy (do not edit)
 ```
 
-## 🔒 Repository boundaries
-
-> [!IMPORTANT]
-> This is a **private educational workspace**. It is not medical advice, does not replace the original course materials, and is **not licensed for public redistribution**.
-
-This Git repository contains the Markdown knowledge base, production metadata, live Obsidian Bases, and a minimal portable visual configuration. It intentionally excludes professor source PDFs, installed plugins and workspace state.
-
-Some production manifests retain **machine-local source paths** for provenance and local rebuilds. They are not required to read the notes and will not resolve on another computer. They are acceptable only while this repository remains private and limited to trusted collaborators.
-
-__MEDIA__
-
-## 🤝 Collaboration
-
-- Keep the repository **private**; invite only collaborators authorized to view the underlying course-derived work.
-- Open pull requests for broad structural changes.
-- Pull requests that change Markdown or publishing inputs run publishing tests and verify generated `README.md`, `.browse/`, and media-allowlist outputs are current.
-- Do not commit source PDFs, credentials, installed plugins or personal workspace state.
-- Run the vault verifier and `git diff --check` before merging.
-
-The workflow contract is in [AGENTS.md](AGENTS.md); the architecture is in [Other/Next-Block Blueprint.md](Other/Next-Block%20Blueprint.md).
-
-## 🙏 Sources and credits
-
-Built for personal, non-commercial study from course lectures, slide decks and transcripts, supplemented with visual mnemonics from Sketchy. All credit for the underlying teaching content and artwork belongs to the original lecturers and publishers; see [SOURCES.md](SOURCES.md) for the full attribution. These notes are study aids, not medical advice.
-
-Attribution does not by itself authorize public redistribution of copyrighted material.
 
 <sub>Refresh this page: <code>python3 Other/Publishing/build_github_docs.py --clean &amp;&amp; python3 Other/Publishing/build_readme.py</code></sub>
 '''
-    md = md.replace("__MEDIA__", media_text(ti))
     open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8").write(md)
     print({"lectures": tl, "notes": total_notes, "images": ti})
 

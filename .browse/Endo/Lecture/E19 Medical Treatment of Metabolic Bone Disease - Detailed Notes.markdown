@@ -525,25 +525,25 @@
 ## Related
 
 - [Endo - Running Study Guide](../Other/Study%20Material/Study%20Guide/Endo%20-%20Running%20Study%20Guide.markdown)
-- [Endo - Lectures in One Minute](../Study%20Material/Study%20Guide/Endo%20-%20Lectures%20in%20One%20Minute.markdown)
+- [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown)
 - [Physiology Topic](../Other/Study%20Material/Topics/Endo%20-%20Physiology.markdown)
 - [Pathology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pathology.markdown)
 - [Pharmacology Topic](../Other/Study%20Material/Topics/Endo%20-%20Pharmacology.markdown)
 - [Osteoporosis and Paget Disease Drug Therapy](../Other/Study%20Material/Concepts/Osteoporosis%20and%20Paget%20Disease%20Drug%20Therapy.markdown)
 - [Bone Remodeling and PTH Timing](../Other/Study%20Material/Concepts/Bone%20Remodeling%20and%20PTH%20Timing.markdown)
 - [PTH Calcitriol and Calcitonin Actions](../Other/Study%20Material/Concepts/PTH%20Calcitriol%20and%20Calcitonin%20Actions.markdown)
-- [Endo - Hormone Comparator](../Study%20Material/Drugs/Endo%20-%20Hormone%20Comparator.markdown)
+- [Hormone Comparator](../Study%20Material/Drugs/Hormone%20Comparator.markdown)
 - [Calcium and Bone Disorders Comparator](../Study%20Material/Conditions/Comparator/Calcium%20and%20Bone%20Disorders.markdown)
-- [Endo - Conditions Study Review](../Study%20Material/Conditions/Endo%20-%20Conditions%20Study%20Review.markdown)
+- [Conditions Study Review](../Study%20Material/Conditions/Conditions%20Study%20Review.markdown)
 - [E14 Physiology of the Parathyroid Glands, Calcium, Vit. D](E14%20Physiology%20of%20the%20Parathyroid%20Glands%2C%20Calcium%2C%20Vit.%20D%20-%20Detailed%20Notes.markdown)
 - [E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH](E16%20Calcium%2C%20Calcium%20Sensing%20Receptors%20and%20Correction%20for%20Albumin%20FHH%20-%20Detailed%20Notes.markdown)
 - [EX.7 Calcium and Phosphate Metabolism](EX%20RXBricks/EX.7%20Calcium%20and%20Phosphate%20Metabolism%20-%20Detailed%20Notes.markdown)
-- [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
+- [Lecture Index](Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **Tones down calcium;** **keeps in bones** (Calcitonin): Inhibits osteoclast-mediated resorption. *(First Aid p.358, Endocrine)*
 - **CalciTONin TONES down calcium** (Calcitonin): Opposes osteoclast-mediated resorption, lowers calcium. *(GuruPrep p.261, Endocrinology)*

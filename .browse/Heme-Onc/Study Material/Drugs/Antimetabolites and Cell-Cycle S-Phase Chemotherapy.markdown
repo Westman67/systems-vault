@@ -4,7 +4,7 @@
 <sub>Heme-Onc · _Unit 4 - Neoplasia, Oncology and Chemotherapy_</sub>
 
 
-[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Heme-Onc Drug Comparator](Heme-Onc%20-%20Drug%20Comparator.markdown) · [Drug Index](Heme-Onc%20Drug%20Index.markdown) · [H25 Cancer Chemotherapy](../../Lecture/H25%20Cancer%20Chemotherapy%20and%20Pharmacology%20of%20Malignancy%20-%20Detailed%20Notes.markdown)
+[Heme-Onc Hub](../../Heme-Onc%20Hub.markdown) · [Heme-Onc Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown) · [H25 Cancer Chemotherapy](../../Lecture/H25%20Cancer%20Chemotherapy%20and%20Pharmacology%20of%20Malignancy%20-%20Detailed%20Notes.markdown)
 
 > [!TIP]
 > **💡 Class principle (`S-Phase` cell-cycle specific)**
@@ -28,4 +28,4 @@
 
 ## Navigation
 
-[Heme-Onc Drug Comparator](Heme-Onc%20-%20Drug%20Comparator.markdown) · [Drug Index](Heme-Onc%20Drug%20Index.markdown)
+[Heme-Onc Drug Comparator](Drug%20Comparator.markdown) · [Drug Index](Drug%20Index.markdown)

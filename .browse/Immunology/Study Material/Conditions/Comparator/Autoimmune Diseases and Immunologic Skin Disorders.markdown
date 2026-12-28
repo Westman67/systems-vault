@@ -4,7 +4,7 @@
 <sub>Immunology</sub>
 
 
-[Immunology Hub](../../../Immunology%20Hub.markdown) · [Condition Comparators](Immunology%20-%20Condition%20Comparators.markdown) · [Quick HY Review](../Immunology%20-%20Conditions%20Quick%20HY%20Review.markdown) · [Autoimmune Integration](../../Integration/From%20Autoantibody%20Profile%20and%20Target%20Organ%20to%20Autoimmune%20Mechanism%20and%20Therapy.markdown)
+[Immunology Hub](../../../Immunology%20Hub.markdown) · [Condition Comparators](Condition%20Comparators.markdown) · [Quick HY Review](../Conditions%20Quick%20HY%20Review.markdown) · [Autoimmune Integration](../../Integration/From%20Autoantibody%20Profile%20and%20Target%20Organ%20to%20Autoimmune%20Mechanism%20and%20Therapy.markdown)
 
 ## Tolerance Breakdown Syndromes & Systemic Autoimmunity (`IM15`, `IM21`, `IM22`)
 

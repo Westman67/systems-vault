@@ -408,10 +408,10 @@ cssclasses:
 
 ## Related
 
-- [[Repro - Lecture Index|Repro - Lecture Index]]
+- [[Repro/Lecture/Lecture Index|Lecture Index]]
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+- [[Repro/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 - [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]
 - [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
 - [[Repro/Other/Study Material/Topics/Repro - Pharmacology|Pharmacology Topic]]

@@ -10,7 +10,7 @@ cssclasses:
 
 # From Viral Genome, Replication Strategy, and Rash-Syndrome to Antiviral Management
 
-[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/DNA Viruses, Herpesviruses, and Congenital Viral Syndromes|DNA Viruses & TORCHeS]] · [[Microbiology/Study Material/Conditions/Comparator/RNA Viruses, Hepatitis, HIV-AIDS, and Viral Zoonoses|RNA Viruses, Hepatitis & HIV]] · [[Microbiology/Lecture/Microbiology - Lecture Index|Lecture Index]]
+[[Microbiology/Microbiology Hub|Microbiology Hub]] · [[Microbiology/Study Material/Conditions/Comparator/DNA Viruses, Herpesviruses, and Congenital Viral Syndromes|DNA Viruses & TORCHeS]] · [[Microbiology/Study Material/Conditions/Comparator/RNA Viruses, Hepatitis, HIV-AIDS, and Viral Zoonoses|RNA Viruses, Hepatitis & HIV]] · [[Microbiology/Lecture/Lecture Index|Lecture Index]]
 
 ## Viral Classification Laws & Exceptions (`MB26`–`MB34`)
 

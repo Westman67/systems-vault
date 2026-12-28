@@ -4,7 +4,7 @@
 <sub>Repro</sub>
 
 
-[Repro Hub](../../../Repro%20Hub.markdown) · [Repro - Lecture Index](../../../Lecture/Repro%20-%20Lecture%20Index.markdown)
+[Repro Hub](../../../Repro%20Hub.markdown) · [Lecture Index](../../../Lecture/Lecture%20Index.markdown)
 
 R0 supplies module orientation. R1 through R7 are the physiology lectures so far, R9 is histology, R10 and R12 are gynecologic pathology, R15 and R16 are lower genitourinary pathology, R17 is placenta pathology, R18 is breast pathology, R21 is hypertension in pregnancy, R22 and R23 are clinical urology, R24 is GU pharmacology, R25 is sex hormone antagonists, R26 is clinical breast disease, R27 and R28 are clinical gynecologic oncology parts 1 and 2, R29 is the GU and GYN case review, R30 is the mystery illness on menopause and amenorrhea, R31 and R32 are the radiology pathology lecture and its interactive cases, R33 is nutrition and pregnancy, R19 is the clinical amenorrhea lecture, R13 and R14.2 cover puberty, R14.1 is the labor case, R20 is sex hormone pharmacology, R11 is imaging anatomy, R8 is the embryology reading set, and RX is the task trainer exam guide.
 
@@ -954,7 +954,7 @@ The lecturer says sterile pyuria and *S. saprophyticus* are favorite test items 
 
 - The syphilis, gonorrhea, chlamydia, and trichomonas antimicrobials are listed in the objectives and not taught
 
-The lecturer polls alpha-1 signaling, ceftriaxone and gyrase mechanisms, and norepinephrine at beta-3 receptors. Drug notes start with [Repro - Tamsulosin](../Drugs/Repro%20-%20Tamsulosin.markdown) and [Oxybutynin](../Drugs/Oxybutynin.markdown), with the [Drug Comparator](../../../Study%20Material/Drugs/Repro%20-%20Drug%20Comparator.markdown)
+The lecturer polls alpha-1 signaling, ceftriaxone and gyrase mechanisms, and norepinephrine at beta-3 receptors. Drug notes start with [Repro - Tamsulosin](../Drugs/Repro%20-%20Tamsulosin.markdown) and [Oxybutynin](../Drugs/Oxybutynin.markdown), with the [Drug Comparator](../../../Study%20Material/Drugs/Drug%20Comparator.markdown)
 
 [Detailed R24 teaching and source discrepancies](../../../Lecture/R24%20Pharmacology%20Therapy%20for%20GU%20Disorders%20-%20Detailed%20Notes.markdown)
 <!-- lecture:R24:end -->

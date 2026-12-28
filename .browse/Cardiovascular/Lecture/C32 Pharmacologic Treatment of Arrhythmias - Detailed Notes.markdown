@@ -333,7 +333,7 @@ Complete professor visual sequence: C32 Visual Coverage Map.
 
 ## Related
 
-- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Completed/Cardiovascular%20-%20Pharmacology%20-%20Completed.markdown)
+- [Cardiovascular Pharmacology MOC](../Study%20Material/Topics/Pharmacology.markdown)
 - [C30-1 - Clinical Cardiology - Arrhythmias](C30%20Clinical%20Arrhythmias%20-%20Detailed%20Notes.markdown)
 - Concepts: [Antiarrhythmic Drugs](../Study%20Material/Drugs/Antiarrhythmic%20Drugs.markdown) · [Cardiac Action Potential](../Study%20Material/Concepts/Cardiac%20Action%20Potential.markdown) · [Atrial Fibrillation](../Study%20Material/Concepts/Atrial%20Fibrillation.markdown) · [Ventricular Arrhythmias](../Study%20Material/Concepts/Ventricular%20Arrhythmias.markdown) · [Calcium Channel Blockers](../Study%20Material/Drugs/Calcium%20Channel%20Blockers.markdown) · [Beta Blockers](../Study%20Material/Drugs/Beta%20Blockers.markdown) · [Digoxin](../Study%20Material/Drugs/Digoxin.markdown)
 
@@ -345,7 +345,7 @@ Complete professor visual sequence: C32 Visual Coverage Map.
 
 ## Mnemonics
 
-> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).
 
 - **AIDS** (Class III): Amiodarone, Ibutilide, Dofetilide, Sotalol. *(First Aid p.349, Cardiovascular)*
 - **Decrease VELOCITY** (Class IV): Diltiazem/verapamil slow AV conduction. *(First Aid p.349, Cardiovascular)*
@@ -353,4 +353,4 @@ Complete professor visual sequence: C32 Visual Coverage Map.
 
 ## Navigation
 
-- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)
+- [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Comprehensive%20Study%20Guide.markdown)

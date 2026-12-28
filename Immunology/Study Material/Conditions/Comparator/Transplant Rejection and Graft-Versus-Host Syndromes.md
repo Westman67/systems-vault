@@ -10,7 +10,7 @@ cssclasses:
 
 # Transplant Rejection and Graft-Versus-Host Syndromes
 
-[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Immunology - Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Immunology - Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Integration/From HLA Mismatch and Rejection Timeline to Transplant Immunosuppression|Transplant Integration]]
+[[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Immunology/Study Material/Integration/From HLA Mismatch and Rejection Timeline to Transplant Immunosuppression|Transplant Integration]]
 
 ## Rejection Types, Timing & Allorecognition (`IM23`)
 

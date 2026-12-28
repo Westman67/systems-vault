@@ -10,7 +10,7 @@ cssclasses:
 
 # Neurodegenerative Disorders, Dementias, and Movement Disorders
 
-[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Tremor, Rigidity, or Cognitive Decline to Neurodegenerative Pathology and Therapy|Neurodegenerative Integration]] · [[Neuro-Psych/Study Material/Drugs/Neurodegenerative, Headache, and Sleep Pharmacotherapy|Neurodegenerative Pharmacology]]
+[[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Integration/From Tremor, Rigidity, or Cognitive Decline to Neurodegenerative Pathology and Therapy|Neurodegenerative Integration]] · [[Neuro-Psych/Study Material/Drugs/Neurodegenerative, Headache, and Sleep Pharmacotherapy|Neurodegenerative Pharmacology]]
 
 > [!info] How to use this note
 > - Separates **delirium vs. major NCD (`dementia`) vs. pseudodementia**, compares **Alzheimer, Vascular, Lewy Body, Frontotemporal (`Pick`), `NPH`, and Prion (`CJD`)** dementias, and maps **basal ganglia `Direct`/`Indirect` pathways** across **Parkinson Disease, atypical parkinsonisms, Essential Tremor, Huntington Disease, Wilson Disease, and Hemiballismus** (`NP2.5`–`NP2.11`).
