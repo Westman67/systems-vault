@@ -1,6 +1,6 @@
 ---
 title: Drug Review
-type: completed-drug
+type: drug-review
 system: Endo
 layer: Drugs
 status: complete

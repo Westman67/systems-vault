@@ -240,7 +240,7 @@ flowchart LR
     G --> H[Right-ventricular dysfunction]
 ```
 
-*Rendered PNG: [Congenital diaphragmatic hernia physiology flow](../../../Pulmonary/Study%20Material/Diagrams/Congenital%20Diaphragmatic%20Hernia%20Physiology%20Flow.webp)*
+*Rendered PNG: [Congenital diaphragmatic hernia physiology flow](../../../Pulmonary/Other/Media/Diagrams/Congenital%20Diaphragmatic%20Hernia%20Physiology%20Flow.webp)*
 
 Clinical clues are severe neonatal respiratory distress and cyanosis, bowel loops in the chest, an enteric tube curling into the thorax, reduced abdominal gas, and a **scaphoid abdomen** from loss of abdominal contents. CPAM and diaphragmatic eventration/paralysis are important imaging differentials. After surgical reduction, a very lucent ipsilateral hemithorax may temporarily reflect **ex vacuo space** before the hypoplastic lung expands rather than a new pneumothorax.
 

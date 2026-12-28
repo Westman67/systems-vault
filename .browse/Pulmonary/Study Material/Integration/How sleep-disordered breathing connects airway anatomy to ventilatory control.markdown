@@ -31,7 +31,7 @@ flowchart TD
     K --> L[Address feedback instability and the underlying disorder]
 ```
 
-*Rendered PNG: [Sleep-disordered breathing mechanism flow](../../../../Pulmonary/Study%20Material/Diagrams/Sleep%20Disordered%20Breathing%20Mechanism%20Flow.webp)*
+*Rendered PNG: [Sleep-disordered breathing mechanism flow](../../../../Pulmonary/Other/Media/Diagrams/Sleep%20Disordered%20Breathing%20Mechanism%20Flow.webp)*
 
 | Failure site | Sleep-study pattern | Clinical examples | Treatment logic |
 |---|---|---|---|

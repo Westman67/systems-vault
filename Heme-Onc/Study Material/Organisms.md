@@ -2,7 +2,7 @@
 title: Organism Review
 type: organism-index
 system: Heme-Onc
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

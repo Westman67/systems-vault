@@ -1,16 +1,16 @@
 ---
-title: C0-C43 Lecture Index
+title: Lecture Index
 type: lecture-index
 system: Cardiovascular
 scope: C0-C43
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:
   - "Cardiovascular - Lecture Index"
 ---
 
-# C0–C43 Lecture Index
+# Lecture Index
 
 [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Cardiovascular/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
 

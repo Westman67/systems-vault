@@ -2,7 +2,7 @@
 title: Lectures in One Minute
 type: lecture-summary-review
 system: Pulmonary
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

@@ -34,7 +34,7 @@ flowchart LR
     I -->|Yes| K[Complicated effusion or empyema: antibiotics plus drainage and source control]
 ```
 
-![[Pulmonary/Study Material/All Diagrams/29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp]]
+![[Pulmonary/Other/Media/All Diagrams/29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp]]
 
 **High-yield guardrails**
 - Fever and a positive culture are **not required** when the clinical syndrome and imaging fit.
@@ -65,7 +65,7 @@ flowchart LR
     I --> I1[ABG, vital capacity or inspiratory force, medication/CNS review, and sleep or neurologic testing]
 ```
 
-![[Pulmonary/Study Material/All Diagrams/30 - Dyspnea Stabilization and Localization Flow.webp]]
+![[Pulmonary/Other/Media/All Diagrams/30 - Dyspnea Stabilization and Localization Flow.webp]]
 
 **High-yield guardrails**
 - “Dyspnea” is a symptom, not a compartment. A normal pulmonary examination does not exclude PE.
@@ -92,7 +92,7 @@ flowchart LR
     I -->|Yes| K[Complicated effusion or empyema: chest-tube drainage plus antibiotics; escalate source control if persistent]
 ```
 
-![[Pulmonary/Study Material/All Diagrams/31 - Pleural Effusion Classification and Drainage Flow.webp]]
+![[Pulmonary/Other/Media/All Diagrams/31 - Pleural Effusion Classification and Drainage Flow.webp]]
 
 **High-yield guardrails**
 - Consolidation and effusion can both be dull to percussion: **fremitus rises over connected consolidation but falls over pleural fluid**.
@@ -124,7 +124,7 @@ flowchart LR
     L --> Q[CBC/coagulation, urinalysis/renal testing, autoimmune workup, and bronchoscopy when indicated]
 ```
 
-![[Pulmonary/Study Material/All Diagrams/32 - Hemoptysis Source and Localization Flow.webp]]
+![[Pulmonary/Other/Media/All Diagrams/32 - Hemoptysis Source and Localization Flow.webp]]
 
 **High-yield guardrails**
 - Amount matters, but airway obstruction and gas-exchange failure can make a smaller volume immediately dangerous.
@@ -139,4 +139,4 @@ flowchart LR
 - [[How Light criteria distinguish exudative from transudative pleural effusions|Light criteria]]
 - [[How clinical findings and imaging establish pneumonia without positive cultures|Clinical plus imaging diagnosis]]
 - [[How parapneumonic fluid determines whether drainage is required|Pleural source control]]
-- [[Pulmonary/Study Material/All Diagrams/Diagram Index|Pulmonary Diagram Index]]
+- [[Pulmonary/Study Material/Study Guide/Diagram Index|Pulmonary Diagram Index]]

@@ -1,6 +1,6 @@
 ---
 title: Vaccines, Passive Immunoglobulins, and Active-Passive Manipulation
-type: drug-class-note
+type: drug-class
 system: Immunology
 scope: IM14, IM16, IM17, IM20, IM21, IM24
 status: active

@@ -1,6 +1,6 @@
 ---
 title: From Serology Assay and Sensitivity-Specificity to Diagnostic Accuracy and EBM Interpretation
-type: integration-pathway
+type: integration
 system: Immunology
 scope: IM24
 status: active

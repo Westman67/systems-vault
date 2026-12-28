@@ -2,7 +2,7 @@
 title: Organism Review
 type: organism-index
 system: Pulmonary
-status: active
+status: complete
 organization: organism-centered
 source_evidence: Pulmonary/Other/Production/organism-evidence.json
 cssclasses:

@@ -36,7 +36,7 @@ flowchart TD
     I -- Yes --> K[Tension pneumothorax: immediate decompression]
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Mediastinal Shift Diagnostic Flow.webp|Mediastinal-shift diagnostic flow]]*
+*Rendered PNG: [[Pulmonary/Other/Media/Diagrams/Mediastinal Shift Diagnostic Flow.webp|Mediastinal-shift diagnostic flow]]*
 
 ## Mechanism table
 

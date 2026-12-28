@@ -1,6 +1,6 @@
 ---
 title: From Gram Stain, Culture Media, and Catalase-Coagulase to Bacterial Identification
-type: integration-pathway
+type: integration
 system: Microbiology
 scope: MB1, MB6, MB7, MB10, MB12, MB13, MB14, MB19
 status: active

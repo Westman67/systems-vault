@@ -1,6 +1,6 @@
 ---
 title: Physiology
-type: completed-topic
+type: topic-review
 system: Pulmonary
 bucket: Physiology
 status: complete

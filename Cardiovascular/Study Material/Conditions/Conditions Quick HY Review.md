@@ -1,15 +1,15 @@
 ---
 title: Conditions Quick HY Review
-type: conditions-quick-hy-review
+type: conditions-quick-review
 system: Cardiovascular
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:
   - "Cardiovascular - Conditions Quick HY Review"
 ---
 
-# Conditions — Quick HY Review
+# Conditions Quick HY Review
 
 [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Cardiovascular/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Cardiovascular/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
 

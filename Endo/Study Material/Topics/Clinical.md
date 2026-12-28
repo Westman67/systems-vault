@@ -1,6 +1,6 @@
 ---
 title: Clinical
-type: completed-topic
+type: topic-review
 system: Endo
 bucket: Clinical
 status: complete

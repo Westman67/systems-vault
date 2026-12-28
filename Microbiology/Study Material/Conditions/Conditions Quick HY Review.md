@@ -3,7 +3,7 @@ title: Conditions Quick HY Review
 type: conditions-quick-review
 system: Microbiology
 scope: MB1-MB38
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

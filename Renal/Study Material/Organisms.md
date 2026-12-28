@@ -2,7 +2,7 @@
 title: Organism Review
 type: organism-index
 system: Renal
-status: active
+status: complete
 organization: organism-centered
 source_evidence: Renal/Other/Production/organism-evidence.json
 cssclasses:

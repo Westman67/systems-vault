@@ -1,6 +1,6 @@
 ---
 title: Pathology
-type: completed-topic
+type: topic-review
 system: Renal
 bucket: Pathology
 status: complete

@@ -1,6 +1,6 @@
 ---
 title: Protein Synthesis, Nucleic Acid, and Folate-Pathway Antibacterials
-type: drug-class-note
+type: drug-class
 system: Microbiology
 scope: MB3, MB4, MB5, MB9, MB10, MB13, MB14, MB16, MB17
 status: active

@@ -1,14 +1,14 @@
 ---
-title: Concept Library
+title: Concepts
 type: concept-index
 system: Microbiology
-status: active
+status: complete
 cssclasses: [study-guide]
 aliases:
   - "Microbiology - Concept Library"
 ---
 
-# Concept Library
+# Concepts
 
 [[Microbiology/Microbiology Hub|System hub]] · [[Microbiology/Study Material/Study Guide/Comprehensive Study Guide|Full study guide]]
 

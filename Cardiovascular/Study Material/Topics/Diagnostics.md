@@ -1,6 +1,6 @@
 ---
 title: Diagnostics
-type: completed-topic
+type: topic-review
 tags:
   - cardiovascular
   - electrocardiography

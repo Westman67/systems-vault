@@ -1,6 +1,6 @@
 ---
 title: Beta-Lactams, Glycopeptides, and Cell-Wall Active Antibacterials
-type: drug-class-note
+type: drug-class
 system: Microbiology
 scope: MB3, MB4, MB5, MB6, MB9, MB12, MB13, MB14
 status: active

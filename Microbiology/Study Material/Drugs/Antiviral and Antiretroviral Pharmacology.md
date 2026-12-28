@@ -1,6 +1,6 @@
 ---
 title: Antiviral and Antiretroviral Pharmacology
-type: drug-class-note
+type: drug-class
 system: Microbiology
 scope: MB28, MB31, MB35, MB36, MB37
 status: active

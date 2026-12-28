@@ -2,7 +2,7 @@
 title: Conditions Quick HY Review
 type: conditions-quick-review
 system: Neuro-Psych
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

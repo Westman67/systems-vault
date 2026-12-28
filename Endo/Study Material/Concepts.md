@@ -1,6 +1,6 @@
 ---
 title: Concepts
-type: completed-concept
+type: concept-review
 system: Endo
 layer: Concepts
 status: complete

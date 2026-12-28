@@ -3,7 +3,7 @@ title: Emphasized Exam Content
 type: emphasized-exam-content
 system: Immunology
 scope: IM1-IM24
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

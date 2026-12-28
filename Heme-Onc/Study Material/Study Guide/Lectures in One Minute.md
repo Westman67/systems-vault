@@ -3,7 +3,7 @@ title: Lectures in One Minute
 type: lecture-summary-review
 system: Heme-Onc
 scope: H1-H26
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

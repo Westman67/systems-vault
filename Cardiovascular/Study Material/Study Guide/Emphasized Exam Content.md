@@ -3,7 +3,7 @@ title: Emphasized Exam Content
 type: emphasized-exam-content
 system: Cardiovascular
 scope: C0-C43
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

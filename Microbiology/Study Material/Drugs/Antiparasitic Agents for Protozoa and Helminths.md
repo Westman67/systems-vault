@@ -1,6 +1,6 @@
 ---
 title: Antiparasitic Agents for Protozoa and Helminths
-type: drug-class-note
+type: drug-class
 system: Microbiology
 scope: MB23, MB24
 status: active

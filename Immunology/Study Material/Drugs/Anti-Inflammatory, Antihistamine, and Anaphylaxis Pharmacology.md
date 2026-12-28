@@ -1,6 +1,6 @@
 ---
 title: Anti-Inflammatory, Antihistamine, and Anaphylaxis Pharmacology
-type: drug-class-note
+type: drug-class
 system: Immunology
 scope: IM3, IM6, IM7, IM18, IM19
 status: active

@@ -2517,6 +2517,42 @@ Neuro-Psych/Other/Media/Trigeminal-Neuralgia.webp
 Neuro-Psych/Other/Media/Ventral-CN.webp
 Neuro-Psych/Other/Media/Vertigo.webp
 Neuro-Psych/Other/Media/Wernicke-Korsakoff-Syndrome.webp
+Pulmonary/Other/Media/All Diagrams/01 - P4 Mechanics Compliance and Ventilation Flow.webp
+Pulmonary/Other/Media/All Diagrams/02 - TST and IGRA Screening Flow.webp
+Pulmonary/Other/Media/All Diagrams/03 - Fremitus and Percussion Flow.webp
+Pulmonary/Other/Media/All Diagrams/04 - Mediastinal Shift Diagnostic Flow.webp
+Pulmonary/Other/Media/All Diagrams/05 - Lung Cancer Histology Classification Flow.webp
+Pulmonary/Other/Media/All Diagrams/06 - Spirometry Interpretation Flow.webp
+Pulmonary/Other/Media/All Diagrams/07 - Type II Pneumocyte Repair Flow.webp
+Pulmonary/Other/Media/All Diagrams/08 - Forced Expiration Airway Compression Flow.webp
+Pulmonary/Other/Media/All Diagrams/09 - Pulmonary Dyspnea Localization Flow.webp
+Pulmonary/Other/Media/All Diagrams/10 - Obstructive Pathology to Drug Strategy Flow.webp
+Pulmonary/Other/Media/All Diagrams/11 - Pulmonary Embolism and Hypertension Diagnostic Flow.webp
+Pulmonary/Other/Media/All Diagrams/12 - Restrictive Lung Disease Localization Flow.webp
+Pulmonary/Other/Media/All Diagrams/13 - Pulmonary Infection Radiology and Microbiology Flow.webp
+Pulmonary/Other/Media/All Diagrams/14 - Sleep Disordered Breathing Mechanism Flow.webp
+Pulmonary/Other/Media/All Diagrams/15 - Alveolar Ventilation Integrated Mechanics Flow.webp
+Pulmonary/Other/Media/All Diagrams/16 - Pulmonary Organism Retrieval Flow.webp
+Pulmonary/Other/Media/All Diagrams/17 - Endemic Dimorphic Fungi Retrieval Flow.webp
+Pulmonary/Other/Media/All Diagrams/18 - Comprehensive Mechanics of Breathing Flow.webp
+Pulmonary/Other/Media/All Diagrams/19 - Comprehensive Hypoxemia and A-a Gradient Flow.webp
+Pulmonary/Other/Media/All Diagrams/20 - Running Guide Mechanics of Breathing Flow.webp
+Pulmonary/Other/Media/All Diagrams/21 - Clinical Respiratory Symptom Approach Flow.webp
+Pulmonary/Other/Media/All Diagrams/22 - Surfactant Interdependence and Compliance Flow.webp
+Pulmonary/Other/Media/All Diagrams/23 - P31 Pneumonia Complication and Source Control Flow.webp
+Pulmonary/Other/Media/All Diagrams/24 - P32 Pulmonary Hypertension Hemodynamic and Grouping Flow.webp
+Pulmonary/Other/Media/All Diagrams/25 - P33 Stridor Localization and First Branch Flow.webp
+Pulmonary/Other/Media/All Diagrams/26 - P33 Acute Upper-Airway Infection Discriminator Flow.webp
+Pulmonary/Other/Media/All Diagrams/27 - P33 Upper-Airway Organism Retrieval Flow.webp
+Pulmonary/Other/Media/All Diagrams/28 - P30 and P33 Angioinvasive Fungal Disease Flow.webp
+Pulmonary/Other/Media/All Diagrams/29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp
+Pulmonary/Other/Media/All Diagrams/30 - Dyspnea Stabilization and Localization Flow.webp
+Pulmonary/Other/Media/All Diagrams/31 - Pleural Effusion Classification and Drainage Flow.webp
+Pulmonary/Other/Media/All Diagrams/32 - Hemoptysis Source and Localization Flow.webp
+Pulmonary/Other/Media/All Diagrams/33 - P36 Congenital Diaphragmatic Hernia Physiology Flow.webp
+Pulmonary/Other/Media/All Diagrams/34 - P37 Spirometry Quality and Pattern Interpretation Flow.webp
+Pulmonary/Other/Media/All Diagrams/35 - P38 Cystic Fibrosis Integrated Reasoning Flow.webp
+Pulmonary/Other/Media/All Diagrams/36 - P39 Clinicopathologic Image Interpretation Flow.webp
 Pulmonary/Other/Media/Comprehensive Study Guide/A Asbestos Related Pleural Plaques CT.webp
 Pulmonary/Other/Media/Comprehensive Study Guide/Alveolar-and-Pleural-Pressures-Tidal-Breathing.webp
 Pulmonary/Other/Media/Comprehensive Study Guide/Alveolus-Size-Surfactant-Collapsing-Pressure.webp
@@ -2557,6 +2593,17 @@ Pulmonary/Other/Media/Comprehensive Study Guide/Reversible-Obstruction-on-Spirom
 Pulmonary/Other/Media/Comprehensive Study Guide/Streptococcus Pneumoniae with Capsule.webp
 Pulmonary/Other/Media/Comprehensive Study Guide/Usual-Interstitial-Pneumonia.webp
 Pulmonary/Other/Media/Comprehensive Study Guide/Vq-Mismatch-Spectrum.webp
+Pulmonary/Other/Media/Diagrams/Alveolar Ventilation Integrated Mechanics Flow.webp
+Pulmonary/Other/Media/Diagrams/Congenital Diaphragmatic Hernia Physiology Flow.webp
+Pulmonary/Other/Media/Diagrams/Lung Cancer Histology Classification Flow.webp
+Pulmonary/Other/Media/Diagrams/Mediastinal Shift Diagnostic Flow.webp
+Pulmonary/Other/Media/Diagrams/Obstructive Disease Pathology to Drug Strategy Flow.webp
+Pulmonary/Other/Media/Diagrams/P38 Cystic Fibrosis Integrated Reasoning Flow.webp
+Pulmonary/Other/Media/Diagrams/P39 Clinicopathologic Image Interpretation Flow.webp
+Pulmonary/Other/Media/Diagrams/Sleep Disordered Breathing Mechanism Flow.webp
+Pulmonary/Other/Media/Diagrams/Spirometry Obstructive versus Restrictive Flow.webp
+Pulmonary/Other/Media/Diagrams/Spirometry Quality and Pattern Interpretation Flow.webp
+Pulmonary/Other/Media/Diagrams/TST versus IGRA Interpretation Flow.webp
 Pulmonary/Other/Media/Organisms/Endemic Dimorphic Fungi Retrieval Flow.webp
 Pulmonary/Other/Media/Organisms/Pulmonary Organism Retrieval Flow.webp
 Pulmonary/Other/Media/P1 - Histology of the Respiratory System Review/alveolus-and-respiratory-bronchiole-histology.webp
@@ -2895,53 +2942,6 @@ Pulmonary/Other/Media/P9/P9 Pulmonary Physiology Lecture Review (Physiology) RLS
 Pulmonary/Other/Media/P9/P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p33.webp
 Pulmonary/Other/Media/P9/P9 Pulmonary Physiology Lecture Review (Physiology) RLS - p5.webp
 Pulmonary/Other/Media/physical-exam-findings-in-lung-disease.webp
-Pulmonary/Study Material/All Diagrams/01 - P4 Mechanics Compliance and Ventilation Flow.webp
-Pulmonary/Study Material/All Diagrams/02 - TST and IGRA Screening Flow.webp
-Pulmonary/Study Material/All Diagrams/03 - Fremitus and Percussion Flow.webp
-Pulmonary/Study Material/All Diagrams/04 - Mediastinal Shift Diagnostic Flow.webp
-Pulmonary/Study Material/All Diagrams/05 - Lung Cancer Histology Classification Flow.webp
-Pulmonary/Study Material/All Diagrams/06 - Spirometry Interpretation Flow.webp
-Pulmonary/Study Material/All Diagrams/07 - Type II Pneumocyte Repair Flow.webp
-Pulmonary/Study Material/All Diagrams/08 - Forced Expiration Airway Compression Flow.webp
-Pulmonary/Study Material/All Diagrams/09 - Pulmonary Dyspnea Localization Flow.webp
-Pulmonary/Study Material/All Diagrams/10 - Obstructive Pathology to Drug Strategy Flow.webp
-Pulmonary/Study Material/All Diagrams/11 - Pulmonary Embolism and Hypertension Diagnostic Flow.webp
-Pulmonary/Study Material/All Diagrams/12 - Restrictive Lung Disease Localization Flow.webp
-Pulmonary/Study Material/All Diagrams/13 - Pulmonary Infection Radiology and Microbiology Flow.webp
-Pulmonary/Study Material/All Diagrams/14 - Sleep Disordered Breathing Mechanism Flow.webp
-Pulmonary/Study Material/All Diagrams/15 - Alveolar Ventilation Integrated Mechanics Flow.webp
-Pulmonary/Study Material/All Diagrams/16 - Pulmonary Organism Retrieval Flow.webp
-Pulmonary/Study Material/All Diagrams/17 - Endemic Dimorphic Fungi Retrieval Flow.webp
-Pulmonary/Study Material/All Diagrams/18 - Comprehensive Mechanics of Breathing Flow.webp
-Pulmonary/Study Material/All Diagrams/19 - Comprehensive Hypoxemia and A-a Gradient Flow.webp
-Pulmonary/Study Material/All Diagrams/20 - Running Guide Mechanics of Breathing Flow.webp
-Pulmonary/Study Material/All Diagrams/21 - Clinical Respiratory Symptom Approach Flow.webp
-Pulmonary/Study Material/All Diagrams/22 - Surfactant Interdependence and Compliance Flow.webp
-Pulmonary/Study Material/All Diagrams/23 - P31 Pneumonia Complication and Source Control Flow.webp
-Pulmonary/Study Material/All Diagrams/24 - P32 Pulmonary Hypertension Hemodynamic and Grouping Flow.webp
-Pulmonary/Study Material/All Diagrams/25 - P33 Stridor Localization and First Branch Flow.webp
-Pulmonary/Study Material/All Diagrams/26 - P33 Acute Upper-Airway Infection Discriminator Flow.webp
-Pulmonary/Study Material/All Diagrams/27 - P33 Upper-Airway Organism Retrieval Flow.webp
-Pulmonary/Study Material/All Diagrams/28 - P30 and P33 Angioinvasive Fungal Disease Flow.webp
-Pulmonary/Study Material/All Diagrams/29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp
-Pulmonary/Study Material/All Diagrams/30 - Dyspnea Stabilization and Localization Flow.webp
-Pulmonary/Study Material/All Diagrams/31 - Pleural Effusion Classification and Drainage Flow.webp
-Pulmonary/Study Material/All Diagrams/32 - Hemoptysis Source and Localization Flow.webp
-Pulmonary/Study Material/All Diagrams/33 - P36 Congenital Diaphragmatic Hernia Physiology Flow.webp
-Pulmonary/Study Material/All Diagrams/34 - P37 Spirometry Quality and Pattern Interpretation Flow.webp
-Pulmonary/Study Material/All Diagrams/35 - P38 Cystic Fibrosis Integrated Reasoning Flow.webp
-Pulmonary/Study Material/All Diagrams/36 - P39 Clinicopathologic Image Interpretation Flow.webp
-Pulmonary/Study Material/Diagrams/Alveolar Ventilation Integrated Mechanics Flow.webp
-Pulmonary/Study Material/Diagrams/Congenital Diaphragmatic Hernia Physiology Flow.webp
-Pulmonary/Study Material/Diagrams/Lung Cancer Histology Classification Flow.webp
-Pulmonary/Study Material/Diagrams/Mediastinal Shift Diagnostic Flow.webp
-Pulmonary/Study Material/Diagrams/Obstructive Disease Pathology to Drug Strategy Flow.webp
-Pulmonary/Study Material/Diagrams/P38 Cystic Fibrosis Integrated Reasoning Flow.webp
-Pulmonary/Study Material/Diagrams/P39 Clinicopathologic Image Interpretation Flow.webp
-Pulmonary/Study Material/Diagrams/Sleep Disordered Breathing Mechanism Flow.webp
-Pulmonary/Study Material/Diagrams/Spirometry Obstructive versus Restrictive Flow.webp
-Pulmonary/Study Material/Diagrams/Spirometry Quality and Pattern Interpretation Flow.webp
-Pulmonary/Study Material/Diagrams/TST versus IGRA Interpretation Flow.webp
 Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.webp
 Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.webp
 Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.webp

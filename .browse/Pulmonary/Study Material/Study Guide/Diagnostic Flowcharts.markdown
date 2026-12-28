@@ -29,7 +29,7 @@ flowchart LR
     I -->|Yes| K[Complicated effusion or empyema: antibiotics plus drainage and source control]
 ```
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/29%20-%20Suspected%20Pneumonia%20Diagnostic%20and%20Disposition%20Flow.webp" alt="29 - Suspected Pneumonia Diagnostic and Disposition Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/29%20-%20Suspected%20Pneumonia%20Diagnostic%20and%20Disposition%20Flow.webp" alt="29 - Suspected Pneumonia Diagnostic and Disposition Flow">
 
 **High-yield guardrails**
 - Fever and a positive culture are **not required** when the clinical syndrome and imaging fit.
@@ -60,7 +60,7 @@ flowchart LR
     I --> I1[ABG, vital capacity or inspiratory force, medication/CNS review, and sleep or neurologic testing]
 ```
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/30%20-%20Dyspnea%20Stabilization%20and%20Localization%20Flow.webp" alt="30 - Dyspnea Stabilization and Localization Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/30%20-%20Dyspnea%20Stabilization%20and%20Localization%20Flow.webp" alt="30 - Dyspnea Stabilization and Localization Flow">
 
 **High-yield guardrails**
 - “Dyspnea” is a symptom, not a compartment. A normal pulmonary examination does not exclude PE.
@@ -87,7 +87,7 @@ flowchart LR
     I -->|Yes| K[Complicated effusion or empyema: chest-tube drainage plus antibiotics; escalate source control if persistent]
 ```
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/31%20-%20Pleural%20Effusion%20Classification%20and%20Drainage%20Flow.webp" alt="31 - Pleural Effusion Classification and Drainage Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/31%20-%20Pleural%20Effusion%20Classification%20and%20Drainage%20Flow.webp" alt="31 - Pleural Effusion Classification and Drainage Flow">
 
 **High-yield guardrails**
 - Consolidation and effusion can both be dull to percussion: **fremitus rises over connected consolidation but falls over pleural fluid**.
@@ -119,7 +119,7 @@ flowchart LR
     L --> Q[CBC/coagulation, urinalysis/renal testing, autoimmune workup, and bronchoscopy when indicated]
 ```
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/32%20-%20Hemoptysis%20Source%20and%20Localization%20Flow.webp" alt="32 - Hemoptysis Source and Localization Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/32%20-%20Hemoptysis%20Source%20and%20Localization%20Flow.webp" alt="32 - Hemoptysis Source and Localization Flow">
 
 **High-yield guardrails**
 - Amount matters, but airway obstruction and gas-exchange failure can make a smaller volume immediately dangerous.
@@ -134,4 +134,4 @@ flowchart LR
 - [Light criteria](../Concepts/How%20Light%20criteria%20distinguish%20exudative%20from%20transudative%20pleural%20effusions.markdown)
 - [Clinical plus imaging diagnosis](../Concepts/How%20clinical%20findings%20and%20imaging%20establish%20pneumonia%20without%20positive%20cultures.markdown)
 - [Pleural source control](../Concepts/How%20parapneumonic%20fluid%20determines%20whether%20drainage%20is%20required.markdown)
-- [Pulmonary Diagram Index](../All%20Diagrams/Diagram%20Index.markdown)
+- [Pulmonary Diagram Index](Diagram%20Index.markdown)

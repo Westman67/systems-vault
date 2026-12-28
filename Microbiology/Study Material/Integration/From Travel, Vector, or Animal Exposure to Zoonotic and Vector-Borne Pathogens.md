@@ -1,6 +1,6 @@
 ---
 title: From Travel, Vector, or Animal Exposure to Zoonotic and Vector-Borne Pathogens
-type: integration-pathway
+type: integration
 system: Microbiology
 scope: MB15, MB16, MB23, MB24, MB34, MB38
 status: active

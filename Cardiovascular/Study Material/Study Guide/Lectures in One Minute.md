@@ -3,7 +3,7 @@ title: Lectures in One Minute
 type: lecture-summary-review
 system: Cardiovascular
 scope: C0-C43
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

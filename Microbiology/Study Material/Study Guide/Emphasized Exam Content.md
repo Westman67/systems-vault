@@ -3,7 +3,7 @@ title: Emphasized Exam Content
 type: emphasized-exam-content
 system: Microbiology
 scope: MB1-MB38
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

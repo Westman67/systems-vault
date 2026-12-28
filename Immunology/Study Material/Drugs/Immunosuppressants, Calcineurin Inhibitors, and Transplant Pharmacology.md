@@ -1,6 +1,6 @@
 ---
 title: Immunosuppressants, Calcineurin Inhibitors, and Transplant Pharmacology
-type: drug-class-note
+type: drug-class
 system: Immunology
 scope: IM15, IM20, IM21, IM23
 status: active

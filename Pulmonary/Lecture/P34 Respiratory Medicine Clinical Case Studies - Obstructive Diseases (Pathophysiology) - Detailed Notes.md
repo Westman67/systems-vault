@@ -286,7 +286,7 @@ No explicit “not tested,” “do not memorize,” or “background only” in
 - [[How asthma and COPD cases differ by reversibility DLCO volumes and phenotype|Asthma versus COPD case discrimination]]
 - [[How GOLD airflow grade ABE group and eosinophils guide COPD treatment|GOLD treatment axes]]
 - [[How obstructive pathology determines asthma and COPD drug choice|Obstructive pathology-to-therapy integration]]
-- [[Pulmonary/Study Material/Diagrams/Obstructive Disease Pathology to Drug Strategy Flow.webp|Obstructive pathology-to-drug diagram]]
+- [[Pulmonary/Other/Media/Diagrams/Obstructive Disease Pathology to Drug Strategy Flow.webp|Obstructive pathology-to-drug diagram]]
 - [[Albuterol]] · [[Tiotropium]] · [[Omalizumab]] · [[Reslizumab]] · [[Tezepelumab]] · [[Depemokimab]] · [[Ensifentrine]] · [[Roflumilast]] · [[Azithromycin]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 - [[Pulmonary/Lecture/Lecture Index|Lecture Index]]

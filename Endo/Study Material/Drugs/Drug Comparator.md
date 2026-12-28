@@ -2,7 +2,7 @@
 title: Drug Comparator
 type: drug-comparator
 system: Endo
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

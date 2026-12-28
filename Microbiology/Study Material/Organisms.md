@@ -2,7 +2,7 @@
 title: Organism Review
 type: organism-index
 system: Microbiology
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

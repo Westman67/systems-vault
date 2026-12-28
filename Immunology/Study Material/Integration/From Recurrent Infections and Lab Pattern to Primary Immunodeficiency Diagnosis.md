@@ -1,6 +1,6 @@
 ---
 title: From Recurrent Infections and Lab Pattern to Primary Immunodeficiency Diagnosis
-type: integration-pathway
+type: integration
 system: Immunology
 scope: IM2, IM3, IM5, IM10, IM12, IM14, IM17
 status: active

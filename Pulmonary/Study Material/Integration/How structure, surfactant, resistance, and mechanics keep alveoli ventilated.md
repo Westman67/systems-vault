@@ -67,7 +67,7 @@ flowchart TD
     class P,Q,R,S,T failure;
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Alveolar Ventilation Integrated Mechanics Flow.webp|Integrated alveolar ventilation-to-transport flow]]*
+*Rendered PNG: [[Pulmonary/Other/Media/Diagrams/Alveolar Ventilation Integrated Mechanics Flow.webp|Integrated alveolar ventilation-to-transport flow]]*
 
 | Link in the chain | Normal contribution | Failure example |
 |---|---|---|

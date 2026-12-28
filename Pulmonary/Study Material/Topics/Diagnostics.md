@@ -1,6 +1,6 @@
 ---
 title: Diagnostics
-type: completed-topic
+type: topic-review
 system: Pulmonary
 bucket: Diagnostics
 status: complete

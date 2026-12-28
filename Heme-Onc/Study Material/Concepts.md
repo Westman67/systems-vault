@@ -1,14 +1,14 @@
 ---
-title: Concept Library
+title: Concepts
 type: concept-index
 system: Heme-Onc
-status: active
+status: complete
 cssclasses: [study-guide]
 aliases:
   - "Heme-Onc - Concept Library"
 ---
 
-# Concept Library
+# Concepts
 
 [[Heme-Onc/Heme-Onc Hub|System hub]] · [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Full study guide]]
 

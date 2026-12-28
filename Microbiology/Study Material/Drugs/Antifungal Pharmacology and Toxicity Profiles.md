@@ -1,6 +1,6 @@
 ---
 title: Antifungal Pharmacology and Toxicity Profiles
-type: drug-class-note
+type: drug-class
 system: Microbiology
 scope: MB20, MB21, MB22
 status: active

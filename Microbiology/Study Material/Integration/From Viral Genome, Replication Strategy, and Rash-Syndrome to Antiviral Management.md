@@ -1,6 +1,6 @@
 ---
 title: From Viral Genome, Replication Strategy, and Rash-Syndrome to Antiviral Management
-type: integration-pathway
+type: integration
 system: Microbiology
 scope: MB26, MB27, MB28, MB29, MB30, MB31, MB32, MB34, MB37
 status: active

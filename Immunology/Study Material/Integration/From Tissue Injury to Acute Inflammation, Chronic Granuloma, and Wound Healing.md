@@ -1,6 +1,6 @@
 ---
 title: From Tissue Injury to Acute Inflammation, Chronic Granuloma, and Wound Healing
-type: integration-pathway
+type: integration
 system: Immunology
 scope: IM6, IM7, IM8, IM9
 status: active

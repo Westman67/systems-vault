@@ -93,13 +93,13 @@ Confirm restriction with TLC, then use DLCO and extrapulmonary context. HRCT dis
 
 Pretest probability plus D-dimer precedes CTPA in appropriate acute PE evaluation; use V/Q when contrast is unsuitable and as the sensitive CTEPH screen. Echo estimates PH probability and RV consequence, but RHC confirms mPAP, PAWP, output, PVR, and shunt. [Do not label all PH as PAH](../Concepts/How%20hemodynamics%20distinguish%20PH%20PAH%20and%20pre-capillary%20from%20post-capillary%20disease.markdown).
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/11%20-%20Pulmonary%20Embolism%20and%20Hypertension%20Diagnostic%20Flow.webp" alt="11 - Pulmonary Embolism and Hypertension Diagnostic Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/11%20-%20Pulmonary%20Embolism%20and%20Hypertension%20Diagnostic%20Flow.webp" alt="11 - Pulmonary Embolism and Hypertension Diagnostic Flow">
 
 ## Pneumonia, pleural complications, and organism confirmation
 
 A compatible syndrome plus a new infiltrate establishes pneumonia even without fever or positive culture. Describe consolidation, interstitial/nodular pattern, cavitation, pleural fluid, and volume change before inferring cause. Use [setting and host](../Concepts/How%20acquisition%20setting%20and%20host%20factors%20narrow%20bacterial%20pneumonia.markdown), Gram stain/culture, antigen/PCR, and local susceptibility data. Ultrasound identifies dynamic air bronchograms and pleural loculations; [pleural pH/glucose/LDH and loculation determine source control](../Concepts/How%20parapneumonic%20fluid%20determines%20whether%20drainage%20is%20required.markdown).
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/29%20-%20Suspected%20Pneumonia%20Diagnostic%20and%20Disposition%20Flow.webp" alt="29 - Suspected Pneumonia Diagnostic and Disposition Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/29%20-%20Suspected%20Pneumonia%20Diagnostic%20and%20Disposition%20Flow.webp" alt="29 - Suspected Pneumonia Diagnostic and Disposition Flow">
 
 ## Airway, developmental, spirometry, and clinicopathologic diagnosis
 

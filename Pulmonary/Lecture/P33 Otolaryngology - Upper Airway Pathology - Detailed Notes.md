@@ -292,6 +292,6 @@ No explicit “not tested” or “do not memorize” instruction was identified
 - [[How epiglottitis and croup differ|Epiglottitis versus croup]]
 - [[How intrinsic and extrinsic tracheomalacia differ|Tracheomalacia]]
 - [[How host status and vascular invasion distinguish invasive fungal sinusitis from pulmonary fungal disease|Invasive fungal integration]]
-- [[Pulmonary/Study Material/All Diagrams/Diagram Index|Pulmonary Diagram Index]]
+- [[Pulmonary/Study Material/Study Guide/Diagram Index|Pulmonary Diagram Index]]
 - [[Budesonide]] · [[Dupilumab]] · [[Epinephrine]] · [[Oxymetazoline]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]

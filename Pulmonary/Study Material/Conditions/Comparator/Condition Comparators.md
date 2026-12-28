@@ -2,7 +2,7 @@
 title: Condition Comparators
 type: condition-comparator-hub
 system: Pulmonary
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

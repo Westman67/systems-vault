@@ -1,6 +1,6 @@
 ---
 title: From Fungal Morphology, Dimorphism, and Host Immunity to Antifungal Therapy
-type: integration-pathway
+type: integration
 system: Microbiology
 scope: MB20, MB21, MB22
 status: active

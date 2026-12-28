@@ -1,6 +1,6 @@
 ---
 title: Clinical
-type: completed-topic
+type: topic-review
 system: Pulmonary
 bucket: Clinical
 status: complete

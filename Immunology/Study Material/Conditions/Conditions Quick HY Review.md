@@ -3,7 +3,7 @@ title: Conditions Quick HY Review
 type: conditions-quick-review
 system: Immunology
 scope: IM1-IM24
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

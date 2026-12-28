@@ -549,7 +549,7 @@ HRCT pattern families are reticular, nodular, increased attenuation, and decreas
     - **Sarcoidosis (Case 2):** Bilateral hilar adenopathy + recent **erythema nodosum** requires excluding TB/lymphoma/berylliosis, ophthalmology screen (uveitis `10–25%`), and biopsy confirmation (non-necrotizing granulomas + `↑BAL CD4:CD8`, or clinical Löfgren syndrome); wait-and-watch if asymptomatic without organ danger
     - **Obesity / OSA / OHS (Case 3):** Chest-wall mass loading gives extrapulmonary restriction with **markedly depressed `ERV (36%)` and `FRC (61%)`** yet **preserved `DLCO (80%)`**; manage with PAP, avoiding alcohol/sedatives, lateral sleep positioning, weight loss, or hypoglossal nerve stimulation (`AHI 15–100`, `BMI <32` optimal, `<25%` central/mixed, no concentric palatal collapse)
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/12%20-%20Restrictive%20Lung%20Disease%20Localization%20Flow.webp" alt="12 - Restrictive Lung Disease Localization Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/12%20-%20Restrictive%20Lung%20Disease%20Localization%20Flow.webp" alt="12 - Restrictive Lung Disease Localization Flow">
 
 Sources: [P24](../../Lecture/P24%20Diseases%20of%20the%20Respiratory%20Tract%20-%20Part%202%20-%20Restrictive%20Disease%20%28Pathology%29%20-%20Detailed%20Notes.markdown) · [P25](../../Lecture/P25%20Radiology%20of%20Restrictive%20Lung%20Disease%20and%20Extras%20-%20Detailed%20Notes.markdown) · [P40](../../Lecture/P40%20Respiratory%20Medicine%20Clinical%20Case%20Studies%20-%20Restrictive%20Diseases%20%28Pathophysiology%29%20-%20Detailed%20Notes.markdown)
 
@@ -586,7 +586,7 @@ Drug depth: [Bosentan](../Drugs/Bosentan.markdown), [Sildenafil](../Drugs/Silden
 - Pre-capillary numbers alone do not establish Group 1
 - A CT negative for proximal clot does not replace V/Q for CTEPH screening
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/11%20-%20Pulmonary%20Embolism%20and%20Hypertension%20Diagnostic%20Flow.webp" alt="11 - Pulmonary Embolism and Hypertension Diagnostic Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/11%20-%20Pulmonary%20Embolism%20and%20Hypertension%20Diagnostic%20Flow.webp" alt="11 - Pulmonary Embolism and Hypertension Diagnostic Flow">
 
 Sources: [P25](../../Lecture/P25%20Radiology%20of%20Restrictive%20Lung%20Disease%20and%20Extras%20-%20Detailed%20Notes.markdown) · [P26](../../Lecture/P26%20Diseases%20of%20the%20Respiratory%20Tract%20-%20Part%203%20-%20Vascular%2C%20Cancer%2C%20Other%20Disease%20%28Pathology%29%20-%20Detailed%20Notes.markdown) · [P32](../../Lecture/P32%20Pulmonary%20Hypertension%20-%20A%20Clinical%20Reasoning%20Approach%20-%20Detailed%20Notes.markdown) · [P39](../../Lecture/P39%20Clinical%20Pathology%20%26%20Imaging%20-%20Interactive%20Workshop%20-%20Detailed%20Notes.markdown)
 
@@ -629,7 +629,7 @@ Use [setting and host factors](../Concepts/How%20acquisition%20setting%20and%20h
 - **HAP and VAP are new disease more than 48 hours after admission or intubation**
 - A lung abscess shows a CT cavity with or without air-fluid level and needs a longer course of about 2–4 weeks
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/13%20-%20Pulmonary%20Infection%20Radiology%20and%20Microbiology%20Flow.webp" alt="13 - Pulmonary Infection Radiology and Microbiology Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/13%20-%20Pulmonary%20Infection%20Radiology%20and%20Microbiology%20Flow.webp" alt="13 - Pulmonary Infection Radiology and Microbiology Flow">
 
 Organism-centered review: [Pulmonary Organism Review](../Organisms.markdown). Sources: [P27](../../Lecture/P27%20Radiology%20of%20Pulmonary%20Infections%20and%20Lung%20Cancer%20-%20Detailed%20Notes.markdown) · [P28](../../Lecture/P28%20Microbiology%20of%20Pneumonia%20-%20Bacterial%20Infections%20-%20Detailed%20Notes.markdown) · [P29](../../Lecture/P29%20Microbiology%20of%20Pneumonia%20-%20Viral%20Infections%20of%20the%20Respiratory%20Tract%20-%20Detailed%20Notes.markdown) · [P30](../../Lecture/P30%20Microbiology%20of%20Pneumonia%20-%20Fungal%20Infections%20-%20Detailed%20Notes.markdown) · [P31](../../Lecture/P31%20Review%20of%20Pneumonia%20-%20Pathology%20and%20Pharmacology%20-%20Detailed%20Notes.markdown)
 
@@ -658,7 +658,7 @@ Pulmonary-renal syndrome comparison: anti-GBM disease produces diffuse alveolar 
 - A cavitating central mass is squamous carcinoma until proven otherwise, but mimics abscess or cavitary tuberculosis
 - Carcinoid carries a good prognosis and mesothelioma a long latency
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/05%20-%20Lung%20Cancer%20Histology%20Classification%20Flow.webp" alt="05 - Lung Cancer Histology Classification Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/05%20-%20Lung%20Cancer%20Histology%20Classification%20Flow.webp" alt="05 - Lung Cancer Histology Classification Flow">
 
 Sources: [P26](../../Lecture/P26%20Diseases%20of%20the%20Respiratory%20Tract%20-%20Part%203%20-%20Vascular%2C%20Cancer%2C%20Other%20Disease%20%28Pathology%29%20-%20Detailed%20Notes.markdown) · [P27](../../Lecture/P27%20Radiology%20of%20Pulmonary%20Infections%20and%20Lung%20Cancer%20-%20Detailed%20Notes.markdown) · [P39](../../Lecture/P39%20Clinical%20Pathology%20%26%20Imaging%20-%20Interactive%20Workshop%20-%20Detailed%20Notes.markdown)
 
@@ -716,9 +716,9 @@ Localize stridor before naming disease: inspiratory suggests supraglottic/glotti
 - With pulmonary AVM think of hereditary hemorrhagic telangiectasia
 - Haller index is the transverse to AP diameter ratio, about 2.5 normal and above 3.2 severe
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/25%20-%20P33%20Stridor%20Localization%20and%20First%20Branch%20Flow.webp" alt="25 - P33 Stridor Localization and First Branch Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/25%20-%20P33%20Stridor%20Localization%20and%20First%20Branch%20Flow.webp" alt="25 - P33 Stridor Localization and First Branch Flow">
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/33%20-%20P36%20Congenital%20Diaphragmatic%20Hernia%20Physiology%20Flow.webp" alt="33 - P36 Congenital Diaphragmatic Hernia Physiology Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/33%20-%20P36%20Congenital%20Diaphragmatic%20Hernia%20Physiology%20Flow.webp" alt="33 - P36 Congenital Diaphragmatic Hernia Physiology Flow">
 
 Sources: [P33](../../Lecture/P33%20Otolaryngology%20-%20Upper%20Airway%20Pathology%20-%20Detailed%20Notes.markdown) · [P36](../../Lecture/P36%20Pulmonary%20Developmental%20Anomalies%20-%20Detailed%20Notes.markdown)
 
@@ -754,7 +754,7 @@ $\dot V_A=f(V_T-V_D)$ links effective ventilation to PaCO2. $P_{peak}=V_T(1/C_{r
 - In neuromuscular weakness such as ALS, imaging and ventilator mechanics can look normal, while obstruction and ILD add mechanical load
 - Standard BiPAP may fail without patient-initiated breaths, and poor mental status or airway protection may require intubation
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/15%20-%20Alveolar%20Ventilation%20Integrated%20Mechanics%20Flow.webp" alt="15 - Alveolar Ventilation Integrated Mechanics Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/15%20-%20Alveolar%20Ventilation%20Integrated%20Mechanics%20Flow.webp" alt="15 - Alveolar Ventilation Integrated Mechanics Flow">
 
 Sources: [P26](../../Lecture/P26%20Diseases%20of%20the%20Respiratory%20Tract%20-%20Part%203%20-%20Vascular%2C%20Cancer%2C%20Other%20Disease%20%28Pathology%29%20-%20Detailed%20Notes.markdown) · [P35](../../Lecture/P35%20Acute%20Respiratory%20Failure%20-%20Detailed%20Notes.markdown) · [P39](../../Lecture/P39%20Clinical%20Pathology%20%26%20Imaging%20-%20Interactive%20Workshop%20-%20Detailed%20Notes.markdown)
 
@@ -808,11 +808,11 @@ P39 supplies the final [image-to-mechanism routine](../Concepts/How%20pathology%
 | Bronchopneumonia | Patchy bronchiolocentric neutrophilic consolidation, identify by Gram stain and culture |
 | Squamous carcinoma | Heavy smoker, necrotic invasive upper-lobe mass, hypercalcemia |
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/34%20-%20P37%20Spirometry%20Quality%20and%20Pattern%20Interpretation%20Flow.webp" alt="34 - P37 Spirometry Quality and Pattern Interpretation Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/34%20-%20P37%20Spirometry%20Quality%20and%20Pattern%20Interpretation%20Flow.webp" alt="34 - P37 Spirometry Quality and Pattern Interpretation Flow">
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/35%20-%20P38%20Cystic%20Fibrosis%20Integrated%20Reasoning%20Flow.webp" alt="35 - P38 Cystic Fibrosis Integrated Reasoning Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/35%20-%20P38%20Cystic%20Fibrosis%20Integrated%20Reasoning%20Flow.webp" alt="35 - P38 Cystic Fibrosis Integrated Reasoning Flow">
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/36%20-%20P39%20Clinicopathologic%20Image%20Interpretation%20Flow.webp" alt="36 - P39 Clinicopathologic Image Interpretation Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/36%20-%20P39%20Clinicopathologic%20Image%20Interpretation%20Flow.webp" alt="36 - P39 Clinicopathologic Image Interpretation Flow">
 
 Sources: [P34](../../Lecture/P34%20Respiratory%20Medicine%20Clinical%20Case%20Studies%20-%20Obstructive%20Diseases%20%28Pathophysiology%29%20-%20Detailed%20Notes.markdown) · [P37](../../Lecture/P37%20Advanced%20Spirometry%20Review%20-%20Interactive%20Workshop%20-%20Detailed%20Notes.markdown) · [P38](../../Lecture/P38%20Mystery%20Illness%20Review%20Session%20-%20Interactive%20Workshop%20-%20Detailed%20Notes.markdown) · [P39](../../Lecture/P39%20Clinical%20Pathology%20%26%20Imaging%20-%20Interactive%20Workshop%20-%20Detailed%20Notes.markdown)
 

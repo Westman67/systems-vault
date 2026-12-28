@@ -1,6 +1,6 @@
 ---
 title: Clinical
-type: completed-topic
+type: topic-review
 tags:
   - cardiovascular
   - clinical-cardiology

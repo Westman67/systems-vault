@@ -10,7 +10,7 @@ cssclasses:
 
 # Thoracic Malignancies — Lung Cancer, Mesothelioma, and Mediastinal Masses
 
-[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/All Diagrams/Diagram Index|Diagram Index]]
+[[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Pulmonary/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Study Guide/Diagram Index|Diagram Index]]
 
 > [!info] How to use this note
 > - It compares benign vs. malignant pulmonary nodules, all major primary lung cancer subtypes (NSCLC ~85% vs. SCLC ~15%), carcinoid, mesothelioma vs. metastatic adenocarcinoma IHC/EM, nodal staging (`N1`–`N3`), and mediastinal/paraneoplastic clues

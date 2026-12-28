@@ -1,9 +1,9 @@
 ---
 title: Condition Comparators
-type: comparator-index
+type: condition-comparator-hub
 system: Microbiology
 scope: MB1-MB38
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

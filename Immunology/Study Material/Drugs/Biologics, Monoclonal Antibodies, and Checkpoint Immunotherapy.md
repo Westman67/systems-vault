@@ -1,6 +1,6 @@
 ---
 title: Biologics, Monoclonal Antibodies, and Checkpoint Immunotherapy
-type: drug-class-note
+type: drug-class
 system: Immunology
 scope: IM15, IM18, IM20, IM21, IM22, IM23
 status: active

@@ -1,6 +1,6 @@
 ---
 title: From Stool, Blood Smear, or Tissue Cyst to Protozoan and Helminth Diagnosis
-type: integration-pathway
+type: integration
 system: Microbiology
 scope: MB23, MB24, MB38
 status: active

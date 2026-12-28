@@ -3,10 +3,10 @@ title: Emphasized Exam Content
 aliases:
   - Emphasized Exam Content
   - "Pulmonary - Emphasized Exam Content"
-type: exam-guidance-index
+type: emphasized-exam-content
 system: Pulmonary
 guidance: emphasized
-status: active
+status: complete
 updated: 2026-09-28T11:40:44
 cssclasses:
   - study-guide

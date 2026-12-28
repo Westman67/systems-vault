@@ -1,6 +1,6 @@
 ---
 title: Concepts
-type: completed-concept
+type: concept-review
 system: Repro
 layer: Concepts
 status: complete

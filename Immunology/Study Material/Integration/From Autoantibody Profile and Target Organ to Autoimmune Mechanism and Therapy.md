@@ -1,6 +1,6 @@
 ---
 title: From Autoantibody Profile and Target Organ to Autoimmune Mechanism and Therapy
-type: integration-pathway
+type: integration
 system: Immunology
 scope: IM12, IM15, IM16, IM21, IM22
 status: active

@@ -1,14 +1,14 @@
 ---
-title: Concept Library
+title: Concepts
 type: concept-index
 system: Immunology
-status: active
+status: complete
 cssclasses: [study-guide]
 aliases:
   - "Immunology - Concept Library"
 ---
 
-# Concept Library
+# Concepts
 
 [[Immunology/Immunology Hub|System hub]] · [[Immunology/Study Material/Study Guide/Comprehensive Study Guide|Full study guide]]
 

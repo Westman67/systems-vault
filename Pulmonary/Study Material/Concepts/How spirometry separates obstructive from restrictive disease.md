@@ -40,7 +40,7 @@ flowchart TD
     J -- No --> L[Not true restriction: consider air trapping, effort, or another cause]
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Spirometry Obstructive versus Restrictive Flow.webp|Spirometry interpretation flow]]*
+*Rendered PNG: [[Pulmonary/Other/Media/Diagrams/Spirometry Obstructive versus Restrictive Flow.webp|Spirometry interpretation flow]]*
 
 ## Pattern framework
 

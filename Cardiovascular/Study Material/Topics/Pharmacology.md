@@ -1,6 +1,6 @@
 ---
 title: Pharmacology
-type: completed-topic
+type: topic-review
 tags:
   - cardiovascular
   - pharmacology

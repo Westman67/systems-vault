@@ -1,6 +1,6 @@
 ---
 title: From Syndrome Presentation (Meningitis, STI, Diarrhea, Congenital) to Pathogen Differential
-type: integration-pathway
+type: integration
 system: Microbiology
 scope: MB6, MB12, MB13, MB15, MB17, MB25, MB28, MB30, MB33, MB38
 status: active

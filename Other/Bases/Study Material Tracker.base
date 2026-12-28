@@ -23,12 +23,12 @@ views:
     filters:
       or:
         - 'type == "system-hub"'
+        - 'type == "lecture-index"'
         - 'type == "comprehensive-study-guide"'
         - 'type == "study-guide"'
         - 'type == "study-map"'
         - 'type == "lecture-summary-review"'
         - 'type == "emphasized-exam-content"'
-        - 'type == "exam-guidance-index"'
         - 'type == "quiz-study-map"'
         - 'type == "running-study-guide"'
     order:
@@ -56,7 +56,6 @@ views:
         - 'type == "drug-comparator"'
         - 'type == "hormone-comparator"'
         - 'type == "conditions-quick-review"'
-        - 'type == "conditions-quick-hy-review"'
         - 'type == "diagnostic-flowchart-collection"'
         - 'type == "flowchart-collection"'
         - 'file.name.contains("Comparator")'
@@ -79,8 +78,9 @@ views:
   - type: table
     name: Integration Pathways
     filters:
-      and:
+      or:
         - 'type == "integration"'
+        - 'type == "integration-review"'
     order:
       - system
       - file.name
@@ -97,12 +97,40 @@ views:
         direction: ASC
 
   - type: table
+    name: Organisms, Mnemonics, and Topics
+    filters:
+      or:
+        - 'type == "organism-index"'
+        - 'type == "mnemonic-reference"'
+        - 'type == "topic-review"'
+    order:
+      - system
+      - type
+      - file.name
+      - status
+      - file.mtime
+    groupBy:
+      property: system
+      direction: ASC
+    sort:
+      - property: system
+        direction: ASC
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC
+
+  - type: table
     name: Drugs and Concepts
     filters:
       or:
         - 'type == "drug"'
         - 'type == "drug-reference"'
+        - 'type == "drug-class"'
+        - 'type == "drug-review"'
         - 'type == "concept"'
+        - 'type == "concept-review"'
+        - 'type == "concept-index"'
     order:
       - system
       - type

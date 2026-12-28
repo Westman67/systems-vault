@@ -2,7 +2,7 @@
 title: Lectures in One Minute
 type: lecture-summary-review
 system: Renal
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

@@ -1,16 +1,16 @@
 ---
-title: H1-H26 Lecture Index
+title: Lecture Index
 type: lecture-index
 system: Heme-Onc
 scope: H1-H26
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:
   - "Heme-Onc - Lecture Index"
 ---
 
-# H1–H26 Lecture Index
+# Lecture Index
 
 [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Heme-Onc/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Heme-Onc/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
 

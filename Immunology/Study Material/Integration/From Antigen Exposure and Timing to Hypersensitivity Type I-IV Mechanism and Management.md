@@ -1,6 +1,6 @@
 ---
 title: From Antigen Exposure and Timing to Hypersensitivity Type I-IV Mechanism and Management
-type: integration-pathway
+type: integration
 system: Immunology
 scope: IM18, IM19, IM21, IM22
 status: active

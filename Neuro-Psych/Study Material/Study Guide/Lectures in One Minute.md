@@ -3,7 +3,7 @@ title: Lectures in One Minute
 type: lecture-summary-review
 system: Neuro-Psych
 scope: NP1.1-NP1.10, NP2.1-NP2.33
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

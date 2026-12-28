@@ -1,6 +1,6 @@
 ---
 title: Physiology
-type: completed-topic
+type: topic-review
 system: Renal
 bucket: Physiology
 status: complete

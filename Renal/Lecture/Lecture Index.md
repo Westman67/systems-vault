@@ -2,7 +2,7 @@
 title: Lecture Index
 type: lecture-index
 system: Renal
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

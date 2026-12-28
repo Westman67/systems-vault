@@ -1,6 +1,6 @@
 ---
 title: Pathology
-type: completed-topic
+type: topic-review
 system: Endo
 bucket: Pathology
 status: complete

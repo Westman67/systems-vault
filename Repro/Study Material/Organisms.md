@@ -2,7 +2,7 @@
 title: Organism Review
 type: organism-index
 system: Repro
-status: active
+status: complete
 organization: organism-centered
 source_evidence: Repro/Other/Production/organism-evidence.json
 cssclasses:

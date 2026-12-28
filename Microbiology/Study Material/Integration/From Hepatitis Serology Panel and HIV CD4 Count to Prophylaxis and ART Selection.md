@@ -1,6 +1,6 @@
 ---
 title: From Hepatitis Serology Panel and HIV CD4 Count to Prophylaxis and ART Selection
-type: integration-pathway
+type: integration
 system: Microbiology
 scope: MB35, MB36, MB37
 status: active

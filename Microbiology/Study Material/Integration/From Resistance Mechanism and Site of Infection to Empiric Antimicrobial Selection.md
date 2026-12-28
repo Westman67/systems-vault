@@ -1,6 +1,6 @@
 ---
 title: From Resistance Mechanism and Site of Infection to Empiric Antimicrobial Selection
-type: integration-pathway
+type: integration
 system: Microbiology
 scope: MB2, MB3, MB4, MB5, MB9, MB11, MB14, MB38
 status: active

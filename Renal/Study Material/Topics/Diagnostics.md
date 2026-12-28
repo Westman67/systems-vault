@@ -1,6 +1,6 @@
 ---
 title: Diagnostics
-type: completed-topic
+type: topic-review
 system: Renal
 bucket: Diagnostics
 status: complete

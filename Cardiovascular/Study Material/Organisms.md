@@ -2,7 +2,7 @@
 title: Organism Review
 type: organism-index
 system: Cardiovascular
-status: active
+status: complete
 organization: organism-centered
 scope: C1-C39
 source_evidence: Cardiovascular/Other/Production/organism-evidence.json

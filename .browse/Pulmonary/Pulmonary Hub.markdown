@@ -34,7 +34,7 @@
 > [!NOTE]
 > **📘 Reference & archive layers**
 >
-> - [Lecture Index](Lecture/Lecture%20Index.markdown) · [Topics Index](Other/Study%20Material/Topics/Pulmonary%20Topics%20Index.markdown) · [Concept Index](Study%20Material/Concepts/Concept%20Index.markdown) · [Drug Index](Study%20Material/Drugs/Drug%20Index.markdown) · [Diagram Index](Study%20Material/All%20Diagrams/Diagram%20Index.markdown)
+> - [Lecture Index](Lecture/Lecture%20Index.markdown) · [Topics Index](Other/Study%20Material/Topics/Pulmonary%20Topics%20Index.markdown) · [Concept Index](Study%20Material/Concepts/Concept%20Index.markdown) · [Drug Index](Study%20Material/Drugs/Drug%20Index.markdown) · [Diagram Index](Study%20Material/Study%20Guide/Diagram%20Index.markdown)
 > - [Running Study Guide](Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown) · [Pulmonary - Not Required](Other/Study%20Material/Topics/Pulmonary%20-%20Not%20Required.markdown)
 > - `Pulmonary/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
@@ -112,7 +112,7 @@ Source *P0 Pulm Syllabus pp. 12–13*
 | Role | Location | Status |
 |---|---|---|
 | **Processed lecture sources** | External Year 2 archive (`Pulm/`, read-only) | Holds `P1`–`P40` RLS, Lecture Slides, Notes, and transcripts (manifest paths tracked in `Pulmonary/Other/Production/`) |
-| **Pictures & diagrams** | External Year 2 archive (`Pulm/`, read-only) | Vault embeds stored as WebP in `Pulmonary/Other/Media/`, `Pulmonary/Study Material/All Diagrams/`, and `Pulmonary/Study Material/Diagrams/` |
+| **Pictures & diagrams** | External Year 2 archive (`Pulm/`, read-only) | Vault embeds stored as WebP in `Pulmonary/Other/Media/`, `Pulmonary/Other/Media/All Diagrams/`, and `Pulmonary/Other/Media/Diagrams/` |
 | **Production manifests & audits** | `Pulmonary/Other/Production/` | Machine-readable lecture manifests, photo provenance, and completed-layer coverage checks |
 
 ## Cross-system integration priorities

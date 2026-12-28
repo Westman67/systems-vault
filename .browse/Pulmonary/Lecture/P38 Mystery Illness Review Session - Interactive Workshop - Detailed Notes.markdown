@@ -211,6 +211,6 @@ Think beyond the lung: chronic sinusitis/nasal polyps; pancreatic insufficiency,
 No explicit “not tested,” “do not memorize,” or “background only” boundary was stated for P38.
 
 ## Related
-- [P38 integrated CF flow](../../../Pulmonary/Study%20Material/Diagrams/P38%20Cystic%20Fibrosis%20Integrated%20Reasoning%20Flow.webp)
+- [P38 integrated CF flow](../../../Pulmonary/Other/Media/Diagrams/P38%20Cystic%20Fibrosis%20Integrated%20Reasoning%20Flow.webp)
 - [Pulmonary organism synthesis](../Study%20Material/Organisms.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown)

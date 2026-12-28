@@ -3,7 +3,7 @@ title: Drug Comparator
 type: drug-comparator
 system: Microbiology
 scope: MB3, MB4, MB5, MB11, MB22, MB24, MB37
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

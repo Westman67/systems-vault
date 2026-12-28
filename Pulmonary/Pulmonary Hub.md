@@ -35,7 +35,7 @@ cssclasses:
   - [[Pulmonary/Study Material/Integration/How clinicopathologic cases connect mechanism imaging and confirmation|How clinicopathologic cases connect mechanism imaging and confirmation]]
 
 > [!note]- Reference & archive layers
-> - [[Pulmonary/Lecture/Lecture Index|Lecture Index]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index|Topics Index]] · [[Pulmonary/Study Material/Concepts/Concept Index|Concept Index]] · [[Pulmonary/Study Material/Drugs/Drug Index|Drug Index]] · [[Pulmonary/Study Material/All Diagrams/Diagram Index|Diagram Index]]
+> - [[Pulmonary/Lecture/Lecture Index|Lecture Index]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index|Topics Index]] · [[Pulmonary/Study Material/Concepts/Concept Index|Concept Index]] · [[Pulmonary/Study Material/Drugs/Drug Index|Drug Index]] · [[Pulmonary/Study Material/Study Guide/Diagram Index|Diagram Index]]
 > - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Running Study Guide]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Pulmonary - Not Required]]
 > - `Pulmonary/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
@@ -111,7 +111,7 @@ Source *P0 Pulm Syllabus pp. 12–13*
 | Role | Location | Status |
 |---|---|---|
 | **Processed lecture sources** | External Year 2 archive (`Pulm/`, read-only) | Holds `P1`–`P40` RLS, Lecture Slides, Notes, and transcripts (manifest paths tracked in `Pulmonary/Other/Production/`) |
-| **Pictures & diagrams** | External Year 2 archive (`Pulm/`, read-only) | Vault embeds stored as WebP in `Pulmonary/Other/Media/`, `Pulmonary/Study Material/All Diagrams/`, and `Pulmonary/Study Material/Diagrams/` |
+| **Pictures & diagrams** | External Year 2 archive (`Pulm/`, read-only) | Vault embeds stored as WebP in `Pulmonary/Other/Media/`, `Pulmonary/Other/Media/All Diagrams/`, and `Pulmonary/Other/Media/Diagrams/` |
 | **Production manifests & audits** | `Pulmonary/Other/Production/` | Machine-readable lecture manifests, photo provenance, and completed-layer coverage checks |
 
 ## Cross-system integration priorities

@@ -1,6 +1,6 @@
 ---
 title: Antimycobacterial and Antituberculosis Therapy
-type: drug-class-note
+type: drug-class
 system: Microbiology
 scope: MB10, MB11
 status: active

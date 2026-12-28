@@ -1,6 +1,6 @@
 ---
 title: Integration Review
-type: completed-integration
+type: integration-review
 system: Endo
 layer: Integration
 status: complete

@@ -3,7 +3,7 @@ title: Emphasized Exam Content
 type: emphasized-exam-content
 system: Neuro-Psych
 scope: NP1.1-NP1.10, NP2.1-NP2.33
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

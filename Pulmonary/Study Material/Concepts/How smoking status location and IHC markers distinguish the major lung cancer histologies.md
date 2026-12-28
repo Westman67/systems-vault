@@ -42,7 +42,7 @@ flowchart TD
     H -- No --> L[Reassess morphology and broaden the diagnostic panel]
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Lung Cancer Histology Classification Flow.webp|Lung-cancer histology classification flow]]*
+*Rendered PNG: [[Pulmonary/Other/Media/Diagrams/Lung Cancer Histology Classification Flow.webp|Lung-cancer histology classification flow]]*
 
 | Tumor | Smoking | Location | IHC marker | Pearl |
 |---|---|---|---|---|

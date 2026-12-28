@@ -1,14 +1,14 @@
 ---
-title: Concept Library
+title: Concepts
 type: concept-index
 system: Neuro-Psych
-status: active
+status: complete
 cssclasses: [study-guide]
 aliases:
   - "Neuro-Psych - Concept Library"
 ---
 
-# Concept Library
+# Concepts
 
 [[Neuro-Psych/Neuro-Psych Hub|System hub]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Full study guide]]
 

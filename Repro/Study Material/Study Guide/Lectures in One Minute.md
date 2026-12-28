@@ -2,7 +2,7 @@
 title: Lectures in One Minute
 type: lecture-summary-review
 system: Repro
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

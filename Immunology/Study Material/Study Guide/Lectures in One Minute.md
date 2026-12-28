@@ -3,7 +3,7 @@ title: Lectures in One Minute
 type: lecture-summary-review
 system: Immunology
 scope: IM1-IM24
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

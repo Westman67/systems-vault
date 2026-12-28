@@ -66,7 +66,7 @@ OSA is an anatomic collapsibility problem promoted by parapharyngeal fat, poster
 
 Organizing pneumonia preserves architecture and contains Masson bodies; HP is exposure-linked and bronchiolocentric; asbestosis is basal/subpleural fibrosis with asbestos bodies; silicosis is upper-lobe nodular fibrosis with TB risk; sarcoidosis produces well-formed non-necrotizing lymphangitic granulomas; UIP/IPF combines temporal/spatial heterogeneity, fibroblastic foci, and honeycombing. [Compare the ILDs on shared axes](../Concepts/How%20exposure%20and%20pathology%20separate%20major%20interstitial%20lung%20diseases.markdown).
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/12%20-%20Restrictive%20Lung%20Disease%20Localization%20Flow.webp" alt="12 - Restrictive Lung Disease Localization Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/12%20-%20Restrictive%20Lung%20Disease%20Localization%20Flow.webp" alt="12 - Restrictive Lung Disease Localization Flow">
 
 ## Vascular injury, diffuse alveolar damage, and pulmonary-renal disease
 
@@ -78,7 +78,7 @@ Bronchopneumonia is patchy, bronchiolocentric, and suppurative; lobar pneumonia 
 
 Lung tumors are classified by morphology plus IHC: [adenocarcinoma, squamous, small cell, carcinoid, and mesothelioma](../Concepts/How%20smoking%20status%20location%20and%20IHC%20markers%20distinguish%20the%20major%20lung%20cancer%20histologies.markdown). TTF-1 alone does not separate adenocarcinoma from small cell. [Imaging pattern must be reconciled with tempo and obstruction](../Concepts/How%20chest%20radiographic%20patterns%20separate%20pulmonary%20infection%20from%20malignancy.markdown).
 
-<img src="../../../../Pulmonary/Study%20Material/All%20Diagrams/05%20-%20Lung%20Cancer%20Histology%20Classification%20Flow.webp" alt="05 - Lung Cancer Histology Classification Flow">
+<img src="../../../../Pulmonary/Other/Media/All%20Diagrams/05%20-%20Lung%20Cancer%20Histology%20Classification%20Flow.webp" alt="05 - Lung Cancer Histology Classification Flow">
 
 ## Developmental, upper-airway, and CF pathology
 

@@ -1,9 +1,9 @@
 ---
 title: Condition Comparators
-type: comparator-index
+type: condition-comparator-hub
 system: Immunology
 scope: IM1-IM24
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

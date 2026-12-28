@@ -3,7 +3,7 @@ title: Drug Comparator
 type: drug-comparator
 system: Immunology
 scope: IM6, IM15, IM18, IM19, IM20, IM21, IM22, IM23
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:

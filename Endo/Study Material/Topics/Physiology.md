@@ -1,6 +1,6 @@
 ---
 title: Physiology
-type: completed-topic
+type: topic-review
 system: Endo
 bucket: Physiology
 status: complete

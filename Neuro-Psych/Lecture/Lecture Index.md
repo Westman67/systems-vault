@@ -1,16 +1,16 @@
 ---
-title: NP1.1-NP2.33 Lecture Index
+title: Lecture Index
 type: lecture-index
 system: Neuro-Psych
 scope: NP1.1-NP1.10, NP2.1-NP2.33
-status: active
+status: complete
 cssclasses:
   - study-guide
 aliases:
   - "Neuro-Psych - Lecture Index"
 ---
 
-# (`LBB` Exam 1 & Exam 2) Lecture Index
+# Lecture Index
 
 [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Neuro-Psych/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]]
 

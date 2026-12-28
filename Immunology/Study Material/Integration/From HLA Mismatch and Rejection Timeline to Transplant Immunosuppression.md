@@ -1,6 +1,6 @@
 ---
 title: From HLA Mismatch and Rejection Timeline to Transplant Immunosuppression
-type: integration-pathway
+type: integration
 system: Immunology
 scope: IM11, IM20, IM23, IM24
 status: active
