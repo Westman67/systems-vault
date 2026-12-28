@@ -159,6 +159,40 @@ Without functional helper T cells, B cells cannot undergo T-dependent class swit
 > - **Chédiak-Higashi clinical cues:** giant granules in granulocytes and platelets also cause primary hemostasis bleeding defects, peripheral neuropathy, pancytopenia, and risk of **hemophagocytic lymphohistiocytosis (HLH)**. *(FA CPR IM p.15)*
 > - **Terminal complement (C5-C9) prevention:** recurrent *Neisseria* infections (*N. meningitidis*, *N. gonorrhoeae*) warrant **meningococcal vaccination** alongside acute antibiotic treatment. *(FA CPR IM p.15-16)*
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p2).webp\|340]] | ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 2* | *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 3* |
+
+| ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p4).webp\|340]] | ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p4) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 4* | *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 4* |
+
+| ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p5).webp\|340]] | ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 5* | *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 6* |
+
+| ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p6) (2).webp\|340]] | ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 6* | *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 7* |
+
+| ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p7) (2).webp\|340]] | ![[Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 7* | *Lecture Slides, IM17 · ID&HD 21 - Failure of the Immune Response, p. 9* |
+
+| ![[Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p4).webp\|340]] | ![[Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p4) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 4* | *Lecture Slides, IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 4* |
+
+| ![[Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p7).webp\|340]] | ![[Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 7* | *Lecture Slides, IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 8* |
+
+| ![[Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p9).webp\|340]] | ![[Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 9* | *Lecture Slides, IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 12* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

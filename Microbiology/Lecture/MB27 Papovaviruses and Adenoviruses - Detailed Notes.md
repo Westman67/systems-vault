@@ -87,6 +87,30 @@ First isolated from human tonsillar adenoids (`1953`), adenoviruses encompass `>
   2. **Vectored vaccines**: Serotypes 4 & 7 and replication-defective 5, 26, and 35 carrying HIV, Ebola, and COVID-19 (AstraZeneca) antigens.
   3. **Oncolytic virotherapy**: **E1B-deleted adenoviruses** cannot block p53 in normal cells (abortive) and therefore selectively replicate in and lyse p53-deficient tumor cells.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p4).webp\|340]] | ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 4* | *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 7* |
+
+| ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p8).webp\|340]] | ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 8* | *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 10* |
+
+| ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p11).webp\|340]] | ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 11* | *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 14* |
+
+| ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p16).webp\|340]] | ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 16* | *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 18* |
+
+| ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p19).webp\|340]] | ![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 19* | *Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 20* |
+
+![[Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p43).webp|480]]
+*Lecture Slides, MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 43*
 
 ## Mnemonics
 

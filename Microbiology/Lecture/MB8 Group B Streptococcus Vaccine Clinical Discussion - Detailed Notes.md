@@ -89,6 +89,28 @@ Global **seroepidemiology** cohorts therefore identified a putative protective a
 
 - Regulatory & trial design rationale: Even after non-pregnant Phase 1/2 testing, Pfizer ran a dedicated Phase 2 study in pregnant women because pregnancy alters immune responses, maternal **fever** poses obstetric risk, and **placental transfer** (which varies with maternal infection or placental health) required direct verification via the **maternal–fetal ratio**. Using the **surrogate endpoint** for accelerated **licensure** allows subsequent **real-world evidence** and population-based confirmatory studies to prove clinical protection once deployed, rather than delaying availability for years to enroll `100,000–260,000` mothers and infants. (In the Minervax Phase 2 report, overall adverse events—any symptom reported during trial follow-up—were higher across all arms including placebo, while none of the rare infant deaths were vaccine-related.)
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p2).webp\|340]] | ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 2* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 3* |
+
+| ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p4).webp\|340]] | ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 4* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 5* |
+
+| ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p6).webp\|340]] | ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - EM (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 6* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 7* |
+
+| ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p8).webp\|340]] | ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - EM (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 8* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 9* |
+
+| ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p10).webp\|340]] | ![[Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 10* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 11* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

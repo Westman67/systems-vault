@@ -72,6 +72,40 @@ Protein synthesis inhibitors exploit prokaryotic 70S ribosomes (`30S` + `50S`) o
 - Folate selectivity: Sulfamethoxazole, sulfadiazine, dapsone, and trimethoprim spare host cells because bacteria must synthesize **folate** de novo, whereas humans absorb dietary folate from leafy vegetables and enriched wheat/bread.
 - CYP450 interaction summary: Among agents covered in `MB4`, **ciprofloxacin** and **macrolides** inhibit CYP450 (raising levels of co-administered drugs); **azoles** also inhibit CYP450, whereas **rifampin** (`MB11`) induces CYP450.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p2).webp\|340]] | ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 2* | *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 3* |
+
+| ![[Microbiology/Other/Media/MB4/Penicillin - Slide Figure (p7).webp\|340]] | ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB4 · Penicillin, p. 7* | *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 8* |
+
+| ![[Microbiology/Other/Media/MB4/These are now too - Slide Figure (p13).webp\|340]] | ![[Microbiology/Other/Media/MB4/Type I treatment = Epinephrine and Benadryl - Slide Figure (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB4 · These are now too, p. 13* | *Lecture Slides, MB4 · Type I treatment = Epinephrine and Benadryl, p. 14* |
+
+| ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p17).webp\|340]] | ![[Microbiology/Other/Media/MB4/For ESBL organisms - Slide Figure (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 17* | *Lecture Slides, MB4 · For ESBL organisms, p. 19* |
+
+| ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p21).webp\|340]] | ![[Microbiology/Other/Media/MB4/All beta-lactams are bactericidal - Slide Figure (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 21* | *Lecture Slides, MB4 · All beta-lactams are bactericidal, p. 26* |
+
+| ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p36).webp\|340]] | ![[Microbiology/Other/Media/MB4/Rickettsia - Slide Figure (p42).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 36* | *Lecture Slides, MB4 · Rickettsia, p. 42* |
+
+| ![[Microbiology/Other/Media/MB4/Intracellular pathogens - Slide Figure (p43).webp\|340]] | ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p53).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB4 · Intracellular pathogens, p. 43* | *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 53* |
+
+| ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p56).webp\|340]] | ![[Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p57).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 56* | *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 57* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

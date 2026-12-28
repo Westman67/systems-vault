@@ -173,6 +173,40 @@
 >
 > - **Hodgkin lymphoma subtype histology cues:** nodular sclerosis (most common, young women, good prognosis) shows fibrous bands dividing nodes into nodules with lacunar cells. Lymphocyte-predominant shows lymphohistiocytic "popcorn cells." Lymphocyte-depleted (least common, HIV/elderly, poor prognosis) shows plentiful Reed-Sternberg cells with scant lymphocytes. *(FA Cases HO p.60)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H14/Myelodysplastic%20Neoplasms%20%E2%80%93%20Cytopenias%20and%20Dysplasia%2C%20multiple%20-%20Histology%20%28p19%29.webp" width="340" alt="Myelodysplastic Neoplasms – Cytopenias and Dysplasia, multiple - Histology (p19)"> | <img src="../../../Heme-Onc/Other/Media/H14/Trizonal%20Lymphoid%20Follicle%20in%20Spleen%20-%20Histology%20%28p27%29.webp" width="340" alt="Trizonal Lymphoid Follicle in Spleen - Histology (p27)"> |
+|---|---|
+| *Lecture Slides, H14 · Myelodysplastic Neoplasms – Cytopenias and Dysplasia, multiple subtypes based on blast count,, p. 19* | *Lecture Slides, H14 · Trizonal Lymphoid Follicle in Spleen, p. 27* |
+
+| <img src="../../../Heme-Onc/Other/Media/H14/Chronic%20Lymphocytic%20Leukemia%20Small%20Lymphocytic%20Lymphoma%20%28CD5%2B%29%20-%20Histology%20%28p37%29.webp" width="340" alt="Chronic Lymphocytic Leukemia Small Lymphocytic Lymphoma (CD5+) - Histology (p37)"> | <img src="../../../Heme-Onc/Other/Media/H14/Follicular%20Lymphoma%20%E2%80%93%20CD10%2B%20BCL2%2B%20BCL6%2B%20-%20Histology%20%28p40%29.webp" width="340" alt="Follicular Lymphoma – CD10+ BCL2+ BCL6+ - Histology (p40)"> |
+|---|---|
+| *Lecture Slides, H14 · Chronic Lymphocytic Leukemia Small Lymphocytic Lymphoma (CD5+), p. 37* | *Lecture Slides, H14 · Follicular Lymphoma – CD10+ BCL2+ BCL6+, p. 40* |
+
+| <img src="../../../Heme-Onc/Other/Media/H14/Follicular%20Lymphoma%20%E2%80%93%20CD10%2B%20BCL2%2B%20BCL6%2B%20-%20Histology%20%28p40%29%20%282%29.webp" width="340" alt="Follicular Lymphoma – CD10+ BCL2+ BCL6+ - Histology (p40) (2)"> | <img src="../../../Heme-Onc/Other/Media/H14/Histologic%20Differences%20between%20Follicular%20Hyperplasia%20and%20-%20Histology%20%28p42%29.webp" width="340" alt="Histologic Differences between Follicular Hyperplasia and - Histology (p42)"> |
+|---|---|
+| *Lecture Slides, H14 · Follicular Lymphoma – CD10+ BCL2+ BCL6+, p. 40* | *Lecture Slides, H14 · Histologic Differences between Follicular Hyperplasia and Follicular Lymphoma, p. 42* |
+
+| <img src="../../../Heme-Onc/Other/Media/H14/Splenic%20Marginal%20Zone%20Lymphoma%20%28CD5%20-%20CD10%20-%20%29%20-%20Histology%20%28p45%29.webp" width="340" alt="Splenic Marginal Zone Lymphoma (CD5 - CD10 - ) - Histology (p45)"> | <img src="../../../Heme-Onc/Other/Media/H14/Splenic%20Marginal%20Zone%20Lymphoma%20%28CD5%20-%20CD10%20-%20%29%20-%20Histology%20%28p45%29%20%282%29.webp" width="340" alt="Splenic Marginal Zone Lymphoma (CD5 - CD10 - ) - Histology (p45) (2)"> |
+|---|---|
+| *Lecture Slides, H14 · Splenic Marginal Zone Lymphoma (CD5 - CD10 - ), p. 45* | *Lecture Slides, H14 · Splenic Marginal Zone Lymphoma (CD5 - CD10 - ), p. 45* |
+
+| <img src="../../../Heme-Onc/Other/Media/H14/Extranodal%20Lymphoma%20of%20MALT%20type%20%28mucosal%20-%20associated%20lymphoid%20-%20Histology%20%28p46%29.webp" width="340" alt="Extranodal Lymphoma of MALT type (mucosal - associated lymphoid - Histology (p46)"> | <img src="../../../Heme-Onc/Other/Media/H14/Extranodal%20Lymphoma%20of%20MALT%20type%20%28mucosal%20-%20associated%20lymphoid%20-%20Histology%20%28p46%29%20%282%29.webp" width="340" alt="Extranodal Lymphoma of MALT type (mucosal - associated lymphoid - Histology (p46) (2)"> |
+|---|---|
+| *Lecture Slides, H14 · Extranodal Lymphoma of MALT type (mucosal - associated lymphoid tissue) associated with H., p. 46* | *Lecture Slides, H14 · Extranodal Lymphoma of MALT type (mucosal - associated lymphoid tissue) associated with H., p. 46* |
+
+| <img src="../../../Heme-Onc/Other/Media/H14/MALT%20transforming%20to%20DLBCL%20-%20Histology%20%28p48%29.webp" width="340" alt="MALT transforming to DLBCL - Histology (p48)"> | <img src="../../../Heme-Onc/Other/Media/H14/Burkitt%20Lymphoma%20Leukemia%20-%20Histology%20%28p49%29.webp" width="340" alt="Burkitt Lymphoma Leukemia - Histology (p49)"> |
+|---|---|
+| *Lecture Slides, H14 · MALT transforming to DLBCL, p. 48* | *Lecture Slides, H14 · Burkitt Lymphoma Leukemia, p. 49* |
+
+| <img src="../../../Heme-Onc/Other/Media/H14/Burkitt%20Lymphoma%20Leukemia%20-%20Histology%20%28p49%29%20%282%29.webp" width="340" alt="Burkitt Lymphoma Leukemia - Histology (p49) (2)"> | <img src="../../../Heme-Onc/Other/Media/H14/Hodgkin%20Lymphoma%20-%20Histology%20%28p50%29.webp" width="340" alt="Hodgkin Lymphoma - Histology (p50)"> |
+|---|---|
+| *Lecture Slides, H14 · Burkitt Lymphoma Leukemia, p. 49* | *Lecture Slides, H14 · Hodgkin Lymphoma, p. 50* |
+
+| <img src="../../../Heme-Onc/Other/Media/H14/Classical%20Hodgkin%20Lymphoma%20%E2%80%93%20Reed%20Sternberg%20cells%20and%20variants%20-%20Histology%20%28p51%29.webp" width="340" alt="Classical Hodgkin Lymphoma – Reed Sternberg cells and variants - Histology (p51)"> | <img src="../../../Heme-Onc/Other/Media/H14/Plasma%20Cell%20Myeloma%20marrow%20-%20based%20clonal%20proliferation%20of%20plasma%20-%20Histology%20%28p52%29.webp" width="340" alt="Plasma Cell Myeloma marrow - based clonal proliferation of plasma - Histology (p52)"> |
+|---|---|
+| *Lecture Slides, H14 · Classical Hodgkin Lymphoma – Reed Sternberg cells and variants, p. 51* | *Lecture Slides, H14 · Plasma Cell Myeloma marrow - based clonal proliferation of plasma cells, p. 52* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).

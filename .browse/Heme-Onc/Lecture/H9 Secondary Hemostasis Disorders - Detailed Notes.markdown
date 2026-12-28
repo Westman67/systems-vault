@@ -92,6 +92,27 @@ TMAs generate platelet-rich hyaline microthrombi that shear RBCs into **schistoc
 
 - Other acquired disorders: HLH (severe coagulopathy + hypofibrinogenemia), **nephrotic syndrome** (urinary antithrombin III loss alongside albumin $\rightarrow$ thrombosis), and protein-losing enteropathy (GI loss of Proteins C/S and ATIII $\rightarrow$ thrombosis).
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H9/VON%20WILLEBRAND%20FACTOR%20%28VWF%29%20%E2%80%93%20CRUCIAL%20STEP%20-%20Diagram%20%28p4%29.webp" width="340" alt="VON WILLEBRAND FACTOR (VWF) – CRUCIAL STEP - Diagram (p4)"> | <img src="../../../Heme-Onc/Other/Media/H9/%219%20RS_Secondary_Hemostasis_Disorders_2026%20-%20Diagram%20%28p5%29.webp" width="340" alt="!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, H9 · VON WILLEBRAND FACTOR (VWF) – CRUCIAL STEP, p. 4* | *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 5* |
+
+| <img src="../../../Heme-Onc/Other/Media/H9/VON%20WILLEBRAND%20DISEASE%20CLASSIFICATION%20-%20Diagram%20%28p7%29.webp" width="340" alt="VON WILLEBRAND DISEASE CLASSIFICATION - Diagram (p7)"> | <img src="../../../Heme-Onc/Other/Media/H9/%219%20RS_Secondary_Hemostasis_Disorders_2026%20-%20EM%20%28p9%29.webp" width="340" alt="!9 RS_Secondary_Hemostasis_Disorders_2026 - EM (p9)"> |
+|---|---|
+| *Lecture Slides, H9 · VON WILLEBRAND DISEASE CLASSIFICATION, p. 7* | *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 9* |
+
+| <img src="../../../Heme-Onc/Other/Media/H9/Von%20Willebrand%20disease%20and%20HMB%20when%20and%20how%20to%20test%20%E2%80%93%20Botero%20-%20Diagram%20%28p12%29.webp" width="340" alt="Von Willebrand disease and HMB when and how to test – Botero - Diagram (p12)"> | <img src="../../../Heme-Onc/Other/Media/H9/CLOTTING%20FACTOR%20DERANGEMENTS%20-%20Gross%20%28p17%29.webp" width="340" alt="CLOTTING FACTOR DERANGEMENTS - Gross (p17)"> |
+|---|---|
+| *Lecture Slides, H9 · Von Willebrand disease and HMB: when and how to test – Botero Blood Ed, p. 12* | *Lecture Slides, H9 · CLOTTING FACTOR DERANGEMENTS, p. 17* |
+
+| <img src="../../../Heme-Onc/Other/Media/H9/VITAMIN%20K%20DEFICIENCY%20-%20Gross%20%28p28%29.webp" width="340" alt="VITAMIN K DEFICIENCY - Gross (p28)"> | <img src="../../../Heme-Onc/Other/Media/H9/%219%20RS_Secondary_Hemostasis_Disorders_2026%20-%20Diagram%20%28p39%29.webp" width="340" alt="!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p39)"> |
+|---|---|
+| *Lecture Slides, H9 · VITAMIN K DEFICIENCY, p. 28* | *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 39* |
+
+| <img src="../../../Heme-Onc/Other/Media/H9/%219%20RS_Secondary_Hemostasis_Disorders_2026%20-%20EM%20%28p44%29.webp" width="340" alt="!9 RS_Secondary_Hemostasis_Disorders_2026 - EM (p44)"> | <img src="../../../Heme-Onc/Other/Media/H9/%219%20RS_Secondary_Hemostasis_Disorders_2026%20-%20Diagram%20%28p45%29.webp" width="340" alt="!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p45)"> |
+|---|---|
+| *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 44* | *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 45* |
 
 ## Mnemonics
 

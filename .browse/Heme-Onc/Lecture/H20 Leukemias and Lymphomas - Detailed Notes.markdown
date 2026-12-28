@@ -132,6 +132,39 @@
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H20/20%20Leukemia26%20-%20Diagram%20%28p13%29.webp" width="340" alt="20 Leukemia26 - Diagram (p13)"> | <img src="../../../Heme-Onc/Other/Media/H20/Skin%20and%20Mucosal%20Involvement%20-%20Diagram%20%28p15%29.webp" width="340" alt="Skin and Mucosal Involvement - Diagram (p15)"> |
+|---|---|
+| *Lecture Slides, H20 · 20 Leukemia26, p. 13* | *Lecture Slides, H20 · Skin and Mucosal Involvement, p. 15* |
+
+| <img src="../../../Heme-Onc/Other/Media/H20/Skin%20and%20Mucosal%20Involvement%20-%20Diagram%20%28p15%29%20%282%29.webp" width="340" alt="Skin and Mucosal Involvement - Diagram (p15) (2)"> | <img src="../../../Heme-Onc/Other/Media/H20/Auer%20rods%20in%20Acute%20Promyelocytic%20Leukemia%20-%20Diagram%20%28p21%29.webp" width="340" alt="Auer rods in Acute Promyelocytic Leukemia - Diagram (p21)"> |
+|---|---|
+| *Lecture Slides, H20 · Skin and Mucosal Involvement, p. 15* | *Lecture Slides, H20 · Auer rods in Acute Promyelocytic Leukemia, p. 21* |
+
+| <img src="../../../Heme-Onc/Other/Media/H20/Auer%20rods%20in%20Acute%20Promyelocytic%20Leukemia%20-%20Diagram%20%28p21%29%20%282%29.webp" width="340" alt="Auer rods in Acute Promyelocytic Leukemia - Diagram (p21) (2)"> | <img src="../../../Heme-Onc/Other/Media/H20/CML%20-%20Diagram%20%28p35%29.webp" width="340" alt="CML - Diagram (p35)"> |
+|---|---|
+| *Lecture Slides, H20 · Auer rods in Acute Promyelocytic Leukemia, p. 21* | *Lecture Slides, H20 · CML, p. 35* |
+
+| <img src="../../../Heme-Onc/Other/Media/H20/Targeted%20therapy%20for%20CML%20-%20Diagram%20%28p38%29.webp" width="340" alt="Targeted therapy for CML - Diagram (p38)"> | <img src="../../../Heme-Onc/Other/Media/H20/Chronic%20Lymphocytic%20Leukemia%20%28CLL%29%20-%20Histology%20%28p41%29.webp" width="340" alt="Chronic Lymphocytic Leukemia (CLL) - Histology (p41)"> |
+|---|---|
+| *Lecture Slides, H20 · Targeted therapy for CML, p. 38* | *Lecture Slides, H20 · Chronic Lymphocytic Leukemia (CLL), p. 41* |
+
+| <img src="../../../Heme-Onc/Other/Media/H20/BTK%20Inhibitors%20-%20Diagram%20%28p47%29.webp" width="340" alt="BTK Inhibitors - Diagram (p47)"> | <img src="../../../Heme-Onc/Other/Media/H20/Hairy%20Cell%20Leukemia%20-%20Diagram%20%28p49%29.webp" width="340" alt="Hairy Cell Leukemia - Diagram (p49)"> |
+|---|---|
+| *Lecture Slides, H20 · BTK Inhibitors, p. 47* | *Lecture Slides, H20 · Hairy Cell Leukemia, p. 49* |
+
+| <img src="../../../Heme-Onc/Other/Media/H20/Clinical%20Features%20of%20Hairy%20Cell%20Leukemia%20-%20Histology%20%28p50%29.webp" width="340" alt="Clinical Features of Hairy Cell Leukemia - Histology (p50)"> | <img src="../../../Heme-Onc/Other/Media/H20/Hodgkin%20-%20Diagram%20%28p5%29.webp" width="340" alt="Hodgkin - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, H20 · Clinical Features of Hairy Cell Leukemia, p. 50* | *Lecture Slides, H20 · Hodgkin, p. 5* |
+
+| <img src="../../../Heme-Onc/Other/Media/H20/Pathology%20-%20Histology%20%28p7%29.webp" width="340" alt="Pathology - Histology (p7)"> | <img src="../../../Heme-Onc/Other/Media/H20/Follicular%20-%20Diagram%20%28p18%29.webp" width="340" alt="Follicular - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, H20 · Pathology, p. 7* | *Lecture Slides, H20 · Follicular, p. 18* |
+
+| <img src="../../../Heme-Onc/Other/Media/H20/Burkitt%20-%20Diagram%20%28p22%29.webp" width="340" alt="Burkitt - Diagram (p22)"> | <img src="../../../Heme-Onc/Other/Media/H20/Pathology%20Starry%20Sky%20-%20Histology%20%28p25%29.webp" width="340" alt="Pathology Starry Sky - Histology (p25)"> |
+|---|---|
+| *Lecture Slides, H20 · Burkitt, p. 22* | *Lecture Slides, H20 · Pathology Starry Sky, p. 25* |
 
 ## Mnemonics
 

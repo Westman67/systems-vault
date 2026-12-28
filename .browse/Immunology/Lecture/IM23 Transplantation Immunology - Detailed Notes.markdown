@@ -103,6 +103,40 @@ Unlike solid organs, BMT requires sharing **at least one HLA Class I and one HLA
 >
 > - **Rejection biopsy histology cues:** hyperacute rejection shows **fibrinoid necrosis of small vessels** with thromboses. Acute rejection can emerge as early as 1 week (or recur whenever immunosuppression lapses) with T-cell and macrophage infiltration. Chronic rejection shows **fibrosis of graft blood vessels** (intimal proliferation/narrowing) leading to a small, scarred organ. *(FA Cases Immuno p.33-34)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20Slide%20Figure%20%28p4%29.webp" width="340" alt="ID&HD 35 - Transplantation - Slide Figure (p4)"> | <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20Slide%20Figure%20%28p5%29.webp" width="340" alt="ID&HD 35 - Transplantation - Slide Figure (p5)"> |
+|---|---|
+| *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 4* | *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 5* |
+
+| <img src="../../../Immunology/Other/Media/IM23/You%27re%20plain%20fucked%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="You're plain fucked - Slide Figure (p7)"> | <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="ID&HD 35 - Transplantation - Slide Figure (p8)"> |
+|---|---|
+| *Lecture Slides, IM23 · You're plain fucked, p. 7* | *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20Slide%20Figure%20%28p10%29.webp" width="340" alt="ID&HD 35 - Transplantation - Slide Figure (p10)"> | <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20Slide%20Figure%20%28p12%29.webp" width="340" alt="ID&HD 35 - Transplantation - Slide Figure (p12)"> |
+|---|---|
+| *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 10* | *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 12* |
+
+| <img src="../../../Immunology/Other/Media/IM23/Massive%20response%20-%20Slide%20Figure%20%28p14%29.webp" width="340" alt="Massive response - Slide Figure (p14)"> | <img src="../../../Immunology/Other/Media/IM23/Over%20years%2C%20blood%20vessel%20because%20more%20occluded%20-%20Slide%20Figure%20%28p16%29.webp" width="340" alt="Over years, blood vessel because more occluded - Slide Figure (p16)"> |
+|---|---|
+| *Lecture Slides, IM23 · Massive response, p. 14* | *Lecture Slides, IM23 · Over years, blood vessel because more occluded, p. 16* |
+
+| <img src="../../../Immunology/Other/Media/IM23/Prostaglandins%20-%20Slide%20Figure%20%28p18%29.webp" width="340" alt="Prostaglandins - Slide Figure (p18)"> | <img src="../../../Immunology/Other/Media/IM23/Death%20-%20Slide%20Figure%20%28p19%29.webp" width="340" alt="Death - Slide Figure (p19)"> |
+|---|---|
+| *Lecture Slides, IM23 · Prostaglandins, p. 18* | *Lecture Slides, IM23 · "Death", p. 19* |
+
+| <img src="../../../Immunology/Other/Media/IM23/IP3%20-%20Slide%20Figure%20%28p20%29.webp" width="340" alt="IP3 - Slide Figure (p20)"> | <img src="../../../Immunology/Other/Media/IM23/Just%20works%20against%20T%20cells%20not%20B%20cells%20-%20Slide%20Figure%20%28p21%29.webp" width="340" alt="Just works against T cells not B cells - Slide Figure (p21)"> |
+|---|---|
+| *Lecture Slides, IM23 · IP3, p. 20* | *Lecture Slides, IM23 · Just works against T cells not B cells, p. 21* |
+
+| <img src="../../../Immunology/Other/Media/IM23/Prevents%20co-stimulatory%20signal%20-%20Slide%20Figure%20%28p22%29.webp" width="340" alt="Prevents co-stimulatory signal - Slide Figure (p22)"> | <img src="../../../Immunology/Other/Media/IM23/Don%E2%80%99t%20have%20to%20know%20-%20Slide%20Figure%20%28p24%29.webp" width="340" alt="Don’t have to know - Slide Figure (p24)"> |
+|---|---|
+| *Lecture Slides, IM23 · Prevents co-stimulatory signal, p. 22* | *Lecture Slides, IM23 · Don’t have to know, p. 24* |
+
+| <img src="../../../Immunology/Other/Media/IM23/Recipient%20tissue%20is%20being%20recognized%20as%20foreign%20by%20donor%20immune%20-%20Slide%20Figure%20%28p25%29.webp" width="340" alt="Recipient tissue is being recognized as foreign by donor immune - Slide Figure (p25)"> | <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20Slide%20Figure%20%28p26%29.webp" width="340" alt="ID&HD 35 - Transplantation - Slide Figure (p26)"> |
+|---|---|
+| *Lecture Slides, IM23 · Recipient tissue is being recognized as "foreign" by donor immune syst, p. 25* | *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 26* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

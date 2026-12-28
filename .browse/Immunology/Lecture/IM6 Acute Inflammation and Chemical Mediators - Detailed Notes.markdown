@@ -111,6 +111,28 @@ By Starling equilibrium, normal vessels balance hydrostatic and oncotic pressure
 11. Earliest vascular change in acute inflammation: **Arteriolar vasodilation** (preceding increased permeability).
 12. **Anti-inflammatory mediator:** **Lipoxin** (unlike pro-inflammatory TNF, bradykinin, LTB4, PGE2).
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM6/Retraction%20of%20endothelial%20cells%20-%20Slide%20Figure%20%28p5%29.webp" width="340" alt="Retraction of endothelial cells - Slide Figure (p5)"> | <img src="../../../Immunology/Other/Media/IM6/Neutrophils%20can%20stay%20longer%20with%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="Neutrophils can stay longer with - Slide Figure (p7)"> |
+|---|---|
+| *Lecture Slides, IM6 · Retraction of endothelial cells, p. 5* | *Lecture Slides, IM6 · Neutrophils can stay longer with, p. 7* |
+
+| <img src="../../../Immunology/Other/Media/IM6/Neutrophil%20suicide%20to%20spiderman%20web%20shit%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="Neutrophil suicide to spiderman web shit - Slide Figure (p8)"> | <img src="../../../Immunology/Other/Media/IM6/TNF%2C%20IL-1%2C%20IL-6%20often%20-%20Slide%20Figure%20%28p11%29.webp" width="340" alt="TNF, IL-1, IL-6 often - Slide Figure (p11)"> |
+|---|---|
+| *Lecture Slides, IM6 · Neutrophil suicide to spiderman web shit, p. 8* | *Lecture Slides, IM6 · TNF, IL-1, IL-6 often, p. 11* |
+
+| <img src="../../../Immunology/Other/Media/IM6/ID%26HD%207%20-%20Inflammation%20%26%20Repair%201%20-%20Slide%20Figure%20%28p12%29.webp" width="340" alt="ID&HD 7 - Inflammation & Repair 1 - Slide Figure (p12)"> | <img src="../../../Immunology/Other/Media/IM6/Ignore%20for%20now%20-%20Slide%20Figure%20%28p13%29.webp" width="340" alt="Ignore for now - Slide Figure (p13)"> |
+|---|---|
+| *Lecture Slides, IM6 · ID&HD 7 - Inflammation & Repair 1, p. 12* | *Lecture Slides, IM6 · Ignore for now, p. 13* |
+
+| <img src="../../../Immunology/Other/Media/IM6/Can%20be%20trauma%20based%20as%20well%20-%20Slide%20Figure%20%28p14%29.webp" width="340" alt="Can be trauma based as well - Slide Figure (p14)"> | <img src="../../../Immunology/Other/Media/IM6/Fibrin%20is%20very%20eosinophilic%20-%20Slide%20Figure%20%28p15%29.webp" width="340" alt="Fibrin is very eosinophilic - Slide Figure (p15)"> |
+|---|---|
+| *Lecture Slides, IM6 · Can be trauma based as well, p. 14* | *Lecture Slides, IM6 · Fibrin is very eosinophilic, p. 15* |
+
+| <img src="../../../Immunology/Other/Media/IM6/Gap%20-%20Slide%20Figure%20%28p16%29.webp" width="340" alt="Gap - Slide Figure (p16)"> | <img src="../../../Immunology/Other/Media/IM6/ID%26HD%207%20-%20Inflammation%20%26%20Repair%201%20-%20Slide%20Figure%20%28p17%29.webp" width="340" alt="ID&HD 7 - Inflammation & Repair 1 - Slide Figure (p17)"> |
+|---|---|
+| *Lecture Slides, IM6 · Gap, p. 16* | *Lecture Slides, IM6 · ID&HD 7 - Inflammation & Repair 1, p. 17* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

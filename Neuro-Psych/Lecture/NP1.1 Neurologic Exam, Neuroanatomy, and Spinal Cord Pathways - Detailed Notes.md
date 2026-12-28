@@ -201,6 +201,39 @@ Because active muscle tension and length vary independently during isometric con
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP1.1/LBB1 Neuro Exam - Histology (p3).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.1/Eyes - Gross (p30).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.1 · LBB1 Neuro Exam, p. 3* | *Lecture Slides, NP1.1 · Eyes, p. 30* |
+
+| ![[Neuro-Psych/Other/Media/NP1.1/Bulk and Appearance - Histology (p36).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.1/Tone - Histology (p39).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.1 · Bulk and Appearance, p. 36* | *Lecture Slides, NP1.1 · Tone, p. 39* |
+
+| ![[Neuro-Psych/Other/Media/NP1.1/Joint position sense - Diagram (p48).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.1/Cerebellar Dysfunction - Histology (p53).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.1 · Joint position sense, p. 48* | *Lecture Slides, NP1.1 · Cerebellar Dysfunction, p. 53* |
+
+| ![[Neuro-Psych/Other/Media/NP1.1/Finger – Nose - Finger - EM (p55).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.1/LBB1 Neuro Exam - Histology (p68).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.1 · Finger – Nose - Finger, p. 55* | *Lecture Slides, NP1.1 · LBB1 Neuro Exam, p. 68* |
+
+| ![[Neuro-Psych/Other/Media/NP1.1/LBB1 Neuro Exam - Gross (p69).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.1/Periosteum (along the bony aspect of the skull) - Diagram (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.1 · LBB1 Neuro Exam, p. 69* | *Lecture Slides, NP1.1 · Periosteum (along the bony aspect of the skull), p. 11* |
+
+| ![[Neuro-Psych/Other/Media/NP1.1/The Ventricular System - Diagram (p14).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.1/The woman - EM (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.1 · The Ventricular System, p. 14* | *Lecture Slides, NP1.1 · The woman, p. 19* |
+
+| ![[Neuro-Psych/Other/Media/NP1.1/The Cerebrum - Diagram (p22).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.1/The woman - Histology (p38).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.1 · The Cerebrum, p. 22* | *Lecture Slides, NP1.1 · The woman, p. 38* |
+
+| ![[Neuro-Psych/Other/Media/NP1.1/Cerebral - EM (p73).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.1/The man - EM (p78).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.1 · Cerebral, p. 73* | *Lecture Slides, NP1.1 · The man, p. 78* |
 
 ## Mnemonics
 

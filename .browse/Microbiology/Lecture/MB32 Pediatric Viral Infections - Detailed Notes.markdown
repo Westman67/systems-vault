@@ -81,6 +81,39 @@ Types 1–3 cause severe pediatric airway illness (types 1 & 2 peak in autumn, t
 
 - Prefusion (`Pre-F`) vaccine design: Because RSV `F` protein dramatically alters conformation upon fusion, modern vaccines (Abrysvo, Arexvy, mResvia) and monoclonal antibodies (nirsevimab / Beyfortus) target the **prefusion (`Pre-F`)** shape to induce potent neutralizing antibodies.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p9)"> | <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p10)"> |
+|---|---|
+| *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 9* | *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 10* |
+
+| <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p19%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p19)"> | <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p21%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p21)"> |
+|---|---|
+| *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 19* | *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 21* |
+
+| <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p23%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p23)"> | <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p28%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p28)"> |
+|---|---|
+| *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 23* | *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 28* |
+
+| <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p29%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p29)"> | <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p31%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p31)"> |
+|---|---|
+| *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 29* | *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 31* |
+
+| <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p37%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p37)"> | <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p47%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p47)"> |
+|---|---|
+| *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 37* | *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 47* |
+
+| <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p50%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p50)"> | <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p52%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p52)"> |
+|---|---|
+| *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 50* | *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 52* |
+
+| <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p53%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p53)"> | <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p56%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p56)"> |
+|---|---|
+| *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 53* | *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 56* |
+
+| <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p57%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p57)"> | <img src="../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p64%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p64)"> |
+|---|---|
+| *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 57* | *Lecture Slides, MB32 · ID&HD 87 - Pediatric Viral Infections, p. 64* |
 
 ## Mnemonics
 

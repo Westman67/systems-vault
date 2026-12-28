@@ -89,6 +89,28 @@ Caloric irrigation tests horizontal VOR integrity at the bedside or in comatose 
 >
 > - **Dix-Hallpike positioning cue:** turn the seated patient's head 45 degrees to one side, lower them supine with the head extended ~20 degrees past the edge of the bed, and watch for brief (<1 min) positional vertigo with nystagmus toward the affected side, then treat with the Epley maneuver. *(FA CPR Neuro p.161, p.163)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p4%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20EM%20%28p7%29.webp" width="340" alt="LBB17 Vestibular System - EM (p7)"> |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 4* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 7* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p8%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p8)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p9%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 8* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 9* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p10)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p14%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 10* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 14* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p29%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p29)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p31%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p31)"> |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 29* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 31* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p34%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p34)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p36%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p36)"> |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 34* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 36* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

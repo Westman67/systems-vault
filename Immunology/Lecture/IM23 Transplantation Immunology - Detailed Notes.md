@@ -105,6 +105,40 @@ Unlike solid organs, BMT requires sharing **at least one HLA Class I and one HLA
 >
 > - **Rejection biopsy histology cues:** hyperacute rejection shows **fibrinoid necrosis of small vessels** with thromboses. Acute rejection can emerge as early as 1 week (or recur whenever immunosuppression lapses) with T-cell and macrophage infiltration. Chronic rejection shows **fibrosis of graft blood vessels** (intimal proliferation/narrowing) leading to a small, scarred organ. *(FA Cases Immuno p.33-34)*
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p4).webp\|340]] | ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 4* | *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 5* |
+
+| ![[Immunology/Other/Media/IM23/You're plain fucked - Slide Figure (p7).webp\|340]] | ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM23 · You're plain fucked, p. 7* | *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 8* |
+
+| ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p10).webp\|340]] | ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 10* | *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 12* |
+
+| ![[Immunology/Other/Media/IM23/Massive response - Slide Figure (p14).webp\|340]] | ![[Immunology/Other/Media/IM23/Over years, blood vessel because more occluded - Slide Figure (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM23 · Massive response, p. 14* | *Lecture Slides, IM23 · Over years, blood vessel because more occluded, p. 16* |
+
+| ![[Immunology/Other/Media/IM23/Prostaglandins - Slide Figure (p18).webp\|340]] | ![[Immunology/Other/Media/IM23/Death - Slide Figure (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM23 · Prostaglandins, p. 18* | *Lecture Slides, IM23 · "Death", p. 19* |
+
+| ![[Immunology/Other/Media/IM23/IP3 - Slide Figure (p20).webp\|340]] | ![[Immunology/Other/Media/IM23/Just works against T cells not B cells - Slide Figure (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM23 · IP3, p. 20* | *Lecture Slides, IM23 · Just works against T cells not B cells, p. 21* |
+
+| ![[Immunology/Other/Media/IM23/Prevents co-stimulatory signal - Slide Figure (p22).webp\|340]] | ![[Immunology/Other/Media/IM23/Don’t have to know - Slide Figure (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM23 · Prevents co-stimulatory signal, p. 22* | *Lecture Slides, IM23 · Don’t have to know, p. 24* |
+
+| ![[Immunology/Other/Media/IM23/Recipient tissue is being recognized as foreign by donor immune - Slide Figure (p25).webp\|340]] | ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM23 · Recipient tissue is being recognized as "foreign" by donor immune syst, p. 25* | *Lecture Slides, IM23 · ID&HD 35 - Transplantation, p. 26* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

@@ -89,6 +89,38 @@ Classify every genital sore by **number, pain, purulence, edge quality, and lymp
   - Pregnancy rule: Hospitalize and desensitize to penicillin if allergic—doxycycline is contraindicated and penicillin is mandatory to prevent congenital syphilis.
 - Long-term STI risk reduction: Offer **HIV PrEP**, condoms/barrier education, and preventive vaccines: **Hepatitis B** (birth series), **HPV**, **meningococcal** (recommended for sexually active individuals, especially MSM), and **mpox**.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p10).webp\|340]] | ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 10* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 13* |
+
+| ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p14).webp\|340]] | ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 14* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 17* |
+
+| ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p21).webp\|340]] | ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 21* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 22* |
+
+| ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p23).webp\|340]] | ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 23* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 24* |
+
+| ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p25).webp\|340]] | ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 25* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 26* |
+
+| ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p33).webp\|340]] | ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p36).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 33* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 36* |
+
+| ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p37).webp\|340]] | ![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p38).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 37* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 38* |
+
+![[Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p40).webp|480]]
+*Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 40*
 
 ## Mnemonics
 

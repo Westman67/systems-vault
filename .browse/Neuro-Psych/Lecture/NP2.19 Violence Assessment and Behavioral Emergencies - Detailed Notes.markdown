@@ -91,6 +91,27 @@ Assess chief complaint, mental status, allergies/meds/substances, acuity (non-ur
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB19 Violence - Diagram (p3)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20Diagram%20%28p3%29%20%282%29.webp" width="340" alt="LBB19 Violence - Diagram (p3) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.19 · LBB19 Violence, p. 3* | *Lecture Slides, NP2.19 · LBB19 Violence, p. 3* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20Diagram%20%28p9%29.webp" width="340" alt="LBB19 Violence - Diagram (p9)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20Diagram%20%28p9%29%20%282%29.webp" width="340" alt="LBB19 Violence - Diagram (p9) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.19 · LBB19 Violence, p. 9* | *Lecture Slides, NP2.19 · LBB19 Violence, p. 9* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB19 Violence - Diagram (p10)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20Diagram%20%28p10%29%20%282%29.webp" width="340" alt="LBB19 Violence - Diagram (p10) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.19 · LBB19 Violence, p. 10* | *Lecture Slides, NP2.19 · LBB19 Violence, p. 10* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20Diagram%20%28p11%29.webp" width="340" alt="LBB19 Violence - Diagram (p11)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20Diagram%20%28p11%29%20%282%29.webp" width="340" alt="LBB19 Violence - Diagram (p11) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.19 · LBB19 Violence, p. 11* | *Lecture Slides, NP2.19 · LBB19 Violence, p. 11* |
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20EM%20%28p14%29.webp" width="480" alt="LBB19 Violence - EM (p14)">
+*Lecture Slides, NP2.19 · LBB19 Violence, p. 14*
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

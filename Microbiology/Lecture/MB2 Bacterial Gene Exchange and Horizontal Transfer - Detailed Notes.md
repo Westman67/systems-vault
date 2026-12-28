@@ -111,6 +111,23 @@ Called **jumping genes**, transposable elements relocate within DNA using **tran
 | DHPS (**folP**, folate pathway) | **Sulfonamides** |
 | Cell-wall precursor / transporter genes | **Fosfomycin** |
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p2).webp\|340]] | ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - EM (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 2* | *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 3* |
+
+| ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p3).webp\|340]] | ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - EM (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 3* | *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 5* |
+
+| ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p5).webp\|340]] | ![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 5* | *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 6* |
+
+![[Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p10).webp|480]]
+*Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 10*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

@@ -135,6 +135,24 @@ Rising allergy prevalence in developed nations reflects two complementary evolut
 > - **PPD induration clinical cutoffs (read at 48-72 h):** **>=5 mm** (HIV/AIDS, transplant/immunosuppressed, close TB contact), **>=10 mm** (healthcare workers, endemic-region immigrants, IVDU), and **>=15 mm** (general population with no risk factors). IGRA is unaffected by prior BCG vaccination and requires no return visit. *(FA CPR IM p.29, p.31)*
 > - **Type I anaphylactic transfusion pattern:** pruritus, generalized urticaria, wheezing, and hypotension within ~15 minutes of transfusion onset with normal CBC/UA (classic in selective IgA deficiency) requires stopping the transfusion immediately and administering **epinephrine**. *(FA CPR IM p.33)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p2%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p2)"> | <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p2%29%20%282%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p2) (2)"> |
+|---|---|
+| *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 2* | *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 2* |
+
+| <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p7)"> | <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p8)"> |
+|---|---|
+| *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 7* | *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p9)"> | <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p10)"> |
+|---|---|
+| *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 9* | *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 10* |
+
+| <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p11%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p11)"> | <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 11* | *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 12* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).

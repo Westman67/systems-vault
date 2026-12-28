@@ -89,6 +89,40 @@
 | **HEVs (cuboidal endothelium)** | **Yes** (in paracortex) | **No** (unnecessary due to open circulation) |
 | **Circulation type** | Closed | **Open** (+ closed) via **discontinuous barrel-stave sinusoids** |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM4/Spleen%20-%20Slide%20Figure%20%28p3%29.webp" width="340" alt="Spleen - Slide Figure (p3)"> | <img src="../../../Immunology/Other/Media/IM4/Bone%20marrow%20-%20Slide%20Figure%20%28p4%29.webp" width="340" alt="Bone marrow - Slide Figure (p4)"> |
+|---|---|
+| *Lecture Slides, IM4 · Spleen, p. 3* | *Lecture Slides, IM4 · Bone marrow, p. 4* |
+
+| <img src="../../../Immunology/Other/Media/IM4/E%20%3D%20Exit%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="E = Exit - Slide Figure (p8)"> | <img src="../../../Immunology/Other/Media/IM4/Cortical%20and%20medullary%20sinuses%20-%20Slide%20Figure%20%28p10%29.webp" width="340" alt="Cortical and medullary sinuses - Slide Figure (p10)"> |
+|---|---|
+| *Lecture Slides, IM4 · E = Exit, p. 8* | *Lecture Slides, IM4 · Cortical and medullary sinuses, p. 10* |
+
+| <img src="../../../Immunology/Other/Media/IM4/rich%20region%20-%20Slide%20Figure%20%28p11%29.webp" width="340" alt="rich region - Slide Figure (p11)"> | <img src="../../../Immunology/Other/Media/IM4/ID%26HD%205%20-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Lymph%20Node%20and%20Spleen%20-%20Slide%20Figure%20%28p12%29.webp" width="340" alt="ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p12)"> |
+|---|---|
+| *Lecture Slides, IM4 · rich region, p. 11* | *Lecture Slides, IM4 · ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen, p. 12* |
+
+| <img src="../../../Immunology/Other/Media/IM4/Immunohistochemistry%20-%20Slide%20Figure%20%28p13%29.webp" width="340" alt="Immunohistochemistry - Slide Figure (p13)"> | <img src="../../../Immunology/Other/Media/IM4/ID%26HD%205%20-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Lymph%20Node%20and%20Spleen%20-%20Slide%20Figure%20%28p16%29.webp" width="340" alt="ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p16)"> |
+|---|---|
+| *Lecture Slides, IM4 · Immunohistochemistry, p. 13* | *Lecture Slides, IM4 · ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen, p. 16* |
+
+| <img src="../../../Immunology/Other/Media/IM4/Name%20linked%20to%20where%20problem%20occurs%20-%20Slide%20Figure%20%28p17%29.webp" width="340" alt="Name linked to where problem occurs - Slide Figure (p17)"> | <img src="../../../Immunology/Other/Media/IM4/ID%26HD%205%20-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Lymph%20Node%20and%20Spleen%20-%20Slide%20Figure%20%28p18%29.webp" width="340" alt="ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p18)"> |
+|---|---|
+| *Lecture Slides, IM4 · Name linked to where problem occurs, p. 17* | *Lecture Slides, IM4 · ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen, p. 18* |
+
+| <img src="../../../Immunology/Other/Media/IM4/Lymph%20is%20initially%20-%20Slide%20Figure%20%28p19%29.webp" width="340" alt="Lymph is initially - Slide Figure (p19)"> | <img src="../../../Immunology/Other/Media/IM4/Red%20pulp%20%3D%20high%20RBCs%20-%20Slide%20Figure%20%28p20%29.webp" width="340" alt="Red pulp = high RBCs - Slide Figure (p20)"> |
+|---|---|
+| *Lecture Slides, IM4 · Lymph is initially, p. 19* | *Lecture Slides, IM4 · Red pulp = high RBCs, p. 20* |
+
+| <img src="../../../Immunology/Other/Media/IM4/Trabecula%20is%20dense%20irregular%20-%20Slide%20Figure%20%28p21%29.webp" width="340" alt="Trabecula is dense irregular - Slide Figure (p21)"> | <img src="../../../Immunology/Other/Media/IM4/RBCs%20-%20Slide%20Figure%20%28p22%29.webp" width="340" alt="RBCs - Slide Figure (p22)"> |
+|---|---|
+| *Lecture Slides, IM4 · Trabecula is dense irregular, p. 21* | *Lecture Slides, IM4 · RBCs, p. 22* |
+
+| <img src="../../../Immunology/Other/Media/IM4/T-cells%20-%20Slide%20Figure%20%28p23%29.webp" width="340" alt="T-cells - Slide Figure (p23)"> | <img src="../../../Immunology/Other/Media/IM4/Artery%20just%20ends%20and%20blood%20spurts%20-%20Slide%20Figure%20%28p24%29.webp" width="340" alt="Artery just ends and blood spurts - Slide Figure (p24)"> |
+|---|---|
+| *Lecture Slides, IM4 · T-cells, p. 23* | *Lecture Slides, IM4 · Artery just ends and blood spurts, p. 24* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

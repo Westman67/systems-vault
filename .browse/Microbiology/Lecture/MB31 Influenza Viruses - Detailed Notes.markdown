@@ -96,6 +96,39 @@ Annual vaccination is recommended for **everyone `≥6 months`** (`40–60%` eff
 
 - H5N1 Highly Pathogenic Avian Influenza: Endemic in migratory waterfowl; causes `75–100%` poultry mortality (entire flocks culled; 10% US laying hens affected) and **~48% human mortality** (`954` cases / `464` deaths, 2003–2024). Recent US **dairy cattle** spillover sheds virus in **raw unpasteurized milk** and nasal secretions (`67` US human cases, `1` death in LA), with zero human-to-human transmission to date. Avoid sick birds and raw milk; cook poultry/eggs to 165°F.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p7)"> | <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p8)"> |
+|---|---|
+| *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 7* | *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 8* |
+
+| <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p10)"> | <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p10%29%20%282%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p10) (2)"> |
+|---|---|
+| *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 10* | *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 10* |
+
+| <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p11%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p11)"> | <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p11%29%20%282%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p11) (2)"> |
+|---|---|
+| *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 11* | *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 11* |
+
+| <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p12)"> | <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p14%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 12* | *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 14* |
+
+| <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p16%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p16)"> | <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p16%29%20%282%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p16) (2)"> |
+|---|---|
+| *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 16* | *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 16* |
+
+| <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p18%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p18)"> | <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p19%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p19)"> |
+|---|---|
+| *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 18* | *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 19* |
+
+| <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p20%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p20)"> | <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p25%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p25)"> |
+|---|---|
+| *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 20* | *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 25* |
+
+| <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20EM%20%28p29%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - EM (p29)"> | <img src="../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20Diagram%20%28p29%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - Diagram (p29)"> |
+|---|---|
+| *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 29* | *Lecture Slides, MB31 · ID&HD 86 - Influenza Viruses, p. 29* |
 
 ## Mnemonics
 

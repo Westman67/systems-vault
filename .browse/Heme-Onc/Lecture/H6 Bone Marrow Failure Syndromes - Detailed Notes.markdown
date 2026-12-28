@@ -83,6 +83,38 @@ First described by **Paul Ehrlich (1885)** in benzene-exposed workers, aplastic 
 > 3. 25-year-old with 4 months of pancytopenia, macrocytosis, low retics, and negative PNH + negative inherited BMF workup -> **Autoimmune acquired aplastic anemia**.
 > 4. Absent **CD55 and CD59** on flow cytometry reflects a ***PIGA*** mutation (PNH).
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H6/Direct%20Marrow%20Damage%20-%20Gross%20%28p6%29.webp" width="340" alt="Direct Marrow Damage - Gross (p6)"> | <img src="../../../Heme-Onc/Other/Media/H6/Genetic%20Predisposition%20-%20Diagram%20%28p7%29.webp" width="340" alt="Genetic Predisposition - Diagram (p7)"> |
+|---|---|
+| *Lecture Slides, H6 · Direct Marrow Damage, p. 6* | *Lecture Slides, H6 · Genetic Predisposition, p. 7* |
+
+| <img src="../../../Heme-Onc/Other/Media/H6/Genetic%20Predisposition%20-%20Diagram%20%28p7%29%20%282%29.webp" width="340" alt="Genetic Predisposition - Diagram (p7) (2)"> | <img src="../../../Heme-Onc/Other/Media/H6/Diamond-Blackfan%20anemia%20-%20Diagram%20%28p14%29.webp" width="340" alt="Diamond-Blackfan anemia - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, H6 · Genetic Predisposition, p. 7* | *Lecture Slides, H6 · Diamond-Blackfan anemia, p. 14* |
+
+| <img src="../../../Heme-Onc/Other/Media/H6/Dyskeratosis%20Congenita%20-%20Histology%20%28p17%29.webp" width="340" alt="Dyskeratosis Congenita - Histology (p17)"> | <img src="../../../Heme-Onc/Other/Media/H6/Genetic%20Predisposition%20-%20Diagram%20%28p18%29.webp" width="340" alt="Genetic Predisposition - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, H6 · Dyskeratosis Congenita, p. 17* | *Lecture Slides, H6 · Genetic Predisposition, p. 18* |
+
+| <img src="../../../Heme-Onc/Other/Media/H6/Pathophysiology%20of%20acquired%20AA%20-%20Gross%20%28p21%29.webp" width="340" alt="Pathophysiology of acquired AA - Gross (p21)"> | <img src="../../../Heme-Onc/Other/Media/H6/Pathophysiology%20of%20acquired%20AA%20-%20Diagram%20%28p21%29.webp" width="340" alt="Pathophysiology of acquired AA - Diagram (p21)"> |
+|---|---|
+| *Lecture Slides, H6 · Pathophysiology of acquired AA, p. 21* | *Lecture Slides, H6 · Pathophysiology of acquired AA, p. 21* |
+
+| <img src="../../../Heme-Onc/Other/Media/H6/Epidemiology%20-%20EM%20%28p22%29.webp" width="340" alt="Epidemiology - EM (p22)"> | <img src="../../../Heme-Onc/Other/Media/H6/Case%20Presentation%20-%20Diagram%20%28p24%29.webp" width="340" alt="Case Presentation - Diagram (p24)"> |
+|---|---|
+| *Lecture Slides, H6 · Epidemiology, p. 22* | *Lecture Slides, H6 · Case Presentation, p. 24* |
+
+| <img src="../../../Heme-Onc/Other/Media/H6/Bone%20Marrow%20%28BM%29%20-%20Diagram%20%28p30%29.webp" width="340" alt="Bone Marrow (BM) - Diagram (p30)"> | <img src="../../../Heme-Onc/Other/Media/H6/Role%20out%20congenital%20BMF%20syndrome%20-%20Diagram%20%28p32%29.webp" width="340" alt="Role out congenital BMF syndrome - Diagram (p32)"> |
+|---|---|
+| *Lecture Slides, H6 · Bone Marrow (BM), p. 30* | *Lecture Slides, H6 · Role out congenital BMF syndrome, p. 32* |
+
+| <img src="../../../Heme-Onc/Other/Media/H6/Eltrombopag%20-%20Diagram%20%28p37%29.webp" width="340" alt="Eltrombopag - Diagram (p37)"> | <img src="../../../Heme-Onc/Other/Media/H6/%216%20BMF_hematology_module%20-%20EM%20%28p43%29.webp" width="340" alt="!6 BMF_hematology_module - EM (p43)"> |
+|---|---|
+| *Lecture Slides, H6 · Eltrombopag, p. 37* | *Lecture Slides, H6 · !6 BMF_hematology_module, p. 43* |
+
+<img src="../../../Heme-Onc/Other/Media/H6/%216%20BMF_hematology_module%20-%20Diagram%20%28p45%29.webp" width="480" alt="!6 BMF_hematology_module - Diagram (p45)">
+*Lecture Slides, H6 · !6 BMF_hematology_module, p. 45*
 
 ## Mnemonics
 

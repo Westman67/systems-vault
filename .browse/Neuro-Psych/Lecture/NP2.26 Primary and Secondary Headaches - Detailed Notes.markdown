@@ -89,6 +89,27 @@ Overusing acute OTC analgesics (acetaminophen, ibuprofen, naproxen) **>15 days/m
 
 *Rapid board-style comparison across tension headache, migraine, cluster headache, IIH, and trigeminal neuralgia.*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20Diagram%20%28p2%29.webp" width="340" alt="LBB26 Headache 2 - Diagram (p2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB26 Headache 2 - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 2* | *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20Diagram%20%28p13%29.webp" width="340" alt="LBB26 Headache 2 - Diagram (p13)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB26 Headache 2 - Diagram (p21)"> |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 13* | *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 21* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20Diagram%20%28p23%29.webp" width="340" alt="LBB26 Headache 2 - Diagram (p23)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.26/Triptans%20are%20a%20class%20of%20seven%20serotonin%205-HT%20receptor%20agonists%20-%20Diagram%20%28p28%29.webp" width="340" alt="Triptans are a class of seven serotonin 5-HT receptor agonists - Diagram (p28)"> |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 23* | *Lecture Slides, NP2.26 · Triptans are a class of seven serotonin 5-HT receptor agonists used fo, p. 28* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20Diagram%20%28p35%29.webp" width="340" alt="LBB26 Headache 2 - Diagram (p35)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20Diagram%20%28p43%29.webp" width="340" alt="LBB26 Headache 2 - Diagram (p43)"> |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 35* | *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 43* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20EM%20%28p48%29.webp" width="340" alt="LBB26 Headache 2 - EM (p48)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.26/LBB26%20Headache%202%20-%20Diagram%20%28p48%29.webp" width="340" alt="LBB26 Headache 2 - Diagram (p48)"> |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 48* | *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 48* |
 
 ## Mnemonics
 

@@ -807,3 +807,55 @@ Myeloablative conditioning both prevents host rejection and vacates marrow niche
 - **Infectious & Hematologic Overlap:** [[Microbiology/Microbiology Hub|Microbiology Hub]] (complement-MAC *Neisseria*, intracellular *Listeria*/TB Th1 granulomas, conjugate Hib/pneumococcal vaccines, Lyme/Rubella/HIV serology & viral MHC evasion) · [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] (germinal-center lymphomas, myeloma κ:λ, Coombs hemolytic anemias, HIT, HSCT/TA-GVHD, CAR-T & radiation oncology)
 - **Organ-System Autoimmunity, Allergy & Transplant:** [[Pulmonary/Pulmonary Hub|Pulmonary Hub]] (asthma/AERD, Farmer's lung, Goodpasture, sarcoidosis) · [[Renal/Renal Hub|Renal Hub]] (lupus nephritis, Goodpasture, transplant rejection & CNI nephrotoxicity) · [[Endo/Endo Hub|Endo Hub]] (Graves disease, Hashimoto, T1D, APECED/IPEX) · [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] (myasthenia gravis, anti-NMDAR encephalitis, GBS, multiple sclerosis) · [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] (acute rheumatic fever, fibrinous pericarditis, transplant vasculopathy) · [[Repro/Repro Hub|Repro Hub]] (placental HLA-G/FcRn tolerance, Rh HDN/RhoGAM, pregnancy vaccine rules)
 - **Immunology Study Layers:** [[Immunology/Immunology Hub|Immunology Hub]] · [[Immunology/Lecture/Lecture Index|Lecture Index]] · [[Immunology/Study Material/Study Guide/Emphasized Exam Content|Emphasized Exam Content]] · [[Immunology/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Immunology/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Immunology/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]] · [[Immunology/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Immunology/Study Material/Drugs/Drug Index|Drug Index]]
+
+## High-Yield Lecture Visual Atlas
+
+Representative lecture slide micrographs, imaging, clinical photos, and mechanism figures reused directly from `Immunology/Other/Media/`.
+
+| ![[Immunology/Other/Media/IM1/ID&HD Other 1 All Relevant Factors - Diagram (p8).webp\|340]] | ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p12).webp\|340]] |
+|---|---|
+| *IM1 · ID&HD Other 1 All Relevant Factors, p. 8* | *IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 12* |
+
+| ![[Immunology/Other/Media/IM11/Only cell in body that can't be affected by - Slide Figure (p6).webp\|340]] | ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p8).webp\|340]] |
+|---|---|
+| *IM11 · Only cell in body that can't be affected by, p. 6* | *IM12 · ID&HD 15 - T Cell Development, p. 8* |
+
+| ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p10).webp\|340]] | ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p6).webp\|340]] |
+|---|---|
+| *IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 10* | *IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 6* |
+
+| ![[Immunology/Other/Media/IM15/Inhibitors prevent T cell activation, need to inhibit - Slide Figure (p12).webp\|340]] | ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p8).webp\|340]] |
+|---|---|
+| *IM15 · Inhibitors prevent T cell activation, need to inhibit, p. 12* | *IM16 · ID&HD 20 - Mucosal Immunity, p. 8* |
+
+| ![[Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p7).webp\|340]] | ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p7).webp\|340]] |
+|---|---|
+| *IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 7* | *IM18 · ID&HD 22 - Hypersensitivity, p. 7* |
+
+| ![[Immunology/Other/Media/IM19/SLE (Systemic Lupus - Diagram (p11) (2).webp\|340]] | ![[Immunology/Other/Media/IM2/Don’t memorize chart - Slide Figure (p22).webp\|340]] |
+|---|---|
+| *IM19 · SLE (Systemic Lupus, p. 11* | *IM2 · Don’t memorize chart, p. 22* |
+
+| ![[Immunology/Other/Media/IM20/Not actually a vaccine - Slide Figure (p15).webp\|340]] | ![[Immunology/Other/Media/IM21/In the basement memrbane - Slide Figure (p7).webp\|340]] |
+|---|---|
+| *IM20 · Not actually a vaccine, p. 15* | *IM21 · In the basement memrbane, p. 7* |
+
+| ![[Immunology/Other/Media/IM22/IL-8 can attract neutrophils as well - Slide Figure (p8).webp\|340]] | ![[Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p8).webp\|340]] |
+|---|---|
+| *IM22 · IL-8 can attract neutrophils as well, p. 8* | *IM23 · ID&HD 35 - Transplantation, p. 8* |
+
+| ![[Immunology/Other/Media/IM24/Exercise 4 Serodiagnosis of Lyme disease - Histology (p35).webp\|340]] | ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p13).webp\|340]] |
+|---|---|
+| *IM24 · Exercise 4 Serodiagnosis of Lyme disease, p. 35* | *IM3 · ID&HD 4 - Complement, p. 13* |
+
+| ![[Immunology/Other/Media/IM4/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p16).webp\|340]] | ![[Immunology/Other/Media/IM5/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p5).webp\|340]] |
+|---|---|
+| *IM4 · ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen, p. 16* | *IM5 · ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue, p. 5* |
+
+| ![[Immunology/Other/Media/IM6/Retraction of endothelial cells - Slide Figure (p5).webp\|340]] | ![[Immunology/Other/Media/IM7/ID&HD 8 - Inflammation & Repair 2 Chronic Doc - Histology (p3) (2).webp\|340]] |
+|---|---|
+| *IM6 · Retraction of endothelial cells, p. 5* | *IM7 · ID&HD 8 - Inflammation & Repair 2 Chronic Doc, p. 3* |
+
+| ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p15).webp\|340]] | ![[Immunology/Other/Media/IM9/E FFECTS OF N ON -I ONIZING R ADIATION - Diagram (p4).webp\|340]] |
+|---|---|
+| *IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 15* | *IM9 · E FFECTS OF N ON -I ONIZING R ADIATION, p. 4* |

@@ -85,6 +85,40 @@ Lab 4 pairs qualitative Kirby–Bauer disk diffusion (`≤24 h` rapid growers on
 | Indole & Motility | Tryptophan → blue/green (`2 min`); **tetrazolium stab** (diffuse red vs. stab line) | Indole+: *E. coli* (*P. mirabilis* indole−); Non-motile: *Shigella, Klebsiella* (*Pseudomonas* grows poorly deep in stab due to O₂ need) |
 | Martin–Lewis | Modified **chocolate agar** + colistin + vancomycin | Selective recovery of pathogenic *Neisseria* |
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB13/Helicobacter - Histology (p3).webp\|340]] | ![[Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - Histology (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB13 · Helicobacter, p. 3* | *Lecture Slides, MB13 · ID&HD 60 - Gram Negative Rods II Case Based CB, p. 15* |
+
+| ![[Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - Gross (p15).webp\|340]] | ![[Microbiology/Other/Media/MB13/Campylobacter fetus - Gross (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB13 · ID&HD 60 - Gram Negative Rods II Case Based CB, p. 15* | *Lecture Slides, MB13 · Campylobacter fetus, p. 16* |
+
+| ![[Microbiology/Other/Media/MB13/Vibrios - Histology (p19).webp\|340]] | ![[Microbiology/Other/Media/MB13/Vibrio cholerae - Gross (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB13 · Vibrios, p. 19* | *Lecture Slides, MB13 · Vibrio cholerae, p. 21* |
+
+| ![[Microbiology/Other/Media/MB13/Vibrio cholerae - Gross (p22).webp\|340]] | ![[Microbiology/Other/Media/MB13/Vibrio parahaemolyticus - Histology (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB13 · Vibrio cholerae, p. 22* | *Lecture Slides, MB13 · Vibrio parahaemolyticus, p. 24* |
+
+| ![[Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - Histology (p31).webp\|340]] | ![[Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - Gross (p31).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB13 · ID&HD 60 - Gram Negative Rods II Case Based CB, p. 31* | *Lecture Slides, MB13 · ID&HD 60 - Gram Negative Rods II Case Based CB, p. 31* |
+
+| ![[Microbiology/Other/Media/MB13/Helicobacter pylori - Gross (p9).webp\|340]] | ![[Microbiology/Other/Media/MB13/Helicobacter pylori - Histology (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB13 · Helicobacter pylori, p. 9* | *Lecture Slides, MB13 · Helicobacter pylori, p. 9* |
+
+| ![[Microbiology/Other/Media/MB13/Salmonella - Gross (p19).webp\|340]] | ![[Microbiology/Other/Media/MB13/Salmonella - Gross (p19) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB13 · Salmonella, p. 19* | *Lecture Slides, MB13 · Salmonella, p. 19* |
+
+| ![[Microbiology/Other/Media/MB13/Type III secretion systems A common virulence mechanism of - Histology (p22).webp\|340]] | ![[Microbiology/Other/Media/MB13/Type III secretion systems A common virulence mechanism of - EM (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB13 · Type III secretion systems A common virulence mechanism of Gram-negative bacteria, p. 22* | *Lecture Slides, MB13 · Type III secretion systems A common virulence mechanism of Gram-negative bacteria, p. 22* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

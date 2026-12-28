@@ -128,6 +128,27 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p4).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 4* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 8* |
+
+| ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p9).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 9* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 10* |
+
+| ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p11).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 11* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 14* |
+
+| ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p15).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 15* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 16* |
+
+| ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p16) (2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 16* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 17* |
 
 ## Mnemonics
 

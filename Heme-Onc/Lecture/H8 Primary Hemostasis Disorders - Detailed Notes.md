@@ -115,6 +115,28 @@ cssclasses:
 > - **Platelet vs coagulation lab split:** qualitative defects (Glanzmann thrombasthenia, Bernard-Soulier syndrome) and quantitative thrombocytopenia prolong bleeding time with normal PT and PTT, whereas coagulation factor deficiencies prolong PT and/or PTT with normal bleeding time. *(FA Cases HO p.92)*
 > - **vWD management cue:** desmopressin (DDAVP) stimulates release of vWF from endothelial stores in mild disease, while severe disease uses factor VIII concentrates containing high vWF antigen (avoiding cryoprecipitate due to viral inactivation limits). *(FA Cases HO p.113)*
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H8/Coagulation cascade - Diagram (p3).webp\|340]] | ![[Heme-Onc/Other/Media/H8/Coagulation cascade - Diagram (p3) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H8 · Coagulation cascade, p. 3* | *Lecture Slides, H8 · Coagulation cascade, p. 3* |
+
+| ![[Heme-Onc/Other/Media/H8/INTRINSIC EXTRINSIC - Diagram (p9).webp\|340]] | ![[Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, H8 · INTRINSIC EXTRINSIC, p. 9* | *Lecture Slides, H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 19* |
+
+| ![[Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p23).webp\|340]] | ![[Heme-Onc/Other/Media/H8/IMMUNE THROMBOCYTOPENIA (ITP) - Diagram (p33).webp\|340]] |
+|---|---|
+| *Lecture Slides, H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 23* | *Lecture Slides, H8 · IMMUNE THROMBOCYTOPENIA (ITP), p. 33* |
+
+| ![[Heme-Onc/Other/Media/H8/WISKOTT-ALDRICH SYNDROME (WAS) - Diagram (p41).webp\|340]] | ![[Heme-Onc/Other/Media/H8/INHERITED PLATELET DISORDERS HIGHLIGHTS - Diagram (p50).webp\|340]] |
+|---|---|
+| *Lecture Slides, H8 · WISKOTT-ALDRICH SYNDROME (WAS), p. 41* | *Lecture Slides, H8 · INHERITED PLATELET DISORDERS HIGHLIGHTS, p. 50* |
+
+| ![[Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - EM (p52).webp\|340]] | ![[Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p55).webp\|340]] |
+|---|---|
+| *Lecture Slides, H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 52* | *Lecture Slides, H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 55* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]

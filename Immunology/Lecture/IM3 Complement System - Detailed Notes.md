@@ -78,6 +78,27 @@ Complement requires tight positive (Factor B, Factor D, Properdin on the alterna
 
 - Clinical Case — Terminal MAC Defect (C8 Deficiency): A **19-year-old male** presents to the ER with severe headache, confusion, stiff neck, fever, hypotension, tachycardia, and a **rash**, with a prior episode of **meningitis** in high school. Workup reveals **C8 deficiency** — a **Late-stage** complement defect preventing **MAC (C5b-9)** assembly and predisposing to recurrent ***Neisseria meningitidis*** bacteremia/meningitis.
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p3).webp\|340]] | ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 3* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 4* |
+
+| ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p6).webp\|340]] | ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p6) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 6* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 6* |
+
+| ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p7).webp\|340]] | ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p7) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 7* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 7* |
+
+| ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p8).webp\|340]] | ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 8* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 9* |
+
+| ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p11).webp\|340]] | ![[Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 11* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 13* |
 
 ## Mnemonics
 

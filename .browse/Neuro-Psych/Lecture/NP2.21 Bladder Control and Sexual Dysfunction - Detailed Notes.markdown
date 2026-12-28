@@ -63,6 +63,20 @@ Because patients rarely volunteer sexual complaints despite major quality-of-lif
 | O / T / E *(Occlusive, Trauma, Endur.)* | Atherosclerosis, veno-occlusive dysfunction; **SCI**, pelvic fracture; systemic illness | Sexual pain & coital incontinence | UTIs, vaginitis, ovarian cysts, fibroids; stress, urge, or coital leakage |
 | N / C / E *(Neuro, Chem., Endo.)* | TLE, HD, MS, dementia, DM neuropathy; alcohol/drugs; pituitary/testicular tumor | Structural, muscular & screening traps | **Vaginismus**, pelvic prolapse, **genital mutilation** (actively screen!) |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.21/LBB21%20Bladder%20Control%20and%20Sexual%20Dysfunction%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB21 Bladder Control and Sexual Dysfunction - Diagram (p12)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.21/LBB21%20Bladder%20Control%20and%20Sexual%20Dysfunction%20-%20Diagram%20%28p13%29.webp" width="340" alt="LBB21 Bladder Control and Sexual Dysfunction - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 12* | *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 13* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.21/LBB21%20Bladder%20Control%20and%20Sexual%20Dysfunction%20-%20Diagram%20%28p26%29.webp" width="340" alt="LBB21 Bladder Control and Sexual Dysfunction - Diagram (p26)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.21/LBB21%20Bladder%20Control%20and%20Sexual%20Dysfunction%20-%20Diagram%20%28p30%29.webp" width="340" alt="LBB21 Bladder Control and Sexual Dysfunction - Diagram (p30)"> |
+|---|---|
+| *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 26* | *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 30* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.21/LBB21%20Bladder%20Control%20and%20Sexual%20Dysfunction%20-%20Diagram%20%28p36%29.webp" width="340" alt="LBB21 Bladder Control and Sexual Dysfunction - Diagram (p36)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.21/LBB21%20Bladder%20Control%20and%20Sexual%20Dysfunction%20-%20Diagram%20%28p37%29.webp" width="340" alt="LBB21 Bladder Control and Sexual Dysfunction - Diagram (p37)"> |
+|---|---|
+| *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 36* | *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 37* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

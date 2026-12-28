@@ -111,6 +111,26 @@ Across dementia progression, anxiety and depression predominate in early stages,
 
 Emerging tools include blood-based tau biomarker assays, APOE4 testing, and investigational ECT for refractory dementia agitation (not yet standard care).
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p7).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 7* | *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 13* |
+
+| ![[Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p17).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p23).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 17* | *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 23* |
+
+| ![[Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p27).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p29).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 27* | *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 29* |
+
+| ![[Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - Diagram (p32).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - Diagram (p33).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 32* | *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 33* |
+
+![[Neuro-Psych/Other/Media/NP2.5/Here's the next 20 slides he raced though condensed - Diagram (p34).webp|480]]
+*Lecture Slides, NP2.5 · Here's the next 20 slides he raced though condensed, p. 34*
 
 ## Mnemonics
 

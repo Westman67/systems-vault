@@ -83,6 +83,27 @@ Ask directly about suicidal ideation before discharge (e.g., an unkempt older wi
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p2%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p2%29%20%282%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p2) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 2* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 2* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p3)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p3%29%20%282%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p3) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 3* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 3* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p4%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p7%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p7)"> |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 4* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 7* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p7%29%20%282%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p7) (2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p10)"> |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 7* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 10* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p10%29%20%282%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p10) (2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 10* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 12* |
 
 ## Mnemonics
 

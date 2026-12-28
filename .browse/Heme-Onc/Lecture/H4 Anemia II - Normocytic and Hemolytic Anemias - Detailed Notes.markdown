@@ -88,6 +88,40 @@
 > 2. 17-year-old with leg swelling (DVT), dark urine, jaundice, ↑LDH/bili, hemoglobinuria, ↑D-dimer, **absent CD55/CD59** -> **Paroxysmal nocturnal hemoglobinuria (PNH)**.
 > 3. 32-year-old woman with dyspnea, epistaxis, petechiae, retic 5.9%, Plts 12k, Cr 4.6, Coombs negative, +anti-ADAMTS13 antibodies -> First-line treatment: **Therapeutic plasma exchange (TPE)**.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p2%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p2)"> | <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p3%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p3)"> |
+|---|---|
+| *Lecture Slides, H4 · !3:4 Anemia I:II, p. 2* | *Lecture Slides, H4 · !3:4 Anemia I:II, p. 3* |
+
+| <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p7%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p7)"> | <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p9%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, H4 · !3:4 Anemia I:II, p. 7* | *Lecture Slides, H4 · !3:4 Anemia I:II, p. 9* |
+
+| <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p9%29%20%282%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p9) (2)"> | <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p10%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p10)"> |
+|---|---|
+| *Lecture Slides, H4 · !3:4 Anemia I:II, p. 9* | *Lecture Slides, H4 · !3:4 Anemia I:II, p. 10* |
+
+| <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20EM%20%28p15%29.webp" width="340" alt="!3 4 Anemia I II - EM (p15)"> | <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p17%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, H4 · !3:4 Anemia I:II, p. 15* | *Lecture Slides, H4 · !3:4 Anemia I:II, p. 17* |
+
+| <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20EM%20%28p19%29.webp" width="340" alt="!3 4 Anemia I II - EM (p19)"> | <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p19%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p19)"> |
+|---|---|
+| *Lecture Slides, H4 · !3:4 Anemia I:II, p. 19* | *Lecture Slides, H4 · !3:4 Anemia I:II, p. 19* |
+
+| <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20EM%20%28p27%29.webp" width="340" alt="!3 4 Anemia I II - EM (p27)"> | <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p27%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p27)"> |
+|---|---|
+| *Lecture Slides, H4 · !3:4 Anemia I:II, p. 27* | *Lecture Slides, H4 · !3:4 Anemia I:II, p. 27* |
+
+| <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p29%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p29)"> | <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20EM%20%28p32%29.webp" width="340" alt="!3 4 Anemia I II - EM (p32)"> |
+|---|---|
+| *Lecture Slides, H4 · !3:4 Anemia I:II, p. 29* | *Lecture Slides, H4 · !3:4 Anemia I:II, p. 32* |
+
+| <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p32%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p32)"> | <img src="../../../Heme-Onc/Other/Media/H4/%213%204%20Anemia%20I%20II%20-%20EM%20%28p34%29.webp" width="340" alt="!3 4 Anemia I II - EM (p34)"> |
+|---|---|
+| *Lecture Slides, H4 · !3:4 Anemia I:II, p. 32* | *Lecture Slides, H4 · !3:4 Anemia I:II, p. 34* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

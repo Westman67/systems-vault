@@ -103,6 +103,23 @@ In the **Morris water maze**, wild-type mice rapidly learn a submerged platform'
 | Epilepsy & Stroke | Interneuron loss → hippocampal sclerosis; **massive ischemic glutamate → $\text{Ca}^{2+}$ excitotoxicity** | GABAergic interneuron protection (epilepsy); NMDA blockade strategies (stroke) |
 | Blast TBI | Disrupts LTP machinery similarly to Aβ | Environmental insult impairing synaptic plasticity |
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - Diagram (p18).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.8/Allocortex means old cortex, such as the hippocampus, and it has - Diagram (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 18* | *Lecture Slides, NP2.8 · Allocortex means old cortex, such as the hippocampus, and it has fewer, p. 20* |
+
+| ![[Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - Diagram (p22).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - Diagram (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 22* | *Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 24* |
+
+| ![[Neuro-Psych/Other/Media/NP2.8/Over your entire time in med school, the mean synaptic strength - Diagram (p28).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - EM (p30).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.8 · Over your entire time in med school, the mean synaptic strength in you, p. 28* | *Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 30* |
+
+![[Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - Diagram (p34).webp|480]]
+*Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 34*
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

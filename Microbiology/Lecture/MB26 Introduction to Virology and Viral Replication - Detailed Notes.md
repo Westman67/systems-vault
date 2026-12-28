@@ -101,6 +101,23 @@ Host cells possess nuclear DNA-dependent DNA/RNA polymerases but **lack RNA-depe
 - Post-translational modifications and outcomes: Herpesviruses and poxviruses encode viral **kinases**; adenoviruses, herpesviruses, coronaviruses, bunyaviruses, and picornaviruses encode **deubiquitinating enzymes (DUBs)** to rescue proteins from degradation and subvert signaling. Outcomes span abortive, lytic, persistent (latent, chronic, recurrent reactivation), and transforming (`~12%` of global cancers: **EBV** [Burkitt/Hodgkin/NPC/gastric], **HBV & HCV** [*Flaviviridae* — HCC], **HTLV-1** [ATLL], **HPV** [cervical], **HHV-8/KSHV** [Kaposi/PEL], and **Merkel cell polyomavirus**).
 - Transmission, incubation, and immunity: Incubation spans `1–2 d` (influenza), `5–7 d` (adenovirus), `13–17 d` (chickenpox), `30–50 d` (mononucleosis), `50–150 d` (HBV/HPV), and `1–15 yr` (HIV/AIDS); germline retroviruses transmit genetically (prions are infectious proteins, NOT viruses). Host clearance relies on innate **Type I IFN** (triggered by viral dsRNA), **neutralizing antibodies**, and **MHC Class I–restricted CD8+ CTLs**; viruses evade clearance by shielding genomes, blocking IFN inducers, spreading cell-to-cell via **syncytia** (evading antibody), and rewiring host ubiquitin/kinase pathways.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p8).webp\|340]] | ![[Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB26 · ID&HD 77 - Introduction to Virology, p. 8* | *Lecture Slides, MB26 · ID&HD 77 - Introduction to Virology, p. 10* |
+
+| ![[Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p12).webp\|340]] | ![[Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB26 · ID&HD 77 - Introduction to Virology, p. 12* | *Lecture Slides, MB26 · ID&HD 77 - Introduction to Virology, p. 13* |
+
+| ![[Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p14).webp\|340]] | ![[Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p31).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB26 · ID&HD 77 - Introduction to Virology, p. 14* | *Lecture Slides, MB26 · ID&HD 77 - Introduction to Virology, p. 31* |
+
+![[Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - EM (p40).webp|480]]
+*Lecture Slides, MB26 · ID&HD 77 - Introduction to Virology, p. 40*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

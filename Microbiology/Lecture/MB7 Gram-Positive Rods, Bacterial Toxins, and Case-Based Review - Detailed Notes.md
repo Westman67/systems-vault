@@ -72,6 +72,28 @@ cssclasses: [study-guide]
 | 13 (Q16–17) | 14F nausea/vomiting **2 h** after fried rice + lemon custard (no diarrhea) | *B. cereus* & *S. aureus* | Both carry mobile-element heat-stable toxins without bowel growth (*B. cereus* makes spores; *S. aureus* makes superantigen) |
 | 14 (Q18–19) | 8M sore throat, mucoid beta-hemolytic GPC in chains | *S. pyogenes* (GAS) | Virulence: capsule, M protein, SLO; features: phage toxins, superantigens, **Type II ARF**, **Type III AGN**, LTA |
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p3).webp\|340]] | ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p3) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 3* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 3* |
+
+| ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p5).webp\|340]] | ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 5* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 5* |
+
+| ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p6).webp\|340]] | ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 6* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 6* |
+
+| ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p14).webp\|340]] | ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 14* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 14* |
+
+| ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p15).webp\|340]] | ![[Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 15* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 16* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

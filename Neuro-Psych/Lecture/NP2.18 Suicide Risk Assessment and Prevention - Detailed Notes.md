@@ -88,6 +88,27 @@ Ask directly about suicidal ideation before discharge (e.g., an unkempt older wi
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p2) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 2* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 2* |
+
+| ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p3).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p3) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 3* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 3* |
+
+| ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p4).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 4* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 7* |
+
+| ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p7) (2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 7* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 10* |
+
+| ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p10) (2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 10* | *Lecture Slides, NP2.18 · LBB18 Suicidality, p. 12* |
 
 ## Mnemonics
 

@@ -99,6 +99,27 @@ TMAs generate platelet-rich hyaline microthrombi that shear RBCs into **schistoc
 
 - Other acquired disorders: HLH (severe coagulopathy + hypofibrinogenemia), **nephrotic syndrome** (urinary antithrombin III loss alongside albumin $\rightarrow$ thrombosis), and protein-losing enteropathy (GI loss of Proteins C/S and ATIII $\rightarrow$ thrombosis).
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H9/VON WILLEBRAND FACTOR (VWF) – CRUCIAL STEP - Diagram (p4).webp\|340]] | ![[Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, H9 · VON WILLEBRAND FACTOR (VWF) – CRUCIAL STEP, p. 4* | *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 5* |
+
+| ![[Heme-Onc/Other/Media/H9/VON WILLEBRAND DISEASE CLASSIFICATION - Diagram (p7).webp\|340]] | ![[Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - EM (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, H9 · VON WILLEBRAND DISEASE CLASSIFICATION, p. 7* | *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 9* |
+
+| ![[Heme-Onc/Other/Media/H9/Von Willebrand disease and HMB when and how to test – Botero - Diagram (p12).webp\|340]] | ![[Heme-Onc/Other/Media/H9/CLOTTING FACTOR DERANGEMENTS - Gross (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, H9 · Von Willebrand disease and HMB: when and how to test – Botero Blood Ed, p. 12* | *Lecture Slides, H9 · CLOTTING FACTOR DERANGEMENTS, p. 17* |
+
+| ![[Heme-Onc/Other/Media/H9/VITAMIN K DEFICIENCY - Gross (p28).webp\|340]] | ![[Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p39).webp\|340]] |
+|---|---|
+| *Lecture Slides, H9 · VITAMIN K DEFICIENCY, p. 28* | *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 39* |
+
+| ![[Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - EM (p44).webp\|340]] | ![[Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p45).webp\|340]] |
+|---|---|
+| *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 44* | *Lecture Slides, H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 45* |
 
 ## Mnemonics
 

@@ -152,6 +152,40 @@ Invasive fungal sinusitis occurs in immunocompromised hosts, may begin as painle
 
 HPV is an icosahedral dsDNA papovavirus. The session attributed about 70% of oropharyngeal cancers to HPV and described these cancers as four times more common in men. Types 6/11 cause benign warts and recurrent respiratory papillomatosis after vertical birth-canal transmission, classically in a firstborn child of a young mother after vaginal delivery. Types 16/18 are oncogenic. L proteins mediate binding and entry, while E6 disables p53 and E7 disables pRB. Sexually transmitted oropharyngeal disease can present late with hoarseness, pain, dysphagia, or odynophagia. Compared with smoking/alcohol cancer, HPV-associated cancer may have a small primary lesion, more advanced regional disease, and better survival. Vaccination provides prevention.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB38/+ - Gross (p14).webp\|340]] | ![[Microbiology/Other/Media/MB38/+ Necrotizing Otitis Externa - Gross (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB38 · +, p. 14* | *Lecture Slides, MB38 · + Necrotizing Otitis Externa, p. 15* |
+
+| ![[Microbiology/Other/Media/MB38/+ Acute Otitis Media - Gross (p16).webp\|340]] | ![[Microbiology/Other/Media/MB38/+ Complications of Otitis Media - Gross (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB38 · + Acute Otitis Media, p. 16* | *Lecture Slides, MB38 · + Complications of Otitis Media, p. 17* |
+
+| ![[Microbiology/Other/Media/MB38/+ - Gross (p27).webp\|340]] | ![[Microbiology/Other/Media/MB38/+ - Gross (p27) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB38 · +, p. 27* | *Lecture Slides, MB38 · +, p. 27* |
+
+| ![[Microbiology/Other/Media/MB38/+ Tonsillitis - Gross (p28).webp\|340]] | ![[Microbiology/Other/Media/MB38/+ Thrush - Gross (p31).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB38 · + Tonsillitis, p. 28* | *Lecture Slides, MB38 · + Thrush, p. 31* |
+
+| ![[Microbiology/Other/Media/MB38/+ - Gross (p32).webp\|340]] | ![[Microbiology/Other/Media/MB38/+ Salivary Gland - Gross (p33).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB38 · +, p. 32* | *Lecture Slides, MB38 · + Salivary Gland, p. 33* |
+
+| ![[Microbiology/Other/Media/MB38/+ Salivary Gland - Gross (p33) (2).webp\|340]] | ![[Microbiology/Other/Media/MB38/+ Epiglottitis - Gross (p35).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB38 · + Salivary Gland, p. 33* | *Lecture Slides, MB38 · + Epiglottitis, p. 35* |
+
+| ![[Microbiology/Other/Media/MB38/Localized acute inflammatory process affecting a lobe - Histology (p28).webp\|340]] | ![[Microbiology/Other/Media/MB38/ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p46).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB38 · Localized acute inflammatory process affecting a lobe, p. 28* | *Lecture Slides, MB38 · ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases Lecture, p. 46* |
+
+| ![[Microbiology/Other/Media/MB38/ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p69).webp\|340]] | ![[Microbiology/Other/Media/MB38/ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p87).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB38 · ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases Lecture, p. 69* | *Lecture Slides, MB38 · ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases Lecture, p. 87* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

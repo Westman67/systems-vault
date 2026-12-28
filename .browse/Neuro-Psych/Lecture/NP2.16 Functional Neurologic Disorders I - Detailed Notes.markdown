@@ -96,6 +96,28 @@ Evidence across inpatient and outpatient cohorts shows multidisciplinary care (*
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - Diagram (p3)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20EM%20%28p4%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - EM (p4)"> |
+|---|---|
+| *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 3* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 4* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.16/Negative%20neuroplasticity%20is%20when%20everything%20the%20patient%20has%20been%20-%20Diagram%20%28p5%29.webp" width="340" alt="Negative neuroplasticity is when everything the patient has been - Diagram (p5)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20Diagram%20%28p7%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - Diagram (p7)"> |
+|---|---|
+| *Lecture Slides, NP2.16 · Negative neuroplasticity is when everything the patient has been throu, p. 5* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 7* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - Diagram (p10)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 10* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20Diagram%20%28p18%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - Diagram (p18)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20Diagram%20%28p19%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - Diagram (p19)"> |
+|---|---|
+| *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 18* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 19* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - Diagram (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20Diagram%20%28p23%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - Diagram (p23)"> |
+|---|---|
+| *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 21* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 23* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

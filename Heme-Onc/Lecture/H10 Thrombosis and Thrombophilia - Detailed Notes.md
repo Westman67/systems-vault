@@ -86,6 +86,28 @@ cssclasses:
 - Risk factors: Obesity, recurrent DVT, extensive/proximal DVT, and inadequate anticoagulation or lack of resolution.
 - Presentation: Venous claudication, paresthesias, dilated superficial veins, swelling, **hemosiderin hyperpigmentation**, venous stasis dermatitis, and classic **medial malleolus ulceration**.
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H10/PATHOPHYSIOLOGY OF A BLOOD CLOT - EM (p4).webp\|340]] | ![[Heme-Onc/Other/Media/H10/TERMINOLOGY - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, H10 · PATHOPHYSIOLOGY OF A BLOOD CLOT, p. 4* | *Lecture Slides, H10 · TERMINOLOGY, p. 5* |
+
+| ![[Heme-Onc/Other/Media/H10/SIGNS AND SYMPTOMS OF PE - Diagram (p11).webp\|340]] | ![[Heme-Onc/Other/Media/H10/SIGNS AND SYMPTOMS OF CSVT - EM (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, H10 · SIGNS AND SYMPTOMS OF PE, p. 11* | *Lecture Slides, H10 · SIGNS AND SYMPTOMS OF CSVT, p. 12* |
+
+| ![[Heme-Onc/Other/Media/H10/10 RS_Thrombosis_2026.V1 - EM (p17).webp\|340]] | ![[Heme-Onc/Other/Media/H10/10 RS_Thrombosis_2026.V1 - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, H10 · 10 RS_Thrombosis_2026.V1, p. 17* | *Lecture Slides, H10 · 10 RS_Thrombosis_2026.V1, p. 17* |
+
+| ![[Heme-Onc/Other/Media/H10/APPROACH TO TREATMENT - Diagram (p22).webp\|340]] | ![[Heme-Onc/Other/Media/H10/MANY DRUGS, FEW TARGETS - Diagram (p23).webp\|340]] |
+|---|---|
+| *Lecture Slides, H10 · APPROACH TO TREATMENT, p. 22* | *Lecture Slides, H10 · MANY DRUGS, FEW TARGETS, p. 23* |
+
+| ![[Heme-Onc/Other/Media/H10/LENGTH OF ANTICOAGULATION - Diagram (p34).webp\|340]] | ![[Heme-Onc/Other/Media/H10/10 RS_Thrombosis_2026.V1 - EM (p39).webp\|340]] |
+|---|---|
+| *Lecture Slides, H10 · LENGTH OF ANTICOAGULATION, p. 34* | *Lecture Slides, H10 · 10 RS_Thrombosis_2026.V1, p. 39* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]

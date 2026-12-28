@@ -84,6 +84,28 @@ Neurological diagnosis proceeds along a seven-tier anatomic hierarchy—Brain �
 | Case 4: 75M with BP 240/110, acute right face + arm + leg weakness + dysarthria | UMN pure motor hemiplegia + Central Seven | Left **PLIC hypertensive hemorrhage** | Facial involvement proves lesion is above pontine facial nucleus |
 | Case 5: 55M with subacute leg-to-arm weakness, dysphagia, 10 kg weight loss | Simultaneous UMN (4+ DTRs, clonus, **Hoffman+, brisk jaw jerk**) + LMN (**tongue/quad fasciculations & atrophy**); **normal sensation** | Diffuse multi-level UMN + LMN (**Amyotrophic Lateral Sclerosis**) | **Bulbar signs** rule out cervical-cord-only compression; MRI T2/FLAIR traces CST Wallerian degeneration |
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p7).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 7* | *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 16* |
+
+| ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - EM (p17).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 17* | *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 17* |
+
+| ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p19).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - EM (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 19* | *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 20* |
+
+| ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p24).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p25).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 24* | *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 25* |
+
+| ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p25) (2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p44).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 25* | *Lecture Slides, NP2.7 · LBB7 Motor Systems - Corticospinal Motor, p. 44* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

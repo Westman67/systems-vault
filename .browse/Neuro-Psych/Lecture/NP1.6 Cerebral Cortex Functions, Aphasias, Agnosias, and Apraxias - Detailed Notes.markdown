@@ -131,6 +131,40 @@ Under Hugo Liepmann's model, dominant parietal **motor engrams** travel to left 
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB33%20Functions%20of%20the%20Cerebral%20Cortex%20-%20Diagram%20%28p27%29.webp" width="340" alt="LBB33 Functions of the Cerebral Cortex - Diagram (p27)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.6/Right%20PTO%20definitions%20-%20Diagram%20%28p30%29.webp" width="340" alt="Right PTO definitions - Diagram (p30)"> |
+|---|---|
+| *Lecture Slides, NP1.6 · LBB33 Functions of the Cerebral Cortex, p. 27* | *Lecture Slides, NP1.6 · Right PTO definitions, p. 30* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB33%20Functions%20of%20the%20Cerebral%20Cortex%20-%20Diagram%20%28p34%29.webp" width="340" alt="LBB33 Functions of the Cerebral Cortex - Diagram (p34)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p9%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p9)"> |
+|---|---|
+| *Lecture Slides, NP1.6 · LBB33 Functions of the Cerebral Cortex, p. 34* | *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 9* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p12%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p12)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20Histology%20%28p19%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Histology (p19)"> |
+|---|---|
+| *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 12* | *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 19* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p19%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p19)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p20%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p20)"> |
+|---|---|
+| *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 19* | *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 20* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20Diagram%20%28p22%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Diagram (p22)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p25%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p25)"> |
+|---|---|
+| *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 22* | *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 25* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20Diagram%20%28p25%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Diagram (p25)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p26%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p26)"> |
+|---|---|
+| *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 25* | *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 26* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p27%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p27)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p33%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p33)"> |
+|---|---|
+| *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 27* | *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 33* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20Histology%20%28p36%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Histology (p36)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20EM%20%28p37%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p37)"> |
+|---|---|
+| *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 36* | *Lecture Slides, NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 37* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

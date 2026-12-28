@@ -96,6 +96,27 @@ Kinetoplastids alternate between an insect vector and mammalian host via flagell
 | **Chagas Disease** (*Trypanosoma cruzi*) | Reduviid (triatomine) bug feces rubbed into bite (or unpasteurized **açaí**); intracellular | Acute (children): fever, unilateral painless eyelid swelling (**Romaña's sign**); 10–30 yr latency → 10–30% chronic denervation causing megacardia/cardiomyopathy, megaesophagus, megacolon | Serology (`IgG/IgM` — intracellular amastigotes scarce/hard to find). Treat seropositives immediately with benznidazole PO × 60 d to prevent irreversible organ damage |
 | **Leishmaniasis** (*L. donovani / infantum* [Visceral], *L. major / tropica* [Cutaneous], *L. braziliensis* [Mucocutaneous]) | **Sandfly**; intracellular amastigotes in **RES macrophages** | **Visceral (Kala-azar):** massive hepatosplenomegaly, wasting despite appetite, pancytopenia (`75–95%` 2-yr mortality untreated). Cutaneous: skin ulcer (or anergic diffuse cutaneous). Mucocutaneous: destructive nasal/palatal erosion | Biopsy/smear shows abundant macrophages packed with amastigotes (and rod kinetoplasts). Liposomal amphotericin B (binds ergosterol), **miltefosine**, or **pentavalent antimonials** (topical for simple cutaneous) |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Diagram%20%28p3%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p3)"> | <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Diagram%20%28p4%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p4)"> |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 3* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 4* |
+
+| <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20EM%20%28p5%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - EM (p5)"> | <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p8)"> |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 5* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 8* |
+
+| <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Diagram%20%28p11%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p11)"> | <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 11* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 12* |
+
+| <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Diagram%20%28p12%29%20%282%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p12) (2)"> | <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Histology%20%28p14%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Histology (p14)"> |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 12* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 14* |
+
+| <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Diagram%20%28p14%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p14)"> | <img src="../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20EM%20%28p15%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - EM (p15)"> |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 14* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 15* |
 
 ## Mnemonics
 

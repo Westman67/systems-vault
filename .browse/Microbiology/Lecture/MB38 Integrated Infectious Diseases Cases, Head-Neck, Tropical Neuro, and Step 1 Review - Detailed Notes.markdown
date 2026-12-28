@@ -148,6 +148,40 @@ Invasive fungal sinusitis occurs in immunocompromised hosts, may begin as painle
 
 HPV is an icosahedral dsDNA papovavirus. The session attributed about 70% of oropharyngeal cancers to HPV and described these cancers as four times more common in men. Types 6/11 cause benign warts and recurrent respiratory papillomatosis after vertical birth-canal transmission, classically in a firstborn child of a young mother after vaginal delivery. Types 16/18 are oncogenic. L proteins mediate binding and entry, while E6 disables p53 and E7 disables pRB. Sexually transmitted oropharyngeal disease can present late with hoarseness, pain, dysphagia, or odynophagia. Compared with smoking/alcohol cancer, HPV-associated cancer may have a small primary lesion, more advanced regional disease, and better survival. Vaccination provides prevention.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB38/%2B%20-%20Gross%20%28p14%29.webp" width="340" alt="+ - Gross (p14)"> | <img src="../../../Microbiology/Other/Media/MB38/%2B%20Necrotizing%20Otitis%20Externa%20-%20Gross%20%28p15%29.webp" width="340" alt="+ Necrotizing Otitis Externa - Gross (p15)"> |
+|---|---|
+| *Lecture Slides, MB38 · +, p. 14* | *Lecture Slides, MB38 · + Necrotizing Otitis Externa, p. 15* |
+
+| <img src="../../../Microbiology/Other/Media/MB38/%2B%20Acute%20Otitis%20Media%20-%20Gross%20%28p16%29.webp" width="340" alt="+ Acute Otitis Media - Gross (p16)"> | <img src="../../../Microbiology/Other/Media/MB38/%2B%20Complications%20of%20Otitis%20Media%20-%20Gross%20%28p17%29.webp" width="340" alt="+ Complications of Otitis Media - Gross (p17)"> |
+|---|---|
+| *Lecture Slides, MB38 · + Acute Otitis Media, p. 16* | *Lecture Slides, MB38 · + Complications of Otitis Media, p. 17* |
+
+| <img src="../../../Microbiology/Other/Media/MB38/%2B%20-%20Gross%20%28p27%29.webp" width="340" alt="+ - Gross (p27)"> | <img src="../../../Microbiology/Other/Media/MB38/%2B%20-%20Gross%20%28p27%29%20%282%29.webp" width="340" alt="+ - Gross (p27) (2)"> |
+|---|---|
+| *Lecture Slides, MB38 · +, p. 27* | *Lecture Slides, MB38 · +, p. 27* |
+
+| <img src="../../../Microbiology/Other/Media/MB38/%2B%20Tonsillitis%20-%20Gross%20%28p28%29.webp" width="340" alt="+ Tonsillitis - Gross (p28)"> | <img src="../../../Microbiology/Other/Media/MB38/%2B%20Thrush%20-%20Gross%20%28p31%29.webp" width="340" alt="+ Thrush - Gross (p31)"> |
+|---|---|
+| *Lecture Slides, MB38 · + Tonsillitis, p. 28* | *Lecture Slides, MB38 · + Thrush, p. 31* |
+
+| <img src="../../../Microbiology/Other/Media/MB38/%2B%20-%20Gross%20%28p32%29.webp" width="340" alt="+ - Gross (p32)"> | <img src="../../../Microbiology/Other/Media/MB38/%2B%20Salivary%20Gland%20-%20Gross%20%28p33%29.webp" width="340" alt="+ Salivary Gland - Gross (p33)"> |
+|---|---|
+| *Lecture Slides, MB38 · +, p. 32* | *Lecture Slides, MB38 · + Salivary Gland, p. 33* |
+
+| <img src="../../../Microbiology/Other/Media/MB38/%2B%20Salivary%20Gland%20-%20Gross%20%28p33%29%20%282%29.webp" width="340" alt="+ Salivary Gland - Gross (p33) (2)"> | <img src="../../../Microbiology/Other/Media/MB38/%2B%20Epiglottitis%20-%20Gross%20%28p35%29.webp" width="340" alt="+ Epiglottitis - Gross (p35)"> |
+|---|---|
+| *Lecture Slides, MB38 · + Salivary Gland, p. 33* | *Lecture Slides, MB38 · + Epiglottitis, p. 35* |
+
+| <img src="../../../Microbiology/Other/Media/MB38/Localized%20acute%20inflammatory%20process%20affecting%20a%20lobe%20-%20Histology%20%28p28%29.webp" width="340" alt="Localized acute inflammatory process affecting a lobe - Histology (p28)"> | <img src="../../../Microbiology/Other/Media/MB38/ID%26HD%2095%20-%20Integrated%20Case-Based%20Discussion%20Infectious%20Diseases%20-%20Histology%20%28p46%29.webp" width="340" alt="ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p46)"> |
+|---|---|
+| *Lecture Slides, MB38 · Localized acute inflammatory process affecting a lobe, p. 28* | *Lecture Slides, MB38 · ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases Lecture, p. 46* |
+
+| <img src="../../../Microbiology/Other/Media/MB38/ID%26HD%2095%20-%20Integrated%20Case-Based%20Discussion%20Infectious%20Diseases%20-%20Histology%20%28p69%29.webp" width="340" alt="ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p69)"> | <img src="../../../Microbiology/Other/Media/MB38/ID%26HD%2095%20-%20Integrated%20Case-Based%20Discussion%20Infectious%20Diseases%20-%20Histology%20%28p87%29.webp" width="340" alt="ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p87)"> |
+|---|---|
+| *Lecture Slides, MB38 · ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases Lecture, p. 69* | *Lecture Slides, MB38 · ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases Lecture, p. 87* |
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

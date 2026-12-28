@@ -126,6 +126,39 @@ The **motor unit** comprises one anterior horn alpha motor neuron plus all skele
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p2%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p2)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p3)"> |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 2* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 3* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p4%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 4* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 6* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p8%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p8)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p9%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 8* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 9* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p10)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 10* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p14%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p14)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p16%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p16)"> |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 14* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 16* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p18%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p18)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p20%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p20)"> |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 18* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 20* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20EM%20%28p24%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - EM (p24)"> |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 21* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 24* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p25%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p25)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20Diagram%20%28p26%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - Diagram (p26)"> |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 25* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 26* |
 
 ## Mnemonics
 

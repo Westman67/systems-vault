@@ -67,6 +67,40 @@ Dr. Halperin emphasizes that all adult medicine blends cure (strep pharyngitis, 
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p10).webp\|340]] | ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 10* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 12* |
+
+| ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p14).webp\|340]] | ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 14* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 16* |
+
+| ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p19).webp\|340]] | ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p19) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 19* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 19* |
+
+| ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - EM (p20).webp\|340]] | ![[Heme-Onc/Other/Media/H18/Why did this - Diagram (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 20* | *Lecture Slides, H18 · Why did this, p. 26* |
+
+| ![[Heme-Onc/Other/Media/H18/Why did this - Diagram (p26) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H18/Why did this - Diagram (p27).webp\|340]] |
+|---|---|
+| *Lecture Slides, H18 · Why did this, p. 26* | *Lecture Slides, H18 · Why did this, p. 27* |
+
+| ![[Heme-Onc/Other/Media/H18/Why did this - Diagram (p27) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H18/What Causes Cancer - Diagram (p28).webp\|340]] |
+|---|---|
+| *Lecture Slides, H18 · Why did this, p. 27* | *Lecture Slides, H18 · What Causes Cancer?, p. 28* |
+
+| ![[Heme-Onc/Other/Media/H18/Classical carcinogenesis theory - Diagram (p29).webp\|340]] | ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Diagram (p32).webp\|340]] |
+|---|---|
+| *Lecture Slides, H18 · Classical carcinogenesis theory, p. 29* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 32* |
+
+| ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Diagram (p35).webp\|340]] | ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p43).webp\|340]] |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 35* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 43* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]

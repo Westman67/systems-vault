@@ -83,6 +83,40 @@ Glial tumors account for 1/3 of primary brain tumors overall yet comprise 80% of
 | Intradural Extramedullary *(~30% of spinal tumors)* | **Spinal meningioma** (**75–90% female**, 6th–8th decade, NF2); schwannoma (95% solitary, NF2); neurofibroma (cervical, NF1); myxopapillary ependymoma (filum/conus, mean 35 yr) | Drop mets from medulloblastoma, ependymoma, GBM, oligodendroglioma |
 | Extradural *(outside dura)* | Sacral **chordoma** (notochord remnant), sarcoma; **pediatric neuroblastoma** (10–15% invade spinal canal, intra- or extradural) | **#1 extradural tumor = vertebral metastases** (**60–70%** of systemic cancer patients; breast, prostate, lung, RCC, myeloma, lymphoma → epidural cord compression) |
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p4).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 4* | *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 7* |
+
+| ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p8).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 8* | *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 10* |
+
+| ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p12).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 12* | *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 14* |
+
+| ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p15).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 15* | *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 16* |
+
+| ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p25).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 25* | *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 26* |
+
+| ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p30).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p34).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 30* | *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 34* |
+
+| ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p35).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p38).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 35* | *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 38* |
+
+| ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p39).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p43).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 39* | *Lecture Slides, NP2.31 · LBB31 Radiology of NS Tumors, p. 43* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

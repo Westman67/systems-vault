@@ -110,6 +110,28 @@
 > - **Platelet vs coagulation lab split:** qualitative defects (Glanzmann thrombasthenia, Bernard-Soulier syndrome) and quantitative thrombocytopenia prolong bleeding time with normal PT and PTT, whereas coagulation factor deficiencies prolong PT and/or PTT with normal bleeding time. *(FA Cases HO p.92)*
 > - **vWD management cue:** desmopressin (DDAVP) stimulates release of vWF from endothelial stores in mild disease, while severe disease uses factor VIII concentrates containing high vWF antigen (avoiding cryoprecipitate due to viral inactivation limits). *(FA Cases HO p.113)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H8/Coagulation%20cascade%20-%20Diagram%20%28p3%29.webp" width="340" alt="Coagulation cascade - Diagram (p3)"> | <img src="../../../Heme-Onc/Other/Media/H8/Coagulation%20cascade%20-%20Diagram%20%28p3%29%20%282%29.webp" width="340" alt="Coagulation cascade - Diagram (p3) (2)"> |
+|---|---|
+| *Lecture Slides, H8 · Coagulation cascade, p. 3* | *Lecture Slides, H8 · Coagulation cascade, p. 3* |
+
+| <img src="../../../Heme-Onc/Other/Media/H8/INTRINSIC%20EXTRINSIC%20-%20Diagram%20%28p9%29.webp" width="340" alt="INTRINSIC EXTRINSIC - Diagram (p9)"> | <img src="../../../Heme-Onc/Other/Media/H8/%218%20RS_Primary_Hemostasis_Disorders.V1%20-%20Diagram%20%28p19%29.webp" width="340" alt="!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p19)"> |
+|---|---|
+| *Lecture Slides, H8 · INTRINSIC EXTRINSIC, p. 9* | *Lecture Slides, H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 19* |
+
+| <img src="../../../Heme-Onc/Other/Media/H8/%218%20RS_Primary_Hemostasis_Disorders.V1%20-%20Diagram%20%28p23%29.webp" width="340" alt="!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p23)"> | <img src="../../../Heme-Onc/Other/Media/H8/IMMUNE%20THROMBOCYTOPENIA%20%28ITP%29%20-%20Diagram%20%28p33%29.webp" width="340" alt="IMMUNE THROMBOCYTOPENIA (ITP) - Diagram (p33)"> |
+|---|---|
+| *Lecture Slides, H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 23* | *Lecture Slides, H8 · IMMUNE THROMBOCYTOPENIA (ITP), p. 33* |
+
+| <img src="../../../Heme-Onc/Other/Media/H8/WISKOTT-ALDRICH%20SYNDROME%20%28WAS%29%20-%20Diagram%20%28p41%29.webp" width="340" alt="WISKOTT-ALDRICH SYNDROME (WAS) - Diagram (p41)"> | <img src="../../../Heme-Onc/Other/Media/H8/INHERITED%20PLATELET%20DISORDERS%20HIGHLIGHTS%20-%20Diagram%20%28p50%29.webp" width="340" alt="INHERITED PLATELET DISORDERS HIGHLIGHTS - Diagram (p50)"> |
+|---|---|
+| *Lecture Slides, H8 · WISKOTT-ALDRICH SYNDROME (WAS), p. 41* | *Lecture Slides, H8 · INHERITED PLATELET DISORDERS HIGHLIGHTS, p. 50* |
+
+| <img src="../../../Heme-Onc/Other/Media/H8/%218%20RS_Primary_Hemostasis_Disorders.V1%20-%20EM%20%28p52%29.webp" width="340" alt="!8 RS_Primary_Hemostasis_Disorders.V1 - EM (p52)"> | <img src="../../../Heme-Onc/Other/Media/H8/%218%20RS_Primary_Hemostasis_Disorders.V1%20-%20Diagram%20%28p55%29.webp" width="340" alt="!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p55)"> |
+|---|---|
+| *Lecture Slides, H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 52* | *Lecture Slides, H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 55* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

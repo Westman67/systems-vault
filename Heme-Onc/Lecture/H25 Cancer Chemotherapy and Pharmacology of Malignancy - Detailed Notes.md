@@ -127,6 +127,40 @@ Actively transported into hypermetabolic tumor cells; **all are prodrugs EXCEPT 
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H25/Copyright © 2015 Wolters Kluwer • All Rights Reserved - Diagram (p4).webp\|340]] | ![[Heme-Onc/Other/Media/H25/Life of Normal Cells - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, H25 · Copyright © 2015 Wolters Kluwer • All Rights Reserved, p. 4* | *Lecture Slides, H25 · Life of Normal Cells, p. 5* |
+
+| ![[Heme-Onc/Other/Media/H25/The Cell Cycle (Information relevant to mode of action and - Diagram (p9).webp\|340]] | ![[Heme-Onc/Other/Media/H25/Katzung 2004 - EM (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, H25 · The Cell Cycle (Information relevant to mode of action and scheduling of combinational, p. 9* | *Lecture Slides, H25 · Katzung 2004, p. 13* |
+
+| ![[Heme-Onc/Other/Media/H25/Multi-Drug Resistance (MDR) in Tumor Cells - EM (p17).webp\|340]] | ![[Heme-Onc/Other/Media/H25/1. Bone Marrow Toxicity - Diagram (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, H25 · Multi-Drug Resistance (MDR) in Tumor Cells, p. 17* | *Lecture Slides, H25 · 1. Bone Marrow Toxicity, p. 19* |
+
+| ![[Heme-Onc/Other/Media/H25/ANTIMETABOLITES anti-folate - EM (p37).webp\|340]] | ![[Heme-Onc/Other/Media/H25/Methotrexate - EM (p38).webp\|340]] |
+|---|---|
+| *Lecture Slides, H25 · ANTIMETABOLITES anti-folate, p. 37* | *Lecture Slides, H25 · Methotrexate, p. 38* |
+
+| ![[Heme-Onc/Other/Media/H25/ANTIMETABOLITES Pyrimidine Analogs 5-FLUOROURACIL (5-FU ) - EM (p41).webp\|340]] | ![[Heme-Onc/Other/Media/H25/Paclitaxel (Taxol) Isolated from yew tree - Diagram (p49).webp\|340]] |
+|---|---|
+| *Lecture Slides, H25 · ANTIMETABOLITES Pyrimidine Analogs 5-FLUOROURACIL (5-FU ) , Floxuridine, Ftorafur, p. 41* | *Lecture Slides, H25 · Paclitaxel (Taxol) Isolated from yew tree, p. 49* |
+
+| ![[Heme-Onc/Other/Media/H25/Types of Therapeutic Monoclonal Antibodies - Diagram (p54).webp\|340]] | ![[Heme-Onc/Other/Media/H25/Inhibitors of Vascular Endothelial Growth Factor (VEGF) - EM (p56).webp\|340]] |
+|---|---|
+| *Lecture Slides, H25 · Types of Therapeutic Monoclonal Antibodies, p. 54* | *Lecture Slides, H25 · Inhibitors of Vascular Endothelial Growth Factor (VEGF), p. 56* |
+
+| ![[Heme-Onc/Other/Media/H25/Inhibitors of Vascular Endothelial Growth Factor (VEGF) - Diagram (p56).webp\|340]] | ![[Heme-Onc/Other/Media/H25/A specific chromosomal abnormality - Diagram (p58).webp\|340]] |
+|---|---|
+| *Lecture Slides, H25 · Inhibitors of Vascular Endothelial Growth Factor (VEGF), p. 56* | *Lecture Slides, H25 · A specific chromosomal abnormality, p. 58* |
+
+| ![[Heme-Onc/Other/Media/H25/Gonadotropin- releasing hormone agonists leuprolide - Diagram (p67).webp\|340]] | ![[Heme-Onc/Other/Media/H25/Gonadotropin- releasing hormone agonists leuprolide - Diagram (p67) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H25 · Gonadotropin- releasing hormone agonists leuprolide, p. 67* | *Lecture Slides, H25 · Gonadotropin- releasing hormone agonists leuprolide, p. 67* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]

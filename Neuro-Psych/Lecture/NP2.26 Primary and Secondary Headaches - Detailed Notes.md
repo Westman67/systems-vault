@@ -96,6 +96,27 @@ Overusing acute OTC analgesics (acetaminophen, ibuprofen, naproxen) **>15 days/m
 
 *Rapid board-style comparison across tension headache, migraine, cluster headache, IIH, and trigeminal neuralgia.*
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 2* | *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p13).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 13* | *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 21* |
+
+| ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p23).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.26/Triptans are a class of seven serotonin 5-HT receptor agonists - Diagram (p28).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 23* | *Lecture Slides, NP2.26 · Triptans are a class of seven serotonin 5-HT receptor agonists used fo, p. 28* |
+
+| ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p35).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p43).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 35* | *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 43* |
+
+| ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - EM (p48).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p48).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 48* | *Lecture Slides, NP2.26 · LBB26 Headache 2, p. 48* |
 
 ## Mnemonics
 

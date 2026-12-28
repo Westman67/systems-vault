@@ -91,6 +91,28 @@ Adaptive neuronal homeostasis creates physical dependence whose withdrawal syndr
 - Opioid overdose: Classic triad of **miosis**, **respiratory depression** (↓ RR/BP/HR), and coma → reverse rapidly with **naloxone**.
 - Hallucinogen & cannabinoid emergencies: Manage classical 5-HT2A "bad trips" (mydriasis, panic, altered perception) with a quiet room, reassurance, and benzodiazepines if agitated (**avoid antipsychotics**). PCP/ketamine overdoses present with hallucinations, catatonia, violence, **nystagmus**, miosis, and rhabdomyolysis (progressing to coma, seizures, or renal failure with supportive care). Cannabis produces conjunctivitis, ptosis, tachycardia, and increased appetite (supportive).
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - EM (p2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 2* | *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 3* |
+
+| ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p5).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 5* | *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 6* |
+
+| ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p7).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 7* | *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 13* |
+
+| ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p17).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 17* | *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 18* |
+
+| ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p19).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Histology (p29).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 19* | *Lecture Slides, NP2.3 · LBB3 Substance Use Disorder Treatments, p. 29* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

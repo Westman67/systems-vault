@@ -79,6 +79,28 @@ Daily 9-month isoniazid (**`9H`**, `270` doses) cuts progression by `~80%` (plat
 - Short-course oral MDR cure: Both **`BPaL`** (bedaquiline + pretomanid + linezolid × `6` months) and **`BPaLM`** (**TB-PRACTECAL**, adding moxifloxacin × `6` months) delivered **`~90%` cure** and carry **WHO endorsement** (limited mainly by cost and drug availability).
 - Future research priorities: Early chemotherapy studies from the 1950s showed that roughly half of patients with active TB can be cured in just **`2` months** (now re-tested in Singapore biomarker-guided relapse monitoring trials), making a predictive **cure biomarker** a major research goal alongside ideal drugs that are oral, brief, pediatric- and **pregnancy-safe**, free of **HIV ART** interactions, and active against resistant strains.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - EM (p2).webp\|340]] | ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 2* | *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 2* |
+
+| ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p3).webp\|340]] | ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 3* | *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 4* |
+
+| ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p7).webp\|340]] | ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 7* | *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 9* |
+
+| ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - EM (p10).webp\|340]] | ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 10* | *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 11* |
+
+| ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p12).webp\|340]] | ![[Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 12* | *Lecture Slides, MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 15* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

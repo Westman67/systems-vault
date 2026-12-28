@@ -2235,30 +2235,304 @@ Heme-Onc/Other/Media/Cyclophosphamide.webp
 Heme-Onc/Other/Media/De-Novo-Nucleotide-Inhibitors.webp
 Heme-Onc/Other/Media/De-Novo-Purine-Pyrimidine.webp
 Heme-Onc/Other/Media/G1-Checkpoint.webp
+Heme-Onc/Other/Media/H10/10 RS_Thrombosis_2026.V1 - Diagram (p17).webp
+Heme-Onc/Other/Media/H10/10 RS_Thrombosis_2026.V1 - EM (p17).webp
+Heme-Onc/Other/Media/H10/10 RS_Thrombosis_2026.V1 - EM (p39).webp
+Heme-Onc/Other/Media/H10/APPROACH TO TREATMENT - Diagram (p22).webp
+Heme-Onc/Other/Media/H10/LENGTH OF ANTICOAGULATION - Diagram (p34).webp
+Heme-Onc/Other/Media/H10/MANY DRUGS, FEW TARGETS - Diagram (p23).webp
+Heme-Onc/Other/Media/H10/PATHOPHYSIOLOGY OF A BLOOD CLOT - EM (p4).webp
+Heme-Onc/Other/Media/H10/SIGNS AND SYMPTOMS OF CSVT - EM (p12).webp
+Heme-Onc/Other/Media/H10/SIGNS AND SYMPTOMS OF PE - Diagram (p11).webp
+Heme-Onc/Other/Media/H10/TERMINOLOGY - Diagram (p5).webp
+Heme-Onc/Other/Media/H11/11 Hematology_Review_-_updated_3-2-2026 - EM (p22).webp
 Heme-Onc/Other/Media/H11/11 Hematology_Review_-_updated_3-2-2026 - p9.webp
+Heme-Onc/Other/Media/H11/Accounting for her Lab. Abnormalities - Diagram (p16).webp
+Heme-Onc/Other/Media/H11/Type of anemia (cont.) Look at the peripheral smear - Diagram (p9).webp
+Heme-Onc/Other/Media/H12/12 Anticoagulants_Thrombolytics_2026_w_PE_Qs - EM (p33).webp
+Heme-Onc/Other/Media/H12/12 Anticoagulants_Thrombolytics_2026_w_PE_Qs - EM (p35).webp
+Heme-Onc/Other/Media/H12/4. Apixaban – direct Factor Xa inhibitor. Twice a day oral - Diagram (p17) (2).webp
+Heme-Onc/Other/Media/H12/4. Apixaban – direct Factor Xa inhibitor. Twice a day oral - Diagram (p17).webp
+Heme-Onc/Other/Media/H12/C. Platelet GPIIb IIIa receptor antagonists (all administered - Diagram (p31).webp
+Heme-Onc/Other/Media/H12/D. Dipyridamole multiple actions (vasodilation, platelet - Diagram (p34).webp
+Heme-Onc/Other/Media/H12/Direct Factor FXa inhibitors – Rivaroxaban, Apixaban, Edoxaban - Diagram (p16).webp
+Heme-Onc/Other/Media/H12/Dr. Powers - Anticoagulant, Antiplatelet and Thrombolytic Drugs - Diagram (p4).webp
+Heme-Onc/Other/Media/H12/V. Antiplatelet Drugs Aspirin (acetylsalicylic acid) - Diagram (p27).webp
+Heme-Onc/Other/Media/H12/Warfarin pharmacokinetics 100% bioavailability, 36-40 half-life - Diagram (p11).webp
+Heme-Onc/Other/Media/H13/13 - Histology (p31).webp
+Heme-Onc/Other/Media/H13/Benign Neoplasm of Uterine Wall Leiomyoma - Gross (p46).webp
+Heme-Onc/Other/Media/H13/Benign Neoplasm of Uterine Wall Leiomyoma - Histology (p46).webp
+Heme-Onc/Other/Media/H13/Benign neoplasms of surface epithelia often show - Gross (p49).webp
+Heme-Onc/Other/Media/H13/Characteristics of Malignant Neoplasms - Histology (p24).webp
+Heme-Onc/Other/Media/H13/Distinctive features of Adenocarcinoma - Histology (p54).webp
+Heme-Onc/Other/Media/H13/Dysplasia of the Uterine Cervix - Histology (p41).webp
+Heme-Onc/Other/Media/H13/Leiomyoma vs. Leiomyosarcoma - Histology (p59).webp
+Heme-Onc/Other/Media/H13/Loss of Polarity - Histology (p32).webp
+Heme-Onc/Other/Media/H13/More differentiated neoplasm - Histology (p36) (2).webp
+Heme-Onc/Other/Media/H13/More differentiated neoplasm - Histology (p36).webp
+Heme-Onc/Other/Media/H13/More differentiated neoplasm - Histology (p37).webp
+Heme-Onc/Other/Media/H13/Normal Colon - Histology (p55).webp
+Heme-Onc/Other/Media/H13/Osteosarcoma - Histology (p58).webp
+Heme-Onc/Other/Media/H13/Prostate Cancer Grade (Gleason Score) - Histology (p35) (2).webp
+Heme-Onc/Other/Media/H13/Prostate Cancer Grade (Gleason Score) - Histology (p35).webp
+Heme-Onc/Other/Media/H14/Burkitt Lymphoma Leukemia - Histology (p49) (2).webp
+Heme-Onc/Other/Media/H14/Burkitt Lymphoma Leukemia - Histology (p49).webp
+Heme-Onc/Other/Media/H14/Chronic Lymphocytic Leukemia Small Lymphocytic Lymphoma (CD5+) - Histology (p37).webp
+Heme-Onc/Other/Media/H14/Classical Hodgkin Lymphoma – Reed Sternberg cells and variants - Histology (p51).webp
+Heme-Onc/Other/Media/H14/Extranodal Lymphoma of MALT type (mucosal - associated lymphoid - Histology (p46) (2).webp
+Heme-Onc/Other/Media/H14/Extranodal Lymphoma of MALT type (mucosal - associated lymphoid - Histology (p46).webp
+Heme-Onc/Other/Media/H14/Follicular Lymphoma – CD10+ BCL2+ BCL6+ - Histology (p40) (2).webp
+Heme-Onc/Other/Media/H14/Follicular Lymphoma – CD10+ BCL2+ BCL6+ - Histology (p40).webp
+Heme-Onc/Other/Media/H14/Histologic Differences between Follicular Hyperplasia and - Histology (p42).webp
+Heme-Onc/Other/Media/H14/Hodgkin Lymphoma - Histology (p50).webp
+Heme-Onc/Other/Media/H14/MALT transforming to DLBCL - Histology (p48).webp
+Heme-Onc/Other/Media/H14/Myelodysplastic Neoplasms – Cytopenias and Dysplasia, multiple - Histology (p19).webp
+Heme-Onc/Other/Media/H14/Plasma Cell Myeloma marrow - based clonal proliferation of plasma - Histology (p52).webp
+Heme-Onc/Other/Media/H14/Splenic Marginal Zone Lymphoma (CD5 - CD10 - ) - Histology (p45) (2).webp
+Heme-Onc/Other/Media/H14/Splenic Marginal Zone Lymphoma (CD5 - CD10 - ) - Histology (p45).webp
+Heme-Onc/Other/Media/H14/Trizonal Lymphoid Follicle in Spleen - Histology (p27).webp
+Heme-Onc/Other/Media/H16/16 - EM (p212).webp
+Heme-Onc/Other/Media/H16/16 - Gross (p61).webp
+Heme-Onc/Other/Media/H16/16 - Gross (p62).webp
+Heme-Onc/Other/Media/H16/16 - Gross (p97).webp
+Heme-Onc/Other/Media/H16/16 - Histology (p100).webp
+Heme-Onc/Other/Media/H16/16 - Histology (p212).webp
+Heme-Onc/Other/Media/H16/16 - Histology (p224).webp
+Heme-Onc/Other/Media/H16/16 - Histology (p98).webp
 Heme-Onc/Other/Media/H16/16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine - p262.webp
 Heme-Onc/Other/Media/H16/16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine - p39.webp
+Heme-Onc/Other/Media/H16/And what’s the difference between carcinoma and sarcoma - Diagram (p65) (2).webp
+Heme-Onc/Other/Media/H16/And what’s the difference between carcinoma and sarcoma - Diagram (p65).webp
+Heme-Onc/Other/Media/H16/Early age of menarche – late age of Risk factors for adult female - Diagram (p181).webp
+Heme-Onc/Other/Media/H16/Now we need to put a - Diagram (p189).webp
+Heme-Onc/Other/Media/H16/So why can hormones cause cancer - Histology (p177).webp
+Heme-Onc/Other/Media/H16/The example of breast cancer - Histology (p180).webp
+Heme-Onc/Other/Media/H16/There are two basic findings in diagnostic imaging - Diagram (p294) (2).webp
+Heme-Onc/Other/Media/H16/There are two basic findings in diagnostic imaging - Diagram (p294).webp
+Heme-Onc/Other/Media/H17/Clinical Manifestations - Diagram (p49).webp
+Heme-Onc/Other/Media/H17/Colonic Polyps (aka Colonic Adenomas) - Gross (p41).webp
+Heme-Onc/Other/Media/H17/Desmoplastic Reaction - Histology (p48).webp
+Heme-Onc/Other/Media/H17/Distinctive features of Adenocarcinoma - Histology (p4) (2).webp
+Heme-Onc/Other/Media/H17/Distinctive features of Adenocarcinoma - Histology (p4).webp
+Heme-Onc/Other/Media/H17/Distinctive features of Squamous Cell Carcinoma - Histology (p7) (2).webp
+Heme-Onc/Other/Media/H17/Distinctive features of Squamous Cell Carcinoma - Histology (p7).webp
+Heme-Onc/Other/Media/H17/Growth characteristics seen grossly Exophytic vs. Endophytic - Diagram (p6).webp
+Heme-Onc/Other/Media/H17/Leiomyoma vs. Leiomyosarcoma - Gross (p9).webp
+Heme-Onc/Other/Media/H17/Leiomyoma vs. Leiomyosarcoma - Histology (p9).webp
+Heme-Onc/Other/Media/H17/Limitations of Histopathology - Histology (p58) (2).webp
+Heme-Onc/Other/Media/H17/Limitations of Histopathology - Histology (p58).webp
+Heme-Onc/Other/Media/H17/Mechanisms of activation of oncogenes - EM (p30).webp
+Heme-Onc/Other/Media/H17/Normal Colon - Histology (p5).webp
+Heme-Onc/Other/Media/H17/Osteosarcoma - Histology (p8).webp
+Heme-Onc/Other/Media/H17/Targeted Therapy in Breast Cancer - Histology (p66).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Diagram (p12).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Diagram (p16).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Diagram (p32).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Diagram (p35).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - EM (p20).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p10).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p14).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p19) (2).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p19).webp
+Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p43).webp
 Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - p26.webp
 Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - p27.webp
 Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - p29.webp
+Heme-Onc/Other/Media/H18/Classical carcinogenesis theory - Diagram (p29).webp
+Heme-Onc/Other/Media/H18/What Causes Cancer - Diagram (p28).webp
+Heme-Onc/Other/Media/H18/Why did this - Diagram (p26) (2).webp
+Heme-Onc/Other/Media/H18/Why did this - Diagram (p26).webp
+Heme-Onc/Other/Media/H18/Why did this - Diagram (p27) (2).webp
+Heme-Onc/Other/Media/H18/Why did this - Diagram (p27).webp
 Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p15.webp
 Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p25.webp
 Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p46.webp
 Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p5.webp
 Heme-Onc/Other/Media/H19/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1 - p8.webp
+Heme-Onc/Other/Media/H19/Example of a Prostate Seed Implant - EM (p46) (2).webp
+Heme-Onc/Other/Media/H19/Example of a Prostate Seed Implant - EM (p46).webp
+Heme-Onc/Other/Media/H19/Examples of Intracavitary Brachytherapy - EM (p47).webp
+Heme-Onc/Other/Media/H19/External Beam - Histology (p17).webp
+Heme-Onc/Other/Media/H19/Image-Guided Treatment Delivery - EM (p31).webp
+Heme-Onc/Other/Media/H19/Interstitial Brachytherapy - Histology (p45).webp
+Heme-Onc/Other/Media/H19/Multileaf Collimation - Gross (p21).webp
+Heme-Onc/Other/Media/H19/Multileaf Collimation - Histology (p21).webp
+Heme-Onc/Other/Media/H19/Proton Beam Therapy - Histology (p40).webp
+Heme-Onc/Other/Media/H19/Simulation - Gross (p24).webp
+Heme-Onc/Other/Media/H19/Sometimes a More Complex Intensity-Modulated Radiation Therapy - Gross (p29).webp
+Heme-Onc/Other/Media/H19/Surgery The “Historical Standard” - Gross (p52).webp
+Heme-Onc/Other/Media/H19/The “Evolution” of Radiation Therapy - Gross (p20).webp
+Heme-Onc/Other/Media/H19/What is Brachytherapy “Short distance” therapy using radioactive - Histology (p42).webp
+Heme-Onc/Other/Media/H19/When people hear the word “radiation” they often think… - Diagram (p15) (2).webp
+Heme-Onc/Other/Media/H19/When people hear the word “radiation” they often think… - Diagram (p15).webp
+Heme-Onc/Other/Media/H20/20 Leukemia26 - Diagram (p13).webp
+Heme-Onc/Other/Media/H20/Auer rods in Acute Promyelocytic Leukemia - Diagram (p21) (2).webp
+Heme-Onc/Other/Media/H20/Auer rods in Acute Promyelocytic Leukemia - Diagram (p21).webp
+Heme-Onc/Other/Media/H20/BTK Inhibitors - Diagram (p47).webp
+Heme-Onc/Other/Media/H20/Burkitt - Diagram (p22).webp
+Heme-Onc/Other/Media/H20/CML - Diagram (p35).webp
+Heme-Onc/Other/Media/H20/Chronic Lymphocytic Leukemia (CLL) - Histology (p41).webp
+Heme-Onc/Other/Media/H20/Clinical Features of Hairy Cell Leukemia - Histology (p50).webp
+Heme-Onc/Other/Media/H20/Follicular - Diagram (p18).webp
+Heme-Onc/Other/Media/H20/Hairy Cell Leukemia - Diagram (p49).webp
+Heme-Onc/Other/Media/H20/Hodgkin - Diagram (p5).webp
+Heme-Onc/Other/Media/H20/Pathology - Histology (p7).webp
+Heme-Onc/Other/Media/H20/Pathology Starry Sky - Histology (p25).webp
+Heme-Onc/Other/Media/H20/Skin and Mucosal Involvement - Diagram (p15) (2).webp
+Heme-Onc/Other/Media/H20/Skin and Mucosal Involvement - Diagram (p15).webp
+Heme-Onc/Other/Media/H20/Targeted therapy for CML - Diagram (p38).webp
+Heme-Onc/Other/Media/H21/21 PlasmaCell2026 - Diagram (p42).webp
+Heme-Onc/Other/Media/H21/Amyloid (Protein Aggregation in Organs) - EM (p31).webp
+Heme-Onc/Other/Media/H21/Autologous Stem Cell (Bone Marrow) Transplant in Multiple Myeloma - Diagram (p26).webp
 Heme-Onc/Other/Media/H21/Autologous stem cell transplant - Lecture source.webp
+Heme-Onc/Other/Media/H21/Bispecific Antibodies - Diagram (p29).webp
+Heme-Onc/Other/Media/H21/Diagnose Amyloid - Diagram (p33).webp
+Heme-Onc/Other/Media/H21/Epidemiology - EM (p23).webp
+Heme-Onc/Other/Media/H21/Free Light Chains - EM (p16).webp
+Heme-Onc/Other/Media/H21/Hyperviscosity - Diagram (p41).webp
+Heme-Onc/Other/Media/H21/Immunofixation - EM (p13).webp
+Heme-Onc/Other/Media/H21/Immunoglobulins - Diagram (p12).webp
+Heme-Onc/Other/Media/H21/Multiple Myeloma Definition - Histology (p22).webp
+Heme-Onc/Other/Media/H21/Organ Involvement - EM (p34).webp
+Heme-Onc/Other/Media/H21/Plasma Cells - Diagram (p6).webp
+Heme-Onc/Other/Media/H21/Proteinuria - Diagram (p15).webp
+Heme-Onc/Other/Media/H21/Serum Protein Electrophoresis (SPEP) - EM (p8).webp
+Heme-Onc/Other/Media/H21/Treatment Overview - Diagram (p25).webp
+Heme-Onc/Other/Media/H22/22 MPN2026 - Diagram (p11).webp
+Heme-Onc/Other/Media/H22/22 MPN2026 - Diagram (p9).webp
+Heme-Onc/Other/Media/H22/4 NYU Long Island School of Medicine - Diagram (p4).webp
+Heme-Onc/Other/Media/H22/Definition MPNS - Diagram (p5).webp
+Heme-Onc/Other/Media/H22/Extramedullary Hematopoiesis - EM (p23).webp
+Heme-Onc/Other/Media/H22/JAK2 V617F Mutation Mechanism in Polycythemia Vera - Diagram (p10).webp
+Heme-Onc/Other/Media/H22/Mutation Frequency - Diagram (p7).webp
+Heme-Onc/Other/Media/H22/Polycythemia Vera (PV) - Diagram (p17).webp
+Heme-Onc/Other/Media/H22/Primary Myelofibrosis (PMF) - Diagram (p22).webp
+Heme-Onc/Other/Media/H22/Primary Myelofibrosis (PMF) - EM (p22).webp
+Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - Diagram (p31).webp
 Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p10.webp
 Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p11.webp
 Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p12.webp
 Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p16.webp
 Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - p17.webp
+Heme-Onc/Other/Media/H23/Approximate Risks of Transfusion Transmitted Infections (per unit) - Diagram (p28).webp
+Heme-Onc/Other/Media/H23/Availability of RBC Units for Transfusion - Diagram (p18) (2).webp
+Heme-Onc/Other/Media/H23/Availability of RBC Units for Transfusion - Diagram (p18).webp
+Heme-Onc/Other/Media/H23/Blood Transfusion Chain - Diagram (p7).webp
+Heme-Onc/Other/Media/H23/Cryoprecipitate - Diagram (p25).webp
+Heme-Onc/Other/Media/H23/Plasma - Diagram (p24).webp
+Heme-Onc/Other/Media/H23/Preparation of Blood Components from Apheresis Donation - Diagram (p12).webp
+Heme-Onc/Other/Media/H23/Preparation of Blood Components from Donated Whole Blood - Diagram (p11).webp
+Heme-Onc/Other/Media/H23/Red Blood Cells - Diagram (p22).webp
 Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p12.webp
 Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p19.webp
 Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p25.webp
 Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p28.webp
 Heme-Onc/Other/Media/H24/24 Inherited Cancer Predisposition Syndromes - p36.webp
+Heme-Onc/Other/Media/H24/BRCA1 2 Tumor Suppressor - Diagram (p13).webp
+Heme-Onc/Other/Media/H24/Cowden Syndrome (multiple hamartoma syndrome) - Gross (p25).webp
+Heme-Onc/Other/Media/H24/Hereditary Breast and Ovarian Cancer Syndrome - Diagram (p12).webp
+Heme-Onc/Other/Media/H24/Hereditary Colorectal Cancer Syndromes - Diagram (p17).webp
+Heme-Onc/Other/Media/H24/Lynch Syndrome (Hereditary Non-Polyposis Colorectal Cancer) - EM (p18).webp
+Heme-Onc/Other/Media/H24/MEN1 - Diagram (p31).webp
+Heme-Onc/Other/Media/H24/MEN2B (5% MEN2) - Histology (p35).webp
+Heme-Onc/Other/Media/H24/Neurofibromatosis Type I - Diagram (p36) (2).webp
+Heme-Onc/Other/Media/H24/Neurofibromatosis Type I - Diagram (p36).webp
+Heme-Onc/Other/Media/H24/Peutz-Jeghers Syndrome - Gross (p23).webp
+Heme-Onc/Other/Media/H25/1. Bone Marrow Toxicity - Diagram (p19).webp
+Heme-Onc/Other/Media/H25/A specific chromosomal abnormality - Diagram (p58).webp
+Heme-Onc/Other/Media/H25/ANTIMETABOLITES Pyrimidine Analogs 5-FLUOROURACIL (5-FU ) - EM (p41).webp
+Heme-Onc/Other/Media/H25/ANTIMETABOLITES anti-folate - EM (p37).webp
+Heme-Onc/Other/Media/H25/Copyright © 2015 Wolters Kluwer • All Rights Reserved - Diagram (p4).webp
+Heme-Onc/Other/Media/H25/Gonadotropin- releasing hormone agonists leuprolide - Diagram (p67) (2).webp
+Heme-Onc/Other/Media/H25/Gonadotropin- releasing hormone agonists leuprolide - Diagram (p67).webp
+Heme-Onc/Other/Media/H25/Inhibitors of Vascular Endothelial Growth Factor (VEGF) - Diagram (p56).webp
+Heme-Onc/Other/Media/H25/Inhibitors of Vascular Endothelial Growth Factor (VEGF) - EM (p56).webp
+Heme-Onc/Other/Media/H25/Katzung 2004 - EM (p13).webp
+Heme-Onc/Other/Media/H25/Life of Normal Cells - Diagram (p5).webp
+Heme-Onc/Other/Media/H25/Methotrexate - EM (p38).webp
+Heme-Onc/Other/Media/H25/Multi-Drug Resistance (MDR) in Tumor Cells - EM (p17).webp
+Heme-Onc/Other/Media/H25/Paclitaxel (Taxol) Isolated from yew tree - Diagram (p49).webp
+Heme-Onc/Other/Media/H25/The Cell Cycle (Information relevant to mode of action and - Diagram (p9).webp
+Heme-Onc/Other/Media/H25/Types of Therapeutic Monoclonal Antibodies - Diagram (p54).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p10).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p17).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p19).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p2).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p27).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p29).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p3).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p32).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p7).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p9) (2).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p9).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p15).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p19).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p27).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p32).webp
+Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p34).webp
 Heme-Onc/Other/Media/H3/Iron handling and iron deficiency - Lecture Source.webp
 Heme-Onc/Other/Media/H3/Microcytic anemia lecture examples - Lecture Source.webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p10).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p17).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p19).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p2).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p27).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p29).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p3).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p32).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p7).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p9) (2).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - Diagram (p9).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - EM (p15).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - EM (p19).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - EM (p27).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - EM (p32).webp
+Heme-Onc/Other/Media/H4/!3 4 Anemia I II - EM (p34).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p11) (2).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p11).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p3) (2).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p3).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p4) (2).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p4).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p5) (2).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p5).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p6) (2).webp
+Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p6).webp
+Heme-Onc/Other/Media/H6/!6 BMF_hematology_module - Diagram (p45).webp
+Heme-Onc/Other/Media/H6/!6 BMF_hematology_module - EM (p43).webp
+Heme-Onc/Other/Media/H6/Bone Marrow (BM) - Diagram (p30).webp
+Heme-Onc/Other/Media/H6/Case Presentation - Diagram (p24).webp
+Heme-Onc/Other/Media/H6/Diamond-Blackfan anemia - Diagram (p14).webp
+Heme-Onc/Other/Media/H6/Direct Marrow Damage - Gross (p6).webp
+Heme-Onc/Other/Media/H6/Dyskeratosis Congenita - Histology (p17).webp
+Heme-Onc/Other/Media/H6/Eltrombopag - Diagram (p37).webp
+Heme-Onc/Other/Media/H6/Epidemiology - EM (p22).webp
+Heme-Onc/Other/Media/H6/Genetic Predisposition - Diagram (p18).webp
+Heme-Onc/Other/Media/H6/Genetic Predisposition - Diagram (p7) (2).webp
+Heme-Onc/Other/Media/H6/Genetic Predisposition - Diagram (p7).webp
+Heme-Onc/Other/Media/H6/Pathophysiology of acquired AA - Diagram (p21).webp
+Heme-Onc/Other/Media/H6/Pathophysiology of acquired AA - Gross (p21).webp
+Heme-Onc/Other/Media/H6/Role out congenital BMF syndrome - Diagram (p32).webp
+Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p19).webp
+Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p23).webp
+Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p55).webp
+Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - EM (p52).webp
+Heme-Onc/Other/Media/H8/Coagulation cascade - Diagram (p3) (2).webp
+Heme-Onc/Other/Media/H8/Coagulation cascade - Diagram (p3).webp
+Heme-Onc/Other/Media/H8/IMMUNE THROMBOCYTOPENIA (ITP) - Diagram (p33).webp
+Heme-Onc/Other/Media/H8/INHERITED PLATELET DISORDERS HIGHLIGHTS - Diagram (p50).webp
+Heme-Onc/Other/Media/H8/INTRINSIC EXTRINSIC - Diagram (p9).webp
+Heme-Onc/Other/Media/H8/WISKOTT-ALDRICH SYNDROME (WAS) - Diagram (p41).webp
+Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p39).webp
+Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p45).webp
+Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - Diagram (p5).webp
+Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - EM (p44).webp
+Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - EM (p9).webp
+Heme-Onc/Other/Media/H9/CLOTTING FACTOR DERANGEMENTS - Gross (p17).webp
+Heme-Onc/Other/Media/H9/VITAMIN K DEFICIENCY - Gross (p28).webp
+Heme-Onc/Other/Media/H9/VON WILLEBRAND DISEASE CLASSIFICATION - Diagram (p7).webp
+Heme-Onc/Other/Media/H9/VON WILLEBRAND FACTOR (VWF) – CRUCIAL STEP - Diagram (p4).webp
+Heme-Onc/Other/Media/H9/Von Willebrand disease and HMB when and how to test – Botero - Diagram (p12).webp
 Heme-Onc/Other/Media/Hemolysis-Mechanisms.webp
 Heme-Onc/Other/Media/Hydroxyurea.webp
 Heme-Onc/Other/Media/Imatinib.webp
@@ -2281,31 +2555,335 @@ Immunology/Other/Media/Coombs-Test.webp
 Immunology/Other/Media/DiGeorge-Syndrome.webp
 Immunology/Other/Media/Graves-Disease.webp
 Immunology/Other/Media/Hyper-IgM-Syndrome.webp
+Immunology/Other/Media/IM1/ID&HD 2 - Elements of the Immune System - Diagram (p11).webp
+Immunology/Other/Media/IM1/ID&HD 2 - Elements of the Immune System - Diagram (p15).webp
+Immunology/Other/Media/IM1/ID&HD 2 - Elements of the Immune System - Diagram (p6) (2).webp
+Immunology/Other/Media/IM1/ID&HD 2 - Elements of the Immune System - Diagram (p6).webp
+Immunology/Other/Media/IM1/ID&HD Other 1 All Relevant Factors - Diagram (p4).webp
+Immunology/Other/Media/IM1/ID&HD Other 1 All Relevant Factors - Diagram (p6) (2).webp
+Immunology/Other/Media/IM1/ID&HD Other 1 All Relevant Factors - Diagram (p6).webp
+Immunology/Other/Media/IM1/ID&HD Other 1 All Relevant Factors - Diagram (p7).webp
+Immunology/Other/Media/IM1/ID&HD Other 1 All Relevant Factors - Diagram (p8).webp
+Immunology/Other/Media/IM1/ID&HD Other 1 All Relevant Factors - Diagram (p9).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p11).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p12).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p14).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p15).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p3) (2).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p3).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p5).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p6) (2).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p6).webp
+Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p7).webp
 Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p13.webp
 Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p14.webp
 Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p3.webp
 Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p6.webp
 Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - p9.webp
+Immunology/Other/Media/IM11/2 = two - Slide Figure (p10).webp
+Immunology/Other/Media/IM11/6 molecules - Slide Figure (p13).webp
+Immunology/Other/Media/IM11/HLA codominant from chromosome 6 - Slide Figure (p7).webp
+Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p17).webp
+Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p2).webp
+Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p26).webp
+Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p3).webp
+Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p8).webp
+Immunology/Other/Media/IM11/Only cell in body that can't be affected by - Slide Figure (p6).webp
+Immunology/Other/Media/IM11/Only need to know MHC, B2M, Calnexin, and TAP (chaperone) - Slide Figure (p19).webp
+Immunology/Other/Media/IM11/Processing to presentation - Slide Figure (p5).webp
+Immunology/Other/Media/IM11/Side chains that point down - Slide Figure (p14).webp
+Immunology/Other/Media/IM11/T cell has to be opposite of - Slide Figure (p11).webp
+Immunology/Other/Media/IM11/T cell only sees top of - Slide Figure (p9).webp
+Immunology/Other/Media/IM11/Two separate pathways - Slide Figure (p23).webp
+Immunology/Other/Media/IM11/Viruses keep MHC levels low but if none low enough amounts are - Slide Figure (p20).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p12).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p13).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p2).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p3).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p4) (2).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p4).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p5).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p6).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p8) (2).webp
+Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p8).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p10).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p14).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p4) (2).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p4).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p5) (2).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p5).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p6) (2).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p6).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p8).webp
+Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p9).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p10).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p11) (2).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p11).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p12).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p5).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p6).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p8) (2).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p8).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p9) (2).webp
+Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p9).webp
+Immunology/Other/Media/IM15/Cancer - Slide Figure (p10).webp
+Immunology/Other/Media/IM15/Cancer antigens are aberrant self - Slide Figure (p6).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p11).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p13).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p15).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p21).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p28).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p3).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p4).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p7).webp
+Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p8).webp
+Immunology/Other/Media/IM15/Inhibitors prevent T cell activation, need to inhibit - Slide Figure (p12).webp
+Immunology/Other/Media/IM15/Lifespan of memory B cell is - Slide Figure (p5).webp
+Immunology/Other/Media/IM15/Most important regulator of immune - Slide Figure (p2).webp
+Immunology/Other/Media/IM15/T cells CANNOT be transferred but B cells can - Slide Figure (p16).webp
+Immunology/Other/Media/IM15/Tumor produces a tumor suppressing - Slide Figure (p9).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p12) (2).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p12).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p15).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p16).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p17) (2).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p17).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p2).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p5).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p8).webp
+Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p9).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p2).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p3).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p4) (2).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p4).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p5).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p6) (2).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p6).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p7) (2).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p7).webp
+Immunology/Other/Media/IM17/ID&HD 21 - Failure of the Immune Response - Diagram (p9).webp
+Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p12).webp
+Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p4) (2).webp
+Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p4).webp
+Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p7).webp
+Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p8).webp
+Immunology/Other/Media/IM17/ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p9).webp
+Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p10).webp
+Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p11).webp
+Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p12).webp
+Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p2) (2).webp
+Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p2).webp
+Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p7).webp
+Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p8).webp
+Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p9).webp
+Immunology/Other/Media/IM19/Bind to RBC and - EM (p9).webp
+Immunology/Other/Media/IM19/ID&HD 23 - Drug Allergy - Diagram (p10).webp
+Immunology/Other/Media/IM19/ID&HD 23 - Drug Allergy - Diagram (p5).webp
+Immunology/Other/Media/IM19/ID&HD 23 - Drug Allergy - EM (p10).webp
+Immunology/Other/Media/IM19/ID&HD 23 - Drug Allergy - EM (p5).webp
+Immunology/Other/Media/IM19/Or, most often, Th1 cells - Diagram (p6).webp
+Immunology/Other/Media/IM19/SLE (Systemic Lupus - Diagram (p11) (2).webp
+Immunology/Other/Media/IM19/SLE (Systemic Lupus - Diagram (p11).webp
+Immunology/Other/Media/IM19/Type I due to rapid onset, all 4 are possible with penicillin - Diagram (p8) (2).webp
+Immunology/Other/Media/IM19/Type I due to rapid onset, all 4 are possible with penicillin - Diagram (p8).webp
+Immunology/Other/Media/IM2/ATP should never be outside cell so it’s a DAMP which - Slide Figure (p15).webp
+Immunology/Other/Media/IM2/Can short circuit certain - Slide Figure (p16).webp
+Immunology/Other/Media/IM2/Cell walls is a big one - Slide Figure (p10).webp
+Immunology/Other/Media/IM2/DC = dendritic cells - Slide Figure (p2).webp
+Immunology/Other/Media/IM2/Don’t memorize chart - Slide Figure (p22).webp
+Immunology/Other/Media/IM2/Here TLR4 is causing a - Slide Figure (p12).webp
+Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - Slide Figure (p19).webp
+Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - Slide Figure (p21).webp
+Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - Slide Figure (p23).webp
+Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - Slide Figure (p25).webp
 Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p13.webp
 Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p18.webp
 Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p4.webp
 Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p5.webp
 Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - p9.webp
+Immunology/Other/Media/IM2/IL-1B induces - Slide Figure (p14).webp
+Immunology/Other/Media/IM2/Leukocytes only adhere to surface of veins, they do not crawl out - Slide Figure (p17).webp
+Immunology/Other/Media/IM2/MHC complexes are inhibitory - Slide Figure (p24).webp
+Immunology/Other/Media/IM2/Will kill bacteria - Slide Figure (p8).webp
+Immunology/Other/Media/IM2/downregulate - Slide Figure (p3).webp
+Immunology/Other/Media/IM2/responses - Slide Figure (p7).webp
+Immunology/Other/Media/IM20/Attenuated vaccines usually last longer - Slide Figure (p12).webp
+Immunology/Other/Media/IM20/Deleting this slide as he said to ignore it - Slide Figure (p3).webp
+Immunology/Other/Media/IM20/For carbohydrates - Slide Figure (p18).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p10).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p11).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p13).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p14).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p16).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p21).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p22).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p5).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p7).webp
+Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p9).webp
+Immunology/Other/Media/IM20/Not a TLR but a - Slide Figure (p20).webp
+Immunology/Other/Media/IM20/Not actually a vaccine - Slide Figure (p15).webp
+Immunology/Other/Media/IM20/then boosts the adaptive - Slide Figure (p19).webp
+Immunology/Other/Media/IM21/An antibody titer measures - Slide Figure (p18).webp
+Immunology/Other/Media/IM21/Bind ligand before it gets to receptor - Slide Figure (p22).webp
+Immunology/Other/Media/IM21/Don’t need for test - Slide Figure (p30).webp
+Immunology/Other/Media/IM21/ID&HD 26 - Autoimmunity I - Slide Figure (p24).webp
+Immunology/Other/Media/IM21/ID&HD 26 - Autoimmunity I - Slide Figure (p6).webp
+Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p21).webp
+Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p23).webp
+Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p24).webp
+Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p25).webp
+Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p26).webp
+Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p5).webp
+Immunology/Other/Media/IM21/IPEX - Slide Figure (p7).webp
+Immunology/Other/Media/IM21/In the basement memrbane - Slide Figure (p7).webp
+Immunology/Other/Media/IM21/Synthetic form of a natural inhibitor - Slide Figure (p27).webp
+Immunology/Other/Media/IM21/Tombstoning = one layer of cells near the bottom - Slide Figure (p8).webp
+Immunology/Other/Media/IM21/You want to decrease the amount of - Slide Figure (p20).webp
+Immunology/Other/Media/IM22/Allows skin to return to normal spot - Slide Figure (p5).webp
+Immunology/Other/Media/IM22/Has both - Slide Figure (p11).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p10).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p13).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p14).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p15).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p16).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p17).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p20).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p21).webp
+Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p7).webp
 Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - p12.webp
 Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - p4.webp
 Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - p6.webp
 Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - p9.webp
+Immunology/Other/Media/IM22/IL-8 can attract neutrophils as well - Slide Figure (p8).webp
+Immunology/Other/Media/IM22/Majority of cells - Slide Figure (p3).webp
+Immunology/Other/Media/IM22/Rituximab - Slide Figure (p18).webp
+Immunology/Other/Media/IM22/Silvery scale - Slide Figure (p19).webp
+Immunology/Other/Media/IM23/Death - Slide Figure (p19).webp
+Immunology/Other/Media/IM23/Don’t have to know - Slide Figure (p24).webp
+Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p10).webp
+Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p12).webp
+Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p26).webp
+Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p4).webp
+Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p5).webp
+Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - Slide Figure (p8).webp
 Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p11.webp
 Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p13.webp
 Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p17.webp
 Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p23.webp
 Immunology/Other/Media/IM23/ID&HD 35 - Transplantation - p6.webp
+Immunology/Other/Media/IM23/IP3 - Slide Figure (p20).webp
+Immunology/Other/Media/IM23/Just works against T cells not B cells - Slide Figure (p21).webp
+Immunology/Other/Media/IM23/Massive response - Slide Figure (p14).webp
+Immunology/Other/Media/IM23/Over years, blood vessel because more occluded - Slide Figure (p16).webp
+Immunology/Other/Media/IM23/Prevents co-stimulatory signal - Slide Figure (p22).webp
+Immunology/Other/Media/IM23/Prostaglandins - Slide Figure (p18).webp
+Immunology/Other/Media/IM23/Recipient tissue is being recognized as foreign by donor immune - Slide Figure (p25).webp
+Immunology/Other/Media/IM23/You're plain fucked - Slide Figure (p7).webp
+Immunology/Other/Media/IM24/EXERCISE 1 - Diagram (p12).webp
+Immunology/Other/Media/IM24/EXERCISE 1 - Histology (p12).webp
+Immunology/Other/Media/IM24/Enjoy the lab! - Diagram (p11).webp
+Immunology/Other/Media/IM24/Exercise 3 Rubella ELISA results IgG plate 1 2 3 4 - Diagram (p31).webp
+Immunology/Other/Media/IM24/Exercise 3 Rubella ELISA results IgG plate 1 2 3 4 - Histology (p31).webp
+Immunology/Other/Media/IM24/Exercise 3 Testing for Rubella infection - Diagram (p29).webp
+Immunology/Other/Media/IM24/Exercise 3 Testing for Rubella infection - Gross (p29).webp
+Immunology/Other/Media/IM24/Exercise 4 Serodiagnosis of Lyme disease - Histology (p35).webp
+Immunology/Other/Media/IM24/ID&HD 39 - Laboratory 1 - Serology & Immunodiagnosis - Diagram (p21) (2).webp
+Immunology/Other/Media/IM24/ID&HD 39 - Laboratory 1 - Serology & Immunodiagnosis - Diagram (p21).webp
+Immunology/Other/Media/IM24/Lyme disease IgM line immunoblot results - EM (p40).webp
+Immunology/Other/Media/IM24/Reliability and Precision Precision and reliability are closely - Diagram (p11) (2).webp
+Immunology/Other/Media/IM24/Reliability and Precision Precision and reliability are closely - Diagram (p11).webp
+Immunology/Other/Media/IM24/Rule-In – Can I confidently confirm the disease For ruling in - Diagram (p21).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p11).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p13).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p3).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p4).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p6) (2).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p6).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p7) (2).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p7).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p8).webp
+Immunology/Other/Media/IM3/ID&HD 4 - Complement - Diagram (p9).webp
+Immunology/Other/Media/IM4/Artery just ends and blood spurts - Slide Figure (p24).webp
+Immunology/Other/Media/IM4/Bone marrow - Slide Figure (p4).webp
+Immunology/Other/Media/IM4/Cortical and medullary sinuses - Slide Figure (p10).webp
+Immunology/Other/Media/IM4/E = Exit - Slide Figure (p8).webp
+Immunology/Other/Media/IM4/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p12).webp
+Immunology/Other/Media/IM4/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p16).webp
+Immunology/Other/Media/IM4/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p18).webp
+Immunology/Other/Media/IM4/Immunohistochemistry - Slide Figure (p13).webp
+Immunology/Other/Media/IM4/Lymph is initially - Slide Figure (p19).webp
+Immunology/Other/Media/IM4/Name linked to where problem occurs - Slide Figure (p17).webp
+Immunology/Other/Media/IM4/RBCs - Slide Figure (p22).webp
+Immunology/Other/Media/IM4/Red pulp = high RBCs - Slide Figure (p20).webp
+Immunology/Other/Media/IM4/Spleen - Slide Figure (p3).webp
+Immunology/Other/Media/IM4/T-cells - Slide Figure (p23).webp
+Immunology/Other/Media/IM4/Trabecula is dense irregular - Slide Figure (p21).webp
+Immunology/Other/Media/IM4/rich region - Slide Figure (p11).webp
+Immunology/Other/Media/IM5/Around lymph node you would have dense irregular connective - Slide Figure (p8).webp
+Immunology/Other/Media/IM5/C stands for corticothymic epithelial cells - Slide Figure (p16).webp
+Immunology/Other/Media/IM5/Dense irregular tissue - Slide Figure (p13).webp
+Immunology/Other/Media/IM5/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p11).webp
+Immunology/Other/Media/IM5/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p12).webp
+Immunology/Other/Media/IM5/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p2).webp
+Immunology/Other/Media/IM5/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p3).webp
+Immunology/Other/Media/IM5/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p4).webp
+Immunology/Other/Media/IM5/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p5).webp
+Immunology/Other/Media/IM5/M cells have microfolds - Slide Figure (p6).webp
+Immunology/Other/Media/IM5/Peyer's patches I think - Slide Figure (p7).webp
 Immunology/Other/Media/IM5/Thymic histology and Hassall corpuscles - Lecture source.webp
+Immunology/Other/Media/IM5/You can get material and pathogens - Slide Figure (p10).webp
+Immunology/Other/Media/IM5/istry - Slide Figure (p15).webp
+Immunology/Other/Media/IM5/p - Slide Figure (p9).webp
+Immunology/Other/Media/IM6/Can be trauma based as well - Slide Figure (p14).webp
+Immunology/Other/Media/IM6/Fibrin is very eosinophilic - Slide Figure (p15).webp
+Immunology/Other/Media/IM6/Gap - Slide Figure (p16).webp
+Immunology/Other/Media/IM6/ID&HD 7 - Inflammation & Repair 1 - Slide Figure (p12).webp
+Immunology/Other/Media/IM6/ID&HD 7 - Inflammation & Repair 1 - Slide Figure (p17).webp
+Immunology/Other/Media/IM6/Ignore for now - Slide Figure (p13).webp
+Immunology/Other/Media/IM6/Neutrophil suicide to spiderman web shit - Slide Figure (p8).webp
+Immunology/Other/Media/IM6/Neutrophils can stay longer with - Slide Figure (p7).webp
+Immunology/Other/Media/IM6/Retraction of endothelial cells - Slide Figure (p5).webp
+Immunology/Other/Media/IM6/TNF, IL-1, IL-6 often - Slide Figure (p11).webp
+Immunology/Other/Media/IM7/ID&HD 25 - Inflammation & Repair 3 - Diagram (p12) (2).webp
+Immunology/Other/Media/IM7/ID&HD 25 - Inflammation & Repair 3 - Diagram (p12).webp
+Immunology/Other/Media/IM7/ID&HD 25 - Inflammation & Repair 3 - Diagram (p13) (2).webp
+Immunology/Other/Media/IM7/ID&HD 25 - Inflammation & Repair 3 - Diagram (p13).webp
+Immunology/Other/Media/IM7/ID&HD 25 - Inflammation & Repair 3 - Diagram (p14) (2).webp
+Immunology/Other/Media/IM7/ID&HD 25 - Inflammation & Repair 3 - Diagram (p14).webp
+Immunology/Other/Media/IM7/ID&HD 25 - Inflammation & Repair 3 - Diagram (p9).webp
+Immunology/Other/Media/IM7/ID&HD 8 - Inflammation & Repair 2 Chronic Doc - Histology (p3) (2).webp
+Immunology/Other/Media/IM7/ID&HD 8 - Inflammation & Repair 2 Chronic Doc - Histology (p3).webp
+Immunology/Other/Media/IM7/ID&HD 8 - Inflammation & Repair 2 Chronic Doc - Histology (p4).webp
 Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS - p22.webp
 Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS - p54.webp
 Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS - p60.webp
 Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS - p61.webp
 Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS - p63.webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Diagram (p12).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Diagram (p5).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Diagram (p8).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - EM (p21).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p10).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p13).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p15).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p16) (2).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p16).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p18).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p19).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p22).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p23).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p9) (2).webp
+Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p9).webp
+Immunology/Other/Media/IM9/B AROTRAUMA (D YSBARISM ) - Diagram (p14).webp
+Immunology/Other/Media/IM9/E FFECTS OF I ONIZING R ADIATION - EM (p8).webp
+Immunology/Other/Media/IM9/E FFECTS OF I ONIZING R ADIATION - Histology (p10).webp
+Immunology/Other/Media/IM9/E FFECTS OF I ONIZING R ADIATION - Histology and (p10).webp
+Immunology/Other/Media/IM9/E FFECTS OF N ON -I ONIZING R ADIATION - Diagram (p4).webp
+Immunology/Other/Media/IM9/E LECTRICAL I NJURY - Diagram (p12).webp
+Immunology/Other/Media/IM9/ID&HD 11 - Physical Injury - Histology and (p15).webp
+Immunology/Other/Media/IM9/R ADIATION D OSE - Diagram (p6).webp
+Immunology/Other/Media/IM9/T HERMAL I NJURY - Diagram (p10).webp
+Immunology/Other/Media/IM9/T HERMAL I NJURY - Gross (p11).webp
 Immunology/Other/Media/Immune-Response-to-Vaccines.webp
 Immunology/Other/Media/Lymph-Node-Structure.webp
 Immunology/Other/Media/MHC-Antigen-Presentation-Pathways.webp
@@ -2324,95 +2902,517 @@ Immunology/Other/Media/Type-III-Hypersensitivity.webp
 Immunology/Other/Media/Type-IV-Hypersensitivity.webp
 Immunology/Other/Media/Wiskott-Aldrich-Syndrome.webp
 Microbiology/Other/Media/Bacterial-Meningitis-Causes-by-Age.webp
+Microbiology/Other/Media/MB1/Avoid the host defenses! Strategies for immune evasion and - EM (p11).webp
+Microbiology/Other/Media/MB1/Bacterial cytolysins ( a class of exotoxins) - Diagram (p17).webp
+Microbiology/Other/Media/MB1/Biofilms a hazard of indwelling catheters and artificial valves - Histology (p19).webp
+Microbiology/Other/Media/MB1/Colonization requires adhesion to host cells - Histology (p6).webp
 Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p10.webp
 Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p4.webp
 Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p7.webp
 Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p8.webp
 Microbiology/Other/Media/MB1/ID&HD 40 - Introduction to Bacteriology and the Microbiome - p9.webp
+Microbiology/Other/Media/MB1/Intracellular pathogens - Diagram (p12).webp
+Microbiology/Other/Media/MB1/Invasion of epithelial barriers - EM (p7).webp
+Microbiology/Other/Media/MB1/Many exotoxins are encoded by mobile genetic elements - Diagram (p16).webp
+Microbiology/Other/Media/MB1/The bacterial capsule A capsule is a polysaccharide or protein - Diagram (p9).webp
+Microbiology/Other/Media/MB1/The bacterial capsule A capsule is a polysaccharide or protein - Histology (p9).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p11) (2).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p11).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p12).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p13).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p14).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p15).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p16) (2).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p16).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p18).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p2) (2).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p2).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p4).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p6).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p9) (2).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - EM (p9).webp
+Microbiology/Other/Media/MB10/ID&HD 56 - Tuberculosis Clinical Discussion - Gross (p10).webp
 Microbiology/Other/Media/MB10/Multibacillary leprosy clinical and microscopy examples - Lecture source.webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p11).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p12).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p15).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p2).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p3).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p4).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p7).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p9).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - EM (p10).webp
+Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - EM (p2).webp
 Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p10.webp
 Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p11.webp
 Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p14.webp
 Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p15.webp
 Microbiology/Other/Media/MB11/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - p7.webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p15).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p16).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p18).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p2).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p3).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p8) (2).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p8).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p9).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - EM (p10).webp
+Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - EM (p16).webp
+Microbiology/Other/Media/MB13/Campylobacter fetus - Gross (p16).webp
+Microbiology/Other/Media/MB13/Helicobacter - Histology (p3).webp
+Microbiology/Other/Media/MB13/Helicobacter pylori - Gross (p9).webp
+Microbiology/Other/Media/MB13/Helicobacter pylori - Histology (p9).webp
 Microbiology/Other/Media/MB13/ID&HD 59 - Gram Negative Rods I - p10.webp
 Microbiology/Other/Media/MB13/ID&HD 59 - Gram Negative Rods I - p11.webp
 Microbiology/Other/Media/MB13/ID&HD 59 - Gram Negative Rods I - p14.webp
 Microbiology/Other/Media/MB13/ID&HD 59 - Gram Negative Rods I - p7.webp
+Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - Gross (p15).webp
+Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - Gross (p31).webp
+Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - Histology (p15).webp
+Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - Histology (p31).webp
 Microbiology/Other/Media/MB13/ID&HD 60 - Gram Negative Rods II Case Based CB - p15.webp
+Microbiology/Other/Media/MB13/Salmonella - Gross (p19) (2).webp
+Microbiology/Other/Media/MB13/Salmonella - Gross (p19).webp
+Microbiology/Other/Media/MB13/Type III secretion systems A common virulence mechanism of - EM (p22).webp
+Microbiology/Other/Media/MB13/Type III secretion systems A common virulence mechanism of - Histology (p22).webp
+Microbiology/Other/Media/MB13/Vibrio cholerae - Gross (p21).webp
+Microbiology/Other/Media/MB13/Vibrio cholerae - Gross (p22).webp
+Microbiology/Other/Media/MB13/Vibrio parahaemolyticus - Histology (p24).webp
+Microbiology/Other/Media/MB13/Vibrios - Histology (p19).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - Diagram (p14).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - Diagram (p5).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - Diagram (p7).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - Diagram (p8).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p19).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p4) (2).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p4).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p6) (2).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p6).webp
+Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p9).webp
 Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p12.webp
 Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p13.webp
 Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p16.webp
 Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p5.webp
 Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - p6.webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - Diagram (p11).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - Diagram (p13).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - Diagram (p4).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - Diagram (p5).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - Diagram (p6).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - Diagram (p7).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - EM (p10).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - EM (p2).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - EM (p8).webp
+Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - Histology (p15).webp
 Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p11.webp
 Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p12.webp
 Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p13.webp
 Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p4.webp
 Microbiology/Other/Media/MB15/ID&HD 64 - Spirochetes - p8.webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p14).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p15).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p17).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p19) (2).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p19).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p2).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p20).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p21).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p23) (2).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p23).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p24).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p6).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p7).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p8) (2).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p8).webp
+Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p9).webp
 Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - p21.webp
 Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - p3.webp
 Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - p7.webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p10).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p13).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p16).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p4).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p5).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - EM (p13).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - EM (p15).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - EM (p5).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - EM (p9).webp
+Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Histology (p12).webp
 Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p10.webp
 Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p11.webp
 Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p12.webp
 Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p4.webp
 Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - p9.webp
+Microbiology/Other/Media/MB19/13) Each of the following statements concerning Treponema is - Diagram (p36).webp
+Microbiology/Other/Media/MB19/Bacterial conjugation High-frequency recombination (Hfr) F plasmid - Diagram (p4).webp
+Microbiology/Other/Media/MB19/Echinococcus hydatic cyst - histopathology 10-20X (NO oil) - Histology (p17) (2).webp
+Microbiology/Other/Media/MB19/Echinococcus hydatic cyst - histopathology 10-20X (NO oil) - Histology (p17).webp
+Microbiology/Other/Media/MB19/Entamoeba histolytica - Diagram (p15).webp
+Microbiology/Other/Media/MB19/Entamoeba histolytica - EM (p15).webp
+Microbiology/Other/Media/MB19/Exercise 21 Anaerobic bacteria Oxygen is removed from chamber by - Diagram (p3).webp
+Microbiology/Other/Media/MB19/Exercise 21 Anaerobic bacteria – Clostridioides difficile - Gross (p5).webp
+Microbiology/Other/Media/MB19/Exercise 24 The bacterial capsule stain - EM (p9).webp
+Microbiology/Other/Media/MB19/Exercise 24 The bacterial capsule stain - Histology (p9).webp
+Microbiology/Other/Media/MB19/Helminths eggs 10-20X (NO oil) - Diagram (p16).webp
+Microbiology/Other/Media/MB19/Helminths eggs 10-20X (NO oil) - Histology (p16).webp
+Microbiology/Other/Media/MB19/Hematoflagelates -Kinetoplasts 100X oil - Histology (p13).webp
+Microbiology/Other/Media/MB19/ID&HD Other 5 final bacteriology review Lecture - EM (p6).webp
+Microbiology/Other/Media/MB19/MYCOBACTERIA Healthcare workers are at significant risk of - Gross (p6).webp
+Microbiology/Other/Media/MB19/Typhoid fever pathogenesis Stage 2 - Diagram (p19).webp
+Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p10).webp
+Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p2).webp
+Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p3).webp
+Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p5).webp
+Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - Diagram (p6).webp
+Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - EM (p3).webp
+Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - EM (p5).webp
 Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p2.webp
 Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p3.webp
 Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p4.webp
 Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p5.webp
 Microbiology/Other/Media/MB2/ID&HD 42 - Bacterial Gene Exchange - p6.webp
+Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p11).webp
+Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p14).webp
+Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p15).webp
+Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p16).webp
+Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p20).webp
+Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p6).webp
+Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p7).webp
+Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p8).webp
 Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - p12.webp
 Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - p19.webp
 Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - p3.webp
 Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - p4.webp
 Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - p9.webp
+Microbiology/Other/Media/MB22/Structures by which specific dermatophytes can be detected - Slide Figure (p5).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p11).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p12) (2).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p12).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p14).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p3).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p4).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p8).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - EM (p15).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - EM (p5).webp
+Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Histology (p14).webp
 Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p10.webp
 Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p13.webp
 Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p14.webp
 Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p8.webp
 Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - p9.webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p13).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p14).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p19) (2).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p19).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p6).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p14).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p3).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p6).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p7).webp
+Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p8).webp
 Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - p11.webp
 Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - p15.webp
 Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - p6.webp
+Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - Diagram (p16).webp
+Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - Diagram (p17).webp
+Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - Diagram (p9).webp
+Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - EM (p10).webp
+Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - EM (p9).webp
+Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - Histology (p6).webp
 Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - p3.webp
 Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - p7.webp
 Microbiology/Other/Media/MB25/Chancroid clinical images - Lecture Source.webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p10).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p13).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p14).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p17).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p21).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p22).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p23).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p24).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p25).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p26).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p33).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p36).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p37).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p38).webp
+Microbiology/Other/Media/MB25/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p40).webp
 Microbiology/Other/Media/MB25/Primary syphilis clinical images - Lecture Source.webp
 Microbiology/Other/Media/MB25/Secondary syphilis clinical images - Lecture Source.webp
 Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology  - p3.webp
+Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p10).webp
+Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p12).webp
+Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p13).webp
+Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p14).webp
+Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p31).webp
+Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - Diagram (p8).webp
+Microbiology/Other/Media/MB26/ID&HD 77 - Introduction to Virology - EM (p40).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p10).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p11).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p14).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p16).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p18).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p19).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p20).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p4).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p43).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p7).webp
+Microbiology/Other/Media/MB27/ID&HD 81 - Papovavirus & Adenovirus - Diagram (p8).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p16).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p17).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p18).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p20).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p24).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p27).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p29).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p40).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p42).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - Diagram (p55).webp
+Microbiology/Other/Media/MB28/ID&HD 82 - Herpesviruses - EM (p5).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p10).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p11).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p14).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p15).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p18).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p20).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p21).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p29).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p30).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p35).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p36).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p37).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p38).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p8).webp
+Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p9).webp
+Microbiology/Other/Media/MB29/Parvoviruses replicate in continuously dividing cells, especially - Diagram (p28).webp
 Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p12.webp
 Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p13.webp
 Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p16.webp
 Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p20.webp
 Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut - p28.webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p14) (2).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p14).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p18).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p23).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p27).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p28) (2).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p28).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p7).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - EM (p11).webp
+Microbiology/Other/Media/MB3/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - EM (p12).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p10) (2).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p10).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p11) (2).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p11).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p12).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p14).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p16) (2).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p16).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p18).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p19).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p20).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p25).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p29).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p7).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - Diagram (p8).webp
+Microbiology/Other/Media/MB31/ID&HD 86 - Influenza Viruses - EM (p29).webp
 Microbiology/Other/Media/MB31/Influenza antigenic variability - Lecture Source.webp
 Microbiology/Other/Media/MB31/Influenza immune response and clinical findings - Lecture Source.webp
 Microbiology/Other/Media/MB31/Influenza replication and hemagglutinin - Lecture Source.webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p10).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p19).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p21).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p23).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p28).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p29).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p31).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p37).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p47).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p50).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p52).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p53).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p56).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p57).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p64).webp
+Microbiology/Other/Media/MB32/ID&HD 87 - Pediatric Viral Infections - Diagram (p9).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p21).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p26).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p34).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p35).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p39).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p43).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p45).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p47).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p51).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p56).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p57).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p58).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p59).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p60).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p8).webp
+Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - EM (p36).webp
+Microbiology/Other/Media/MB34/+ sense genome is directly recognized by our translational - Diagram (p10).webp
+Microbiology/Other/Media/MB34/Glycoprotein is the major immunogenic antigen which is present on - Diagram (p6).webp
+Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - Diagram (p17).webp
+Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - Diagram (p29).webp
+Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - Diagram (p44).webp
+Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - EM (p20).webp
+Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - Gross (p3).webp
+Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p12).webp
+Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p15).webp
+Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p19).webp
+Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p21).webp
+Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p24).webp
+Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p3).webp
+Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p5).webp
+Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p6).webp
+Microbiology/Other/Media/MB34/Lots of cross-reactivity with Dengue, so a primary dengue - Diagram (p33).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p10).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p11).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p13).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p14).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p15).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p16).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p18).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p19).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p2).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p3).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p5).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p6).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p7).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p8).webp
+Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p9).webp
+Microbiology/Other/Media/MB35/Patients with basal core promoter or precore mutations can be - Diagram (p12).webp
+Microbiology/Other/Media/MB36/HIV infection begins with a mixed population of viruses—both - Diagram (p16).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p12).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p17).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p18).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p27).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p28).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p29).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p7).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p8).webp
+Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - EM (p14).webp
+Microbiology/Other/Media/MB36/• HIV primarily targets CD4⁺ T helper cells, but its effects - Diagram (p22).webp
+Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p14).webp
+Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p17).webp
+Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p18) (2).webp
+Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p18).webp
+Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p22) (2).webp
+Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p22).webp
+Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p6) (2).webp
+Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p6).webp
 Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - p21.webp
+Microbiology/Other/Media/MB38/+ - Gross (p14).webp
+Microbiology/Other/Media/MB38/+ - Gross (p27) (2).webp
+Microbiology/Other/Media/MB38/+ - Gross (p27).webp
+Microbiology/Other/Media/MB38/+ - Gross (p32).webp
+Microbiology/Other/Media/MB38/+ Acute Otitis Media - Gross (p16).webp
+Microbiology/Other/Media/MB38/+ Complications of Otitis Media - Gross (p17).webp
+Microbiology/Other/Media/MB38/+ Epiglottitis - Gross (p35).webp
+Microbiology/Other/Media/MB38/+ Necrotizing Otitis Externa - Gross (p15).webp
+Microbiology/Other/Media/MB38/+ Salivary Gland - Gross (p33) (2).webp
+Microbiology/Other/Media/MB38/+ Salivary Gland - Gross (p33).webp
+Microbiology/Other/Media/MB38/+ Thrush - Gross (p31).webp
+Microbiology/Other/Media/MB38/+ Tonsillitis - Gross (p28).webp
+Microbiology/Other/Media/MB38/ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p46).webp
+Microbiology/Other/Media/MB38/ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p69).webp
+Microbiology/Other/Media/MB38/ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases - Histology (p87).webp
+Microbiology/Other/Media/MB38/Localized acute inflammatory process affecting a lobe - Histology (p28).webp
+Microbiology/Other/Media/MB4/All beta-lactams are bactericidal - Slide Figure (p26).webp
+Microbiology/Other/Media/MB4/For ESBL organisms - Slide Figure (p19).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p17).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p2).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p21).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p3).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p36).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p53).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p56).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p57).webp
+Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p8).webp
 Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p16.webp
 Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p20.webp
 Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p28.webp
 Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p33.webp
 Microbiology/Other/Media/MB4/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - p49.webp
+Microbiology/Other/Media/MB4/Intracellular pathogens - Slide Figure (p43).webp
+Microbiology/Other/Media/MB4/Penicillin - Slide Figure (p7).webp
+Microbiology/Other/Media/MB4/Rickettsia - Slide Figure (p42).webp
+Microbiology/Other/Media/MB4/These are now too - Slide Figure (p13).webp
+Microbiology/Other/Media/MB4/Type I treatment = Epinephrine and Benadryl - Slide Figure (p14).webp
+Microbiology/Other/Media/MB5/Antimicrobial resistance due to changes in way organism grows - Diagram (p12).webp
+Microbiology/Other/Media/MB5/Because antibiotics came from natural sources like fungi - Diagram (p7).webp
+Microbiology/Other/Media/MB5/Don’t have to memorize family names - Diagram (p11).webp
+Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p10).webp
+Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p2).webp
+Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p3).webp
+Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p4).webp
+Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p6).webp
+Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p9).webp
 Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - p11.webp
 Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - p12.webp
 Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - p13.webp
 Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - p5.webp
 Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - p7.webp
+Microbiology/Other/Media/MB5/Without antibiotic selective pressure, resistant strain might be - Diagram (p5).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p15).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p16).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p18).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p24).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p25).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p26).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p28).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p29).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p39).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p42).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p48).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p49).webp
+Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p6).webp
+Microbiology/Other/Media/MB6/Skin and Soft - Slide Figure (p16).webp
+Microbiology/Other/Media/MB6/Staphylococcus aureus is a - Slide Figure (p12).webp
+Microbiology/Other/Media/MB6/The actual growth of bacteria is - Slide Figure (p9).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p14).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p15).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p16).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p5).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - Diagram (p6).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p14).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p3) (2).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p3).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p5).webp
+Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - EM (p6).webp
 Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p14.webp
 Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p15.webp
 Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p3.webp
 Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p5.webp
 Microbiology/Other/Media/MB7/ID&HD 49 - Gram Positive Rods - p7.webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p10).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p11).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p2).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p3).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p4).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p5).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p6).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p8).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - EM (p7).webp
+Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - EM (p9).webp
 Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion - p5.webp
 Microbiology/Other/Media/MB8/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion - p9.webp
+Microbiology/Other/Media/MB9/Associated with more severe disease - EM (p9).webp
 Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p12.webp
 Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p13.webp
 Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p15.webp
 Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p3.webp
 Microbiology/Other/Media/MB9/ID&HD 53 - Clostridium Difficile - p9.webp
+Microbiology/Other/Media/MB9/Like cholera, produces a lot of liquid in the intestines - EM (p5).webp
+Microbiology/Other/Media/MB9/Not normally in GI - EM (p2).webp
+Microbiology/Other/Media/MB9/Percocet slows down your GI tract and that can predisposes you - EM (p3) (2).webp
+Microbiology/Other/Media/MB9/Percocet slows down your GI tract and that can predisposes you - EM (p3).webp
+Microbiology/Other/Media/MB9/Really disseminated in environments - EM (p8).webp
+Microbiology/Other/Media/MB9/So you don’t contaminate yourself - EM (p10).webp
+Microbiology/Other/Media/MB9/Toxic megacolon - EM (p4).webp
+Microbiology/Other/Media/MB9/Vegetative bacteria fucked - Histology (p6).webp
+Microbiology/Other/Media/MB9/Works super well for relapses - EM (p15).webp
 Microbiology/Other/Media/Sketchy-Coxsackievirus-A-and-B.webp
 Microbiology/Other/Media/Sketchy-Cytomegalovirus.webp
 Microbiology/Other/Media/Sketchy-Ebolavirus-and-Marburgvirus.webp
@@ -2472,24 +3472,439 @@ Neuro-Psych/Other/Media/K-complex-and-sleep-spindles.webp
 Neuro-Psych/Other/Media/Major-cerebral-arteries.webp
 Neuro-Psych/Other/Media/Migraines.webp
 Neuro-Psych/Other/Media/NMS.webp
+Neuro-Psych/Other/Media/NP1.1/Bulk and Appearance - Histology (p36).webp
+Neuro-Psych/Other/Media/NP1.1/Cerebellar Dysfunction - Histology (p53).webp
+Neuro-Psych/Other/Media/NP1.1/Cerebral - EM (p73).webp
+Neuro-Psych/Other/Media/NP1.1/Eyes - Gross (p30).webp
+Neuro-Psych/Other/Media/NP1.1/Finger – Nose - Finger - EM (p55).webp
+Neuro-Psych/Other/Media/NP1.1/Joint position sense - Diagram (p48).webp
+Neuro-Psych/Other/Media/NP1.1/LBB1 Neuro Exam - Gross (p69).webp
+Neuro-Psych/Other/Media/NP1.1/LBB1 Neuro Exam - Histology (p3).webp
+Neuro-Psych/Other/Media/NP1.1/LBB1 Neuro Exam - Histology (p68).webp
+Neuro-Psych/Other/Media/NP1.1/Periosteum (along the bony aspect of the skull) - Diagram (p11).webp
+Neuro-Psych/Other/Media/NP1.1/The Cerebrum - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP1.1/The Ventricular System - Diagram (p14).webp
+Neuro-Psych/Other/Media/NP1.1/The man - EM (p78).webp
+Neuro-Psych/Other/Media/NP1.1/The woman - EM (p19).webp
+Neuro-Psych/Other/Media/NP1.1/The woman - Histology (p38).webp
+Neuro-Psych/Other/Media/NP1.1/Tone - Histology (p39).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p10).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p11).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p14).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p15).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p16) (2).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p16).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p17).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p4).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p8).webp
+Neuro-Psych/Other/Media/NP1.10/LBB23 24 Personality Disorders - EM (p9).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p14).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p16).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p20).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p25).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p26).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p4).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p8).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p9).webp
+Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - EM (p24).webp
+Neuro-Psych/Other/Media/NP1.3/Epidural hematoma (EDH) - Histology (p8).webp
+Neuro-Psych/Other/Media/NP1.3/LBB11 Critical Periods in Development and Plasticity Notes - EM (p26).webp
+Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p17).webp
+Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p36).webp
+Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p48).webp
+Neuro-Psych/Other/Media/NP1.3/Remove and replace infected shunt - Diagram (p32).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p13).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p15).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p16).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p26).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p27).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p5).webp
+Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p10).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p13) (2).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p13).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p15).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p17).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p18) (2).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p18).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p19).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p2) (2).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p2).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p25).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p26).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p27).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p4).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p5).webp
+Neuro-Psych/Other/Media/NP1.5/LBB30 Brain Stem Syndromes - EM (p8).webp
+Neuro-Psych/Other/Media/NP1.6/LBB33 Functions of the Cerebral Cortex - Diagram (p27).webp
+Neuro-Psych/Other/Media/NP1.6/LBB33 Functions of the Cerebral Cortex - Diagram (p34).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Diagram (p25).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p12).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p19).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p20).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p25).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p26).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p27).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p33).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p37).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - EM (p9).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Histology (p19).webp
+Neuro-Psych/Other/Media/NP1.6/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Histology (p36).webp
+Neuro-Psych/Other/Media/NP1.6/Right PTO definitions - Diagram (p30).webp
 Neuro-Psych/Other/Media/NP1.7/Demyelination pathology and imaging - Lecture Source.webp
+Neuro-Psych/Other/Media/NP1.7/LBB36 CNS Infections - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP1.7/LBB36 CNS Infections - Diagram (p14).webp
+Neuro-Psych/Other/Media/NP1.7/LBB36 CNS Infections - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP1.7/LBB36 CNS Infections - Diagram (p30).webp
+Neuro-Psych/Other/Media/NP1.7/LBB36 CNS Infections - Diagram (p31).webp
+Neuro-Psych/Other/Media/NP1.7/LBB36 CNS Infections - Diagram (p43).webp
+Neuro-Psych/Other/Media/NP1.7/LBB36 CNS Infections - Diagram (p64).webp
+Neuro-Psych/Other/Media/NP1.7/LBB37 Autoimmune 1 - Demyelination - Diagram (p19) (2).webp
+Neuro-Psych/Other/Media/NP1.7/LBB37 Autoimmune 1 - Demyelination - Diagram (p19).webp
+Neuro-Psych/Other/Media/NP1.7/LBB38 Autoimmune 2 - Encephalitis - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP1.7/LBB38 Autoimmune 2 - Encephalitis - Diagram (p28).webp
+Neuro-Psych/Other/Media/NP1.7/LBB38 Autoimmune 2 - Encephalitis - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP1.7/LBB38 Autoimmune 2 - Encephalitis - Diagram (p34).webp
+Neuro-Psych/Other/Media/NP1.7/LBB38 Autoimmune 2 - Encephalitis - Diagram (p38).webp
+Neuro-Psych/Other/Media/NP1.7/LBB38 Autoimmune 2 - Encephalitis - Diagram (p45).webp
+Neuro-Psych/Other/Media/NP1.7/LBB38 Autoimmune 2 - Encephalitis - Diagram (p6).webp
 Neuro-Psych/Other/Media/NP1.7/Multiple sclerosis MRI findings - Lecture Source.webp
+Neuro-Psych/Other/Media/NP1.8/LBB39 Cerebrovascular Anatomy Pathology - EM (p30).webp
+Neuro-Psych/Other/Media/NP1.8/LBB39 Cerebrovascular Anatomy Pathology - EM (p34).webp
+Neuro-Psych/Other/Media/NP1.8/LBB39 Cerebrovascular Anatomy Pathology - EM (p35).webp
+Neuro-Psych/Other/Media/NP1.8/LBB39 Cerebrovascular Anatomy Pathology - EM (p9).webp
+Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - EM (p12).webp
+Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - EM (p20).webp
+Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - EM (p29).webp
+Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - EM (p9).webp
+Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - Histology (p22).webp
+Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - Histology (p32).webp
+Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - EM (p18).webp
+Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - EM (p24).webp
+Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - EM (p4).webp
+Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - Histology (p12).webp
+Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - Histology (p14).webp
+Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - Histology (p17).webp
+Neuro-Psych/Other/Media/NP1.9/LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p26).webp
+Neuro-Psych/Other/Media/NP1.9/LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP1.9/LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p9).webp
+Neuro-Psych/Other/Media/NP1.9/LBB19 Behavioral and Developmental Theories Notes - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP1.9/LBB19 Behavioral and Developmental Theories Notes - Diagram (p24).webp
+Neuro-Psych/Other/Media/NP1.9/LBB19 Behavioral and Developmental Theories Notes - Diagram (p27).webp
+Neuro-Psych/Other/Media/NP1.9/LBB19 Behavioral and Developmental Theories Notes - Diagram (p38).webp
+Neuro-Psych/Other/Media/NP1.9/LBB22 ADHD - Diagram (p19).webp
+Neuro-Psych/Other/Media/NP1.9/LBB22 ADHD - Diagram (p45).webp
+Neuro-Psych/Other/Media/NP1.9/LBB22 ADHD - Diagram (p47).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p15) (2).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p15).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p22) (2).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p23).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p4).webp
+Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p5).webp
 Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - p19.webp
 Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - p24.webp
 Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - p25.webp
+Neuro-Psych/Other/Media/NP2.1/This is a measure of alternating attention, which is a complex - Diagram (p24).webp
+Neuro-Psych/Other/Media/NP2.10/LBB10 Parkinson's Huntington's - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP2.10/LBB10 Parkinson's Huntington's - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP2.11/3-O-Methyldopa (3-OMD) is a major, long-lived metabolite of - Diagram (p23).webp
+Neuro-Psych/Other/Media/NP2.11/Adjunct therapies are also important for Parkinson’s disease as - Histology (p21).webp
+Neuro-Psych/Other/Media/NP2.11/LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p16).webp
+Neuro-Psych/Other/Media/NP2.11/LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p17).webp
+Neuro-Psych/Other/Media/NP2.11/LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p29).webp
+Neuro-Psych/Other/Media/NP2.11/LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p4).webp
+Neuro-Psych/Other/Media/NP2.11/LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p5).webp
+Neuro-Psych/Other/Media/NP2.11/LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP2.11/The other approach is to use direct dopamine receptor agonists - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP2.11/• - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP2.12/In panel C, a zinc-stained section from the human dentate gyrus - Diagram (p14).webp
+Neuro-Psych/Other/Media/NP2.12/LBB12 Epilepsy and EEG - Diagram (p27).webp
+Neuro-Psych/Other/Media/NP2.12/LBB12 Epilepsy and EEG - Diagram (p28).webp
+Neuro-Psych/Other/Media/NP2.12/LBB12 Epilepsy and EEG - Diagram (p36).webp
+Neuro-Psych/Other/Media/NP2.12/LBB12 Epilepsy and EEG - Diagram (p43).webp
+Neuro-Psych/Other/Media/NP2.12/The neurobiological basis of focal seizures is abnormal - Diagram (p16).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Diagram (p35).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Diagram (p36).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Diagram (p41) (2).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Diagram (p41).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Histology (p10).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Histology (p37).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Histology (p40).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Histology (p42).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Histology (p9) (2).webp
+Neuro-Psych/Other/Media/NP2.13/LBB13 Antiseizure Medications - Histology (p9).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p23).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p24).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p27).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p33) (2).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p33).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - EM (p14).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - EM (p15).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - EM (p21).webp
+Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - EM (p26).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - Diagram (p11).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - Diagram (p27).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - Diagram (p8).webp
+Neuro-Psych/Other/Media/NP2.15/LBB15 Auditory Transduction & Pathways - EM (p19).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p19).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p23).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p7).webp
+Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - EM (p4).webp
 Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - p14.webp
 Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - p5.webp
+Neuro-Psych/Other/Media/NP2.16/Negative neuroplasticity is when everything the patient has been - Diagram (p5).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p14).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p29).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p31).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p34).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p36).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p4).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p8).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p9).webp
+Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - EM (p7).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p10) (2).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p2) (2).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p3) (2).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p4).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p7) (2).webp
+Neuro-Psych/Other/Media/NP2.18/LBB18 Suicidality - Diagram (p7).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p10) (2).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p11) (2).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p11).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p3) (2).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p9) (2).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p9).webp
+Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - EM (p14).webp
+Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p12) (2).webp
+Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p16) (2).webp
+Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p16).webp
+Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p8) (2).webp
+Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p8).webp
+Neuro-Psych/Other/Media/NP2.20/LBB20 Sleep + - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP2.20/LBB20 Sleep + - Diagram (p9).webp
+Neuro-Psych/Other/Media/NP2.20/LBB20 Sleep + - EM (p7).webp
 Neuro-Psych/Other/Media/NP2.21/Autonomic dysreflexia - Lecture Source.webp
 Neuro-Psych/Other/Media/NP2.21/Autonomic innervation of the urinary tract - Lecture Source.webp
 Neuro-Psych/Other/Media/NP2.21/Bladder dysfunction after spinal cord injury - Lecture Source.webp
+Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p13).webp
+Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p26).webp
+Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p30).webp
+Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p36).webp
+Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p37).webp
 Neuro-Psych/Other/Media/NP2.21/Supraspinal control of continence - Lecture Source.webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p16).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p20).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p4).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p5).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - EM (p15).webp
+Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - EM (p9).webp
+Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - Diagram (p20).webp
+Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - Diagram (p8) (2).webp
+Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - Diagram (p8).webp
+Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - EM (p11).webp
+Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - EM (p20).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p19).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p23).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p24).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p8).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p9).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - EM (p20).webp
+Neuro-Psych/Other/Media/NP2.24/LBB24 Trigeminal and Occipital Neuralgia L - EM (p25).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Diagram (p17).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Diagram (p23).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Diagram (p29).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Diagram (p5).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - EM (p33).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Gross (p20).webp
+Neuro-Psych/Other/Media/NP2.25/LBB25 Pain in Context - Histology (p13).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p13).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p21).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p23).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p35).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p43).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - Diagram (p48).webp
+Neuro-Psych/Other/Media/NP2.26/LBB26 Headache 2 - EM (p48).webp
+Neuro-Psych/Other/Media/NP2.26/Triptans are a class of seven serotonin 5-HT receptor agonists - Diagram (p28).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p11).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p17).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p20) (2).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p20).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p25).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p7).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p8).webp
+Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - EM (p12).webp
 Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - p27.webp
 Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - p28.webp
 Neuro-Psych/Other/Media/NP2.28/Functional neurologic symptoms - Lecture Source.webp
 Neuro-Psych/Other/Media/NP2.28/Hoover sign demonstration - Lecture Source.webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p15).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p16).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p19).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p21).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p23).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p3).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p4) (2).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p4).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p8).webp
+Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p9).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p13).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p17).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p19).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p3).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p5).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p6).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Diagram (p7).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - EM (p2).webp
+Neuro-Psych/Other/Media/NP2.3/LBB3 Substance Use Disorder Treatments - Histology (p29).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors I - Gross (p40).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors I - Histology (p222).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors I - Histology (p42).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors I - Histology (p47).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors I - Histology (p48).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors I - Histology (p54).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Gross (p13).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Histology (p21).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Histology (p22).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Histology (p32).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Histology (p33).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Histology (p34).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Histology (p55).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Histology (p66).webp
+Neuro-Psych/Other/Media/NP2.30/LBB30 Neuropathology of NS Tumors II - Histology (p74).webp
+Neuro-Psych/Other/Media/NP2.30/• Histologically, the tumor cells resemble lymphoma elsewhere in - Histology (p62).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p10).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p12).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p14).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p15).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p16).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p25).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p26).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p30).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p34).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p35).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p38).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p39).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p4).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p43).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p7).webp
+Neuro-Psych/Other/Media/NP2.31/LBB31 Radiology of NS Tumors - EM (p8).webp
+Neuro-Psych/Other/Media/NP2.32/Intro_to_NCC_-_Bauerschmidt_.V1.pdf - Diagram (p65).webp
+Neuro-Psych/Other/Media/NP2.32/LBB32 Core Tenants of Neurocritical Care - Diagram (p45).webp
+Neuro-Psych/Other/Media/NP2.32/LBB32 Core Tenants of Neurocritical Care - Diagram (p59).webp
+Neuro-Psych/Other/Media/NP2.32/LBB32 Core Tenants of Neurocritical Care - EM (p18).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p13).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p14).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p17).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p19).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p2).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p24).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p26).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p27).webp
+Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p29).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p10).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p13).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p35).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p39).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p4).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p43).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p49).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p5).webp
+Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p7).webp
+Neuro-Psych/Other/Media/NP2.5/Here's the next 20 slides he raced though condensed - Diagram (p34).webp
+Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - Diagram (p32).webp
+Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - Diagram (p33).webp
+Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p13).webp
+Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p17).webp
+Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p23).webp
+Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p27).webp
+Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p29).webp
+Neuro-Psych/Other/Media/NP2.5/LBB5 Neurodegenerative Disorders - EM (p7).webp
+Neuro-Psych/Other/Media/NP2.6/Hyperphosphorylated tau starts affecting cells in the pole of the - Diagram (p17).webp
+Neuro-Psych/Other/Media/NP2.6/In the brain, tau deposits in frontotemporal degeneration do NOT - Diagram (p34).webp
+Neuro-Psych/Other/Media/NP2.6/LBB6 Neurodegenerative Diseases - Diagram (p12).webp
+Neuro-Psych/Other/Media/NP2.6/LBB6 Neurodegenerative Diseases - Diagram (p13).webp
+Neuro-Psych/Other/Media/NP2.6/LBB6 Neurodegenerative Diseases - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP2.6/LBB6 Neurodegenerative Diseases - Diagram (p26).webp
+Neuro-Psych/Other/Media/NP2.6/LBB6 Neurodegenerative Diseases - Diagram (p29).webp
+Neuro-Psych/Other/Media/NP2.6/LBB6 Neurodegenerative Diseases - Diagram (p31).webp
+Neuro-Psych/Other/Media/NP2.6/LBB6 Neurodegenerative Diseases - Diagram (p37).webp
+Neuro-Psych/Other/Media/NP2.6/LBB6 Neurodegenerative Diseases - Diagram (p42).webp
+Neuro-Psych/Other/Media/NP2.6/• - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p16).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p17).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p19).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p24).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p25) (2).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p25).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p44).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - Diagram (p7).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - EM (p17).webp
+Neuro-Psych/Other/Media/NP2.7/LBB7 Motor Systems - Corticospinal Motor - EM (p20).webp
+Neuro-Psych/Other/Media/NP2.8/Allocortex means old cortex, such as the hippocampus, and it has - Diagram (p20).webp
 Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory  - p20.webp
 Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory  - p28.webp
 Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory  - p32.webp
+Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - Diagram (p18).webp
+Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - Diagram (p22).webp
+Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - Diagram (p24).webp
+Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - Diagram (p34).webp
+Neuro-Psych/Other/Media/NP2.8/LBB8 Plasticity Learning and Memory - EM (p30).webp
+Neuro-Psych/Other/Media/NP2.8/Over your entire time in med school, the mean synaptic strength - Diagram (p28).webp
 Neuro-Psych/Other/Media/Opioid-Receptor-Physiology.webp
 Neuro-Psych/Other/Media/Opoid-Withdrawal.webp
 Neuro-Psych/Other/Media/Parkinsons-BG.webp

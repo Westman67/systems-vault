@@ -104,6 +104,39 @@ Clinical practice reverses classroom learning: physicians work backward from **p
 - Bone repair histology (3 weeks): Residual dark-pink disrupted cortical fragments bridged by pale-pink **new woven bone** and cartilage callus undergoing endochondral ossification (ECO) across cortex and medullary cavity.
 - Skeletal muscle repair capacity: Limited regeneration proceeds via (1) activation/proliferation of satellite stem cells -> myoblasts fusing into new myofibers and (2) focal repair of individual damaged myofibers; extensive muscle destruction exceeds this capacity and heals with **fibrotic scarring**.
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Diagram (p5).webp\|340]] | ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 5* | *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 8* |
+
+| ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p9).webp\|340]] | ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p9) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 9* | *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 9* |
+
+| ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p10).webp\|340]] | ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 10* | *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 12* |
+
+| ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p13).webp\|340]] | ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 13* | *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 15* |
+
+| ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p16).webp\|340]] | ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p16) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 16* | *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 16* |
+
+| ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p18).webp\|340]] | ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 18* | *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 19* |
+
+| ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - EM (p21).webp\|340]] | ![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 21* | *Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 22* |
+
+![[Immunology/Other/Media/IM8/ID&HD 30 - Inflammation & Repair CS2 - Histology (p23).webp|480]]
+*Lecture Slides, IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 23*
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

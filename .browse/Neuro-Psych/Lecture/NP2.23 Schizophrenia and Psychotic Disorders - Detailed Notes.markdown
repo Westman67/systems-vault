@@ -73,6 +73,19 @@ Before diagnosing a primary psychotic disorder, exclude **delirium** (fluctuatin
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.23/LBB23%20Schizophrenia%20and%20Psychotic%20Disorders%20-%20Diagram%20%28p8%29.webp" width="340" alt="LBB23 Schizophrenia and Psychotic Disorders - Diagram (p8)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.23/LBB23%20Schizophrenia%20and%20Psychotic%20Disorders%20-%20Diagram%20%28p8%29%20%282%29.webp" width="340" alt="LBB23 Schizophrenia and Psychotic Disorders - Diagram (p8) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 8* | *Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 8* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.23/LBB23%20Schizophrenia%20and%20Psychotic%20Disorders%20-%20EM%20%28p11%29.webp" width="340" alt="LBB23 Schizophrenia and Psychotic Disorders - EM (p11)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.23/LBB23%20Schizophrenia%20and%20Psychotic%20Disorders%20-%20EM%20%28p20%29.webp" width="340" alt="LBB23 Schizophrenia and Psychotic Disorders - EM (p20)"> |
+|---|---|
+| *Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 11* | *Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 20* |
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.23/LBB23%20Schizophrenia%20and%20Psychotic%20Disorders%20-%20Diagram%20%28p20%29.webp" width="480" alt="LBB23 Schizophrenia and Psychotic Disorders - Diagram (p20)">
+*Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 20*
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

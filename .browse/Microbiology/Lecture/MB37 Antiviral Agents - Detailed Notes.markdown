@@ -110,6 +110,23 @@ Tenofovir plus emtricitabine is also common pre-exposure prophylaxis. In adheren
 
 Additional awareness-only agents included injectable six-monthly **lenacapavir**, a capsid inhibitor, and investigational **islatravir**, a nucleoside translocation inhibitor.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 94 - Antivirals - Diagram (p6)"> | <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20Diagram%20%28p6%29%20%282%29.webp" width="340" alt="ID&HD 94 - Antivirals - Diagram (p6) (2)"> |
+|---|---|
+| *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 6* | *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 6* |
+
+| <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20Diagram%20%28p14%29.webp" width="340" alt="ID&HD 94 - Antivirals - Diagram (p14)"> | <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20Diagram%20%28p17%29.webp" width="340" alt="ID&HD 94 - Antivirals - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 14* | *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 17* |
+
+| <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20Diagram%20%28p18%29.webp" width="340" alt="ID&HD 94 - Antivirals - Diagram (p18)"> | <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20Diagram%20%28p18%29%20%282%29.webp" width="340" alt="ID&HD 94 - Antivirals - Diagram (p18) (2)"> |
+|---|---|
+| *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 18* | *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 18* |
+
+| <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20Diagram%20%28p22%29.webp" width="340" alt="ID&HD 94 - Antivirals - Diagram (p22)"> | <img src="../../../Microbiology/Other/Media/MB37/ID%26HD%2094%20-%20Antivirals%20-%20Diagram%20%28p22%29%20%282%29.webp" width="340" alt="ID&HD 94 - Antivirals - Diagram (p22) (2)"> |
+|---|---|
+| *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 22* | *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 22* |
 
 ## Mnemonics
 

@@ -103,6 +103,39 @@ Tiny, non-encapsulated, non-motile Gram-negative coccobacilli infecting **erythr
 | *Bartonella quintana* (**Trench / 5-day fever**) | **Body louse feces** (no animal host); homeless/alcoholism; non-TLR4 LPS | Infects RBCs, erythroblasts, endothelium → recurrent `4–5 d` fevers + shin bone pain; HIV → **culture-negative endocarditis**, **bacillary angiomatosis** | Blood PCR (cannot separate *B. henselae*), serology. Rx: **doxycycline + gentamicin** (endocarditis); doxy or erythromycin × 3 mo (angiomatosis) |
 | *Bartonella henselae* (**Cat scratch disease**) | **Cat scratches/bites/fleas**; small pleomorphic Gram− rod | Endothelial infection; #3 pediatric FUO: papule + **suppurative adenopathy** (`7–60 d`), **Parinaud oculoglandular**, neuroretinitis, hepatosplenic; HIV **bacillary angiomatosis** | Clinical + serology (blood PCR/culture insensitive). Rx: **azithromycin** × 5 d (LN), + rifampin (hepatosplenic), rifampin + doxy × 4–6 wk (CNS/eye) |
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p2).webp\|340]] | ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 2* | *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 6* |
+
+| ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p7).webp\|340]] | ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 7* | *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 8* |
+
+| ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p8) (2).webp\|340]] | ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 8* | *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 9* |
+
+| ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p14).webp\|340]] | ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 14* | *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 15* |
+
+| ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p17).webp\|340]] | ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 17* | *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 19* |
+
+| ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p19) (2).webp\|340]] | ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 19* | *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 20* |
+
+| ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p21).webp\|340]] | ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p23).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 21* | *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 23* |
+
+| ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p23) (2).webp\|340]] | ![[Microbiology/Other/Media/MB16/ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 23* | *Lecture Slides, MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 24* |
 
 ## Mnemonics
 

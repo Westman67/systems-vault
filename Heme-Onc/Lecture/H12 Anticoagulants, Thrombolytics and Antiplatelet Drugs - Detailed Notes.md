@@ -100,6 +100,27 @@ cssclasses:
 - **Dipyridamole:** Inhibits cAMP phosphodiesterase + adenosine reuptake $\rightarrow$ vasodilation + antiplatelet effect; combined with aspirin for **secondary stroke/TIA prevention**.
 - **Cilostazol:** **PDE-3 inhibitor** raising cAMP $\rightarrow$ vasodilation + platelet inhibition; used for **intermittent claudication**.
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H12/Dr. Powers - Anticoagulant, Antiplatelet and Thrombolytic Drugs - Diagram (p4).webp\|340]] | ![[Heme-Onc/Other/Media/H12/Warfarin pharmacokinetics 100% bioavailability, 36-40 half-life - Diagram (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, H12 · Dr. Powers - Anticoagulant, Antiplatelet and Thrombolytic Drugs. I. Hemostasis (cessation of, p. 4* | *Lecture Slides, H12 · Warfarin pharmacokinetics 100% bioavailability, 36-40 half-life, 99% plasma protein binding ,, p. 11* |
+
+| ![[Heme-Onc/Other/Media/H12/Direct Factor FXa inhibitors – Rivaroxaban, Apixaban, Edoxaban - Diagram (p16).webp\|340]] | ![[Heme-Onc/Other/Media/H12/4. Apixaban – direct Factor Xa inhibitor. Twice a day oral - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, H12 · Direct Factor FXa inhibitors – Rivaroxaban, Apixaban, Edoxaban, p. 16* | *Lecture Slides, H12 · 4. Apixaban – direct Factor Xa inhibitor. Twice a day oral dosing. Pharmacokinetics orally, p. 17* |
+
+| ![[Heme-Onc/Other/Media/H12/4. Apixaban – direct Factor Xa inhibitor. Twice a day oral - Diagram (p17) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H12/V. Antiplatelet Drugs Aspirin (acetylsalicylic acid) - Diagram (p27).webp\|340]] |
+|---|---|
+| *Lecture Slides, H12 · 4. Apixaban – direct Factor Xa inhibitor. Twice a day oral dosing. Pharmacokinetics orally, p. 17* | *Lecture Slides, H12 · V. Antiplatelet Drugs Aspirin (acetylsalicylic acid) - nonselective cyclooxygenase (COX), p. 27* |
+
+| ![[Heme-Onc/Other/Media/H12/C. Platelet GPIIb IIIa receptor antagonists (all administered - Diagram (p31).webp\|340]] | ![[Heme-Onc/Other/Media/H12/12 Anticoagulants_Thrombolytics_2026_w_PE_Qs - EM (p33).webp\|340]] |
+|---|---|
+| *Lecture Slides, H12 · C. Platelet GPIIb IIIa receptor antagonists (all administered i.v. ), p. 31* | *Lecture Slides, H12 · 12 Anticoagulants_Thrombolytics_2026_w_PE_Qs, p. 33* |
+
+| ![[Heme-Onc/Other/Media/H12/D. Dipyridamole multiple actions (vasodilation, platelet - Diagram (p34).webp\|340]] | ![[Heme-Onc/Other/Media/H12/12 Anticoagulants_Thrombolytics_2026_w_PE_Qs - EM (p35).webp\|340]] |
+|---|---|
+| *Lecture Slides, H12 · D. Dipyridamole multiple actions (vasodilation, platelet inhibition) used in combo with, p. 34* | *Lecture Slides, H12 · 12 Anticoagulants_Thrombolytics_2026_w_PE_Qs, p. 35* |
 
 ## Mnemonics
 

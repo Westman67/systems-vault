@@ -1005,3 +1005,55 @@ Suicide ranks **10th overall** (**2nd** ages 25–35, **3rd** ages 15–24; bimo
 - **[Heme-Onc Hub](../../../Heme-Onc/Heme-Onc%20Hub.markdown):** **B12 SACD** (`NP1.2` ↔ `H5`), inherited CNS tumor syndromes (**`NF1/NF2/VHL/TSC/TP53`**, `NP2.30`–`NP2.31` ↔ `H24`), medulloblastoma craniospinal RT (`H18`).
 
 *Further reading:* [Emphasized Exam Content](Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Lectures%20in%20One%20Minute.markdown) · [Conditions Quick HY Review](../Conditions/Conditions%20Quick%20HY%20Review.markdown) · [Drug Comparator](../Drugs/Drug%20Comparator.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown)
+
+## High-Yield Lecture Visual Atlas
+
+Representative lecture slide micrographs, imaging, clinical photos, and mechanism figures reused directly from `Neuro-Psych/Other/Media/`.
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP1.1/LBB1%20Neuro%20Exam%20-%20Histology%20%28p3%29.webp" width="340" alt="LBB1 Neuro Exam - Histology (p3)"> | <img src="../../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p16%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p16)"> |
+|---|---|
+| *NP1.1 · LBB1 Neuro Exam, p. 3* | *NP1.10 · LBB23:24 Personality Disorders, p. 16* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP1.2/LBB8%20Spinal%20Cord%20Syndromes%20Notes%20-%20EM%20%28p24%29.webp" width="340" alt="LBB8 Spinal Cord Syndromes Notes - EM (p24)"> | <img src="../../../../Neuro-Psych/Other/Media/NP1.3/Epidural%20hematoma%20%28EDH%29%20-%20Histology%20%28p8%29.webp" width="340" alt="Epidural hematoma (EDH) - Histology (p8)"> |
+|---|---|
+| *NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 24* | *NP1.3 · Epidural hematoma (EDH), p. 8* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p6)"> | <img src="../../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p19%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p19)"> |
+|---|---|
+| *NP1.4 · LBB17 Reticular Formation Notes, p. 6* | *NP1.5 · LBB30 Brain Stem Syndromes, p. 19* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP1.6/LBB34%20Cortical%20Signs%20-%20Aphasia%2C%20Agnosia%2C%20Apraxia%20-%20Histology%20%28p36%29.webp" width="340" alt="LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia - Histology (p36)"> | <img src="../../../../Neuro-Psych/Other/Media/NP1.7/LBB36%20CNS%20Infections%20-%20Diagram%20%28p64%29.webp" width="340" alt="LBB36 CNS Infections - Diagram (p64)"> |
+|---|---|
+| *NP1.6 · LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia, p. 36* | *NP1.7 · LBB36 CNS Infections, p. 64* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP1.8/LBB41%20Intracranial%20Hemorrhage%20-%20Histology%20%28p17%29.webp" width="340" alt="LBB41 Intracranial Hemorrhage - Histology (p17)"> | <img src="../../../../Neuro-Psych/Other/Media/NP1.9/LBB22%20ADHD%20-%20Diagram%20%28p19%29.webp" width="340" alt="LBB22 ADHD - Diagram (p19)"> |
+|---|---|
+| *NP1.8 · LBB41 Intracranial Hemorrhage, p. 17* | *NP1.9 · LBB22 ADHD, p. 19* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP2.1/LBB1%20Neuropsychological%20Testing%20-%20Diagram%20%28p18%29.webp" width="340" alt="LBB1 Neuropsychological Testing - Diagram (p18)"> | <img src="../../../../Neuro-Psych/Other/Media/NP2.10/LBB10%20Parkinson%27s%20Huntington%27s%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB10 Parkinson's Huntington's - Diagram (p3)"> |
+|---|---|
+| *NP2.1 · LBB1 Neuropsychological Testing, p. 18* | *NP2.10 · LBB10 Parkinson's : Huntington's, p. 3* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP2.11/Adjunct%20therapies%20are%20also%20important%20for%20Parkinson%E2%80%99s%20disease%20as%20-%20Histology%20%28p21%29.webp" width="340" alt="Adjunct therapies are also important for Parkinson’s disease as - Histology (p21)"> | <img src="../../../../Neuro-Psych/Other/Media/NP2.12/In%20panel%20C%2C%20a%20zinc-stained%20section%20from%20the%20human%20dentate%20gyrus%20-%20Diagram%20%28p14%29.webp" width="340" alt="In panel C, a zinc-stained section from the human dentate gyrus - Diagram (p14)"> |
+|---|---|
+| *NP2.11 · Adjunct therapies are also important for Parkinson’s disease as L-DOPA, p. 21* | *NP2.12 · In panel C, a zinc-stained section from the human dentate gyrus of the, p. 14* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Histology%20%28p9%29.webp" width="340" alt="LBB13 Antiseizure Medications - Histology (p9)"> | <img src="../../../../Neuro-Psych/Other/Media/NP2.14/LBB14%20Pediatric%20Epilepsy%20-%20EM%20%28p26%29.webp" width="340" alt="LBB14 Pediatric Epilepsy - EM (p26)"> |
+|---|---|
+| *NP2.13 · LBB13 Antiseizure Medications, p. 9* | *NP2.14 · LBB14 Pediatric Epilepsy, p. 26* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - Diagram (p21)"> | <img src="../../../../Neuro-Psych/Other/Media/NP2.16/LBB16%20Functional%20Neurologic%20Disorders%20-%20EM%20%28p4%29.webp" width="340" alt="LBB16 Functional Neurologic Disorders - EM (p4)"> |
+|---|---|
+| *NP2.15 · LBB15 Auditory Transduction & Pathways, p. 21* | *NP2.16 · LBB16 Functional Neurologic Disorders, p. 4* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP2.17/LBB17%20Vestibular%20System%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB17 Vestibular System - Diagram (p10)"> | <img src="../../../../Neuro-Psych/Other/Media/NP2.18/LBB18%20Suicidality%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB18 Suicidality - Diagram (p12)"> |
+|---|---|
+| *NP2.17 · LBB17 Vestibular System, p. 10* | *NP2.18 · LBB18 Suicidality, p. 12* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP2.19/LBB19%20Violence%20-%20EM%20%28p14%29.webp" width="340" alt="LBB19 Violence - EM (p14)"> | <img src="../../../../Neuro-Psych/Other/Media/NP2.2/LBB2%20Substance%20Use%20Disorders%20-%20Diagram%20%28p8%29%20%282%29.webp" width="340" alt="LBB2 Substance Use Disorders - Diagram (p8) (2)"> |
+|---|---|
+| *NP2.19 · LBB19 Violence, p. 14* | *NP2.2 · LBB2 Substance Use Disorders, p. 8* |
+
+| <img src="../../../../Neuro-Psych/Other/Media/NP2.20/LBB20%20Sleep%20%2B%20-%20EM%20%28p7%29.webp" width="340" alt="LBB20 Sleep + - EM (p7)"> | <img src="../../../../Neuro-Psych/Other/Media/NP2.21/LBB21%20Bladder%20Control%20and%20Sexual%20Dysfunction%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB21 Bladder Control and Sexual Dysfunction - Diagram (p12)"> |
+|---|---|
+| *NP2.20 · LBB20 Sleep +, p. 7* | *NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 12* |

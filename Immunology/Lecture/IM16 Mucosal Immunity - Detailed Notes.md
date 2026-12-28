@@ -99,6 +99,27 @@ The mucosal immune system lines the GI tract, respiratory airways, conjunctiva, 
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p2).webp\|340]] | ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 2* | *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 5* |
+
+| ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p8).webp\|340]] | ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 8* | *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 9* |
+
+| ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p12).webp\|340]] | ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p12) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 12* | *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 12* |
+
+| ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p15).webp\|340]] | ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 15* | *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 16* |
+
+| ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p17).webp\|340]] | ![[Immunology/Other/Media/IM16/ID&HD 20 - Mucosal Immunity - Diagram (p17) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 17* | *Lecture Slides, IM16 · ID&HD 20 - Mucosal Immunity, p. 17* |
 
 ## Mnemonics
 

@@ -100,6 +100,27 @@ Kinetoplastids alternate between an insect vector and mammalian host via flagell
 | **Chagas Disease** (*Trypanosoma cruzi*) | Reduviid (triatomine) bug feces rubbed into bite (or unpasteurized **açaí**); intracellular | Acute (children): fever, unilateral painless eyelid swelling (**Romaña's sign**); 10–30 yr latency → 10–30% chronic denervation causing megacardia/cardiomyopathy, megaesophagus, megacolon | Serology (`IgG/IgM` — intracellular amastigotes scarce/hard to find). Treat seropositives immediately with benznidazole PO × 60 d to prevent irreversible organ damage |
 | **Leishmaniasis** (*L. donovani / infantum* [Visceral], *L. major / tropica* [Cutaneous], *L. braziliensis* [Mucocutaneous]) | **Sandfly**; intracellular amastigotes in **RES macrophages** | **Visceral (Kala-azar):** massive hepatosplenomegaly, wasting despite appetite, pancytopenia (`75–95%` 2-yr mortality untreated). Cutaneous: skin ulcer (or anergic diffuse cutaneous). Mucocutaneous: destructive nasal/palatal erosion | Biopsy/smear shows abundant macrophages packed with amastigotes (and rod kinetoplasts). Liposomal amphotericin B (binds ergosterol), **miltefosine**, or **pentavalent antimonials** (topical for simple cutaneous) |
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p3).webp\|340]] | ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 3* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 4* |
+
+| ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - EM (p5).webp\|340]] | ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 5* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 8* |
+
+| ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p11).webp\|340]] | ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 11* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 12* |
+
+| ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p12) (2).webp\|340]] | ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Histology (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 12* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 14* |
+
+| ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - Diagram (p14).webp\|340]] | ![[Microbiology/Other/Media/MB23/ID&HD 70 - Introduction to Protozoan Parasitology - EM (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 14* | *Lecture Slides, MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 15* |
 
 ## Mnemonics
 

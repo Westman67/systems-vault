@@ -98,6 +98,27 @@ Clinical diagnosis relies directly on fungal morphology because eukaryotic fungi
   - Mandatory bundle: **Remove the CVC**, obtain a **dilated ophthalmologic exam** (`2–20%` hematogenous ocular dissemination alongside bone/joint, liver/spleen, skin, and endocarditis risk), draw **daily blood cultures** until sterile, and continue treatment **2 weeks after documented clearance**.
   - Pancreatitis risk drivers: Higher pancreatitis severity, broad-spectrum antibiotics, prolonged ICU/surgery/endoscopic intervention, **TPN/CVC**, and mechanical ventilation (plus low birth weight in neonates, IVDU, neutropenia, chemotherapy, intestinal mucositis, and solid organ transplant).
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB22/Structures by which specific dermatophytes can be detected - Slide Figure (p5).webp\|340]] | ![[Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB22 · Structures by which specific dermatophytes can be detected, p. 5* | *Lecture Slides, MB22 · ID&HD 37 - Mycology & Mycoses III, p. 6* |
+
+| ![[Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p7).webp\|340]] | ![[Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB22 · ID&HD 37 - Mycology & Mycoses III, p. 7* | *Lecture Slides, MB22 · ID&HD 37 - Mycology & Mycoses III, p. 8* |
+
+| ![[Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p11).webp\|340]] | ![[Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB22 · ID&HD 37 - Mycology & Mycoses III, p. 11* | *Lecture Slides, MB22 · ID&HD 37 - Mycology & Mycoses III, p. 14* |
+
+| ![[Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p15).webp\|340]] | ![[Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB22 · ID&HD 37 - Mycology & Mycoses III, p. 15* | *Lecture Slides, MB22 · ID&HD 37 - Mycology & Mycoses III, p. 16* |
+
+![[Microbiology/Other/Media/MB22/ID&HD 37 - Mycology & Mycoses III - Slide Figure (p20).webp|480]]
+*Lecture Slides, MB22 · ID&HD 37 - Mycology & Mycoses III, p. 20*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

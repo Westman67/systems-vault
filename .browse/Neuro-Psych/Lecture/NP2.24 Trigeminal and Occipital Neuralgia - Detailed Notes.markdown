@@ -76,6 +76,28 @@ First-line therapy is always pharmacologic, escalating to ganglionic or posterio
 | Microvascular decompression (MVD) | Posterior fossa craniotomy; **felt pledget** separates **SCA** from CN V REZ | **Yes (ONLY one)** | Lowest recurrence, highest efficacy; **NOT for MS-associated TN** |
 | Gamma Knife radiosurgery | Focused converging radiation beams on CN V / ganglion | No (partial) | Non-invasive alternative for poor surgical candidates; repeatable |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20Diagram%20%28p2%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p3)"> |
+|---|---|
+| *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 2* | *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 3* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20Diagram%20%28p8%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p8)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20Diagram%20%28p9%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 8* | *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 9* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20Diagram%20%28p19%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p19)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20EM%20%28p20%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - EM (p20)"> |
+|---|---|
+| *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 19* | *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 20* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20Diagram%20%28p22%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p22)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20Diagram%20%28p23%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p23)"> |
+|---|---|
+| *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 22* | *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 23* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20Diagram%20%28p24%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - Diagram (p24)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.24/LBB24%20Trigeminal%20and%20Occipital%20Neuralgia%20L%20-%20EM%20%28p25%29.webp" width="340" alt="LBB24 Trigeminal and Occipital Neuralgia L - EM (p25)"> |
+|---|---|
+| *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 24* | *Lecture Slides, NP2.24 · LBB24 Trigeminal and Occipital Neuralgia L, p. 25* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

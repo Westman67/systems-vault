@@ -117,6 +117,28 @@ Polarizing cytokines from innate APCs induce lineage-defining transcription fact
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p4).webp\|340]] | ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p4) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 4* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 4* |
+
+| ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p5).webp\|340]] | ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p5) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 5* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 5* |
+
+| ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p6).webp\|340]] | ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p6) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 6* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 6* |
+
+| ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p8).webp\|340]] | ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 8* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 9* |
+
+| ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p10).webp\|340]] | ![[Immunology/Other/Media/IM13/ID&HD 17 - T Cell-Mediated Immunity - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 10* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 14* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

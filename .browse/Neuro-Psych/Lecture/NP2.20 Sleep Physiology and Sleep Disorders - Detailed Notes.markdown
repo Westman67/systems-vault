@@ -72,6 +72,15 @@ Each **~90-minute cycle** (3–6/night) comprises ~80 min NREM followed by ~10 m
 | Type 1 Narcolepsy | Autoimmune loss of lateral hypothalamic **orexin** neurons (**>85% HLA-DQB1\*0602**); onset 15–30 yr post-viral | EDS, fragmented sleep/wake, hypnagogic hallucinations, sleep paralysis, **cataplexy** (emotion/laughter-triggered tone loss with **intact consciousness**) | Undetectable **CSF orexin**; intact orexin receptors → orexin-2 agonists in pipeline (5-HT DR rescues cataplexy; NE LC rescues fragmentation). **Suvorexant (Belsomra)** blocks orexin for insomnia |
 | Obstructive Sleep Apnea (OSA) | Partial/complete upper airway collapse in sleep (20–30% men, 10–15% women; obesity / **tongue fat**) | Snoring, witnessed apneas, $\text{O}_2$ desaturation, brief arousals, EDS; PSG **AHI ≥5/h** (≥30 severe) | **Daytime HTN independent of obesity**, CAD/MI, stroke, arrhythmias, insulin resistance/T2DM. **1st-line: CPAP + weight loss** (dental devices for mild–moderate) |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.20/LBB20%20Sleep%20%2B%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB20 Sleep + - Diagram (p6)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.20/LBB20%20Sleep%20%2B%20-%20EM%20%28p7%29.webp" width="340" alt="LBB20 Sleep + - EM (p7)"> |
+|---|---|
+| *Lecture Slides, NP2.20 · LBB20 Sleep +, p. 6* | *Lecture Slides, NP2.20 · LBB20 Sleep +, p. 7* |
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.20/LBB20%20Sleep%20%2B%20-%20Diagram%20%28p9%29.webp" width="480" alt="LBB20 Sleep + - Diagram (p9)">
+*Lecture Slides, NP2.20 · LBB20 Sleep +, p. 9*
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

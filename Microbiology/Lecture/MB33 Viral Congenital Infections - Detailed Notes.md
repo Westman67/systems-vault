@@ -119,6 +119,39 @@ A term infant is small for gestational age with jaundice, petechiae/purpura, hep
 - The lecture excludes syphilis because the baby has no rash (toxoplasmosis also lacks rash); rubella depends on maternal immune status, but epidemiologically **CMV** is most likely.
 - Send **CMV testing from saliva or urine**, plus tests for the other STORCH organisms.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p8).webp\|340]] | ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 8* | *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 21* |
+
+| ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p26).webp\|340]] | ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p34).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 26* | *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 34* |
+
+| ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p35).webp\|340]] | ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - EM (p36).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 35* | *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 36* |
+
+| ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p39).webp\|340]] | ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p43).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 39* | *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 43* |
+
+| ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p45).webp\|340]] | ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p47).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 45* | *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 47* |
+
+| ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p51).webp\|340]] | ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p56).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 51* | *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 56* |
+
+| ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p57).webp\|340]] | ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p58).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 57* | *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 58* |
+
+| ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p59).webp\|340]] | ![[Microbiology/Other/Media/MB33/ID&HD 88 - Viral Congenital Infections - Diagram (p60).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 59* | *Lecture Slides, MB33 · ID&HD 88 - Viral Congenital Infections, p. 60* |
 
 ## Mnemonics
 

@@ -68,6 +68,28 @@
 | 13 (Q16–17) | 14F nausea/vomiting **2 h** after fried rice + lemon custard (no diarrhea) | *B. cereus* & *S. aureus* | Both carry mobile-element heat-stable toxins without bowel growth (*B. cereus* makes spores; *S. aureus* makes superantigen) |
 | 14 (Q18–19) | 8M sore throat, mucoid beta-hemolytic GPC in chains | *S. pyogenes* (GAS) | Virulence: capsule, M protein, SLO; features: phage toxins, superantigens, **Type II ARF**, **Type III AGN**, LTA |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20EM%20%28p3%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - EM (p3)"> | <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20EM%20%28p3%29%20%282%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - EM (p3) (2)"> |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 3* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 3* |
+
+| <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20EM%20%28p5%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - EM (p5)"> | <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20Diagram%20%28p5%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 5* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 5* |
+
+| <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20EM%20%28p6%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - EM (p6)"> | <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 6* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 6* |
+
+| <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20EM%20%28p14%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - EM (p14)"> | <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20Diagram%20%28p14%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 14* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 14* |
+
+| <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20Diagram%20%28p15%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - Diagram (p15)"> | <img src="../../../Microbiology/Other/Media/MB7/ID%26HD%2049%20-%20Gram%20Positive%20Rods%20-%20Diagram%20%28p16%29.webp" width="340" alt="ID&HD 49 - Gram Positive Rods - Diagram (p16)"> |
+|---|---|
+| *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 15* | *Lecture Slides, MB7 · ID&HD 49 - Gram Positive Rods, p. 16* |
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

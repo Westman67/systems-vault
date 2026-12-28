@@ -102,6 +102,27 @@ Lyme disease is the #1 reported arthropod-borne illness in the US, concentrated 
   2. Late / organ phase (**Weil's disease**): Organisms clear from blood into target organs—hallmark **renal dysfunction** and liver failure. **Immune-complex deposition** clogs hepatic and renal microvessels causing **jaundice** (icteric sclera), acute kidney injury, hemorrhagic manifestations, **aseptic meningitis** (10% mortality), LOS-driven septic shock, and adult **pulmonary hemorrhage / ARDS**.
 - Diagnosis & Rx: Early (first few days) = **PCR** or blood culture; later = urine culture/PCR (human urinary shedding sustains transmission in poor sanitation) and serology (antibodies appear ~1 week). Treat with **doxycycline** or penicillin.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20EM%20%28p2%29.webp" width="340" alt="ID&HD 64 - Spirochetes - EM (p2)"> | <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20Diagram%20%28p4%29.webp" width="340" alt="ID&HD 64 - Spirochetes - Diagram (p4)"> |
+|---|---|
+| *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 2* | *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 4* |
+
+| <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20Diagram%20%28p5%29.webp" width="340" alt="ID&HD 64 - Spirochetes - Diagram (p5)"> | <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 64 - Spirochetes - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 5* | *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 6* |
+
+| <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 64 - Spirochetes - Diagram (p7)"> | <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20EM%20%28p8%29.webp" width="340" alt="ID&HD 64 - Spirochetes - EM (p8)"> |
+|---|---|
+| *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 7* | *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 8* |
+
+| <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20EM%20%28p10%29.webp" width="340" alt="ID&HD 64 - Spirochetes - EM (p10)"> | <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20Diagram%20%28p11%29.webp" width="340" alt="ID&HD 64 - Spirochetes - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 10* | *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 11* |
+
+| <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20Diagram%20%28p13%29.webp" width="340" alt="ID&HD 64 - Spirochetes - Diagram (p13)"> | <img src="../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20Histology%20%28p15%29.webp" width="340" alt="ID&HD 64 - Spirochetes - Histology (p15)"> |
+|---|---|
+| *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 13* | *Lecture Slides, MB15 · ID&HD 64 - Spirochetes, p. 15* |
 
 ## Mnemonics
 

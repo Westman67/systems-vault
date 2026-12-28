@@ -96,6 +96,27 @@ Assess chief complaint, mental status, allergies/meds/substances, acuity (non-ur
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p3).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p3) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.19 · LBB19 Violence, p. 3* | *Lecture Slides, NP2.19 · LBB19 Violence, p. 3* |
+
+| ![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p9).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p9) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.19 · LBB19 Violence, p. 9* | *Lecture Slides, NP2.19 · LBB19 Violence, p. 9* |
+
+| ![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p10).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p10) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.19 · LBB19 Violence, p. 10* | *Lecture Slides, NP2.19 · LBB19 Violence, p. 10* |
+
+| ![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p11).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - Diagram (p11) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.19 · LBB19 Violence, p. 11* | *Lecture Slides, NP2.19 · LBB19 Violence, p. 11* |
+
+![[Neuro-Psych/Other/Media/NP2.19/LBB19 Violence - EM (p14).webp|480]]
+*Lecture Slides, NP2.19 · LBB19 Violence, p. 14*
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

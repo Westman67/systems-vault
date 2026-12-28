@@ -120,6 +120,28 @@ ADHD (~6% worldwide, ~10–11% US children, ~3–3.5% adults) carries 3–5× fa
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP1.9/LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p3).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.9/LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB14 Adolescent Development and Interview Notes (No LO), p. 3* | *Lecture Slides, NP1.9 · LBB14 Adolescent Development and Interview Notes (No LO), p. 9* |
+
+| ![[Neuro-Psych/Other/Media/NP1.9/LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p26).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.9/LBB19 Behavioral and Developmental Theories Notes - Diagram (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB14 Adolescent Development and Interview Notes (No LO), p. 26* | *Lecture Slides, NP1.9 · LBB19 Behavioral and Developmental Theories Notes, p. 22* |
+
+| ![[Neuro-Psych/Other/Media/NP1.9/LBB19 Behavioral and Developmental Theories Notes - Diagram (p24).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.9/LBB19 Behavioral and Developmental Theories Notes - Diagram (p27).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB19 Behavioral and Developmental Theories Notes, p. 24* | *Lecture Slides, NP1.9 · LBB19 Behavioral and Developmental Theories Notes, p. 27* |
+
+| ![[Neuro-Psych/Other/Media/NP1.9/LBB19 Behavioral and Developmental Theories Notes - Diagram (p38).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.9/LBB22 ADHD - Diagram (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB19 Behavioral and Developmental Theories Notes, p. 38* | *Lecture Slides, NP1.9 · LBB22 ADHD, p. 19* |
+
+| ![[Neuro-Psych/Other/Media/NP1.9/LBB22 ADHD - Diagram (p45).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.9/LBB22 ADHD - Diagram (p47).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB22 ADHD, p. 45* | *Lecture Slides, NP1.9 · LBB22 ADHD, p. 47* |
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

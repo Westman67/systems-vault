@@ -137,6 +137,28 @@ About ~5% of human B cells belong to the **B-1 subset**, which responds to non-p
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p5).webp\|340]] | ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 5* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 6* |
+
+| ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p8).webp\|340]] | ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p8) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 8* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 8* |
+
+| ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p9).webp\|340]] | ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p9) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 9* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 9* |
+
+| ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p10).webp\|340]] | ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 10* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 11* |
+
+| ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p11) (2).webp\|340]] | ![[Immunology/Other/Media/IM14/ID&HD 18 - B Cell-Mediated Immunity - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 11* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 12* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

@@ -78,6 +78,19 @@ Before diagnosing a primary psychotic disorder, exclude **delirium** (fluctuatin
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - Diagram (p8).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - Diagram (p8) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 8* | *Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 8* |
+
+| ![[Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - EM (p11).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - EM (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 11* | *Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 20* |
+
+![[Neuro-Psych/Other/Media/NP2.23/LBB23 Schizophrenia and Psychotic Disorders - Diagram (p20).webp|480]]
+*Lecture Slides, NP2.23 · LBB23 Schizophrenia and Psychotic Disorders, p. 20*
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

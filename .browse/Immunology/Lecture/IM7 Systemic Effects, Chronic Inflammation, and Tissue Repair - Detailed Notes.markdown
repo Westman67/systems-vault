@@ -122,6 +122,28 @@ Repair restores tissue architecture and function via **regeneration** (complete 
 - Chronic inflammation & acute phase (10/10): **TNF, IL-1, IL-6** mediate the acute-phase response (**CRP** = nonspecific ongoing inflammation; **albumin** decreases; **ESR** rises from **rouleaux** via fibrinogen/Ig). **Macrophages** predominate overall; **Th1 (IFN-γ)** drives M1, whereas **M2** promotes repair/fibrosis. **TB** forms **caseating** granulomas with Langhans giant cells, **sarcoidosis** forms **non-caseating** granulomas, and **foreign body granulomas** (suture) lack a **T-cell–mediated immune response**.
 - **Tissue repair (10/10):** **M2 macrophages** and **TGF-β** drive maturation; clean sutured incisions heal by **primary intention** with minimal granulation; **granulation tissue** = hallmark of repair; mature scars switch from type III -> type I collagen; **intact ECM** is essential for regeneration; **vitamin C deficiency** impairs collagen synthesis; **myofibroblasts** mediate burn **contractures**; **hypertrophic scars** stay within borders with organized collagen vs. **keloids** extending beyond margins with haphazard collagen and high recurrence.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM7/ID%26HD%2025%20-%20Inflammation%20%26%20Repair%203%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 25 - Inflammation & Repair 3 - Diagram (p9)"> | <img src="../../../Immunology/Other/Media/IM7/ID%26HD%2025%20-%20Inflammation%20%26%20Repair%203%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 25 - Inflammation & Repair 3 - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, IM7 · ID&HD 25 - Inflammation & Repair 3, p. 9* | *Lecture Slides, IM7 · ID&HD 25 - Inflammation & Repair 3, p. 12* |
+
+| <img src="../../../Immunology/Other/Media/IM7/ID%26HD%2025%20-%20Inflammation%20%26%20Repair%203%20-%20Diagram%20%28p12%29%20%282%29.webp" width="340" alt="ID&HD 25 - Inflammation & Repair 3 - Diagram (p12) (2)"> | <img src="../../../Immunology/Other/Media/IM7/ID%26HD%2025%20-%20Inflammation%20%26%20Repair%203%20-%20Diagram%20%28p13%29.webp" width="340" alt="ID&HD 25 - Inflammation & Repair 3 - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, IM7 · ID&HD 25 - Inflammation & Repair 3, p. 12* | *Lecture Slides, IM7 · ID&HD 25 - Inflammation & Repair 3, p. 13* |
+
+| <img src="../../../Immunology/Other/Media/IM7/ID%26HD%2025%20-%20Inflammation%20%26%20Repair%203%20-%20Diagram%20%28p13%29%20%282%29.webp" width="340" alt="ID&HD 25 - Inflammation & Repair 3 - Diagram (p13) (2)"> | <img src="../../../Immunology/Other/Media/IM7/ID%26HD%2025%20-%20Inflammation%20%26%20Repair%203%20-%20Diagram%20%28p14%29.webp" width="340" alt="ID&HD 25 - Inflammation & Repair 3 - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, IM7 · ID&HD 25 - Inflammation & Repair 3, p. 13* | *Lecture Slides, IM7 · ID&HD 25 - Inflammation & Repair 3, p. 14* |
+
+| <img src="../../../Immunology/Other/Media/IM7/ID%26HD%2025%20-%20Inflammation%20%26%20Repair%203%20-%20Diagram%20%28p14%29%20%282%29.webp" width="340" alt="ID&HD 25 - Inflammation & Repair 3 - Diagram (p14) (2)"> | <img src="../../../Immunology/Other/Media/IM7/ID%26HD%208%20-%20Inflammation%20%26%20Repair%202%20Chronic%20Doc%20-%20Histology%20%28p3%29.webp" width="340" alt="ID&HD 8 - Inflammation & Repair 2 Chronic Doc - Histology (p3)"> |
+|---|---|
+| *Lecture Slides, IM7 · ID&HD 25 - Inflammation & Repair 3, p. 14* | *Lecture Slides, IM7 · ID&HD 8 - Inflammation & Repair 2 Chronic Doc, p. 3* |
+
+| <img src="../../../Immunology/Other/Media/IM7/ID%26HD%208%20-%20Inflammation%20%26%20Repair%202%20Chronic%20Doc%20-%20Histology%20%28p3%29%20%282%29.webp" width="340" alt="ID&HD 8 - Inflammation & Repair 2 Chronic Doc - Histology (p3) (2)"> | <img src="../../../Immunology/Other/Media/IM7/ID%26HD%208%20-%20Inflammation%20%26%20Repair%202%20Chronic%20Doc%20-%20Histology%20%28p4%29.webp" width="340" alt="ID&HD 8 - Inflammation & Repair 2 Chronic Doc - Histology (p4)"> |
+|---|---|
+| *Lecture Slides, IM7 · ID&HD 8 - Inflammation & Repair 2 Chronic Doc, p. 3* | *Lecture Slides, IM7 · ID&HD 8 - Inflammation & Repair 2 Chronic Doc, p. 4* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

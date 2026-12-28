@@ -108,6 +108,36 @@ An **ROC curve** plots Sensitivity (TPR) vs 1 − Specificity (FPR) across every
 | **Initial Diagnosis** | Undifferentiated symptomatic | Balanced Sensitivity/Specificity, high AUC |
 | **Monitoring** | Confirmed diagnosis | High reliability (ICC/κ) and responsiveness to change |
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM24/Reliability and Precision Precision and reliability are closely - Diagram (p11).webp\|340]] | ![[Immunology/Other/Media/IM24/Reliability and Precision Precision and reliability are closely - Diagram (p11) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM24 · Reliability and Precision Precision and reliability are closely related because both describe, p. 11* | *Lecture Slides, IM24 · Reliability and Precision Precision and reliability are closely related because both describe, p. 11* |
+
+| ![[Immunology/Other/Media/IM24/Rule-In – Can I confidently confirm the disease For ruling in - Diagram (p21).webp\|340]] | ![[Immunology/Other/Media/IM24/Enjoy the lab! - Diagram (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM24 · Rule-In – Can I confidently confirm the disease For ruling in disease, the focus is on, p. 21* | *Lecture Slides, IM24 · Enjoy the lab!, p. 11* |
+
+| ![[Immunology/Other/Media/IM24/EXERCISE 1 - Histology (p12).webp\|340]] | ![[Immunology/Other/Media/IM24/EXERCISE 1 - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM24 · EXERCISE 1, p. 12* | *Lecture Slides, IM24 · EXERCISE 1, p. 12* |
+
+| ![[Immunology/Other/Media/IM24/ID&HD 39 - Laboratory 1 - Serology & Immunodiagnosis - Diagram (p21).webp\|340]] | ![[Immunology/Other/Media/IM24/ID&HD 39 - Laboratory 1 - Serology & Immunodiagnosis - Diagram (p21) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM24 · ID&HD 39 - Laboratory #1 - Serology & Immunodiagnosis, p. 21* | *Lecture Slides, IM24 · ID&HD 39 - Laboratory #1 - Serology & Immunodiagnosis, p. 21* |
+
+| ![[Immunology/Other/Media/IM24/Exercise 3 Testing for Rubella infection - Gross (p29).webp\|340]] | ![[Immunology/Other/Media/IM24/Exercise 3 Testing for Rubella infection - Diagram (p29).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM24 · Exercise 3 Testing for Rubella infection, p. 29* | *Lecture Slides, IM24 · Exercise 3 Testing for Rubella infection, p. 29* |
+
+| ![[Immunology/Other/Media/IM24/Exercise 3 Rubella ELISA results IgG plate 1 2 3 4 - Histology (p31).webp\|340]] | ![[Immunology/Other/Media/IM24/Exercise 3 Rubella ELISA results IgG plate 1 2 3 4 - Diagram (p31).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM24 · Exercise 3 Rubella ELISA results IgG plate 1 2 3 4, p. 31* | *Lecture Slides, IM24 · Exercise 3 Rubella ELISA results IgG plate 1 2 3 4, p. 31* |
+
+| ![[Immunology/Other/Media/IM24/Exercise 4 Serodiagnosis of Lyme disease - Histology (p35).webp\|340]] | ![[Immunology/Other/Media/IM24/Lyme disease IgM line immunoblot results - EM (p40).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM24 · Exercise 4 Serodiagnosis of Lyme disease, p. 35* | *Lecture Slides, IM24 · Lyme disease IgM line immunoblot results, p. 40* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

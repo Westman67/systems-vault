@@ -94,6 +94,28 @@ Caloric irrigation tests horizontal VOR integrity at the bedside or in comatose 
 >
 > - **Dix-Hallpike positioning cue:** turn the seated patient's head 45 degrees to one side, lower them supine with the head extended ~20 degrees past the edge of the bed, and watch for brief (<1 min) positional vertigo with nystagmus toward the affected side, then treat with the Epley maneuver. *(FA CPR Neuro p.161, p.163)*
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p4).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - EM (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 4* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 7* |
+
+| ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p8).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 8* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 9* |
+
+| ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p10).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 10* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 14* |
+
+| ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p29).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p31).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 29* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 31* |
+
+| ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p34).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.17/LBB17 Vestibular System - Diagram (p36).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 34* | *Lecture Slides, NP2.17 · LBB17 Vestibular System, p. 36* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

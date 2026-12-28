@@ -96,6 +96,40 @@ cssclasses: [study-guide]
 - Native valve endocarditis: Damaged valve endothelium forms a platelet-fibrin thrombus coated by **fibronectin**, which Gram-positive cocci bind via fibronectin-binding proteins (25% *S. aureus*/CoNS, 50% viridans/enterococci). Transient bacteremia (e.g., dental work) justifies **antibiotic prophylaxis** in high-risk cardiac lesions.
 - Device and mucosal biofilms: Otitis media (#1 pediatric visit) and sinusitis involve biofilms requiring empiric antibiotic cycling because ear fluid is rarely cultured; indwelling devices (central venous catheters **3–5%** infection rate mainly Gram+ cocci; urinary catheters initiated by enterococci; prosthetic valves; IUDs; tympanostomy tubes) often require device removal.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB6/Skin and Soft - Slide Figure (p16).webp\|340]] | ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB6 · Skin and Soft, p. 16* | *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 6* |
+
+| ![[Microbiology/Other/Media/MB6/The actual growth of bacteria is - Slide Figure (p9).webp\|340]] | ![[Microbiology/Other/Media/MB6/Staphylococcus aureus is a - Slide Figure (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB6 · The actual growth of bacteria is, p. 9* | *Lecture Slides, MB6 · Staphylococcus aureus is a, p. 12* |
+
+| ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p15).webp\|340]] | ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 15* | *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 16* |
+
+| ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p18).webp\|340]] | ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 18* | *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 24* |
+
+| ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p25).webp\|340]] | ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 25* | *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 26* |
+
+| ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p28).webp\|340]] | ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p29).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 28* | *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 29* |
+
+| ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p39).webp\|340]] | ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p42).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 39* | *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 42* |
+
+| ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p48).webp\|340]] | ![[Microbiology/Other/Media/MB6/ID&HD 47 - Gram Positive Cocci II - Slide Figure (p49).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 48* | *Lecture Slides, MB6 · ID&HD 47 - Gram Positive Cocci II, p. 49* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

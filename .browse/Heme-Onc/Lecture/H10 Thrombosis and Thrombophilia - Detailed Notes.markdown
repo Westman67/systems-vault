@@ -79,6 +79,28 @@
 - Risk factors: Obesity, recurrent DVT, extensive/proximal DVT, and inadequate anticoagulation or lack of resolution.
 - Presentation: Venous claudication, paresthesias, dilated superficial veins, swelling, **hemosiderin hyperpigmentation**, venous stasis dermatitis, and classic **medial malleolus ulceration**.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H10/PATHOPHYSIOLOGY%20OF%20A%20BLOOD%20CLOT%20-%20EM%20%28p4%29.webp" width="340" alt="PATHOPHYSIOLOGY OF A BLOOD CLOT - EM (p4)"> | <img src="../../../Heme-Onc/Other/Media/H10/TERMINOLOGY%20-%20Diagram%20%28p5%29.webp" width="340" alt="TERMINOLOGY - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, H10 · PATHOPHYSIOLOGY OF A BLOOD CLOT, p. 4* | *Lecture Slides, H10 · TERMINOLOGY, p. 5* |
+
+| <img src="../../../Heme-Onc/Other/Media/H10/SIGNS%20AND%20SYMPTOMS%20OF%20PE%20-%20Diagram%20%28p11%29.webp" width="340" alt="SIGNS AND SYMPTOMS OF PE - Diagram (p11)"> | <img src="../../../Heme-Onc/Other/Media/H10/SIGNS%20AND%20SYMPTOMS%20OF%20CSVT%20-%20EM%20%28p12%29.webp" width="340" alt="SIGNS AND SYMPTOMS OF CSVT - EM (p12)"> |
+|---|---|
+| *Lecture Slides, H10 · SIGNS AND SYMPTOMS OF PE, p. 11* | *Lecture Slides, H10 · SIGNS AND SYMPTOMS OF CSVT, p. 12* |
+
+| <img src="../../../Heme-Onc/Other/Media/H10/10%20RS_Thrombosis_2026.V1%20-%20EM%20%28p17%29.webp" width="340" alt="10 RS_Thrombosis_2026.V1 - EM (p17)"> | <img src="../../../Heme-Onc/Other/Media/H10/10%20RS_Thrombosis_2026.V1%20-%20Diagram%20%28p17%29.webp" width="340" alt="10 RS_Thrombosis_2026.V1 - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, H10 · 10 RS_Thrombosis_2026.V1, p. 17* | *Lecture Slides, H10 · 10 RS_Thrombosis_2026.V1, p. 17* |
+
+| <img src="../../../Heme-Onc/Other/Media/H10/APPROACH%20TO%20TREATMENT%20-%20Diagram%20%28p22%29.webp" width="340" alt="APPROACH TO TREATMENT - Diagram (p22)"> | <img src="../../../Heme-Onc/Other/Media/H10/MANY%20DRUGS%2C%20FEW%20TARGETS%20-%20Diagram%20%28p23%29.webp" width="340" alt="MANY DRUGS, FEW TARGETS - Diagram (p23)"> |
+|---|---|
+| *Lecture Slides, H10 · APPROACH TO TREATMENT, p. 22* | *Lecture Slides, H10 · MANY DRUGS, FEW TARGETS, p. 23* |
+
+| <img src="../../../Heme-Onc/Other/Media/H10/LENGTH%20OF%20ANTICOAGULATION%20-%20Diagram%20%28p34%29.webp" width="340" alt="LENGTH OF ANTICOAGULATION - Diagram (p34)"> | <img src="../../../Heme-Onc/Other/Media/H10/10%20RS_Thrombosis_2026.V1%20-%20EM%20%28p39%29.webp" width="340" alt="10 RS_Thrombosis_2026.V1 - EM (p39)"> |
+|---|---|
+| *Lecture Slides, H10 · LENGTH OF ANTICOAGULATION, p. 34* | *Lecture Slides, H10 · 10 RS_Thrombosis_2026.V1, p. 39* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

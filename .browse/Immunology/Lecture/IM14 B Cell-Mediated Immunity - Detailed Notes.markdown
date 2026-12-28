@@ -132,6 +132,28 @@ About ~5% of human B cells belong to the **B-1 subset**, which responds to non-p
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p5%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p5)"> | <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 5* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 6* |
+
+| <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p8)"> | <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p8%29%20%282%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p8) (2)"> |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 8* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p9)"> | <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p9%29%20%282%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p9) (2)"> |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 9* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 9* |
+
+| <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p10)"> | <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p11%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 10* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 11* |
+
+| <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p11%29%20%282%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p11) (2)"> | <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 11* | *Lecture Slides, IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 12* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

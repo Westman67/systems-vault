@@ -142,6 +142,40 @@ Monoclonal antibody suffixes track species origin: `-omab` (murine), `-ximab` (c
 > - **SLE lab trap and cardiac lesions:** antiphospholipid antibodies cross-react with cardiolipin antigen, causing a **false-positive nontreponemal syphilis screen (RPR/VDRL)**. Cardiac involvement includes fibrinous pericarditis (friction rub) and **Libman-Sacks nonbacterial endocarditis** (vegetations on both sides of valve leaflets). *(FA Cases MSK p.57)*
 > - **Drug-induced lupus discriminator:** **anti-histone antibodies** point to drug-induced lupus (classic triggers include hydralazine, procainamide, and isoniazid). *(FA Cases MSK p.57)*
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM21/ID&HD 26 - Autoimmunity I - Slide Figure (p6).webp\|340]] | ![[Immunology/Other/Media/IM21/In the basement memrbane - Slide Figure (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM21 · ID&HD 26 - Autoimmunity I, p. 6* | *Lecture Slides, IM21 · In the basement memrbane, p. 7* |
+
+| ![[Immunology/Other/Media/IM21/Tombstoning = one layer of cells near the bottom - Slide Figure (p8).webp\|340]] | ![[Immunology/Other/Media/IM21/ID&HD 26 - Autoimmunity I - Slide Figure (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM21 · Tombstoning = one layer of cells near the bottom, p. 8* | *Lecture Slides, IM21 · ID&HD 26 - Autoimmunity I, p. 24* |
+
+| ![[Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p5).webp\|340]] | ![[Immunology/Other/Media/IM21/IPEX - Slide Figure (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM21 · ID&HD 27 - Autoimmunity II, p. 5* | *Lecture Slides, IM21 · IPEX, p. 7* |
+
+| ![[Immunology/Other/Media/IM21/An antibody titer measures - Slide Figure (p18).webp\|340]] | ![[Immunology/Other/Media/IM21/You want to decrease the amount of - Slide Figure (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM21 · An antibody titer measures, p. 18* | *Lecture Slides, IM21 · You want to decrease the amount of, p. 20* |
+
+| ![[Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p21).webp\|340]] | ![[Immunology/Other/Media/IM21/Bind ligand before it gets to receptor - Slide Figure (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM21 · ID&HD 27 - Autoimmunity II, p. 21* | *Lecture Slides, IM21 · Bind ligand before it gets to receptor, p. 22* |
+
+| ![[Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p23).webp\|340]] | ![[Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM21 · ID&HD 27 - Autoimmunity II, p. 23* | *Lecture Slides, IM21 · ID&HD 27 - Autoimmunity II, p. 24* |
+
+| ![[Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p25).webp\|340]] | ![[Immunology/Other/Media/IM21/ID&HD 27 - Autoimmunity II - Slide Figure (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM21 · ID&HD 27 - Autoimmunity II, p. 25* | *Lecture Slides, IM21 · ID&HD 27 - Autoimmunity II, p. 26* |
+
+| ![[Immunology/Other/Media/IM21/Synthetic form of a natural inhibitor - Slide Figure (p27).webp\|340]] | ![[Immunology/Other/Media/IM21/Don’t need for test - Slide Figure (p30).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM21 · Synthetic form of a natural inhibitor, p. 27* | *Lecture Slides, IM21 · Don’t need for test, p. 30* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

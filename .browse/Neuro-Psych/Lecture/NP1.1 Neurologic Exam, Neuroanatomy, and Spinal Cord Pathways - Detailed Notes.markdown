@@ -196,6 +196,39 @@ Because active muscle tension and length vary independently during isometric con
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.1/LBB1%20Neuro%20Exam%20-%20Histology%20%28p3%29.webp" width="340" alt="LBB1 Neuro Exam - Histology (p3)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.1/Eyes%20-%20Gross%20%28p30%29.webp" width="340" alt="Eyes - Gross (p30)"> |
+|---|---|
+| *Lecture Slides, NP1.1 · LBB1 Neuro Exam, p. 3* | *Lecture Slides, NP1.1 · Eyes, p. 30* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.1/Bulk%20and%20Appearance%20-%20Histology%20%28p36%29.webp" width="340" alt="Bulk and Appearance - Histology (p36)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.1/Tone%20-%20Histology%20%28p39%29.webp" width="340" alt="Tone - Histology (p39)"> |
+|---|---|
+| *Lecture Slides, NP1.1 · Bulk and Appearance, p. 36* | *Lecture Slides, NP1.1 · Tone, p. 39* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.1/Joint%20position%20sense%20-%20Diagram%20%28p48%29.webp" width="340" alt="Joint position sense - Diagram (p48)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.1/Cerebellar%20Dysfunction%20-%20Histology%20%28p53%29.webp" width="340" alt="Cerebellar Dysfunction - Histology (p53)"> |
+|---|---|
+| *Lecture Slides, NP1.1 · Joint position sense, p. 48* | *Lecture Slides, NP1.1 · Cerebellar Dysfunction, p. 53* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.1/Finger%20%E2%80%93%20Nose%20-%20Finger%20-%20EM%20%28p55%29.webp" width="340" alt="Finger – Nose - Finger - EM (p55)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.1/LBB1%20Neuro%20Exam%20-%20Histology%20%28p68%29.webp" width="340" alt="LBB1 Neuro Exam - Histology (p68)"> |
+|---|---|
+| *Lecture Slides, NP1.1 · Finger – Nose - Finger, p. 55* | *Lecture Slides, NP1.1 · LBB1 Neuro Exam, p. 68* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.1/LBB1%20Neuro%20Exam%20-%20Gross%20%28p69%29.webp" width="340" alt="LBB1 Neuro Exam - Gross (p69)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.1/Periosteum%20%28along%20the%20bony%20aspect%20of%20the%20skull%29%20-%20Diagram%20%28p11%29.webp" width="340" alt="Periosteum (along the bony aspect of the skull) - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, NP1.1 · LBB1 Neuro Exam, p. 69* | *Lecture Slides, NP1.1 · Periosteum (along the bony aspect of the skull), p. 11* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.1/The%20Ventricular%20System%20-%20Diagram%20%28p14%29.webp" width="340" alt="The Ventricular System - Diagram (p14)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.1/The%20woman%20-%20EM%20%28p19%29.webp" width="340" alt="The woman - EM (p19)"> |
+|---|---|
+| *Lecture Slides, NP1.1 · The Ventricular System, p. 14* | *Lecture Slides, NP1.1 · The woman, p. 19* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.1/The%20Cerebrum%20-%20Diagram%20%28p22%29.webp" width="340" alt="The Cerebrum - Diagram (p22)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.1/The%20woman%20-%20Histology%20%28p38%29.webp" width="340" alt="The woman - Histology (p38)"> |
+|---|---|
+| *Lecture Slides, NP1.1 · The Cerebrum, p. 22* | *Lecture Slides, NP1.1 · The woman, p. 38* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.1/Cerebral%20-%20EM%20%28p73%29.webp" width="340" alt="Cerebral - EM (p73)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.1/The%20man%20-%20EM%20%28p78%29.webp" width="340" alt="The man - EM (p78)"> |
+|---|---|
+| *Lecture Slides, NP1.1 · Cerebral, p. 73* | *Lecture Slides, NP1.1 · The man, p. 78* |
 
 ## Mnemonics
 

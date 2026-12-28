@@ -89,6 +89,39 @@ Smallpox (`R0 = 3–6`, human-only reservoir) transmits via respiratory droplets
   - Animal diseases: Scrapie (sheep/goats), **BSE** (cattle), transmissible mink encephalopathy, and **chronic wasting disease** (mule, deer, elk—avoid venison in Colorado).
 - Differential diagnosis and control: Differentiate from viral encephalopathies—PML (JC virus), SSPE (measles, 1–10+ yr post-infection), PRP (progressive rubella panencephalitis), and rabies. No antemortem serologic test or cure exists (confirmed on **autopsy** via amyloid plaques, spongiform vacuoles, and PrP immunohistochemistry). Control relies on stopping cannibalism/infectious feed, culling BSE herds (zero US cattle cases), neurosurgical decontamination, and breeding `PrP^C`-deficient livestock.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p8).webp\|340]] | ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 8* | *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 9* |
+
+| ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p10).webp\|340]] | ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 10* | *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 11* |
+
+| ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p14).webp\|340]] | ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 14* | *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 15* |
+
+| ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p18).webp\|340]] | ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 18* | *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 20* |
+
+| ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p21).webp\|340]] | ![[Microbiology/Other/Media/MB29/Parvoviruses replicate in continuously dividing cells, especially - Diagram (p28).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 21* | *Lecture Slides, MB29 · Parvoviruses replicate in continuously dividing cells, especially eryt, p. 28* |
+
+| ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p29).webp\|340]] | ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p30).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 29* | *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 30* |
+
+| ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p35).webp\|340]] | ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p36).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 35* | *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 36* |
+
+| ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p37).webp\|340]] | ![[Microbiology/Other/Media/MB29/ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p38).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 37* | *Lecture Slides, MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 38* |
 
 ## Mnemonics
 

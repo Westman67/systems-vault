@@ -98,6 +98,40 @@ All core antihelminthics are given **orally** (`ID&HD 71`):
 4. Louisiana crib triatomine bug + eyelid swelling (Romaña's sign) → **T. cruzi** (Chagas); Panama leg ulcer + abundant amastigotes in macrophages → **Leishmania**; Tanzania safari chancre + extracellular undulating trypanosomes → T. brucei rhodesiense; hot lake swimming + CSF amoebae → **Naegleria fowleri**.
 5. Myeloma/BMT patient given steroids for "COPD" → *Enterococcus / E. coli* sepsis & death → **Strongyloides hyperinfection**; SE US 4-yo + polar-plug barrel eggs → **Trichuris**; African woman + hepatosplenomegaly + lateral-spine egg → **S. mansoni**; Costa Rica diarrhea + bumpy vs. translucent eggs → Ascaris vs. hookworm; China sheep herder liver cyst w/ daughter cysts → **Echinococcus**; Mexico student adult-onset seizure + calcified brain lesions → T. solium neurocysticercosis; Samoa scrotal/leg lymphedema → **Wuchereria bancrofti** (*Wolbachia*).
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p3).webp\|340]] | ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 3* | *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 6* |
+
+| ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p6).webp\|340]] | ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 6* | *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 7* |
+
+| ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p8).webp\|340]] | ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 8* | *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 13* |
+
+| ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - EM (p14).webp\|340]] | ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 14* | *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 14* |
+
+| ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p19).webp\|340]] | ![[Microbiology/Other/Media/MB24/ID&HD 71 - Introduction to Helminths - Diagram (p19) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 19* | *Lecture Slides, MB24 · ID&HD 71 - Introduction to Helminths, p. 19* |
+
+| ![[Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - Histology (p6).webp\|340]] | ![[Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - EM (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB24 · ID&HD 73 - Protozoa & Helminths Case Based Review, p. 6* | *Lecture Slides, MB24 · ID&HD 73 - Protozoa & Helminths Case Based Review, p. 9* |
+
+| ![[Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - Diagram (p9).webp\|340]] | ![[Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - EM (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB24 · ID&HD 73 - Protozoa & Helminths Case Based Review, p. 9* | *Lecture Slides, MB24 · ID&HD 73 - Protozoa & Helminths Case Based Review, p. 10* |
+
+| ![[Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - Diagram (p16).webp\|340]] | ![[Microbiology/Other/Media/MB24/ID&HD 73 - Protozoa & Helminths Case Based Review - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB24 · ID&HD 73 - Protozoa & Helminths Case Based Review, p. 16* | *Lecture Slides, MB24 · ID&HD 73 - Protozoa & Helminths Case Based Review, p. 17* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

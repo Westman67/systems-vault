@@ -91,6 +91,39 @@ Over `30` environmental **MOTT** species live in soil and water with no person-t
 | Syndromes | Immunocompromised (Th1 defect): lung abscesses, **mycetoma**, **CNS abscess** | **50% cervicofacial** jaw abscesses/sinuses; single hematogenous brain abscess |
 | Treatment | **TMP–SMX** (+ cephalosporin or **amikacin** if severe) | **Penicillins** + surgical drainage/debridement |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p2%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p2)"> | <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p2%29%20%282%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p2) (2)"> |
+|---|---|
+| *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 2* | *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 2* |
+
+| <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p4%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p4)"> | <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p6%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p6)"> |
+|---|---|
+| *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 4* | *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 6* |
+
+| <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p9%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p9)"> | <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p9%29%20%282%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p9) (2)"> |
+|---|---|
+| *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 9* | *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 9* |
+
+| <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20Gross%20%28p10%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - Gross (p10)"> | <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p11%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p11)"> |
+|---|---|
+| *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 10* | *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 11* |
+
+| <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p11%29%20%282%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p11) (2)"> | <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p12%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p12)"> |
+|---|---|
+| *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 11* | *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 12* |
+
+| <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p13%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p13)"> | <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p14%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p14)"> |
+|---|---|
+| *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 13* | *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 14* |
+
+| <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p15%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p15)"> | <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p16%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p16)"> |
+|---|---|
+| *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 15* | *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 16* |
+
+| <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p16%29%20%282%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p16) (2)"> | <img src="../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20EM%20%28p18%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - EM (p18)"> |
+|---|---|
+| *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 16* | *Lecture Slides, MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 18* |
 
 ## Mnemonics
 

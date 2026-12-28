@@ -74,6 +74,28 @@ Standardized test scores convert to **age- and education-matched percentiles**, 
 - **Concussion / MTBI:** Defined by acute injury mechanics rather than outcome severity (whiplash forces suffice without direct head strike). **Diffuse axonal injury** slows **information processing speed**, cascading into attention, memory, and executive complaints even when standard neurologic exam, CT, and MRI appear normal.
 - Non-CNS & psychiatric cognitive impairments: Systemic hypoxia (ARDS, COPD, OSA), microvascular disease (CKD, CHD, HTN, obesity, **T2DM** causing frontal-temporal retrieval disconnection), and cytokine dysregulation (breast cancer/chemo) all impair cognition. Critically, in **schizophrenia** and **bipolar disorder**, cognitive deficits in processing speed, attention, working memory, and executive control represent enduring **disease traits**—present premorbidly and during remission/euthymia—and **do NOT improve with antipsychotics**.
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 2* | *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 4* |
+
+| ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p5).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 5* | *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 15* |
+
+| ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p15) (2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 15* | *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 18* |
+
+| ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p22).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p22) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 22* | *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 22* |
+
+| ![[Neuro-Psych/Other/Media/NP2.1/LBB1 Neuropsychological Testing - Diagram (p23).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.1/This is a measure of alternating attention, which is a complex - Diagram (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.1 · LBB1 Neuropsychological Testing, p. 23* | *Lecture Slides, NP2.1 · This is a measure of alternating attention, which is a complex attenti, p. 24* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

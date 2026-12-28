@@ -103,6 +103,28 @@ A physician-patient relationship begins upon examination and treatment—and **c
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p4).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 4* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 5* |
+
+| ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p7).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 7* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 10* |
+
+| ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p12).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 12* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 13* |
+
+| ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p35).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p39).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 35* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 39* |
+
+| ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p43).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.4/LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p49).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 43* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 49* |
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

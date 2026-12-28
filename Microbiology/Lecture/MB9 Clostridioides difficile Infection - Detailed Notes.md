@@ -89,6 +89,28 @@ First, **discontinue inciting antibiotics** whenever clinically safe (sufficient
 
 - Infection control & stewardship: Standard housekeeping leaves spores on bedrails, call buttons, toilets, and bedside tables; **gloves and gowns** prevent staff self-contamination (e.g., grabbing cell phones) and room-to-room spread. Critically, *C. diff* **spores resist alcohol** sanitizers—mandate **soap and water** handwashing after diarrheal care, reinforced by daily **antibiotic stewardship** ("what are we treating, and for how long?").
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB9/Not normally in GI - EM (p2).webp\|340]] | ![[Microbiology/Other/Media/MB9/Percocet slows down your GI tract and that can predisposes you - EM (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB9 · Not normally in GI, p. 2* | *Lecture Slides, MB9 · Percocet slows down your GI tract and that can predisposes you, p. 3* |
+
+| ![[Microbiology/Other/Media/MB9/Percocet slows down your GI tract and that can predisposes you - EM (p3) (2).webp\|340]] | ![[Microbiology/Other/Media/MB9/Toxic megacolon - EM (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB9 · Percocet slows down your GI tract and that can predisposes you, p. 3* | *Lecture Slides, MB9 · Toxic megacolon, p. 4* |
+
+| ![[Microbiology/Other/Media/MB9/Like cholera, produces a lot of liquid in the intestines - EM (p5).webp\|340]] | ![[Microbiology/Other/Media/MB9/Vegetative bacteria fucked - Histology (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB9 · Like cholera, produces a lot of liquid in the intestines, p. 5* | *Lecture Slides, MB9 · Vegetative bacteria fucked, p. 6* |
+
+| ![[Microbiology/Other/Media/MB9/Really disseminated in environments - EM (p8).webp\|340]] | ![[Microbiology/Other/Media/MB9/Associated with more severe disease - EM (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB9 · Really disseminated in environments, p. 8* | *Lecture Slides, MB9 · Associated with more severe disease, p. 9* |
+
+| ![[Microbiology/Other/Media/MB9/So you don’t contaminate yourself - EM (p10).webp\|340]] | ![[Microbiology/Other/Media/MB9/Works super well for relapses - EM (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB9 · So you don’t contaminate yourself, p. 10* | *Lecture Slides, MB9 · Works super well for relapses, p. 15* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

@@ -155,6 +155,28 @@ Spine instability causes **mechanical pain worse upright/loaded and improved sup
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP1.3/LBB11 Critical Periods in Development and Plasticity Notes - EM (p26).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.3 · LBB11 Critical Periods in Development and Plasticity Notes, p. 26* | *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 2* |
+
+| ![[Neuro-Psych/Other/Media/NP1.3/Epidural hematoma (EDH) - Histology (p8).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.3 · Epidural hematoma (EDH), p. 8* | *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 10* |
+
+| ![[Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p17).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 17* | *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 18* |
+
+| ![[Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p21).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.3/Remove and replace infected shunt - Diagram (p32).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 21* | *Lecture Slides, NP1.3 · Remove and replace infected shunt, p. 32* |
+
+| ![[Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p36).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.3/LBB13 Neurosurgical Emergencies Notes - Diagram (p48).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 36* | *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 48* |
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

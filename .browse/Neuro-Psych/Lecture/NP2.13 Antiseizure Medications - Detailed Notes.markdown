@@ -112,6 +112,28 @@ Status epilepticus (≥5 min tonic-clonic, ≥10 min focal impaired, 10–15 min
 - **Psychogenic Non-Epileptic Seizures (PNES):** Associated with **PTSD/trauma** (~25% of VA epilepsy monitoring unit admissions); may show pelvic thrusting or asynchronous/waxing-waning motor signs. Gold-standard hallmark: **normal EEG during the clinical event** and no post-ictal flattening. **Do NOT give ASMs**—treat with psychiatric/psychological care.
 - **Convulsive syncope:** Transient cerebral hypoperfusion can trigger brief shaking mistaken by bystanders for epilepsy. On **tilt-table testing**, **blood pressure drops and the EEG flattens *before* convulsive movements begin**. **Do NOT give ASMs**—treat the underlying cardiovascular trigger.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Histology%20%28p9%29.webp" width="340" alt="LBB13 Antiseizure Medications - Histology (p9)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Histology%20%28p9%29%20%282%29.webp" width="340" alt="LBB13 Antiseizure Medications - Histology (p9) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 9* | *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 9* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Histology%20%28p10%29.webp" width="340" alt="LBB13 Antiseizure Medications - Histology (p10)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Diagram%20%28p35%29.webp" width="340" alt="LBB13 Antiseizure Medications - Diagram (p35)"> |
+|---|---|
+| *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 10* | *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 35* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Diagram%20%28p36%29.webp" width="340" alt="LBB13 Antiseizure Medications - Diagram (p36)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Histology%20%28p37%29.webp" width="340" alt="LBB13 Antiseizure Medications - Histology (p37)"> |
+|---|---|
+| *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 36* | *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 37* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Histology%20%28p40%29.webp" width="340" alt="LBB13 Antiseizure Medications - Histology (p40)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Diagram%20%28p41%29.webp" width="340" alt="LBB13 Antiseizure Medications - Diagram (p41)"> |
+|---|---|
+| *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 40* | *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 41* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Diagram%20%28p41%29%20%282%29.webp" width="340" alt="LBB13 Antiseizure Medications - Diagram (p41) (2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.13/LBB13%20Antiseizure%20Medications%20-%20Histology%20%28p42%29.webp" width="340" alt="LBB13 Antiseizure Medications - Histology (p42)"> |
+|---|---|
+| *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 41* | *Lecture Slides, NP2.13 · LBB13 Antiseizure Medications, p. 42* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

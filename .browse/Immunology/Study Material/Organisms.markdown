@@ -7,113 +7,762 @@
 > [!TIP]
 > **💡 How to use this note**
 >
-> Start with the infection pattern, then use the missing immune function to separate lookalikes. For example, recurrent *Giardia* points toward antibody failure. B-cell counts and the other immunoglobulin classes distinguish selective IgA deficiency from XLA. Links marked PID open the primary immunodeficiency comparison.
+> Read each infection as a clue to the missing defense. Name the organism, decide where it lives in the host, then ask which immune arm normally clears it there. The rapid review drills that move. Sections 1 and 2 explain the immunology, Sections 3 and 4 map defects to pathogens, Section 5 covers damage caused by the response itself, and Section 6 covers vaccines and tests. Section 7 looks up any single organism.
 
-[Antibodies and complement](Organisms.markdown#exam-priority-rapid-review) · [Phagocytes and barriers](Organisms.markdown#phagocytes-skin-and-mucosa) · [Cellular immunity](Organisms.markdown#cellular-immunity-and-acquired-immunodeficiency) · [Immune evasion](Organisms.markdown#immune-evasion-and-antigen-recognition) · [Autoimmune triggers](Organisms.markdown#hypersensitivity-and-autoimmune-associations) · [Vaccines and tests](Organisms.markdown#vaccine-mechanisms-and-immunodiagnosis)
+[Rapid review](#exam-priority-rapid-review) · [1 Host defense](#1-host-defense-by-pathogen-class) · [2 Recognition and evasion](#2-pathogen-recognition-and-immune-evasion) · [3 Primary immunodeficiency](#3-primary-immunodeficiency-and-sentinel-pathogens) · [4 Acquired immunodeficiency](#4-acquired-immunodeficiency-transplant-and-biologics) · [5 Immune damage](#5-infectious-triggers-of-hypersensitivity-autoimmunity-and-granulomas) · [6 Vaccines and tests](#6-vaccines-passive-antibody-and-serology) · [7 Organism index](#7-master-organism-index)
+
+> [!NOTE]
+> **📘 Source labels**
+>
+> IM links open the lecture notes. PID, Allergy, Autoimmunity and Inflammation open the condition comparators, and Quick HY opens the conditions review. Vaccines, Biologics and Immunosuppressants open the drug cards. IM2 slide marks a susceptibility taken from the Parham table embedded in the IM2 note, which is annotated "Very high yield!!! STEP 1". External marks First Aid material already filed in this vault.
 
 ## Exam-priority rapid review
 
-[Primary immunodeficiencies and complement deficiencies](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown)
+Cover the two right-hand columns and name the defect from the stem.
 
-| Immune context | Organism or exposure | Best discriminator | Source |
+| Stem clue | Defect | Why this organism | Source |
 |---|---|---|---|
-| Terminal complement loss | *Neisseria meningitidis*, *N. gonorrhoeae* | Recurrent invasive disease with intact C3b opsonization suggests **C5–C9** failure. Both CH50 and AH50 fall. | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| Failed opsonization | Encapsulated *Streptococcus pneumoniae*, *H. influenzae* | Severe early pyogenic sepsis favors **C3** loss. Factor H or I deficiency can deplete C3. Both pathway screens can also be low here. | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| Alternative pathway | Encapsulated bacteria and *Neisseria* | Factor D or properdin loss combines both patterns without the immune complex disease of early classical defects. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| X-linked agammaglobulinemia (XLA) | Encapsulated bacteria, enteroviruses, *Giardia* | After maternal IgG wanes, scant tonsils, absent mature B cells and low levels of all Ig classes point to **BTK**. Enteroviral meningoencephalitis is a clue. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| Pre-B receptor deficiency | *S. pyogenes*, *S. pneumoniae*, *Klebsiella* | Persistent pyogenic infection with absent mature B cells and antibodies. IGLL1 affects the surrogate light chain. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| Selective IgA deficiency | *Giardia* and recurrent mucosal infections | **Isolated low IgA** with normal B-cell counts and IgG/IgM. Compensatory mucosal IgM can blunt symptoms. | [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| Common variable immunodeficiency | Pyogenic respiratory infections | Adult onset, bronchiectasis and poor vaccine titers despite preserved B-cell numbers. IgG and IgA or IgM are low. | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| CD40L deficiency | *Pneumocystis jirovecii*, *Cryptosporidium*, *Histoplasma*, CMV | Pyogenic disease plus opportunists, especially cryptosporidial cholangitis. **High or normal IgM** with low IgG, IgA and IgE. | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| AID deficiency | Recurrent bacterial infections | The B cell itself cannot switch classes. This is the autosomal recessive hyper-IgM example. | [IM10](../Lecture/IM10%20Antigen%20Recognition%20and%20B%20Cell%20Development%20-%20Detailed%20Notes.markdown) |
-| Severe combined immunodeficiency (SCID) | *Candida albicans*, *Pneumocystis*, coliform bacilli | Infant with thrush, pneumonia, diarrhea and low TRECs. Complete RAG loss removes T and B cells. IL2RG loss spares B-cell numbers. | [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| DiGeorge syndrome | Viral and fungal infections including Pneumocystis pneumonia (PJP) | Low T cells and absent thymic shadow plus **hypocalcemia and conotruncal defects**. | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| MHC expression defects | Respiratory viruses or mixed opportunistic and pyogenic infections | TAP loss impairs class I and CD8 selection. Class II loss impairs CD4 selection despite normal B-cell counts. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Second episode of *Neisseria meningitidis* meningitis in a 19-year-old | **C5–C9 loss**, C8 in the IM3 case | No membrane attack complex. C3b opsonization is intact. | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Boy older than 6 months with encapsulated bacteria, enteroviral meningoencephalitis or *Giardia*, and no tonsils | **XLA** | BTK loss leaves no mature B cells once maternal IgG wanes. | [IM10](../Lecture/IM10%20Antigen%20Recognition%20and%20B%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Pneumocystis* plus *Cryptosporidium* in a boy with high or normal IgM and low IgG, IgA and IgE | **CD40L deficiency** | T cells cannot license B cells or help macrophages. | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Infant with thrush, *Pneumocystis* pneumonia, chronic diarrhea and low TRECs | **SCID** | T-cell loss disables cellular immunity and B-cell help together. | [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Same infant picture with low CD4, normal immunoglobulins and preserved follicles | **Pediatric HIV** | CD4 depletion without a block in B-cell development. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *S. aureus*, *Serratia* or *Aspergillus* with granulomas and a flat DHR | **CGD** | No NADPH oxidase burst, and catalase destroys the microbe's own H₂O₂. | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Infections without pus, neutrophilia and late cord separation | **LAD-1** | CD18 loss blocks tight adhesion, so neutrophils stay in blood. | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Giant granules, partial albinism and recurrent pyogenic infection | **Chédiak–Higashi** | Phagosomes never fuse with lysosomes. | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Cold staphylococcal abscesses, retained baby teeth and high IgE | **Hyper-IgE (STAT3)** | Failed Th17 differentiation means poor neutrophil recruitment. | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Chronic mucocutaneous *Candida* with hypoparathyroidism and adrenal failure | **APECED (AIRE)** | Autoantibodies to IL-17 and IL-22 accompany the endocrine disease. | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Autoimmunity](Conditions/Comparator/Autoimmune%20Diseases%20and%20Immunologic%20Skin%20Disorders.markdown) |
+| Fulminant shock with erythroderma, tampon use and sterile blood cultures | **TSST-1 superantigen** | Vβ2 T cells are activated without peptide processing. No memory forms. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| TB reactivates after starting infliximab or etanercept | **TNF blockade** | Loss of the TNF signal behind macrophage and granuloma control. | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| Hepatitis B reactivates after rituximab | **CD20 depletion** | Losing B cells removes control of persistent virus. | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| Lepromatous skin nodules with absent *Candida* and mumps skin tests | **Th2-polarized response** | IL-10 and TGF-β suppress even unrelated recall antigens. | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Listeria* infection in a pregnant patient, neonate or immunosuppressed host | **Weak cellular immunity** | Cytosolic *Listeria* needs CD8 killing, then fresh macrophages. | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Infant fails a pure pneumococcal polysaccharide vaccine | **Immature B-1 response** | A TI-2 antigen recruits no T-cell help before age 2. | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Ascending weakness after *Campylobacter jejuni* | **Guillain–Barré syndrome** | Postinfectious attack on peripheral nerve gangliosides. | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| Ampicillin rash during EBV mononucleosis | **Type IV exanthem** | Does not establish lifelong IgE penicillin allergy. | [IM19](../Lecture/IM19%20Drug%20Allergy%20-%20Detailed%20Notes.markdown) |
+| Pregnant patient with rubella IgM positive | **Recent primary infection** | The fetus is at high risk of congenital rubella syndrome. | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Erythema migrans with negative Lyme serology | **Early Stage 1 disease** | Sensitivity is only 35.2%, so treat clinically. | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
 
-## Phagocytes, skin and mucosa
+## 1. Host defense by pathogen class
 
-[Inflammation, granulomas and burn injury](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown)
+### Location decides the weapon
 
-| Immune context | Organism or exposure | Best discriminator | Source |
+| Where the microbe sits | Effective defense | Organism example | What failure looks like | Source |
+|---|---|---|---|---|
+| Toxin in fluid | High-affinity neutralizing IgG or sIgA | Diphtheria, tetanus | Toxin reaches its host receptor | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM10](../Lecture/IM10%20Antigen%20Recognition%20and%20B%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Extracellular tissue space | IgG and C3b opsonization, then neutrophils and macrophages | Encapsulated bacteria | Recurrent pyogenic infection | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM10](../Lecture/IM10%20Antigen%20Recognition%20and%20B%20Cell%20Development%20-%20Detailed%20Notes.markdown) |
+| Plasma | Classical complement with opsonization and lysis | *Neisseria* | Bacteremia and meningitis | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM10](../Lecture/IM10%20Antigen%20Recognition%20and%20B%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Macrophage vesicle | Th1 IFN-γ plus CD40L | *M. tuberculosis*, *M. leprae* | Persistent infection and granulomas | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Cytosol | CD8 CTL via MHC I, with NK cells as backup | Viruses, *Listeria* after vesicle escape | Uncontrolled intracellular replication | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Mucosal surface | Mucus, defensins and sIgA without inflammation | Commensals and enteric toxins | Overgrowth or mucosal invasion | [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Tissue parasite too large to engulf | Th2 with IgE, mast cells and eosinophils | Helminths | A Th1 response damages host tissue instead | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
+
+| <img src="../../../Immunology/Other/Media/MHC-Antigen-Presentation-Pathways.webp" width="330" alt="MHC-Antigen-Presentation-Pathways"> | <img src="../../../Immunology/Other/Media/T-Cell-Differentiation.webp" width="330" alt="T-Cell-Differentiation"> |
+|---|---|
+| Cytosolic microbes load MHC I for CD8 cells. Vesicular and extracellular microbes load MHC II for CD4 cells. | Losing one helper subset exposes one pathogen class. Th1 covers intracellular microbes and Th17 covers extracellular bacteria and fungi. |
+
+Timing also decides outcome. Preformed defenses act in the first 4 hours and recruited neutrophils, interferons and acute-phase opsonins act from 4 to 96 hours. Clonal expansion then takes until about day 12, which is the window a rapidly dividing bacterium can win in a nonimmune host. On re-exposure high-affinity IgG arrives within about 2 days. ([IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown))
+
+### Extracellular and encapsulated bacteria
+
+The capsule resists C3b deposition and phagocytosis. Protection therefore depends on antibody against the capsule, on complement, and on the phagocytes that read both.
+
+| Step | Mechanism | Pathogen or defect that proves it | Source |
 |---|---|---|---|
-| Where microbes are sampled | Bloodborne microbes and gut antigens | Splenic marginal zone macrophages capture circulating microbes. Intestinal M cells deliver luminal antigens to dendritic cells. | [IM4](../Lecture/IM4%20Histology%20of%20Lymphoid%20Tissue%20-%20Lymph%20Node%20and%20Spleen%20-%20Detailed%20Notes.markdown) · [IM5](../Lecture/IM5%20Histology%20of%20Lymphoid%20Tissue%20-%20Thymus%20and%20Mucosal%20Tissue%20-%20Detailed%20Notes.markdown) |
-| Chronic granulomatous disease | *Staphylococcus aureus*, *Serratia*, *Burkholderia cepacia*, *Nocardia*, *Aspergillus* | Catalase-positive infections plus granulomas. Failed NADPH oxidase burst gives **low DHR fluorescence**. | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| Leukocyte adhesion deficiency | Encapsulated bacteria | Delayed cord separation and neutrophilia **without pus** point to CD18 failure. | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| Chédiak–Higashi syndrome | Persistent pyogenic infections | Giant granules and partial albinism indicate failed lysosomal trafficking. Contrast the oxidative killing defects in MPO and severe G6PD deficiency. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| NEMO deficiency | Pyogenic bacteria and mycobacteria | Impaired NF-κB signaling plus sparse hair, hypohidrosis and abnormal teeth. | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) |
-| Hyper-IgE syndrome | Staphylococcal skin and lung abscesses | **Cold abscesses**, eczema and retained primary teeth suggest STAT3 and impaired Th17 differentiation. | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| APECED | Chronic mucocutaneous candidiasis | Hypoparathyroidism and adrenal insufficiency suggest failed AIRE selection. Anti–type I interferon antibodies can also impair control of COVID-19. | [Autoimmunity](Conditions/Comparator/Autoimmune%20Diseases%20and%20Immunologic%20Skin%20Disorders.markdown) · [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) |
-| Atopic dermatitis | *S. aureus* impetigo | IL-4 and IL-13 weaken epithelial defenses. Antimicrobial peptides are low in eczema and high in psoriasis. | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM22](../Lecture/IM22%20Skin%20as%20an%20Immunologic%20Organ%20and%20Autoimmune%20Cases%20-%20Detailed%20Notes.markdown) |
-| Acute exudate | Staphylococci, streptococci, varicella | Neutrophil-rich pus suggests pyogenic bacteria. A staphylococcal abscess is localized. Varicella vesicles illustrate clear serous fluid. | [IM6](../Lecture/IM6%20Acute%20Inflammation%20and%20Chemical%20Mediators%20-%20Detailed%20Notes.markdown) |
-| Burn barrier loss | *Pseudomonas* | Late wound sepsis in the comparator contrasts with early fluid loss and inhalation injury. | [IM9](../Lecture/IM9%20Physical%20and%20Radiation%20Tissue%20Injury%20-%20Detailed%20Notes.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
-| Airway barrier loss | Influenza followed by bacterial pneumonia | Loss of ciliated epithelium interrupts clearance of throat flora. | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
-| Loss of colonization resistance | Gut *E. coli*, *C. difficile*, *Candida* | *E. coli* illustrates normal flora. Broad antibiotics can permit *C. difficile* colitis or candidal overgrowth. | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
-| Soluble defenses | *Vibrio cholerae*, *C. difficile*, *S. aureus*, *N. gonorrhoeae*, diphtheria and anthrax toxins | IM16 uses these examples for defensins and toxin neutralization. In IM3, heat-sensitive complement enables antibody-mediated cholera vibrio lysis. | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
-| Gut commensals | *Bacteroides fragilis* | In the mouse study, gut flora influenced tumor response to CTLA-4 blockade. Germ-free animals also had poorly developed mucosal lymphoid tissue. | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
+| 1. Immediate complement | The alternative pathway acts first. Properdin stabilizes C3bBb into a C3b factory. | Factor D or properdin loss gives encapsulated bacteria and *Neisseria* | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| 2. Acute-phase opsonins | IL-6 drives hepatic CRP and MBL. Both opsonize and activate complement before antibody exists. | MBL deficiency predisposes to *N. meningitidis* meningitis (IM2 slide) | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| 3. Neutrophil recruitment | Selectin rolling, CXCL8 signal, LFA-1 to ICAM-1 arrest, diapedesis, then fMet and C5a chemotaxis | LAD-1 produces widespread encapsulated infection without pus | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM6](../Lecture/IM6%20Acute%20Inflammation%20and%20Chemical%20Mediators%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| 4. TI-2 antibody | Repeating capsule epitopes cross-link B-1 cells and give rapid IgM | Weak before age 2, hence infant *H. influenzae* and *S. pneumoniae* | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| 5. Classical amplification | One IgM or two adjacent IgG molecules activate C1 | XLA and pre-B receptor defects remove this trigger | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| 6. Opsonized uptake | IgG Fc and C3b engage Fc receptors and CR1 | The most efficient complement function. C3 loss is the severe defect. | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) |
+| 7. Splenic clearance | Marginal zone macrophages trap blood-borne microbes | Asplenia predisposes to encapsulated extracellular bacteria (IM2 slide) | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM4](../Lecture/IM4%20Histology%20of%20Lymphoid%20Tissue%20-%20Lymph%20Node%20and%20Spleen%20-%20Detailed%20Notes.markdown) |
+| 8. MAC lysis | C5b-9 pore polymerizes from C9 | C5–C9 loss is a *Neisseria* defect. Most other bacteria are still opsonized. | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
 
-## Cellular immunity and acquired immunodeficiency
+> [!TIP]
+> **💡 Encapsulated bacteria named in these lectures**
+>
+> The notes repeatedly use *S. pneumoniae*, *H. influenzae* type b and *N. meningitidis*. IM17 adds *S. pyogenes* and *Klebsiella* for pre-B receptor deficiency. The longer First Aid list also includes *Pseudomonas*, *E. coli*, *Salmonella* and group B *Streptococcus* and is External. ([IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [External](Mnemonics.markdown))
 
-| Immune context | Organism or exposure | Best discriminator | Source |
+| <img src="../../../Immunology/Other/Media/Complement-Pathways.webp" width="330" alt="Complement-Pathways"> | <img src="../../../Immunology/Other/Media/IM10/ID%26HD%206%20-%20Antigen%20Recognition%20%26%20B%20Cell%20Development%20-%20p3.webp" width="330" alt="ID&HD 6 - Antigen Recognition & B Cell Development - p3"> |
+|---|---|
+| All three pathways converge on C3. The figure uses the newer C4b2b label for the convertase that IM3 calls C4b2a. | IM10 lecture page. Toxins are neutralized, extracellular bacteria are opsonized and bacteria in plasma activate complement. |
+
+### Intracellular bacteria
+
+| Organism | Niche or escape | Clearance pathway | Clinical anchor | Source |
+|---|---|---|---|---|
+| *Mycobacterium tuberculosis* | Blocks phagosome–lysosome fusion and survives for decades | IL-12 to Th1, then IFN-γ plus CD40L activates macrophages. Containment by granuloma. | Caseating granuloma with acid-fast bacilli | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM8](../Lecture/IM8%20Inflammation%20and%20Repair%20Interactive%20Pathology%20Cases%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) |
+| *Mycobacterium leprae* | Persists inside macrophages | Th1 gives tuberculoid containment. Th2 gives lepromatous spread. | Virchow foam cells packed with bacilli | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Listeria monocytogenes* | Leaves the vesicle for the cytosol | CD8 CTL lyses the host cell, then fresh macrophages ingest released bacteria | Pregnancy, neonates, immunosuppression, TNF blockade | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Salmonella* | Listed with the intracellular bacteria of AIDS. Also varies surface antigens. | CD4-dependent cellular immunity | Also a trigger of reactive arthritis | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Legionella* | Opportunist after TNF blockade | Anti-TNF boxed warning | Etanercept and infliximab | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Bartonella* | Poorly degradable persistent microbe | Sustained Th1 immune granuloma | Cat-scratch disease in the noncaseating list | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+
+Th1 cells coordinate this clearance. IFN-γ and CD40L activate infected macrophages, FasL and LT-α kill those that are chronically infected, IL-3 and GM-CSF raise marrow output, TNF-α and LT-β open the endothelium, and CCL2 recruits monocytes. ([IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown))
+
+> [!WARNING]
+> **⚠️ Mechanism trap**
+>
+> A phagocyte that cannot generate an oxidative burst fails against catalase-positive bacteria and *Aspergillus*. A phagocyte that never receives IFN-γ fails against mycobacteria. Both contain infection with granulomas, so use the organism and the DHR result to separate them. ([IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown))
+
+### Viruses
+
+| Layer | Mechanism | Pathogen example | Source |
 |---|---|---|---|
-| HIV in infancy | *Candida*, *P. jirovecii*, later CMV, RSV and *Pseudomonas* | Thrush, diarrhea and pneumonia resemble SCID. **Low CD4 with preserved immunoglobulins** and initially retained follicles support HIV in this case. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| HIV and intracellular bacteria | *M. tuberculosis*, MAC, *Salmonella* | CD4 depletion impairs cellular control. Here MAC denotes the mycobacterial infection in the HIV list. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| HIV and fungi | *P. jirovecii*, *Cryptococcus*, *Candida*, *Histoplasma*, *Coccidioides* | PJP occurred in both mother and child. The adult case links pneumonia to a CD4 count below 200/µL. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| HIV and parasites or viruses | *Toxoplasma*, *Cryptosporidium*, *Leishmania*, HSV, CMV, VZV | Failure of cellular immunity allows opportunists despite persistent antibodies to prior antigens. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| Viral tumor associations | HHV-8, EBV, HPV, HBV | Kaposi sarcoma in HIV points to HHV-8. EBV accompanies Burkitt lymphoma, CNS lymphoma and nasopharyngeal carcinoma. HPV and HBV map to cervical and liver cancer respectively. | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| Th1 containment | *Mycobacterium tuberculosis*, dimorphic fungi | Blocked phagolysosome fusion favors TB persistence. Caseous necrosis and acid-fast bacilli support TB. Fungal disease can also produce necrotizing granulomas. | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM8](../Lecture/IM8%20Inflammation%20and%20Repair%20Interactive%20Pathology%20Cases%20-%20Detailed%20Notes.markdown) |
-| Immune granulomas | *Bartonella*, cat-scratch disease, histoplasmosis | IM7 names *Bartonella* as a Th1 example. The comparator includes cat-scratch disease and lists histoplasmosis alongside TB in the caseating differential. | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
-| Leprosy polarity | *Mycobacterium leprae* | Tuberculoid disease has Th1 granulomas and few bacilli. Lepromatous disease has Th2 bias, bacilli in foamy macrophages and absent recall responses to *Candida* and mumps. | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| Intracellular location | *Listeria monocytogenes*, *Leishmania* | Cytosolic escape by *Listeria* calls for CD8 killing followed by fresh phagocytes. *Leishmania* illustrates Th1 protection. | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
-| Th2 defense | Helminths | IL-4 promotes IgE, IL-5 recruits eosinophils and IL-13 increases mucus. Allergy also produces eosinophilia. | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
-| Stage-specific presentation | *Plasmodium* | Erythrocytes lack MHC I and conceal blood stages from CD8 cells. HLA-B53 can present liver-stage peptides. | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) |
-| Biologic therapy | *Legionella*, *Listeria*, mycobacteria, HBV | TNF blockade raises risk of the first three, including TB reactivation. **HBV reactivation** is the rituximab clue. | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
-| Natural ABO antibodies | Gut bacteria | Microbial polysaccharides prime cross-reactive IgM against ABO antigens. This explains preexisting antibody before transplantation or transfusion. | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
-| Xenotransplantation | Porcine endogenous retroviruses | The porcine example in IM23 illustrates cross-species transmission. The transplant sheet compares rejection with graft-versus-host disease. | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) · [Transplant](Conditions/Comparator/Transplant%20Rejection%20and%20Graft-Versus-Host%20Syndromes.markdown) |
+| Sensing | Endosomal TLR3, TLR7 and TLR9 plus cytosolic RIG-I and MDA5 | SARS-CoV-2 shields RNA from RIG-I, MDA5 and TLR7 | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Type I interferon | IFN-α/β induces Mx proteins, 2'-5' oligoadenylate synthetase, PKR and IFIT proteins | Anti-interferon autoantibodies predispose to severe COVID-19 | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Interferon source | Plasmacytoid dendritic cells act as interferon factories | Higher female TLR7 output parallels lower HBV, HCV and dengue loads | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| NK killing | Stress ligands activate. Loss of MHC I removes the inhibitory signal. | NK-cell deficiency gives herpesvirus infections (IM2 slide) | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) |
+| CD8 killing | Perforin, granzymes and FasL induce apoptosis of MHC I targets | HSV and VZV reactivations are lysed by CTLs | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Neutralization | IgG limits systemic disease. sIgA blocks infection and transmission at mucosa. | Influenza, RSV and SARS-CoV-2 vaccine logic | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Antibody despite hidden cells | Enteroviruses are the viral exception in pure antibody failure | Enteroviral meningoencephalitis in XLA | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
 
-## Immune evasion and antigen recognition
+- Cross-presentation lets dendritic cells prime CD8 cells against viruses that never infect them. HCV infects hepatocytes only, so dendritic cells ingest its antigen and route it to MHC I. ([IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown))
+- Strongly activated NK cells kill infected dendritic cells during trivial infections. Adaptive priming begins when antigen-loaded dendritic cells outnumber the NK response. ([IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown))
+- Lymphocytosis suggests a viral cause and neutrophilia a bacterial one. Eosinophilia suggests helminths or allergy. ([IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown))
 
-| Immune context | Organism or exposure | Best discriminator | Source |
+### Fungi
+
+| Fungus | Defense that matters | Defect that exposes it | Source |
 |---|---|---|---|
-| Changing surface antigens | *Trypanosoma brucei*, *Salmonella enterica*, *N. gonorrhoeae* | Successive VSG variants explain waves of trypanosome parasitemia. IM17 also lists the two bacteria under antigenic variation. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| Serotype restriction | *S. pneumoniae* | Antibody to one capsule may leave a second serotype able to elicit a fresh primary response. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
-| Changing viral epitopes | Influenza, HIV, coronaviruses | Prior memory can suppress responses to new influenza epitopes. Segmented reassortment is the influenza example. | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
-| Latency and peptide transport | HSV, VZV, CMV, adenovirus | HSV and VZV persist in sensory neurons. HSV ICP47 and CMV US6 block TAP. Adenovirus E19 interferes with tapasin. | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| Active suppression | Measles, EBV, CMV | IM17 links measles to loss of T-cell control of latent TB, EBV to IL-10 and TGF-β, and CMV to evasion of both MHC I presentation and NK killing. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
-| Innate antiviral sensing | SARS-CoV-2 | Blunted RNA sensing delays type I interferon control. IM1 also compares sex-associated viral loads for HBV, HCV and dengue. | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
-| Cross-presentation | HCV | Dendritic cells present acquired viral antigen on MHC I to CD8 cells. CD81 doubles as a B-cell coreceptor component and HCV entry factor. | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) |
-| Superantigens | *S. aureus* TSST-1 and enterotoxins, streptococcal exotoxins | Tampon exposure, shock, erythroderma and sterile blood cultures suggest TSST-1. It bridges MHC II outside the groove to TCR Vβ without conventional processing. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Candida albicans* on skin and mucosa | Th17 cells release IL-17 and IL-22 and recruit neutrophils | SCID, HIV, APECED and anti-IL-17 biologics | [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| *Candida* overgrowth | Commensal competition | Broad-spectrum antibiotics | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| *Aspergillus* | NADPH oxidase burst in neutrophils | CGD | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Pneumocystis jirovecii* | CD4 T cells acting with macrophages | SCID, CD40L deficiency, DiGeorge syndrome, HIV with CD4 below 200/µL | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Histoplasma capsulatum* | Th1 immunity with necrotizing granulomas | CD40L deficiency, HIV, TNF blockade | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+| *Cryptococcus* and *Coccidioides* | CD4-dependent cellular immunity | HIV/AIDS | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Fungi in general | NETs trap and kill outside the cell | Oxidative defects including MPO and severe G6PD deficiency | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM6](../Lecture/IM6%20Acute%20Inflammation%20and%20Chemical%20Mediators%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
 
-## Hypersensitivity and autoimmune associations
+> [!TIP]
+> **💡 Split fungal defects by site**
+>
+> Mucocutaneous *Candida* points to T cells and the IL-17 axis. Invasive *Aspergillus* points to the phagocyte burst. *Pneumocystis* points to CD4 help. ([IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown))
 
-[Hypersensitivity mechanisms and drug allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown)
+### Protozoa
 
-| Immune context | Organism or exposure | Best discriminator | Source |
+| Protozoan | Immune principle | Defect or trait | Source |
 |---|---|---|---|
-| Type I exposure | Mold spores, house dust mite feces, insect venoms | Inhaled or injected allergens can trigger IgE-mediated reactions without invasive infection. | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
-| Postinfectious injury | Group A streptococci | **Type II** molecular mimicry causes rheumatic carditis after pharyngitis. **Type III** immune deposits produce granular IgG/C3 in PSGN. | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown) |
-| Local immune complexes | Tetanus, diphtheria or hepatitis B boosters | An Arthus reaction produces localized perivascular inflammation hours after a booster when preexisting antibody is abundant. | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
-| Immune complexes | HBV surface antigen, HCV, rabies or tetanus antisera | HBsAg accompanies PAN and HCV can accompany mixed cryoglobulinemia. Foreign antiserum itself can trigger serum sickness. | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
-| Type IV responses | *M. tuberculosis*, *Histoplasma capsulatum*, EBV | PPD and histoplasmin produce delayed induration. Ampicillin during EBV mononucleosis can produce a delayed rash that alone does not establish IgE allergy. | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [IM19](../Lecture/IM19%20Drug%20Allergy%20-%20Detailed%20Notes.markdown) |
-| Ascending weakness | *Campylobacter jejuni*, CMV | Postinfectious Guillain–Barré syndrome targets peripheral nerves. Look for symmetric progression and CSF albuminocytologic dissociation. | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
-| Reactive arthritis | *Chlamydia*, *Shigella*, *Salmonella*, *Yersinia*, *Campylobacter* | HLA-B27 and preceding infection support reactive arthritis. IM21 separately links *Borrelia* to Lyme arthritis. | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
-| Proposed autoimmune triggers | EBV, *Yersinia*, Coxsackie, congenital rubella | Lecture associations include EBV with MS and SLE, *Yersinia* with the TSH receptor in Graves disease, and the last two with type 1 diabetes. | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
-| Syphilis as a clinical example | Neurosyphilis in pregnancy, syphilis screening in SLE | The allergy comparator uses essential penicillin therapy to illustrate desensitization. The IM21 supplement flags false-positive nontreponemal tests in SLE. | [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Plasmodium* | Red cells lack MHC I, which hides blood stages from CD8 cells | HLA-B53 presents liver-stage peptides and protects against severe cerebral malaria | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) |
+| *Trypanosoma brucei* | Antibody clears one coat, then a silent VSG gene takes over the expression site | Waves of parasitemia | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Leishmania* | Needs a Th1 response | HIV/AIDS opportunist | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Toxoplasma* | Needs CD4-dependent cellular immunity | HIV/AIDS opportunist | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Cryptosporidium* | Needs T-cell help | CD40L deficiency with cholangitis, HIV/AIDS | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Giardia* | Needs luminal antibody (inferred from its hosts) | XLA and selective IgA deficiency | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
 
-## Vaccine mechanisms and immunodiagnosis
+### Helminths
 
-| Immune context | Organism or exposure | Best discriminator | Source |
+Protection requires Th2 polarization. The same circuitry produces allergy when it meets harmless antigen.
+
+| Signal | Source cell | Antiparasitic effect | Allergic mirror | Source |
+|---|---|---|---|---|
+| IL-4 | Th2 | Class switch to IgE that arms mast cells | Sensitization to pollen or peanut | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| IL-5 | Th2 | Recruits and activates eosinophils | Eosinophilic asthma | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| IL-13 | Th2 | Mucus and epithelial repair | Airway mucus hypersecretion | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
+| IL-3 and IL-9 | Th2 | Mast-cell expansion and degranulation | Late-phase inflammation | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
+| Major basic protein and ADCC | Eosinophil | Kill parasites too large to engulf | Airway epithelial injury | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+
+- A Th1 response to helminths with IgG2a and macrophage hyperactivation causes tissue damage and fibrosis without expelling the worm. ([IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown))
+- Eosinophil-rich chronic inflammation narrows the differential to parasites or allergy. ([IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown))
+- The hygiene hypothesis proposes that fewer childhood helminth infections leave Th2 cells undereducated and misdirected toward allergens. ([IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown))
+
+### Barriers, commensals and mucosal surfaces
+
+| Lost barrier | Organism that takes advantage | Mechanism | Source |
 |---|---|---|---|
-| Conjugates | *H. influenzae* type b, *S. pneumoniae*, *N. meningitidis* | The B cell binds capsule and presents **carrier peptide** to Tfh cells. Hib, PCV and MenACWY recruit help in infancy. MenB is a protein vaccine. | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
-| Live attenuated examples | Measles, mumps, rubella, varicella, oral *S. typhi*, BCG | Replicating antigen recruits cellular and antibody responses. The PID comparison flags BCG and rotavirus dissemination in SCID. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
-| Polio, influenza and rotavirus | Sabin OPV, Salk IPV, FluMist, injected flu, Rotarix, RotaTeq | Oral polio and nasal influenza are live. IPV and injected influenza are inactivated. Rotavirus products illustrate human and bovine reassortant formulations. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
-| Inactivated examples | HAV, rabies, cholera, plague, typhus | IM20 groups these preparations by lack of replication and predominantly antibody-mediated protection. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
-| Subunits and toxoids | HBV, HPV, *Bordetella pertussis*, diphtheria and tetanus | Acellular pertussis uses selected antigens. Diphtheria and tetanus toxoids elicit toxin-neutralizing antibodies. DTaP and Tdap differ in antigen dose. | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
-| Vectors, mRNA and adjuvants | Adenovirus vectors, Ebola, COVID-19, zoster, malaria | Vector and mRNA platforms allow intracellular antigen expression. Recombinant zoster and RTS,S malaria vaccines illustrate adjuvanted preparations. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
-| Historical cross-protection | Variola (smallpox), cowpox, monkeypox | Variolation used smallpox material. Jenner used cross-reactive cowpox. IM20 discusses monkeypox in the context of declining smallpox vaccination. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
-| RSV prevention and detection | Respiratory syncytial virus | Nirsevimab supplies passive antibody. Maternal vaccination induces transferable IgG. The rapid assay detects **antigen** and performed best for sensitivity with nasopharyngeal aspirate. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
-| Congenital infection risk | Rubella | In the exercise, IgM flags recent primary infection risk. IgG alone suggests prior immunity. Absence of both indicates susceptibility. | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
-| Two-tier serology | *Borrelia burgdorferi* | Early erythema migrans can precede seroconversion. Isolated Lyme IgG cannot distinguish resolved infection from active late disease. | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Ciliated airway epithelium after influenza | Bacterial pneumonia from throat flora | The mucociliary escalator fails and sterile alveoli are exposed | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Gut flora after broad antibiotics | *C. difficile* colitis or *Candida* overgrowth | Competition for space and nutrients is lost | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Skin barrier in atopic dermatitis | *S. aureus* impetigo | IL-4 and IL-13 lower tight junctions and defensins. *S. aureus* lowers tight junctions too. | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM22](../Lecture/IM22%20Skin%20as%20an%20Immunologic%20Organ%20and%20Autoimmune%20Cases%20-%20Detailed%20Notes.markdown) |
+| Full-thickness burn | *Pseudomonas* wound sepsis | A late cause of burn death after early fluid loss and inhalation injury | [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+| Obstructed appendix | Luminal bacteria | Ischemia ulcerates mucosa and lets bacteria invade the wall | [IM8](../Lecture/IM8%20Inflammation%20and%20Repair%20Interactive%20Pathology%20Cases%20-%20Detailed%20Notes.markdown) |
+| Mucus and epithelial junctions | Invasive enteric pathogens | Enterocyte TLR and NOD signaling releases defensins with restrained cytokines | [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
+
+- Psoriasis raises hBD-2, psoriasin and LL-37, so plaques rarely become infected. The IM22 lecture page names psoriasin as protection against *E. coli*. Atopic dermatitis lowers these peptides. ([IM22](../Lecture/IM22%20Skin%20as%20an%20Immunologic%20Organ%20and%20Autoimmune%20Cases%20-%20Detailed%20Notes.markdown))
+- Severely immunodeficient patients often die from their own flora, such as gut *E. coli*, and not from exotic pathogens. ([IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown))
+- Germ-free mice have small Peyer's patches, low sIgA and weak CD8, Th17 and neutrophil function. ([IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown))
+- sIgA neutralizes without opsonizing and activates complement poorly, so mucosal clearance avoids inflammation. ([IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown))
+
+## 2. Pathogen recognition and immune evasion
+
+### Pattern receptor map
+
+| Receptor | Location | Microbial ligand | Organism class | Source |
+|---|---|---|---|---|
+| TLR1/2 and TLR2/6 | Cell surface | Lipoproteins and lipopeptides | Bacteria and other microbes | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| **TLR4** with CD14 and MD2 | Cell surface | Lipopolysaccharide | Gram-negative bacteria | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| TLR5 | Cell surface | Flagellin | Motile bacteria | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| TLR3 | Endosome | Double-stranded RNA | Viruses | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| TLR7 | Endosome | Single-stranded RNA | RNA viruses | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| **TLR9** | Endosome | Unmethylated CpG DNA | Bacteria and viruses | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| NOD2 | Cytosol | Muramyl dipeptide | Bacterial cell wall | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| RIG-I and MDA5 | Cytosol | Viral double-stranded RNA | RNA viruses | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| NLRP3 inflammasome | Cytosol | Danger signals such as ATP | Activates caspase-1 to release IL-1β | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Mannose and fucose receptors | Phagocyte surface | Microbial sugars | Bacteria and fungi | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| MBL and CRP | Plasma | Mannose residues and bacterial surface | Activate lectin and classical complement pathways | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) |
+| fMet receptor | Neutrophil surface | N-formylated bacterial peptides | Guides the final step of chemotaxis | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+
+- TLR4 does not bind LPS directly. LPS-binding protein hands LPS to CD14, CD14 passes it to MD2, and TLR4 senses the loaded MD2. ([IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown))
+- Surface receptors read microbial walls. Endosomal receptors read nucleic acid after uptake. Cytosolic sensors read infection of the cell itself. ([IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown))
+- NEMO deficiency blocks NF-κB downstream of these receptors. It gives pyogenic and mycobacterial infections with conical teeth and sparse hair. ([IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown))
+- Vaccine adjuvants exploit the same map. AS04 stimulates TLR4 and CpG 1018 stimulates TLR9. Whole-cell *B. pertussis* supplied its own TLR ligands. ([IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown))
+
+### Evasion mechanisms
+
+| Strategy | Organism | Exact mechanism | Consequence | Source |
+|---|---|---|---|---|
+| Serotype diversity | *S. pneumoniae* | More than 90 capsular serotypes | Antibody to one type does not protect against another | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Point mutation | Influenza, HIV, coronaviruses | Error-prone replication changes neutralizing epitopes | Prior antibody loses fit | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Reassortment | Influenza | Human and avian segments mix in pigs | Pandemic strain with little population immunity | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Imprinting | Influenza | Memory B cells to an old strain suppress naive responses to new epitopes | Original antigenic sin | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
+| Gene conversion | *T. brucei*, *Salmonella enterica*, *N. gonorrhoeae* | Silent gene copies replace the expressed surface gene | Repeated waves of infection | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Latency | HSV, VZV | Quiescent persistence in neurons, which express little MHC I | Reactivation when CTL control weakens | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Capsule | *S. pneumoniae*, *H. influenzae* | Polysaccharide resists phagocytosis | Requires opsonizing antibody | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Phagosome arrest | *M. tuberculosis* | Blocks lysosome fusion | Lifelong macrophage residence | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Vesicle escape | *Listeria* | Enters the cytosol | Antibody and vesicle killing miss it | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) |
+| TAP blockade | HSV ICP47, CMV US6 | Prevents peptide transport into the ER | Empty MHC I never reaches the surface | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) |
+| Tapasin interference | Adenovirus E19 | Disrupts peptide loading | Lower MHC I display | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) |
+| Retrotranslocation | CMV US11 with derlin | Returns MHC I from ER to cytosol for degradation | CTL evasion, then NK missing-self attack | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) |
+| No MHC I target | *Plasmodium* | Lives in red cells | CD8 cells cannot see blood stages | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) |
+| RNA shielding | SARS-CoV-2 | Hides RNA and blocks sensors, STAT and IRFs | Delayed interferon with later hyperinflammation | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Immune suppression | Measles | Binds CD46 | Can reactivate latent TB | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Superantigen | *S. aureus*, *S. pyogenes* | Bridges MHC II to TCR Vβ outside the groove | Cytokine shock without useful memory | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Helper-cell destruction | HIV | gp120 binds CD4 with CCR5 or CXCR4 | Progressive loss of all CD4-dependent immunity | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+
+> [!WARNING]
+> **⚠️ The MHC I paradox**
+>
+> A virus that removes MHC I escapes the CD8 cell and exposes itself to the NK cell. Questions test this pairing by describing a virus that blocks TAP and asking which cell still kills. ([IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown))
+
+| <img src="../../../Immunology/Other/Media/MHC-T-Cell-Interactions.webp" width="330" alt="MHC-T-Cell-Interactions"> | <img src="../../../Immunology/Other/Media/Regulatory-T-Cells.webp" width="330" alt="Regulatory-T-Cells"> |
+|---|---|
+| CD8 reads MHC I and CD4 reads MHC II. Superantigens bypass this peptide-specific contact. | Regulatory T cells restrain immunity. Lepromatous leprosy and late EBV responses also use IL-10 and TGF-β. |
+
+### HIV entry, detection and progression
+
+| Question | Answer | Source |
+|---|---|---|
+| Which receptors does it use? | gp120 binds **CD4** plus CCR5 or CXCR4. gp41 mediates fusion. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| How is it confirmed in the IM17 case? | ELISA with Western blot for p24 and envelope proteins | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| When is it AIDS? | CD4 below 200/µL. Symptoms begin below 500/µL. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Why does MHC diversity matter? | Full HLA class I heterozygotes progress in about 11–12 years and homozygotes in about 6 | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) |
+| Which infections appeared in the child? | *Pneumocystis*, CMV, RSV and *Pseudomonas* with a CD4 count of 85/µL | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+
+### Leprosy shows how polarization decides outcome
+
+| Feature | Tuberculoid | Lepromatous | Source |
+|---|---|---|---|
+| Helper response | Th1 with IL-2, IFN-γ and LT | Th2 with IL-4, IL-5 and IL-10 | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Bacilli | Few | Abundant in foamy Virchow cells | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Lesions | Localized with granulomas and nerve damage | Diffuse nodules and disseminated infection | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Skin test response | Preserved | Absent, including *Candida* and mumps | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Treatment in the case | Not the case focus | Dapsone, clofazimine and rifampin, with local IFN-γ described | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+
+## 3. Primary immunodeficiency and sentinel pathogens
+
+### Screen the pattern before naming the gene
+
+| Pattern | Arm to suspect | First useful test | Source |
+|---|---|---|---|
+| Encapsulated bacteria after 6 months of age | Antibody | IgG, IgA, IgM and B-cell count | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Virus, *Candida*, *Pneumocystis* or protozoa in infancy | T cell or combined | Lymphocyte subsets and TRECs | [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Catalase-positive bacteria, *Aspergillus*, granulomas | Phagocyte burst | **DHR flow cytometry** or NBT | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Neutrophilia with no pus | Adhesion | CD18 flow cytometry | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Recurrent *Neisseria* | Terminal or alternative complement | CH50 and AH50 | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Herpesvirus infections with normal T and B cells | NK cell | NK assessment (inferred from the listed defect) | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+
+> [!NOTE]
+> **📘 Age clue**
+>
+> Maternal IgG falls while infant IgG rises, producing a normal low point at 3–6 months. Antibody defects therefore become evident around 9–12 months, while severe T-cell defects appear earlier. ([IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown))
+
+| <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20p9.webp" width="330" alt="ID&HD 3 - Innate Immunity - p9"> | <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20p13.webp" width="330" alt="ID&HD 3 - Innate Immunity - p13"> |
+|---|---|
+| IM2 lecture page. Respiratory burst reactions with the phagocyte defect table and the start of the immunodeficiency table. | IM2 lecture page. Remainder of the immunodeficiency and susceptibility table. |
+
+### Antibody deficiencies
+
+| Defect | Sentinel organisms | Presentation and laboratory pattern | Management | Source |
+|---|---|---|---|---|
+| **XLA** (BTK) | *S. pneumoniae*, *H. influenzae*, enteroviruses, *Giardia* | Boy after 6 months. Absent tonsils and germinal centers, very low CD19 B cells and all isotypes low. | IVIG and prompt antibiotics. **No live vaccines.** | [IM10](../Lecture/IM10%20Antigen%20Recognition%20and%20B%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Pre-B receptor defect (IGLL1) | *S. pyogenes*, *S. pneumoniae*, *Klebsiella* | Persistent bacterial infection with few B cells | IVIG and targeted antibiotics | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| **Selective IgA deficiency** | *Giardia*, sinopulmonary bacteria | Often silent. Low IgA with normal IgG and IgM. Atopy and celiac disease. | Avoid IgA-containing products after anaphylaxis | [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| IgG2 deficiency | Encapsulated bacteria | Named only in the susceptibility table | — | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| CVID | Pyogenic sinopulmonary bacteria | Age 20–40, normal B-cell count, few plasma cells, bronchiectasis, autoimmunity | IVIG | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Hyper-IgM type 2 (AID) | Recurrent bacterial infection | High IgM without class switching or hypermutation | IVIG and targeted antibiotics | [IM10](../Lecture/IM10%20Antigen%20Recognition%20and%20B%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+
+### T-cell and combined deficiencies
+
+| Defect | Sentinel organisms | Presentation and laboratory pattern | Management | Source |
+|---|---|---|---|---|
+| **SCID** (IL2RG, ADA, JAK3, RAG) | *Candida*, *Pneumocystis*, coliform diarrhea, viruses, all classes | Failure to thrive, absent thymic shadow, low TRECs | HSCT, PEG-ADA or gene therapy, IVIG, PJP prophylaxis, irradiated blood. **No live vaccines.** | [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Omenn syndrome | All classes | Partial RAG function with erythroderma, eosinophilia, high IgE and oligoclonal T cells | HSCT as for SCID | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| **DiGeorge syndrome** | Viruses, fungi, *Pneumocystis* | 22q11 deletion, hypocalcemia, conotruncal defects, absent thymic shadow | Thymic transplant when severe and complete. Avoid live vaccines. | [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| **CD40L deficiency** | *Pneumocystis*, *Cryptosporidium*, pyogenic bacteria, *Histoplasma*, CMV | High or normal IgM with low IgG, IgA and IgE. No germinal centers. | IVIG, prophylactic antibiotics, filgrastim, HSCT | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| **Wiskott–Aldrich syndrome** | Encapsulated bacteria, viruses and opportunists | Eczema, small platelets, infections. Low IgM with high IgA and IgE. | HSCT or gene therapy. Avoid live vaccines. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| **Hyper-IgE syndrome** | *S. aureus* | Cold abscesses, coarse facies, retained teeth, IgE above 2,000, normal respiratory burst | — | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Ataxia-telangiectasia | Sinopulmonary bacteria | Ataxia, telangiectasia, raised AFP, low IgA, radiosensitivity | Limit radiation | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| MHC II deficiency (CIITA) | Pyogenic and opportunistic organisms | Failed CD4 selection despite normal B-cell counts | — | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| MHC I deficiency (TAP) | Respiratory viruses | Failed CD8 selection | — | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| ZAP-70 deficiency | All classes | Named only in the susceptibility table | — | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| APECED (AIRE) | Chronic mucocutaneous *Candida* | Hypoparathyroidism, adrenal insufficiency | — | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Autoimmunity](Conditions/Comparator/Autoimmune%20Diseases%20and%20Immunologic%20Skin%20Disorders.markdown) |
+
+| <img src="../../../Immunology/Other/Media/SCID-Clinical-Presentation.webp" width="330" alt="SCID-Clinical-Presentation"> | <img src="../../../Immunology/Other/Media/Hyper-IgM-Syndrome.webp" width="330" alt="Hyper-IgM-Syndrome"> |
+|---|---|
+| SCID. Recurrent infection of every class with failure to thrive, fatal in the first year without treatment. | CD40L deficiency. Note *Pneumocystis* and *Histoplasma* pneumonia, *Cryptosporidium* enteritis and CMV hepatitis. |
+
+| <img src="../../../Immunology/Other/Media/DiGeorge-Syndrome.webp" width="330" alt="DiGeorge-Syndrome"> | <img src="../../../Immunology/Other/Media/Wiskott-Aldrich-Syndrome.webp" width="330" alt="Wiskott-Aldrich-Syndrome"> |
+|---|---|
+| DiGeorge syndrome. Thymic aplasia explains viral, fungal and *Pneumocystis* infection. | Wiskott–Aldrich syndrome. Encapsulated bacteria, viruses and opportunists accompany eczema and small platelets. |
+
+### Phagocyte and innate defects
+
+| Defect | Sentinel organisms | Presentation and laboratory pattern | Management | Source |
+|---|---|---|---|---|
+| **CGD** | *S. aureus*, *B. cepacia*, *Serratia*, *Nocardia*, *Aspergillus* | Granulomas and abscesses. Abnormal DHR with failed NBT reduction. | TMP-SMX, itraconazole and IFN-γ | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) · [Quick HY](Conditions/Conditions%20Quick%20HY%20Review.markdown) |
+| **LAD-1** | Encapsulated and other pyogenic bacteria | Cord separation after 3 weeks, no pus, marked neutrophilia, low CD18 | HSCT | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| **Chédiak–Higashi** | Recurrent pyogenic bacteria | Giant granules, partial albinism, neuropathy, bleeding | HSCT | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Severe G6PD deficiency | Bacteria and fungi | Too little NADPH for the burst, plus drug or infection-induced hemolysis | — | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| MPO deficiency | Chronic bacterial and fungal infection | Burst intact but no hypochlorous acid | — | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| NEMO deficiency | Pyogenic bacteria, mycobacteria, viruses | Conical teeth, sparse hair, reduced sweating | — | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| NK-cell deficiency (GATA2) | Herpesviruses | Named only in the susceptibility table | — | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Asplenia | Encapsulated extracellular bacteria | Lost filtration of blood-borne microbes | — | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM4](../Lecture/IM4%20Histology%20of%20Lymphoid%20Tissue%20-%20Lymph%20Node%20and%20Spleen%20-%20Detailed%20Notes.markdown) |
+
+### Complement defects
+
+| Missing component | Organism pattern | CH50 | AH50 | Associated clue | Source |
+|---|---|---|---|---|---|
+| C1, C2 or C4 | Recurrent pyogenic infection | Low | Normal | SLE from poor immune-complex clearance | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| **C3** | Severe *S. pneumoniae* and *H. influenzae* infection | Low | Low | Glomerulonephritis | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| **C5–C9** | Recurrent *N. meningitidis* or *N. gonorrhoeae* | Low | Low | 19-year-old with a second meningitis in IM3 | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM22](../Lecture/IM22%20Skin%20as%20an%20Immunologic%20Organ%20and%20Autoimmune%20Cases%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Factor D or properdin | Encapsulated bacteria and *Neisseria* | Normal (inferred) | Low (inferred) | No immune-complex disease | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Factor I | Encapsulated bacteria | Low (inferred) | Low (inferred) | Uncontrolled C3 consumption | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| MBL | *N. meningitidis* meningitis | Not stated | Not stated | Lectin pathway loss | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+
+> [!NOTE]
+> **📘 Reading these tables**
+>
+> A dash means the notes give no management or screening step. Inferred complement values follow from which pathway loses its component.
+
+> [!NOTE]
+> **📘 Where the course sources differ**
+>
+> XLA arrest is placed at pro-B in IM17 and pre-B in IM10. Factor I loss is linked to encapsulated bacteria in IM17 and *Neisseria* in IM15. C3 loss is linked to encapsulated bacteria in IM17 and Gram-negative infection in the IM2 slide. That slide also gives selective IgA deficiency no major susceptibility, whereas the comparator lists *Giardia* and sinopulmonary infection. ([IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM10](../Lecture/IM10%20Antigen%20Recognition%20and%20B%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown))
+
+### Live vaccines in immunodeficiency
+
+| Host | Rule | Danger organism | Source |
+|---|---|---|---|
+| SCID | Never give live vaccines | Disseminated BCG or vaccine rotavirus | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| XLA | Avoid live vaccines | Live OPV strain in an antibody-deficient host | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| DiGeorge or Wiskott–Aldrich syndrome | Contraindicated | MMR and varicella strains | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Advanced HIV | Contraindicated | Live attenuated strains | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Pregnancy | Contraindicated, so give MMR after delivery | Rubella and varicella strains | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+
+## 4. Acquired immunodeficiency, transplant and biologics
+
+### Causes of acquired susceptibility
+
+| Host change | Organisms | Mechanism | Source |
+|---|---|---|---|
+| **HIV/AIDS** | *Pneumocystis*, *Candida*, *Cryptococcus*, *Histoplasma*, *Coccidioides*, *Toxoplasma*, *Cryptosporidium*, *Leishmania* | CD4 loss | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| HIV/AIDS bacteria | *M. tuberculosis*, MAC, *Salmonella* | Failed macrophage activation | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| HIV/AIDS viruses | HSV, VZV, CMV, EBV, HHV-8 | Lost CTL control of latent virus | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Measles | Latent *M. tuberculosis* | Suppressed antigen presentation and IL-2 | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Influenza | Bacterial pneumonia | Ciliated epithelium destroyed | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| Severe burn | *Pseudomonas* | Barrier loss | [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+| Clozapine agranulocytosis | Severe infection | Neutrophil loss | [IM19](../Lecture/IM19%20Drug%20Allergy%20-%20Detailed%20Notes.markdown) |
+| Anti-interferon autoantibodies | Severe SARS-CoV-2 | Type I interferon neutralized | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) |
+| Broad-spectrum antibiotics | *C. difficile*, *Candida* | Commensal loss | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
+
+### Biologics and immunosuppressants
+
+| Drug or class | Pathogen risk | Lost defense | Screen or prevention | Source |
+|---|---|---|---|---|
+| **Anti-TNF** | *M. tuberculosis*, *Histoplasma*, *Listeria*, *Legionella*, HBV | Granuloma integrity and macrophage activation | IGRA or PPD and HBV serology before starting | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| **Rituximab** | HBV, JC virus causing PML | CD20 B-cell depletion with later hypogammaglobulinemia | — | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| Anti-IL-17 | *Candida* | Neutrophil recruitment at mucosa | — | [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| Anti-IL-23 | Fungi and latent TB | Th17 maintenance | Screen for latent TB | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) |
+| Abatacept | Respiratory infection | CD28 costimulation | Do not combine with TNF blockers | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| Tocilizumab | Infection, with neutropenia | IL-6 signaling | — | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| Eculizumab | *Neisseria* (inferred from C5 blockade) | MAC formation | — | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| Belatacept | EBV-driven PTLD | CD28 costimulation | **Contraindicated if EBV seronegative** | [Immunosuppressants](Drugs/Immunosuppressants%2C%20Calcineurin%20Inhibitors%2C%20and%20Transplant%20Pharmacology.markdown) |
+| ATG or alemtuzumab | CMV, EBV and fungi | Broad lymphocyte depletion | — | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) · [Immunosuppressants](Drugs/Immunosuppressants%2C%20Calcineurin%20Inhibitors%2C%20and%20Transplant%20Pharmacology.markdown) |
+| Prednisone 20 mg/day or more | Live vaccine strains | Broad suppression | Withhold live vaccines | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+
+> [!TIP]
+> **💡 Match the biologic to the genetic defect**
+>
+> Anti-TNF therapy resembles a macrophage activation defect. Anti-IL-17 therapy resembles the candidiasis of APECED. Rituximab resembles antibody deficiency. Eculizumab resembles terminal complement deficiency. This comparison is a synthesis of the mechanisms above. ([IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown))
+
+### Transplant infections
+
+| Setting | Infection point | Source |
+|---|---|---|
+| Induction phase | Highest immunosuppression, so susceptibility rises early | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) |
+| Treatment of rejection | A second high-risk period, because suppression is intensified again | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) |
+| Hematopoietic transplant | Conditioning removes host immunity. Recovery takes about 12 months. | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) |
+| Donor and recipient HLA sharing | Donor T cells learn recipient HLA in the thymus, then must read microbial peptides on donor antigen-presenting cells. Without one shared class I and class II allele they cannot, and infection risk stays high. | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) |
+| Hyperacute rejection | Preformed anti-A and anti-B antibodies arise from exposure to gut flora | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Pig xenograft | Porcine endogenous retroviruses could cross species | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) |
+| Long-term suppression | Lymphoma and Kaposi sarcoma join melanoma and genitourinary cancers | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) |
+| Transfusion or graft into SCID | Donor lymphocytes cause graft-versus-host disease, so blood is irradiated | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+
+<img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20p23.webp" width="480" alt="ID&HD 35 - Transplantation - p23">
+*IM23 lecture page. Drug targets with the infection and malignancy cost of immunosuppression.*
+
+> [!NOTE]
+> **📘 Coverage limit**
+>
+> The immunology lectures describe infection risk by phase of immunosuppression. They do not give a month-by-month table of transplant pathogens, so none is supplied here.
+
+## 5. Infectious triggers of hypersensitivity, autoimmunity and granulomas
+
+### Hypersensitivity caused by microbial antigen
+
+| Type | Trigger | Mechanism | Clinical result | Source |
+|---|---|---|---|---|
+| I | Mold spores, mite feces | Allergen cross-links IgE on mast cells | Rhinitis and asthma | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| II | *S. pyogenes* pharyngitis | Anti-M protein antibody binds cardiac myosin | **Acute rheumatic fever** | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| III | *S. pyogenes* infection | Granular IgG and C3 deposition | **Poststreptococcal glomerulonephritis** | [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown) |
+| III | Tetanus, diphtheria or HBV booster | Local complexes with preformed IgG at 4–10 hours | Arthus reaction | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| III | Rabies or tetanus antisera | Circulating complexes against foreign serum | Serum sickness | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| III | HBV surface antigen | Vessel wall complexes | Polyarteritis nodosa | [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown) |
+| III | Inhaled organic antigen | Complexes at the alveolar interface | Farmer's lung | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| III | Subacute bacterial endocarditis | Persistent bacterial antigen in blood | Vasculitis and nephritis | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| III | HCV | Rheumatoid factor with IgG | Mixed cryoglobulinemia | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| IV | *M. tuberculosis* PPD, *Histoplasma* histoplasmin | Sensitized Th1 cells recruit macrophages at 24–72 hours | Firm skin induration | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| IV | Ampicillin during EBV | T-cell exanthem | Maculopapular rash | [IM19](../Lecture/IM19%20Drug%20Allergy%20-%20Detailed%20Notes.markdown) |
+
+| <img src="../../../Immunology/Other/Media/Type-III-Hypersensitivity.webp" width="330" alt="Type-III-Hypersensitivity"> | <img src="../../../Immunology/Other/Media/Type-IV-Hypersensitivity.webp" width="330" alt="Type-IV-Hypersensitivity"> |
+|---|---|
+| Type III. Immune complexes fix complement and recruit neutrophils after streptococcal infection, HBV or foreign serum. | Type IV. Tuberculin and *Candida* skin tests measure T-cell memory and involve no antibody. |
+
+> [!WARNING]
+> **⚠️ Streptococcal sequelae trap**
+>
+> Rheumatic fever is Type II molecular mimicry against host tissue. Poststreptococcal glomerulonephritis is Type III complex deposition. The organism is the same and the mechanism is the tested difference. ([IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown))
+
+### Infection-triggered autoimmunity
+
+| Organism | Host target or disease | Mechanism or host clue | Source |
+|---|---|---|---|
+| *S. pyogenes* | Cardiac myosin in rheumatic fever | Molecular mimicry by M protein and cell wall | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| ***Campylobacter jejuni*** | Peripheral nerve in Guillain–Barré syndrome | Precedes about 30% of cases | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| CMV | Guillain–Barré syndrome | Precedes about 10% of cases | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| EBV | Myelin basic protein in MS | Molecular mimicry | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| EBV | Spliceosome snRNPs in SLE | Molecular mimicry | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Yersinia* | TSH receptor in Graves disease | Molecular mimicry | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Chlamydia*, *Shigella*, *Salmonella*, *Yersinia*, *Campylobacter* | Reactive arthritis | **HLA-B27** | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Borrelia burgdorferi* | Lyme arthritis | Listed among infection-triggered autoimmune disease | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Coxsackievirus | Type 1 diabetes | Viral trigger | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| Congenital rubella | Type 1 diabetes | Viral trigger | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+
+- Local IFN-γ can induce MHC II on cells that do not normally present antigen, such as thyroid cells, and so feed epitope spreading. ([IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown))
+- SLE can give a false-positive RPR or VDRL, so a reactive screen does not prove syphilis. This point is External. ([IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown))
+
+### Infection and granuloma pattern
+
+| Organism or condition | Granuloma | Separating clue | Source |
+|---|---|---|---|
+| *M. tuberculosis* | **Caseating** | Acid-fast bacilli and apical cavitation | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM8](../Lecture/IM8%20Inflammation%20and%20Repair%20Interactive%20Pathology%20Cases%20-%20Detailed%20Notes.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+| *Histoplasma* and dimorphic fungi | Caseating or necrotizing | Exclude before calling a granuloma sterile | [IM8](../Lecture/IM8%20Inflammation%20and%20Repair%20Interactive%20Pathology%20Cases%20-%20Detailed%20Notes.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+| *M. leprae* | Noncaseating | Tuberculoid form with nerve damage | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Bartonella* | Noncaseating in the comparator | Cat-scratch disease | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+| CGD organisms | Noncaseating | Flat DHR | [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Sarcoidosis | Noncaseating without an organism | Exclude infection before immunosuppression | [IM8](../Lecture/IM8%20Inflammation%20and%20Repair%20Interactive%20Pathology%20Cases%20-%20Detailed%20Notes.markdown) |
+
+The granuloma has an organized architecture. Activated macrophages become epithelioid cells and giant cells, and a rim of Th1 lymphocytes keeps them activated through IFN-γ. TNF-α maintains recruitment, which explains reactivation after TNF blockade. ([IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown))
+
+### Cytokine injury from infection
+
+| Trigger | Mechanism | Result | Source |
+|---|---|---|---|
+| Gram-negative LPS | TLR4 activation with systemic TNF-α, IL-1β and IL-6 | Septic shock and DIC | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) |
+| *S. aureus* TSST-1 | Cross-links MHC II to Vβ2 and activates 20–30% of T cells | Toxic shock with third spacing | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *S. aureus* enterotoxins SEA–SEE and *S. pyogenes* SPE-A and SPE-B | Superantigen | Systemic cytokine release | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| SARS-CoV-2 | Delayed interferon followed by hyperinflammation | ARDS, DIC and multiorgan failure | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) |
+
+> [!TIP]
+> **💡 Why toxic shock recurs**
+>
+> A superantigen is not selected by a specific receptor and generates no protective memory. The patient stays susceptible. Culture the vagina or wound, because blood is often sterile. ([IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown))
+
+### Oncogenic viruses
+
+| Virus | Tumor | Source |
+|---|---|---|
+| HPV | Cervical cancer and warts | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
+| HBV | Hepatocellular carcinoma | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
+| EBV | Burkitt lymphoma, nasopharyngeal carcinoma, PTLD after belatacept | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [Immunosuppressants](Drugs/Immunosuppressants%2C%20Calcineurin%20Inhibitors%2C%20and%20Transplant%20Pharmacology.markdown) |
+| HHV-8 with HIV-1 | Kaposi sarcoma | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+
+The gut commensal *Bacteroides fragilis* has the opposite association. Responses to it are needed for full anti-CTLA-4 benefit. ([IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown))
+
+## 6. Vaccines, passive antibody and serology
+
+> [!NOTE]
+> **📘 Exam scope**
+>
+> The IM20 lecturer said not to memorize every disease and vaccine pairing for this exam. Learn the platform, the immune arm it induces, the contraindications and the adjuvant logic. The pairings below are for lookup. ([IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown))
+
+### Vaccine platforms
+
+| Platform | Organisms covered | Immune arms | Limits | Source |
+|---|---|---|---|---|
+| **Live attenuated** | Measles, mumps, rubella, varicella, oral polio, intranasal influenza, BCG, oral *S. typhi*, rotavirus, yellow fever | IgG, sIgA and CD8 CTL | Contraindicated in pregnancy and immunocompromise. Sabin type 3 can revert. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Viral vector | SARS-CoV-2, Ebola | IgG and CD8 CTL | Prior antivector immunity blunts boosting | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Inactivated | Salk polio, HAV, rabies, injected influenza, cholera, plague, typhus | Antibody with CD4 help | Needs boosters | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Toxoid | Diphtheria, tetanus | Neutralizing antitoxin IgG | Prevents toxin disease, not colonization | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Protein subunit | HBV, HPV, MenB, acellular pertussis, zoster | Antibody | Weak without an adjuvant | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Polysaccharide | *S. pneumoniae* PPSV23 | T-independent IgM | Fails before age 2 and forms poor memory | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| **Conjugate** | Hib, PCV15, PCV20, MenACWY | T-dependent IgG with memory | Needs a protein carrier | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| mRNA | SARS-CoV-2 | Antibody and CD8 CTL | Cold chain | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+
+> [!TIP]
+> **💡 Linked recognition in one line**
+>
+> The B cell binds the sugar, presents the carrier peptide on MHC II and receives CD40L help from a carrier-specific Tfh cell. The resulting IgG targets the capsule. ([IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown))
+
+| <img src="../../../Immunology/Other/Media/Immune-Response-to-Vaccines.webp" width="330" alt="Immune-Response-to-Vaccines"> | <img src="../../../Immunology/Other/Media/Primary-Immune-Response.webp" width="330" alt="Primary-Immune-Response"> |
+|---|---|
+| Vaccine priming. Helper T cells let B cells switch class and form memory. | The first exposure is slow and IgM led, which is the gap that vaccination closes. |
+
+### Adjuvants and their pattern receptors
+
+| Adjuvant | Signal | Vaccine target | Source |
+|---|---|---|---|
+| Alum | Depot with inflammasome cues | DTaP, HAV, pneumococcus | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| MF59 and AS03 | Squalene emulsion that recruits antigen-presenting cells | Influenza | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Virosomes | Empty viral envelopes | HAV and influenza | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| AS04 | Alum with a TLR4 agonist | HBV and HPV | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| AS01B | TLR4 agonist with QS-21 | Zoster and *Plasmodium* malaria (RTS,S) | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| CpG 1018 | TLR9 agonist | HBV | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Whole *B. pertussis* | Natural TLR ligands | Older DTP | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+
+### Vaccine lessons tied to an organism
+
+| Organism | Lesson | Source |
+|---|---|---|
+| Smallpox and cowpox | Cross-reactive cowpox epitopes protected against smallpox. Monkeypox emerged after vaccination stopped. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Polio | Sabin type 3 can regain neurovirulence with one back mutation, so the United States uses IPV. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| RSV | The formalin-inactivated vaccine raised nonprotective antibody and worsened disease. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Influenza | Egg allergy is no longer a contraindication. Original antigenic sin limits updated responses. | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *B. pertussis* | DTaP carries higher diphtheria and pertussis doses than Tdap. | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *H. influenzae* type b | Conjugation made infant protection possible. | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+
+### Passive antibody
+
+| Product | Target | Use | Source |
+|---|---|---|---|
+| Nirsevimab | RSV | Long-acting monoclonal that cut infant hospitalization by about 80% | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Maternal RSV vaccine (Abrysvo) | RSV | Active in the mother and passive in the newborn | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| HBIG, VZIG, TIG and RIG | HBV, VZV, tetanus, rabies | Immediate protection after exposure without memory | [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| IVIG | Broad | Replacement in antibody deficiency, half-life about 21–28 days | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Maternal IgG | Broad | Protects early infancy and can blunt live vaccines, so MMR waits until 12 months | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+
+### Serologic windows
+
+| Organism | Test | Window | Action | Source |
+|---|---|---|---|---|
+| Rubella IgM | ELISA | Appears 4–15 days after rash and fades by 36–70 days | Signals recent primary infection | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Rubella IgG | ELISA | Peaks at 2–4 weeks and persists for life | Alone it means past infection or vaccination | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| ***B. burgdorferi*** Stage 1 | Two-tier serology | Days 3–30, sensitivity 35.2% | Treat erythema migrans clinically with doxycycline | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| *B. burgdorferi* Stage 2 | Two-tier serology | Early disseminated, sensitivity 77.3% | Interpret with symptoms | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| *B. burgdorferi* Stage 3 | Two-tier serology | Late, sensitivity 95.9% | IV ceftriaxone for late neurologic or joint disease | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| RSV | Direct antigen lateral flow | Detects current infection | Confirm a negative with HeLa culture and DFA | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| HIV | ELISA and Western blot | Detects antibody to p24 and envelope | Confirms infection in the IM17 case | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *M. tuberculosis* | PPD or IGRA | Reads T-cell memory at 24–72 hours for PPD | Screen before anti-TNF therapy | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+
+### Rubella interpretation
+
+| IgM | IgG | Meaning | Pregnancy action | Source |
+|---|---|---|---|---|
+| Positive | Positive | Recent primary infection | High risk of congenital rubella syndrome | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Negative | Positive | Past infection or vaccination | Fetus protected | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Negative | Negative | Susceptible | Avoid exposure and give MMR **after** delivery | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+
+Congenital rubella causes cataracts, patent ductus arteriosus, microcephaly and sensorineural deafness. In this ELISA a darker yellow well means a higher antibody titer. ([IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown))
+
+### Lyme blot rules
+
+- The tier 1 EIA is positive above 1.1 and equivocal at 0.8–1.09. A reactive result moves to a second EIA or immunoblot. ([IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown))
+- IgM needs at least **2 of 3 bands** at 23, 39 and 41 kDa. IgG needs at least **5 of 10 bands**. ([IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown))
+- Specificity is 99.5% in healthy controls and 99.2% in people with other disease. ([IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown))
+- IgG positive with IgM negative cannot separate active late disease from past cured infection. ([IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown))
+
+### RSV specimen performance
+
+| Specimen | Sensitivity | Specificity | PPV | NPV | Source |
+|---|---|---|---|---|---|
+| **Nasopharyngeal aspirate** | 98.5% | 92.3% | 83.9% | 99.3% | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Nasopharyngeal swab | 92.3% | 92.4% | 55.8% | 99.1% | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Nasopharyngeal wash | 82.6% | 90.5% | 86.2% | 87.9% | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+
+- The aspirate has the best sensitivity. The wash has the highest PPV despite the lowest sensitivity, because PPV also depends on prevalence in the sample. ([IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown))
+- At 5% RSV prevalence, a test with 95% specificity and perfect sensitivity has a PPV of only about 50%. Sensitivity and specificity do not change with prevalence. ([IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown))
+- SnNout means a negative result on a highly sensitive test rules disease out. SpPin means a positive result on a highly specific test rules it in. ([IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown))
+
+### Skin test and infection screening traps
+
+| Situation | Interpretation | Source |
+|---|---|---|
+| Absent *Candida* and mumps responses | Broad cellular anergy, as in lepromatous leprosy. The child with HIV lacked *Candida* and PPD responses. | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| PPD after BCG | Use IGRA, which BCG does not affect. External. | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| PPD cutoffs | At least 5, 10 or 15 mm according to risk. External. | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| Serology in antibody deficiency | A negative antibody test cannot exclude infection when IgG production fails (inferred) | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Anti-A and anti-B antibodies | Gut bacteria prime IgM, which does not cross the placenta | [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+
+## 7. Master organism index
+
+Each row gives the shortest route from organism to immune principle. Follow the lecture link for detail.
+
+### Bacteria
+
+| Organism | Defect or setting | Immune principle | Source |
+|---|---|---|---|
+| Anthrax toxin (*Bacillus anthracis*) | Toxin exposure at mucosa | Defensins denature lethal factor | [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
+| *Bacteroides fragilis* | Commensal, no defect | Supports anti-CTLA-4 response | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) |
+| *Bartonella* | Persistent antigen | Immune granuloma, cat-scratch disease | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+| *Bordetella pertussis* | Unvaccinated host | Whole cell acted as TLR adjuvant, now acellular | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *Borrelia burgdorferi* | Early seronegative window | Two-tier serology, Lyme arthritis | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| *Burkholderia cepacia* | CGD | Catalase-positive survival without oxidative burst | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Campylobacter jejuni* | Postinfectious autoimmunity | Guillain–Barré syndrome, reactive arthritis | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Chlamydia* | HLA-B27 | Reactive arthritis | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Clostridioides difficile* | Antibiotic loss of flora | Colonization resistance, defensins denature toxin | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) |
+| *Clostridium tetani* (tetanus) | No antitoxin | Toxoid vaccine, TIG, Arthus reaction | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Coliform bacteria | RAG SCID | Chronic infant diarrhea | [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) |
+| *Corynebacterium diphtheriae* (diphtheria) | No antitoxin | Toxin neutralization, toxoid vaccine | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *Escherichia coli* | Severe immunodeficiency, atopic skin | Own-flora infection, psoriasin protection | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM22](../Lecture/IM22%20Skin%20as%20an%20Immunologic%20Organ%20and%20Autoimmune%20Cases%20-%20Detailed%20Notes.markdown) |
+| *Haemophilus influenzae* type b | XLA, C3 loss, age below 2 | TI-2 capsule, conjugate vaccine | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Klebsiella* | Pre-B receptor deficiency | Encapsulated pyogenic infection | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Legionella* | TNF blockade | Boxed warning | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Listeria monocytogenes* | Pregnancy, neonate, TNF blockade | Cytosolic escape needs CD8 killing | [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| Mycobacteria listed as MAC | HIV/AIDS | Failed CD4 and macrophage activation | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Mycobacterium bovis* BCG | SCID | Live vaccine can disseminate | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Mycobacterium leprae* | Th2 polarization | Tuberculoid versus lepromatous disease | [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Mycobacterium tuberculosis* | HIV, TNF or IL-23 blockade, NEMO, measles | Phagosome arrest, caseating granuloma | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM7](../Lecture/IM7%20Systemic%20Effects%2C%20Chronic%20Inflammation%2C%20and%20Tissue%20Repair%20-%20Detailed%20Notes.markdown) · [IM8](../Lecture/IM8%20Inflammation%20and%20Repair%20Interactive%20Pathology%20Cases%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Neisseria gonorrhoeae* | C5–C9 loss | Gene conversion, MAC lysis | [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Neisseria meningitidis* | C5–C9, properdin or MBL loss | MAC lysis, MenACWY and MenB vaccines | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *Nocardia* | CGD | Catalase-positive survival | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Pseudomonas* | Burns, HIV, CGD (External) | Barrier loss, disseminated infection in the HIV case | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) · [External](Mnemonics.markdown) |
+| *Rickettsia* (typhus) | Unvaccinated host | Inactivated vaccine example | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *Salmonella* | HIV/AIDS, HLA-B27 | Intracellular survival, gene conversion, reactive arthritis | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Salmonella* Typhi | Unvaccinated host | Oral live vaccine example | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *Serratia* | CGD | Catalase-positive survival | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Shigella* | HLA-B27 | Reactive arthritis | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Staphylococcus aureus* | CGD, hyper-IgE, atopic dermatitis | Abscess, TSST-1 superantigen | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM6](../Lecture/IM6%20Acute%20Inflammation%20and%20Chemical%20Mediators%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM22](../Lecture/IM22%20Skin%20as%20an%20Immunologic%20Organ%20and%20Autoimmune%20Cases%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Group B *Streptococcus* | Encapsulated list (External) | Opsonizing antibody and complement | [External](Mnemonics.markdown) |
+| *Streptococcus pneumoniae* | XLA, C3 loss, pre-B receptor defect, age below 2 | More than 90 capsules, TI-2 response | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Streptococcus pyogenes* | Pre-B receptor deficiency | M protein mimicry, SPE superantigens, PSGN | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown) |
+| *Treponema pallidum* (syphilis) | Penicillin allergy in pregnancy | Desensitize. SLE can cause a false-positive screen (External). | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown) |
+| *Vibrio cholerae* | Complement history | Bordet lysis experiment, inactivated vaccine | [IM3](../Lecture/IM3%20Complement%20System%20-%20Detailed%20Notes.markdown) · [IM16](../Lecture/IM16%20Mucosal%20Immunity%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *Yersinia* | HLA-B27 | Reactive arthritis, TSH receptor mimicry | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| *Yersinia pestis* (plague) | HLA bottleneck | Population selection, inactivated vaccine | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+
+### Viruses
+
+| Organism | Defect or setting | Immune principle | Source |
+|---|---|---|---|
+| Adenovirus | Vaccine vector | E19 blocks tapasin | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Coxsackievirus | Autoimmune trigger | Type 1 diabetes | [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| Cytomegalovirus | HIV, CD40L deficiency, T-cell depletion | US6 and US11 block MHC I, Guillain–Barré trigger | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Immunosuppressants](Drugs/Immunosuppressants%2C%20Calcineurin%20Inhibitors%2C%20and%20Transplant%20Pharmacology.markdown) |
+| Dengue virus | Sex difference in immunity | Lower viral load in females | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) |
+| Ebola virus | Unvaccinated host | Adenovirus vector vaccine | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Enteroviruses | XLA | Meningoencephalitis despite normal T cells | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Epstein–Barr virus | HIV, belatacept, T-cell depletion | CD21 entry (External), PTLD, ampicillin rash, MS and SLE mimicry | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM19](../Lecture/IM19%20Drug%20Allergy%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Immunosuppressants](Drugs/Immunosuppressants%2C%20Calcineurin%20Inhibitors%2C%20and%20Transplant%20Pharmacology.markdown) · [External](Mnemonics.markdown) |
+| Hepatitis A virus | Unvaccinated host | Inactivated vaccine | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Hepatitis B virus | Rituximab or anti-TNF therapy | Reactivation, polyarteritis nodosa, HCC | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Allergy](Conditions/Comparator/Hypersensitivity%20Reactions%20and%20Drug%20Allergies.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| Hepatitis C virus | Chronic infection | CD81 entry, cross-presentation, cryoglobulinemia | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) |
+| Herpes simplex virus | HIV, gene therapy recipient | Neuronal latency, ICP47 blocks TAP | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Human herpesvirus 8 | HIV | Kaposi sarcoma | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Human immunodeficiency virus | CD4 destruction | gp120, CCR5 or CXCR4, HLA heterozygote advantage | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Human papillomavirus | Unvaccinated host | Cervical cancer, adjuvanted subunit vaccine | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Influenza virus | Ciliated epithelial loss | Mutation, reassortment, original antigenic sin | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| JC virus | Rituximab | Progressive multifocal leukoencephalopathy | [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| Measles virus | Unvaccinated host | CD46 binding, TB reactivation, live vaccine | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Monkeypox virus | End of smallpox vaccination | Lost cross-protection | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Mumps virus | Lepromatous leprosy | Recall skin test antigen, live vaccine | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Poliovirus | Antibody deficiency | Sabin reversion, Salk IPV | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| Porcine endogenous retroviruses | Xenograft recipient | Cross-species transmission risk | [IM23](../Lecture/IM23%20Transplantation%20Immunology%20-%20Detailed%20Notes.markdown) |
+| Rabies virus | Exposure without memory | Inactivated vaccine, RIG, serum sickness from antisera | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Respiratory syncytial virus | Infancy, HIV | F protein, nirsevimab, antigen test | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| Rotavirus | SCID | Live vaccine can disseminate | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Rubella virus | Nonimmune pregnancy | IgM window, congenital syndrome, type 1 diabetes | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [IM24](../Lecture/IM24%20Serology%2C%20Immunodiagnosis%20Lab%2C%20and%20EBM%20Diagnostic%20Accuracy%20-%20Detailed%20Notes.markdown) |
+| SARS-CoV-2 | Anti-interferon autoantibodies | ACE2 entry, RNA shielding, cytokine storm, mRNA vaccine | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Smallpox and cowpox viruses | Historical nonimmune host | Cross-reactive vaccination | [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| Varicella-zoster virus | HIV | Latency, live and adjuvanted vaccines, VZIG | [IM6](../Lecture/IM6%20Acute%20Inflammation%20and%20Chemical%20Mediators%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) · [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+| Yellow fever virus | Unvaccinated host | Live vaccine | [Vaccines](Drugs/Vaccines%2C%20Passive%20Immunoglobulins%2C%20and%20Active-Passive%20Manipulation.markdown) |
+
+### Fungi
+
+| Organism | Defect or setting | Immune principle | Source |
+|---|---|---|---|
+| *Aspergillus* | CGD | NADPH oxidase dependent killing | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Candida albicans* | SCID, HIV, APECED, anti-IL-17 | Th17 mucosal defense, recall skin test | [IM2](../Lecture/IM2%20Innate%20Immunity%20-%20Detailed%20Notes.markdown) · [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM21](../Lecture/IM21%20Autoimmunity%20I%20and%20II%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) |
+| *Coccidioides* | HIV/AIDS | CD4-dependent control | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Cryptococcus* | HIV/AIDS | CD4-dependent control | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Histoplasma capsulatum* | CD40L deficiency, HIV, anti-TNF | Granuloma, histoplasmin skin test | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) · [Biologics](Drugs/Biologics%2C%20Monoclonal%20Antibodies%2C%20and%20Checkpoint%20Immunotherapy.markdown) · [Inflammation](Conditions/Comparator/Acute-Chronic%20Inflammation%2C%20Repair%2C%20and%20Physical-Radiation%20Injury.markdown) |
+| Mold spores | Atopy | Type I aeroallergen | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| *Pneumocystis jirovecii* | SCID, CD40L deficiency, DiGeorge, HIV | CD4 help to macrophages | [IM12](../Lecture/IM12%20T%20Cell%20Development%20-%20Detailed%20Notes.markdown) · [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+
+### Protozoa, helminths and arthropod exposures
+
+| Organism | Defect or setting | Immune principle | Source |
+|---|---|---|---|
+| *Cryptosporidium* | CD40L deficiency, HIV | Cholangitis and enteritis | [IM14](../Lecture/IM14%20B%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) · [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Giardia* | XLA, selective IgA deficiency | Luminal antibody (inferred) | [PID](Conditions/Comparator/Primary%20Immunodeficiencies%20and%20Complement%20Deficiencies.markdown) |
+| *Leishmania* | HIV | Th1-dependent control | [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Plasmodium* | No MHC I on red cells | HLA-B53 protection, RTS,S vaccine | [IM11](../Lecture/IM11%20Antigen%20Presentation%20and%20MHC%20-%20Detailed%20Notes.markdown) · [IM20](../Lecture/IM20%20Immune%20Response%20Manipulation%2C%20Vaccines%2C%20and%20Immunosuppressants%20-%20Detailed%20Notes.markdown) |
+| *Toxoplasma* | HIV | CD4-dependent control | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| *Trypanosoma brucei* | Antibody lag | VSG gene conversion | [IM17](../Lecture/IM17%20Failure%20of%20the%20Immune%20Response%20and%20Primary%20Immunodeficiencies%20-%20Detailed%20Notes.markdown) |
+| Helminths | Weak Th2 response | IgE, eosinophils and mucus | [IM1](../Lecture/IM1%20Elements%20of%20the%20Immune%20System%20-%20Detailed%20Notes.markdown) · [IM13](../Lecture/IM13%20T%20Cell-Mediated%20Immunity%20-%20Detailed%20Notes.markdown) · [IM15](../Lecture/IM15%20Immune%20Regulation%20and%20Cancer%20Immunotherapy%20-%20Detailed%20Notes.markdown) · [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| Dust mites | Atopy | Type I aeroallergen from feces | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
+| Stinging insects | IgE sensitization | Venom anaphylaxis | [IM18](../Lecture/IM18%20Hypersensitivity%20Reactions%20-%20Detailed%20Notes.markdown) |
 
 ## Navigation
 
-[Immunology Hub](../Immunology%20Hub.markdown) · [Lecture Index](../Lecture/Lecture%20Index.markdown) · [Condition Comparators](Conditions/Comparator/Condition%20Comparators.markdown) · [Comprehensive Study Guide](Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Immunology Hub](../Immunology%20Hub.markdown)
+- [Lecture Index](../Lecture/Lecture%20Index.markdown)
+- [Comprehensive Study Guide](Study%20Guide/Comprehensive%20Study%20Guide.markdown)
+- [Condition Comparators](Conditions/Comparator/Condition%20Comparators.markdown)
+- [Conditions Quick HY Review](Conditions/Conditions%20Quick%20HY%20Review.markdown)
+- [Drug Comparator](Drugs/Drug%20Comparator.markdown)
+- [Immunology Mnemonics](Mnemonics.markdown)
+- [Recurrent infections to immunodeficiency diagnosis](Integration/From%20Recurrent%20Infections%20and%20Lab%20Pattern%20to%20Primary%20Immunodeficiency%20Diagnosis.markdown)
+- [Serology to diagnostic accuracy](Integration/From%20Serology%20Assay%20and%20Sensitivity-Specificity%20to%20Diagnostic%20Accuracy%20and%20EBM%20Interpretation.markdown)
+- [Microbiology Hub](../../Microbiology/Microbiology%20Hub.markdown)
+
+## Lecture Slide Organism & Pathology Visual Atlas
+
+Curated high-yield lecture slide figures (microscopy, rashes, imaging, host-defense schematics, and clinical panels) reused directly from `Immunology/Other/Media/`.
+
+| <img src="../../../Immunology/Other/Media/IM1/ID%26HD%20Other%201%20All%20Relevant%20Factors%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD Other 1 All Relevant Factors - Diagram (p8)"> | <img src="../../../Immunology/Other/Media/IM10/ID%26HD%206%20-%20Antigen%20Recognition%20%26%20B%20Cell%20Development%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p12)"> |
+|---|---|
+| *IM1 · ID&HD Other 1 All Relevant Factors, p. 8* | *IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 12* |
+
+| <img src="../../../Immunology/Other/Media/IM11/Only%20cell%20in%20body%20that%20can%27t%20be%20affected%20by%20-%20Slide%20Figure%20%28p6%29.webp" width="340" alt="Only cell in body that can't be affected by - Slide Figure (p6)"> | <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p8)"> |
+|---|---|
+| *IM11 · Only cell in body that can't be affected by, p. 6* | *IM12 · ID&HD 15 - T Cell Development, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p10)"> | <img src="../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p6)"> |
+|---|---|
+| *IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 10* | *IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 6* |
+
+| <img src="../../../Immunology/Other/Media/IM15/Inhibitors%20prevent%20T%20cell%20activation%2C%20need%20to%20inhibit%20-%20Slide%20Figure%20%28p12%29.webp" width="340" alt="Inhibitors prevent T cell activation, need to inhibit - Slide Figure (p12)"> | <img src="../../../Immunology/Other/Media/IM16/ID%26HD%2020%20-%20Mucosal%20Immunity%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 20 - Mucosal Immunity - Diagram (p8)"> |
+|---|---|
+| *IM15 · Inhibitors prevent T cell activation, need to inhibit, p. 12* | *IM16 · ID&HD 20 - Mucosal Immunity, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM17/ID%26HD%2036%20-%20Clinical%20Correlates%20in%20Cellular%20Immunology%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p7)"> | <img src="../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p7)"> |
+|---|---|
+| *IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 7* | *IM18 · ID&HD 22 - Hypersensitivity, p. 7* |
+
+| <img src="../../../Immunology/Other/Media/IM19/SLE%20%28Systemic%20Lupus%20-%20Diagram%20%28p11%29%20%282%29.webp" width="340" alt="SLE (Systemic Lupus - Diagram (p11) (2)"> | <img src="../../../Immunology/Other/Media/IM2/Don%E2%80%99t%20memorize%20chart%20-%20Slide%20Figure%20%28p22%29.webp" width="340" alt="Don’t memorize chart - Slide Figure (p22)"> |
+|---|---|
+| *IM19 · SLE (Systemic Lupus, p. 11* | *IM2 · Don’t memorize chart, p. 22* |
+
+| <img src="../../../Immunology/Other/Media/IM20/Not%20actually%20a%20vaccine%20-%20Slide%20Figure%20%28p15%29.webp" width="340" alt="Not actually a vaccine - Slide Figure (p15)"> | <img src="../../../Immunology/Other/Media/IM21/In%20the%20basement%20memrbane%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="In the basement memrbane - Slide Figure (p7)"> |
+|---|---|
+| *IM20 · Not actually a vaccine, p. 15* | *IM21 · In the basement memrbane, p. 7* |
+
+| <img src="../../../Immunology/Other/Media/IM22/IL-8%20can%20attract%20neutrophils%20as%20well%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="IL-8 can attract neutrophils as well - Slide Figure (p8)"> | <img src="../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="ID&HD 35 - Transplantation - Slide Figure (p8)"> |
+|---|---|
+| *IM22 · IL-8 can attract neutrophils as well, p. 8* | *IM23 · ID&HD 35 - Transplantation, p. 8* |

@@ -835,3 +835,55 @@ Myeloablative conditioning both prevents host rejection and vacates marrow niche
 - **Infectious & Hematologic Overlap:** [Microbiology Hub](../../../Microbiology/Microbiology%20Hub.markdown) (complement-MAC *Neisseria*, intracellular *Listeria*/TB Th1 granulomas, conjugate Hib/pneumococcal vaccines, Lyme/Rubella/HIV serology & viral MHC evasion) · [Heme-Onc Hub](../../../Heme-Onc/Heme-Onc%20Hub.markdown) (germinal-center lymphomas, myeloma κ:λ, Coombs hemolytic anemias, HIT, HSCT/TA-GVHD, CAR-T & radiation oncology)
 - **Organ-System Autoimmunity, Allergy & Transplant:** [Pulmonary Hub](../../../Pulmonary/Pulmonary%20Hub.markdown) (asthma/AERD, Farmer's lung, Goodpasture, sarcoidosis) · [Renal Hub](../../../Renal/Renal%20Hub.markdown) (lupus nephritis, Goodpasture, transplant rejection & CNI nephrotoxicity) · [Endo Hub](../../../Endo/Endo%20Hub.markdown) (Graves disease, Hashimoto, T1D, APECED/IPEX) · [Neuro-Psych Hub](../../../Neuro-Psych/Neuro-Psych%20Hub.markdown) (myasthenia gravis, anti-NMDAR encephalitis, GBS, multiple sclerosis) · [Cardiovascular Hub](../../../Cardiovascular/Cardiovascular%20Hub.markdown) (acute rheumatic fever, fibrinous pericarditis, transplant vasculopathy) · [Repro Hub](../../../Repro/Repro%20Hub.markdown) (placental HLA-G/FcRn tolerance, Rh HDN/RhoGAM, pregnancy vaccine rules)
 - **Immunology Study Layers:** [Immunology Hub](../../Immunology%20Hub.markdown) · [Lecture Index](../../Lecture/Lecture%20Index.markdown) · [Emphasized Exam Content](Emphasized%20Exam%20Content.markdown) · [Lectures in One Minute](Lectures%20in%20One%20Minute.markdown) · [Condition Comparators](../Conditions/Comparator/Condition%20Comparators.markdown) · [Conditions Quick HY Review](../Conditions/Conditions%20Quick%20HY%20Review.markdown) · [Drug Comparator](../Drugs/Drug%20Comparator.markdown) · [Drug Index](../Drugs/Drug%20Index.markdown)
+
+## High-Yield Lecture Visual Atlas
+
+Representative lecture slide micrographs, imaging, clinical photos, and mechanism figures reused directly from `Immunology/Other/Media/`.
+
+| <img src="../../../../Immunology/Other/Media/IM1/ID%26HD%20Other%201%20All%20Relevant%20Factors%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD Other 1 All Relevant Factors - Diagram (p8)"> | <img src="../../../../Immunology/Other/Media/IM10/ID%26HD%206%20-%20Antigen%20Recognition%20%26%20B%20Cell%20Development%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p12)"> |
+|---|---|
+| *IM1 · ID&HD Other 1 All Relevant Factors, p. 8* | *IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 12* |
+
+| <img src="../../../../Immunology/Other/Media/IM11/Only%20cell%20in%20body%20that%20can%27t%20be%20affected%20by%20-%20Slide%20Figure%20%28p6%29.webp" width="340" alt="Only cell in body that can't be affected by - Slide Figure (p6)"> | <img src="../../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p8)"> |
+|---|---|
+| *IM11 · Only cell in body that can't be affected by, p. 6* | *IM12 · ID&HD 15 - T Cell Development, p. 8* |
+
+| <img src="../../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p10)"> | <img src="../../../../Immunology/Other/Media/IM14/ID%26HD%2018%20-%20B%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 18 - B Cell-Mediated Immunity - Diagram (p6)"> |
+|---|---|
+| *IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 10* | *IM14 · ID&HD 18 - B Cell-Mediated Immunity, p. 6* |
+
+| <img src="../../../../Immunology/Other/Media/IM15/Inhibitors%20prevent%20T%20cell%20activation%2C%20need%20to%20inhibit%20-%20Slide%20Figure%20%28p12%29.webp" width="340" alt="Inhibitors prevent T cell activation, need to inhibit - Slide Figure (p12)"> | <img src="../../../../Immunology/Other/Media/IM16/ID%26HD%2020%20-%20Mucosal%20Immunity%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 20 - Mucosal Immunity - Diagram (p8)"> |
+|---|---|
+| *IM15 · Inhibitors prevent T cell activation, need to inhibit, p. 12* | *IM16 · ID&HD 20 - Mucosal Immunity, p. 8* |
+
+| <img src="../../../../Immunology/Other/Media/IM17/ID%26HD%2036%20-%20Clinical%20Correlates%20in%20Cellular%20Immunology%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 36 - Clinical Correlates in Cellular Immunology - Diagram (p7)"> | <img src="../../../../Immunology/Other/Media/IM18/ID%26HD%2022%20-%20Hypersensitivity%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 22 - Hypersensitivity - Diagram (p7)"> |
+|---|---|
+| *IM17 · ID&HD 36 - Clinical Correlates in Cellular Immunology, p. 7* | *IM18 · ID&HD 22 - Hypersensitivity, p. 7* |
+
+| <img src="../../../../Immunology/Other/Media/IM19/SLE%20%28Systemic%20Lupus%20-%20Diagram%20%28p11%29%20%282%29.webp" width="340" alt="SLE (Systemic Lupus - Diagram (p11) (2)"> | <img src="../../../../Immunology/Other/Media/IM2/Don%E2%80%99t%20memorize%20chart%20-%20Slide%20Figure%20%28p22%29.webp" width="340" alt="Don’t memorize chart - Slide Figure (p22)"> |
+|---|---|
+| *IM19 · SLE (Systemic Lupus, p. 11* | *IM2 · Don’t memorize chart, p. 22* |
+
+| <img src="../../../../Immunology/Other/Media/IM20/Not%20actually%20a%20vaccine%20-%20Slide%20Figure%20%28p15%29.webp" width="340" alt="Not actually a vaccine - Slide Figure (p15)"> | <img src="../../../../Immunology/Other/Media/IM21/In%20the%20basement%20memrbane%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="In the basement memrbane - Slide Figure (p7)"> |
+|---|---|
+| *IM20 · Not actually a vaccine, p. 15* | *IM21 · In the basement memrbane, p. 7* |
+
+| <img src="../../../../Immunology/Other/Media/IM22/IL-8%20can%20attract%20neutrophils%20as%20well%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="IL-8 can attract neutrophils as well - Slide Figure (p8)"> | <img src="../../../../Immunology/Other/Media/IM23/ID%26HD%2035%20-%20Transplantation%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="ID&HD 35 - Transplantation - Slide Figure (p8)"> |
+|---|---|
+| *IM22 · IL-8 can attract neutrophils as well, p. 8* | *IM23 · ID&HD 35 - Transplantation, p. 8* |
+
+| <img src="../../../../Immunology/Other/Media/IM24/Exercise%204%20Serodiagnosis%20of%20Lyme%20disease%20-%20Histology%20%28p35%29.webp" width="340" alt="Exercise 4 Serodiagnosis of Lyme disease - Histology (p35)"> | <img src="../../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p13%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p13)"> |
+|---|---|
+| *IM24 · Exercise 4 Serodiagnosis of Lyme disease, p. 35* | *IM3 · ID&HD 4 - Complement, p. 13* |
+
+| <img src="../../../../Immunology/Other/Media/IM4/ID%26HD%205%20-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Lymph%20Node%20and%20Spleen%20-%20Slide%20Figure%20%28p16%29.webp" width="340" alt="ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p16)"> | <img src="../../../../Immunology/Other/Media/IM5/ID%26HD%2014-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Thymus%20%26%20Mucosal%20-%20Slide%20Figure%20%28p5%29.webp" width="340" alt="ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p5)"> |
+|---|---|
+| *IM4 · ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen, p. 16* | *IM5 · ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue, p. 5* |
+
+| <img src="../../../../Immunology/Other/Media/IM6/Retraction%20of%20endothelial%20cells%20-%20Slide%20Figure%20%28p5%29.webp" width="340" alt="Retraction of endothelial cells - Slide Figure (p5)"> | <img src="../../../../Immunology/Other/Media/IM7/ID%26HD%208%20-%20Inflammation%20%26%20Repair%202%20Chronic%20Doc%20-%20Histology%20%28p3%29%20%282%29.webp" width="340" alt="ID&HD 8 - Inflammation & Repair 2 Chronic Doc - Histology (p3) (2)"> |
+|---|---|
+| *IM6 · Retraction of endothelial cells, p. 5* | *IM7 · ID&HD 8 - Inflammation & Repair 2 Chronic Doc, p. 3* |
+
+| <img src="../../../../Immunology/Other/Media/IM8/ID%26HD%2030%20-%20Inflammation%20%26%20Repair%20CS2%20-%20Histology%20%28p15%29.webp" width="340" alt="ID&HD 30 - Inflammation & Repair CS2 - Histology (p15)"> | <img src="../../../../Immunology/Other/Media/IM9/E%20FFECTS%20OF%20N%20ON%20-I%20ONIZING%20R%20ADIATION%20-%20Diagram%20%28p4%29.webp" width="340" alt="E FFECTS OF N ON -I ONIZING R ADIATION - Diagram (p4)"> |
+|---|---|
+| *IM8 · ID&HD 30 - Inflammation & Repair CS2, p. 15* | *IM9 · E FFECTS OF N ON -I ONIZING R ADIATION, p. 4* |

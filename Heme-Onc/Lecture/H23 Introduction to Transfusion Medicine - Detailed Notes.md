@@ -89,6 +89,28 @@ cssclasses:
 | ABO HTR (AHTR) | 1 in 70,000 | 7% (#6) | **Preventable mistransfusion**; massive acute hemolysis & renal shutdown |
 | FNHTR / PTP | 1% FNHTR; 1:50k–100k PTP | Rare (*1% other*) | Fever/chills (FNHTR reduced by leukoreduction); post-transfusion purpura (PTP) |
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H23/Blood Transfusion Chain - Diagram (p7).webp\|340]] | ![[Heme-Onc/Other/Media/H23/Preparation of Blood Components from Donated Whole Blood - Diagram (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, H23 · Blood Transfusion Chain, p. 7* | *Lecture Slides, H23 · Preparation of Blood Components from Donated Whole Blood, p. 11* |
+
+| ![[Heme-Onc/Other/Media/H23/Preparation of Blood Components from Apheresis Donation - Diagram (p12).webp\|340]] | ![[Heme-Onc/Other/Media/H23/Availability of RBC Units for Transfusion - Diagram (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, H23 · Preparation of Blood Components from Apheresis Donation, p. 12* | *Lecture Slides, H23 · Availability of RBC Units for Transfusion, p. 18* |
+
+| ![[Heme-Onc/Other/Media/H23/Availability of RBC Units for Transfusion - Diagram (p18) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H23/Red Blood Cells - Diagram (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, H23 · Availability of RBC Units for Transfusion, p. 18* | *Lecture Slides, H23 · Red Blood Cells, p. 22* |
+
+| ![[Heme-Onc/Other/Media/H23/Plasma - Diagram (p24).webp\|340]] | ![[Heme-Onc/Other/Media/H23/Cryoprecipitate - Diagram (p25).webp\|340]] |
+|---|---|
+| *Lecture Slides, H23 · Plasma, p. 24* | *Lecture Slides, H23 · Cryoprecipitate, p. 25* |
+
+| ![[Heme-Onc/Other/Media/H23/Approximate Risks of Transfusion Transmitted Infections (per unit) - Diagram (p28).webp\|340]] | ![[Heme-Onc/Other/Media/H23/23 Introduction_to_Transfusion_Medicine_3-12-2026 - Diagram (p31).webp\|340]] |
+|---|---|
+| *Lecture Slides, H23 · Approximate Risks of Transfusion Transmitted Infections (per unit), p. 28* | *Lecture Slides, H23 · 23 Introduction_to_Transfusion_Medicine_3-12-2026, p. 31* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]

@@ -100,6 +100,15 @@ cssclasses:
    - Obtain **EGD and colonoscopy** given ASA + celecoxib exposure (occult GI bleed / mixed iron + B12 deficiency) and elevated **gastric cancer risk** with autoimmune atrophic gastritis.
    - Reserve bone marrow biopsy if reticulocytes fail to rebound after 8–10 days (to rule out myelodysplasia).
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H11/Type of anemia (cont.) Look at the peripheral smear - Diagram (p9).webp\|340]] | ![[Heme-Onc/Other/Media/H11/Accounting for her Lab. Abnormalities - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, H11 · Type of anemia (cont.) Look at the peripheral smear, p. 9* | *Lecture Slides, H11 · Accounting for her Lab. Abnormalities, p. 16* |
+
+![[Heme-Onc/Other/Media/H11/11 Hematology_Review_-_updated_3-2-2026 - EM (p22).webp|480]]
+*Lecture Slides, H11 · 11 Hematology_Review_-_updated_3-2-2026, p. 22*
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]

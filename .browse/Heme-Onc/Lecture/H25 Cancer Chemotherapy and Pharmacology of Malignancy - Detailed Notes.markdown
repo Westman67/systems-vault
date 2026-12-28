@@ -120,6 +120,40 @@ Actively transported into hypermetabolic tumor cells; **all are prodrugs EXCEPT 
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H25/Copyright%20%C2%A9%202015%20Wolters%20Kluwer%20%E2%80%A2%20All%20Rights%20Reserved%20-%20Diagram%20%28p4%29.webp" width="340" alt="Copyright © 2015 Wolters Kluwer • All Rights Reserved - Diagram (p4)"> | <img src="../../../Heme-Onc/Other/Media/H25/Life%20of%20Normal%20Cells%20-%20Diagram%20%28p5%29.webp" width="340" alt="Life of Normal Cells - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, H25 · Copyright © 2015 Wolters Kluwer • All Rights Reserved, p. 4* | *Lecture Slides, H25 · Life of Normal Cells, p. 5* |
+
+| <img src="../../../Heme-Onc/Other/Media/H25/The%20Cell%20Cycle%20%28Information%20relevant%20to%20mode%20of%20action%20and%20-%20Diagram%20%28p9%29.webp" width="340" alt="The Cell Cycle (Information relevant to mode of action and - Diagram (p9)"> | <img src="../../../Heme-Onc/Other/Media/H25/Katzung%202004%20-%20EM%20%28p13%29.webp" width="340" alt="Katzung 2004 - EM (p13)"> |
+|---|---|
+| *Lecture Slides, H25 · The Cell Cycle (Information relevant to mode of action and scheduling of combinational, p. 9* | *Lecture Slides, H25 · Katzung 2004, p. 13* |
+
+| <img src="../../../Heme-Onc/Other/Media/H25/Multi-Drug%20Resistance%20%28MDR%29%20in%20Tumor%20Cells%20-%20EM%20%28p17%29.webp" width="340" alt="Multi-Drug Resistance (MDR) in Tumor Cells - EM (p17)"> | <img src="../../../Heme-Onc/Other/Media/H25/1.%20Bone%20Marrow%20Toxicity%20-%20Diagram%20%28p19%29.webp" width="340" alt="1. Bone Marrow Toxicity - Diagram (p19)"> |
+|---|---|
+| *Lecture Slides, H25 · Multi-Drug Resistance (MDR) in Tumor Cells, p. 17* | *Lecture Slides, H25 · 1. Bone Marrow Toxicity, p. 19* |
+
+| <img src="../../../Heme-Onc/Other/Media/H25/ANTIMETABOLITES%20anti-folate%20-%20EM%20%28p37%29.webp" width="340" alt="ANTIMETABOLITES anti-folate - EM (p37)"> | <img src="../../../Heme-Onc/Other/Media/H25/Methotrexate%20-%20EM%20%28p38%29.webp" width="340" alt="Methotrexate - EM (p38)"> |
+|---|---|
+| *Lecture Slides, H25 · ANTIMETABOLITES anti-folate, p. 37* | *Lecture Slides, H25 · Methotrexate, p. 38* |
+
+| <img src="../../../Heme-Onc/Other/Media/H25/ANTIMETABOLITES%20Pyrimidine%20Analogs%205-FLUOROURACIL%20%285-FU%20%29%20-%20EM%20%28p41%29.webp" width="340" alt="ANTIMETABOLITES Pyrimidine Analogs 5-FLUOROURACIL (5-FU ) - EM (p41)"> | <img src="../../../Heme-Onc/Other/Media/H25/Paclitaxel%20%28Taxol%29%20Isolated%20from%20yew%20tree%20-%20Diagram%20%28p49%29.webp" width="340" alt="Paclitaxel (Taxol) Isolated from yew tree - Diagram (p49)"> |
+|---|---|
+| *Lecture Slides, H25 · ANTIMETABOLITES Pyrimidine Analogs 5-FLUOROURACIL (5-FU ) , Floxuridine, Ftorafur, p. 41* | *Lecture Slides, H25 · Paclitaxel (Taxol) Isolated from yew tree, p. 49* |
+
+| <img src="../../../Heme-Onc/Other/Media/H25/Types%20of%20Therapeutic%20Monoclonal%20Antibodies%20-%20Diagram%20%28p54%29.webp" width="340" alt="Types of Therapeutic Monoclonal Antibodies - Diagram (p54)"> | <img src="../../../Heme-Onc/Other/Media/H25/Inhibitors%20of%20Vascular%20Endothelial%20Growth%20Factor%20%28VEGF%29%20-%20EM%20%28p56%29.webp" width="340" alt="Inhibitors of Vascular Endothelial Growth Factor (VEGF) - EM (p56)"> |
+|---|---|
+| *Lecture Slides, H25 · Types of Therapeutic Monoclonal Antibodies, p. 54* | *Lecture Slides, H25 · Inhibitors of Vascular Endothelial Growth Factor (VEGF), p. 56* |
+
+| <img src="../../../Heme-Onc/Other/Media/H25/Inhibitors%20of%20Vascular%20Endothelial%20Growth%20Factor%20%28VEGF%29%20-%20Diagram%20%28p56%29.webp" width="340" alt="Inhibitors of Vascular Endothelial Growth Factor (VEGF) - Diagram (p56)"> | <img src="../../../Heme-Onc/Other/Media/H25/A%20specific%20chromosomal%20abnormality%20-%20Diagram%20%28p58%29.webp" width="340" alt="A specific chromosomal abnormality - Diagram (p58)"> |
+|---|---|
+| *Lecture Slides, H25 · Inhibitors of Vascular Endothelial Growth Factor (VEGF), p. 56* | *Lecture Slides, H25 · A specific chromosomal abnormality, p. 58* |
+
+| <img src="../../../Heme-Onc/Other/Media/H25/Gonadotropin-%20releasing%20hormone%20agonists%20leuprolide%20-%20Diagram%20%28p67%29.webp" width="340" alt="Gonadotropin- releasing hormone agonists leuprolide - Diagram (p67)"> | <img src="../../../Heme-Onc/Other/Media/H25/Gonadotropin-%20releasing%20hormone%20agonists%20leuprolide%20-%20Diagram%20%28p67%29%20%282%29.webp" width="340" alt="Gonadotropin- releasing hormone agonists leuprolide - Diagram (p67) (2)"> |
+|---|---|
+| *Lecture Slides, H25 · Gonadotropin- releasing hormone agonists leuprolide, p. 67* | *Lecture Slides, H25 · Gonadotropin- releasing hormone agonists leuprolide, p. 67* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

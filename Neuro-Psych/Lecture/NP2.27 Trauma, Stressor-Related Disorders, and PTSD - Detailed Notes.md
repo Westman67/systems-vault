@@ -77,6 +77,28 @@ Chronic severe trauma reshapes the trauma brain triad: the **amygdala** becomes 
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p7).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 7* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 8* |
+
+| ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p11).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - EM (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 11* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p12).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 12* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 17* |
+
+| ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p18).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 18* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 20* |
+
+| ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p20) (2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.27/LBB27 Trauma - Diagram (p25).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 20* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 25* |
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

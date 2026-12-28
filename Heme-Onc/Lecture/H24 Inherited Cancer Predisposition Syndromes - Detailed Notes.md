@@ -96,6 +96,28 @@ Accounts for 10–15% of breast/ovarian cancers (85–90% are sporadic). Both **
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H24/Hereditary Breast and Ovarian Cancer Syndrome - Diagram (p12).webp\|340]] | ![[Heme-Onc/Other/Media/H24/BRCA1 2 Tumor Suppressor - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, H24 · Hereditary Breast and Ovarian Cancer Syndrome, p. 12* | *Lecture Slides, H24 · BRCA1 2 Tumor Suppressor, p. 13* |
+
+| ![[Heme-Onc/Other/Media/H24/Hereditary Colorectal Cancer Syndromes - Diagram (p17).webp\|340]] | ![[Heme-Onc/Other/Media/H24/Lynch Syndrome (Hereditary Non-Polyposis Colorectal Cancer) - EM (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, H24 · Hereditary Colorectal Cancer Syndromes, p. 17* | *Lecture Slides, H24 · Lynch Syndrome (Hereditary Non-Polyposis Colorectal Cancer), p. 18* |
+
+| ![[Heme-Onc/Other/Media/H24/Peutz-Jeghers Syndrome - Gross (p23).webp\|340]] | ![[Heme-Onc/Other/Media/H24/Cowden Syndrome (multiple hamartoma syndrome) - Gross (p25).webp\|340]] |
+|---|---|
+| *Lecture Slides, H24 · Peutz-Jeghers Syndrome, p. 23* | *Lecture Slides, H24 · Cowden Syndrome (multiple hamartoma syndrome), p. 25* |
+
+| ![[Heme-Onc/Other/Media/H24/MEN1 - Diagram (p31).webp\|340]] | ![[Heme-Onc/Other/Media/H24/MEN2B (5% MEN2) - Histology (p35).webp\|340]] |
+|---|---|
+| *Lecture Slides, H24 · MEN1, p. 31* | *Lecture Slides, H24 · MEN2B (5% MEN2), p. 35* |
+
+| ![[Heme-Onc/Other/Media/H24/Neurofibromatosis Type I - Diagram (p36).webp\|340]] | ![[Heme-Onc/Other/Media/H24/Neurofibromatosis Type I - Diagram (p36) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H24 · Neurofibromatosis Type I, p. 36* | *Lecture Slides, H24 · Neurofibromatosis Type I, p. 36* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]

@@ -892,3 +892,55 @@ flowchart LR
 - [Drug Index](../Drugs/Drug%20Index.markdown)
 - [Emphasized Exam Content](Emphasized%20Exam%20Content.markdown)
 - [Lectures in One Minute](Lectures%20in%20One%20Minute.markdown)
+
+## High-Yield Lecture Visual Atlas
+
+Representative lecture slide micrographs, imaging, clinical photos, and mechanism figures reused directly from `Microbiology/Other/Media/`.
+
+| <img src="../../../../Microbiology/Other/Media/MB1/Biofilms%20a%20hazard%20of%20indwelling%20catheters%20and%20artificial%20valves%20-%20Histology%20%28p19%29.webp" width="340" alt="Biofilms a hazard of indwelling catheters and artificial valves - Histology (p19)"> | <img src="../../../../Microbiology/Other/Media/MB10/ID%26HD%2056%20-%20Tuberculosis%20Clinical%20Discussion%20-%20Gross%20%28p10%29.webp" width="340" alt="ID&HD 56 - Tuberculosis Clinical Discussion - Gross (p10)"> |
+|---|---|
+| *MB1 · Biofilms a hazard of indwelling catheters and artificial valves, p. 19* | *MB10 · ID&HD 56 - Tuberculosis Clinical Discussion, p. 10* |
+
+| <img src="../../../../Microbiology/Other/Media/MB11/ID%26HD%2057%20-%20Chemotherapy%20of%20Mycobacterial%20Diseases%20Discussion%20-%20Diagram%20%28p4%29.webp" width="340" alt="ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion - Diagram (p4)"> | <img src="../../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20EM%20%28p16%29.webp" width="340" alt="ID&HD 58 - Neisseria - EM (p16)"> |
+|---|---|
+| *MB11 · ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion, p. 4* | *MB12 · ID&HD 58 - Neisseria, p. 16* |
+
+| <img src="../../../../Microbiology/Other/Media/MB13/ID%26HD%2060%20-%20Gram%20Negative%20Rods%20II%20Case%20Based%20CB%20-%20Histology%20%28p31%29.webp" width="340" alt="ID&HD 60 - Gram Negative Rods II Case Based CB - Histology (p31)"> | <img src="../../../../Microbiology/Other/Media/MB14/ID%26HD%2063%20-%20Gram%20Negative%20Rods%20IV%20-%20EM%20%28p9%29.webp" width="340" alt="ID&HD 63 - Gram Negative Rods IV - EM (p9)"> |
+|---|---|
+| *MB13 · ID&HD 60 - Gram Negative Rods II Case Based CB, p. 31* | *MB14 · ID&HD 63 - Gram Negative Rods IV, p. 9* |
+
+| <img src="../../../../Microbiology/Other/Media/MB15/ID%26HD%2064%20-%20Spirochetes%20-%20Histology%20%28p15%29.webp" width="340" alt="ID&HD 64 - Spirochetes - Histology (p15)"> | <img src="../../../../Microbiology/Other/Media/MB16/ID%26HD%2065%20-%20Vector%20Borne%20Bacterial%20Infections%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 65 - Vector Borne Bacterial Infections - Diagram (p9)"> |
+|---|---|
+| *MB15 · ID&HD 64 - Spirochetes, p. 15* | *MB16 · ID&HD 65 - Vector Borne Bacterial Infections, p. 9* |
+
+| <img src="../../../../Microbiology/Other/Media/MB17/ID%26HD%2068%20-%20Mycoplasma%20%26%20Chlamydia%20-%20EM%20%28p9%29.webp" width="340" alt="ID&HD 68 - Mycoplasma & Chlamydia - EM (p9)"> | <img src="../../../../Microbiology/Other/Media/MB19/Echinococcus%20hydatic%20cyst%20-%20histopathology%2010-20X%20%28NO%20oil%29%20-%20Histology%20%28p17%29%20%282%29.webp" width="340" alt="Echinococcus hydatic cyst - histopathology 10-20X (NO oil) - Histology (p17) (2)"> |
+|---|---|
+| *MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 9* | *MB19 · Echinococcus hydatic cyst - histopathology 10-20X (NO oil), p. 17* |
+
+| <img src="../../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20Diagram%20%28p2%29.webp" width="340" alt="ID&HD 42 - Bacterial Gene Exchange - Diagram (p2)"> | <img src="../../../../Microbiology/Other/Media/MB22/Structures%20by%20which%20specific%20dermatophytes%20can%20be%20detected%20-%20Slide%20Figure%20%28p5%29.webp" width="340" alt="Structures by which specific dermatophytes can be detected - Slide Figure (p5)"> |
+|---|---|
+| *MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 2* | *MB22 · Structures by which specific dermatophytes can be detected, p. 5* |
+
+| <img src="../../../../Microbiology/Other/Media/MB23/ID%26HD%2070%20-%20Introduction%20to%20Protozoan%20Parasitology%20-%20Histology%20%28p14%29.webp" width="340" alt="ID&HD 70 - Introduction to Protozoan Parasitology - Histology (p14)"> | <img src="../../../../Microbiology/Other/Media/MB24/ID%26HD%2071%20-%20Introduction%20to%20Helminths%20-%20Diagram%20%28p13%29.webp" width="340" alt="ID&HD 71 - Introduction to Helminths - Diagram (p13)"> |
+|---|---|
+| *MB23 · ID&HD 70 - Introduction to Protozoan Parasitology, p. 14* | *MB24 · ID&HD 71 - Introduction to Helminths, p. 13* |
+
+| <img src="../../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p17%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p17)"> | <img src="../../../../Microbiology/Other/Media/MB26/ID%26HD%2077%20-%20Introduction%20to%20Virology%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 77 - Introduction to Virology - Diagram (p10)"> |
+|---|---|
+| *MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 17* | *MB26 · ID&HD 77 - Introduction to Virology, p. 10* |
+
+| <img src="../../../../Microbiology/Other/Media/MB27/ID%26HD%2081%20-%20Papovavirus%20%26%20Adenovirus%20-%20Diagram%20%28p18%29.webp" width="340" alt="ID&HD 81 - Papovavirus & Adenovirus - Diagram (p18)"> | <img src="../../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20EM%20%28p5%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - EM (p5)"> |
+|---|---|
+| *MB27 · ID&HD 81 - Papovavirus & Adenovirus, p. 18* | *MB28 · ID&HD 82 - Herpesviruses, p. 5* |
+
+| <img src="../../../../Microbiology/Other/Media/MB29/ID%26HD%2083%20-%20Pox%2C%20Parvo%20%26%20Slow%20Viruses%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 83 - Pox, Parvo & Slow Viruses - Diagram (p9)"> | <img src="../../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p28%29%20%282%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p28) (2)"> |
+|---|---|
+| *MB29 · ID&HD 83 - Pox, Parvo & Slow Viruses, p. 9* | *MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 28* |
+
+| <img src="../../../../Microbiology/Other/Media/MB31/ID%26HD%2086%20-%20Influenza%20Viruses%20-%20EM%20%28p29%29.webp" width="340" alt="ID&HD 86 - Influenza Viruses - EM (p29)"> | <img src="../../../../Microbiology/Other/Media/MB32/ID%26HD%2087%20-%20Pediatric%20Viral%20Infections%20-%20Diagram%20%28p57%29.webp" width="340" alt="ID&HD 87 - Pediatric Viral Infections - Diagram (p57)"> |
+|---|---|
+| *MB31 · ID&HD 86 - Influenza Viruses, p. 29* | *MB32 · ID&HD 87 - Pediatric Viral Infections, p. 57* |
+
+| <img src="../../../../Microbiology/Other/Media/MB33/ID%26HD%2088%20-%20Viral%20Congenital%20Infections%20-%20Diagram%20%28p34%29.webp" width="340" alt="ID&HD 88 - Viral Congenital Infections - Diagram (p34)"> | <img src="../../../../Microbiology/Other/Media/MB34/ID%26HD%2090%20-%20Rabies%20and%20Viral%20Zoonotic%20Infections%20II%20-%20Diagram%20%28p21%29.webp" width="340" alt="ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p21)"> |
+|---|---|
+| *MB33 · ID&HD 88 - Viral Congenital Infections, p. 34* | *MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 21* |

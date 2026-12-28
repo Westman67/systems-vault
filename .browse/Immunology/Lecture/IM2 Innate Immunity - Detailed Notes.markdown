@@ -114,6 +114,39 @@ The innate immune system pre-exists at entry portals to eradicate or contain ~90
 - NK cell activation balance: NK cells integrate **activating stress receptors** against inhibitory receptors recognizing self MHC class I (downregulated on virus-infected or stressed cells).
 - **DC–NK gating checkpoint:** Why do tissue DCs not needlessly trigger adaptive immunity during trivial infections? Strongly activated NK cells kill virus-infected DCs locally to keep responses contained; only when antigen-loaded DCs outnumber local NK killing capacity do they migrate via lymphatics to lymph nodes to prime T cells.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM2/DC%20%3D%20dendritic%20cells%20-%20Slide%20Figure%20%28p2%29.webp" width="340" alt="DC = dendritic cells - Slide Figure (p2)"> | <img src="../../../Immunology/Other/Media/IM2/downregulate%20-%20Slide%20Figure%20%28p3%29.webp" width="340" alt="downregulate - Slide Figure (p3)"> |
+|---|---|
+| *Lecture Slides, IM2 · DC = dendritic cells, p. 2* | *Lecture Slides, IM2 · downregulate, p. 3* |
+
+| <img src="../../../Immunology/Other/Media/IM2/responses%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="responses - Slide Figure (p7)"> | <img src="../../../Immunology/Other/Media/IM2/Will%20kill%20bacteria%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="Will kill bacteria - Slide Figure (p8)"> |
+|---|---|
+| *Lecture Slides, IM2 · responses, p. 7* | *Lecture Slides, IM2 · Will kill bacteria, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM2/Cell%20walls%20is%20a%20big%20one%20-%20Slide%20Figure%20%28p10%29.webp" width="340" alt="Cell walls is a big one - Slide Figure (p10)"> | <img src="../../../Immunology/Other/Media/IM2/Here%20TLR4%20is%20causing%20a%20-%20Slide%20Figure%20%28p12%29.webp" width="340" alt="Here TLR4 is causing a - Slide Figure (p12)"> |
+|---|---|
+| *Lecture Slides, IM2 · Cell walls is a big one, p. 10* | *Lecture Slides, IM2 · Here TLR4 is causing a, p. 12* |
+
+| <img src="../../../Immunology/Other/Media/IM2/IL-1B%20induces%20-%20Slide%20Figure%20%28p14%29.webp" width="340" alt="IL-1B induces - Slide Figure (p14)"> | <img src="../../../Immunology/Other/Media/IM2/ATP%20should%20never%20be%20outside%20cell%20so%20it%E2%80%99s%20a%20DAMP%20which%20-%20Slide%20Figure%20%28p15%29.webp" width="340" alt="ATP should never be outside cell so it’s a DAMP which - Slide Figure (p15)"> |
+|---|---|
+| *Lecture Slides, IM2 · IL-1B induces, p. 14* | *Lecture Slides, IM2 · ATP should never be outside cell so it’s a DAMP which, p. 15* |
+
+| <img src="../../../Immunology/Other/Media/IM2/Can%20short%20circuit%20certain%20-%20Slide%20Figure%20%28p16%29.webp" width="340" alt="Can short circuit certain - Slide Figure (p16)"> | <img src="../../../Immunology/Other/Media/IM2/Leukocytes%20only%20adhere%20to%20surface%20of%20veins%2C%20they%20do%20not%20crawl%20out%20-%20Slide%20Figure%20%28p17%29.webp" width="340" alt="Leukocytes only adhere to surface of veins, they do not crawl out - Slide Figure (p17)"> |
+|---|---|
+| *Lecture Slides, IM2 · Can short circuit certain, p. 16* | *Lecture Slides, IM2 · Leukocytes only adhere to surface of veins, they do not crawl out of a, p. 17* |
+
+| <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20Slide%20Figure%20%28p19%29.webp" width="340" alt="ID&HD 3 - Innate Immunity - Slide Figure (p19)"> | <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20Slide%20Figure%20%28p21%29.webp" width="340" alt="ID&HD 3 - Innate Immunity - Slide Figure (p21)"> |
+|---|---|
+| *Lecture Slides, IM2 · ID&HD 3 - Innate Immunity, p. 19* | *Lecture Slides, IM2 · ID&HD 3 - Innate Immunity, p. 21* |
+
+| <img src="../../../Immunology/Other/Media/IM2/Don%E2%80%99t%20memorize%20chart%20-%20Slide%20Figure%20%28p22%29.webp" width="340" alt="Don’t memorize chart - Slide Figure (p22)"> | <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20Slide%20Figure%20%28p23%29.webp" width="340" alt="ID&HD 3 - Innate Immunity - Slide Figure (p23)"> |
+|---|---|
+| *Lecture Slides, IM2 · Don’t memorize chart, p. 22* | *Lecture Slides, IM2 · ID&HD 3 - Innate Immunity, p. 23* |
+
+| <img src="../../../Immunology/Other/Media/IM2/MHC%20complexes%20are%20inhibitory%20-%20Slide%20Figure%20%28p24%29.webp" width="340" alt="MHC complexes are inhibitory - Slide Figure (p24)"> | <img src="../../../Immunology/Other/Media/IM2/ID%26HD%203%20-%20Innate%20Immunity%20-%20Slide%20Figure%20%28p25%29.webp" width="340" alt="ID&HD 3 - Innate Immunity - Slide Figure (p25)"> |
+|---|---|
+| *Lecture Slides, IM2 · MHC complexes are inhibitory, p. 24* | *Lecture Slides, IM2 · ID&HD 3 - Innate Immunity, p. 25* |
 
 ## Mnemonics
 

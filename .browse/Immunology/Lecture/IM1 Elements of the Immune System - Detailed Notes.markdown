@@ -155,6 +155,27 @@
 - **COVID-19 sex disparity:** Meta-analysis (>3.1M patients, 46 countries) showed higher male ICU admission (**OR 2.84**) and death (**OR 1.39**). While **ACE2** is X-linked (estradiol downregulates airway ACE2, IFN-α upregulates it) and androgens induce **TMPRSS2**, healthy lungs show equal protein levels. Outcome divergence reflects stronger female **TLR7/pDC IFN-α2**, activated CD38+HLA-DR+ T cells, **Tfh/BCL6+ germinal centers**, and UTX-supported antibody affinity maturation, whereas severe COVID-19 men had 5.22× higher odds of neutralizing anti–type I IFN autoantibodies (analogous to **APS-1/AIRE** patients) and higher **LPS-driven TNF-α** from neutrophils/monocytes.
 - Immune checkpoint inhibitors & IrAEs: After accounting for chemotherapy combinations, tumor mutational burden (predictive in males for melanoma/bladder/RCC/lung) vs. T-cell infiltration/GEP (predictive in females with NSCLC), and confounding smoking vs. female *EGFR/ALK* mutations, ICIs benefit both sexes similarly (Conforti HR 0.72 M vs 0.86 F; Wallis/Ye showed no significant overall sex difference). **Immune-related adverse events (IrAEs)** (~30% monotherapy, ~60% dual anti-CTLA-4 + anti-PD-1) show largely **equal sex incidence** (skin, GI, rheumatologic) driven by T cells and **TNF-α** without autoantibodies — except **thyroiditis** (female-predominant) and **ICI hypophysitis** (**1:4 F:M male-predominant**, opposite spontaneous 2:1 F:M lymphocytic hypophysitis).
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM1/ID%26HD%202%20-%20Elements%20of%20the%20Immune%20System%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 2 - Elements of the Immune System - Diagram (p6)"> | <img src="../../../Immunology/Other/Media/IM1/ID%26HD%202%20-%20Elements%20of%20the%20Immune%20System%20-%20Diagram%20%28p6%29%20%282%29.webp" width="340" alt="ID&HD 2 - Elements of the Immune System - Diagram (p6) (2)"> |
+|---|---|
+| *Lecture Slides, IM1 · ID&HD 2 - Elements of the Immune System, p. 6* | *Lecture Slides, IM1 · ID&HD 2 - Elements of the Immune System, p. 6* |
+
+| <img src="../../../Immunology/Other/Media/IM1/ID%26HD%202%20-%20Elements%20of%20the%20Immune%20System%20-%20Diagram%20%28p11%29.webp" width="340" alt="ID&HD 2 - Elements of the Immune System - Diagram (p11)"> | <img src="../../../Immunology/Other/Media/IM1/ID%26HD%202%20-%20Elements%20of%20the%20Immune%20System%20-%20Diagram%20%28p15%29.webp" width="340" alt="ID&HD 2 - Elements of the Immune System - Diagram (p15)"> |
+|---|---|
+| *Lecture Slides, IM1 · ID&HD 2 - Elements of the Immune System, p. 11* | *Lecture Slides, IM1 · ID&HD 2 - Elements of the Immune System, p. 15* |
+
+| <img src="../../../Immunology/Other/Media/IM1/ID%26HD%20Other%201%20All%20Relevant%20Factors%20-%20Diagram%20%28p4%29.webp" width="340" alt="ID&HD Other 1 All Relevant Factors - Diagram (p4)"> | <img src="../../../Immunology/Other/Media/IM1/ID%26HD%20Other%201%20All%20Relevant%20Factors%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD Other 1 All Relevant Factors - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, IM1 · ID&HD Other 1 All Relevant Factors, p. 4* | *Lecture Slides, IM1 · ID&HD Other 1 All Relevant Factors, p. 6* |
+
+| <img src="../../../Immunology/Other/Media/IM1/ID%26HD%20Other%201%20All%20Relevant%20Factors%20-%20Diagram%20%28p6%29%20%282%29.webp" width="340" alt="ID&HD Other 1 All Relevant Factors - Diagram (p6) (2)"> | <img src="../../../Immunology/Other/Media/IM1/ID%26HD%20Other%201%20All%20Relevant%20Factors%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD Other 1 All Relevant Factors - Diagram (p7)"> |
+|---|---|
+| *Lecture Slides, IM1 · ID&HD Other 1 All Relevant Factors, p. 6* | *Lecture Slides, IM1 · ID&HD Other 1 All Relevant Factors, p. 7* |
+
+| <img src="../../../Immunology/Other/Media/IM1/ID%26HD%20Other%201%20All%20Relevant%20Factors%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD Other 1 All Relevant Factors - Diagram (p8)"> | <img src="../../../Immunology/Other/Media/IM1/ID%26HD%20Other%201%20All%20Relevant%20Factors%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD Other 1 All Relevant Factors - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, IM1 · ID&HD Other 1 All Relevant Factors, p. 8* | *Lecture Slides, IM1 · ID&HD Other 1 All Relevant Factors, p. 9* |
 
 ## Mnemonics
 

@@ -880,3 +880,50 @@ Read the lead-in question first, stay strictly on the page, check *"prevented"* 
 - Drugs: [[Heme-Onc/Study Material/Drugs/Antimetabolites and Cell-Cycle S-Phase Chemotherapy|Antimetabolites]] · [[Heme-Onc/Study Material/Drugs/Alkylating Agents and Platinum Compounds|Alkylators & Platinums]] · [[Heme-Onc/Study Material/Drugs/Microtubule, Topoisomerase, and Antitumor Antibiotic Agents|Microtubules/Topo/Abx]] · [[Heme-Onc/Study Material/Drugs/Targeted Small-Molecule and Monoclonal Antibody Therapies|Targeted -ibs/-mabs]] · [[Heme-Onc/Study Material/Drugs/Hematopoietic Growth Factors and Transfusion Adjuncts|Growth Factors & Adjuncts]] · [[Heme-Onc/Study Material/Drugs/Drug Index|Drug Index]]
 - Integration: [[Heme-Onc/Study Material/Integration/From MCV and Reticulocytes to Anemia Mechanism and Therapy|Anemia Workup]] · [[Heme-Onc/Study Material/Integration/From Mixing Study and Platelets to Hemostasis Localization|Hemostasis Localization]] · [[Heme-Onc/Study Material/Integration/From Thrombosis Mechanism to Antithrombotic and Reversal Selection|Thrombosis & Antithrombotics]] · [[Heme-Onc/Study Material/Integration/From Transfusion Reaction Timing to Mechanism and Immediate Action|Transfusion Triage]] · [[Heme-Onc/Study Material/Integration/From Cytogenetics and Morphology to Hematologic Malignancy Therapy|Malignant Heme Cytogenetics]] · [[Heme-Onc/Study Material/Integration/From Hallmarks of Cancer and Oncogenes to Targeted and Cytotoxic Regimens|Cancer Hallmarks & Regimens]]
 - Lectures (`H1`–`H26`): [[Heme-Onc/Lecture/H1 Introduction to Hematology and Neoplasia - Detailed Notes|H1]] · [[Heme-Onc/Lecture/H2 Approach to the Hematology Patient and Labs - Detailed Notes|H2]] · [[Heme-Onc/Lecture/H3 Anemia I - Microcytic Anemias and Iron Metabolism - Detailed Notes|H3]] · [[Heme-Onc/Lecture/H4 Anemia II - Normocytic and Hemolytic Anemias - Detailed Notes|H4]] · [[Heme-Onc/Lecture/H5 Anemia III - Macrocytic and Megaloblastic Anemias - Detailed Notes|H5]] · [[Heme-Onc/Lecture/H6 Bone Marrow Failure Syndromes - Detailed Notes|H6]] · [[Heme-Onc/Lecture/H7 Coagulation Cascades - Detailed Notes|H7]] · [[Heme-Onc/Lecture/H8 Primary Hemostasis Disorders - Detailed Notes|H8]] · [[Heme-Onc/Lecture/H9 Secondary Hemostasis Disorders - Detailed Notes|H9]] · [[Heme-Onc/Lecture/H10 Thrombosis and Thrombophilia - Detailed Notes|H10]] · [[Heme-Onc/Lecture/H11 Hematology Review and Anemia Case Study - Detailed Notes|H11]] · [[Heme-Onc/Lecture/H12 Anticoagulants, Thrombolytics and Antiplatelet Drugs - Detailed Notes|H12]] · [[Heme-Onc/Lecture/H13 Principles of Neoplasia I - Detailed Notes|H13]] · [[Heme-Onc/Lecture/H14 Pathology of Malignant Hematology - Detailed Notes|H14]] · [[Heme-Onc/Lecture/H15 Benign Hematology TBL and Hematopathology Lab - Detailed Notes|H15]] · [[Heme-Onc/Lecture/H16 Introduction to Clinical Oncology (Grasso Module) - Detailed Notes|H16]] · [[Heme-Onc/Lecture/H17 Principles of Neoplasia II - Detailed Notes|H17]] · [[Heme-Onc/Lecture/H18 Clinical Oncology Cases and Q&A - Detailed Notes|H18]] · [[Heme-Onc/Lecture/H19 Introduction to Radiation Oncology - Detailed Notes|H19]] · [[Heme-Onc/Lecture/H20 Leukemias and Lymphomas - Detailed Notes|H20]] · [[Heme-Onc/Lecture/H21 Plasma Cell Dyscrasias - Detailed Notes|H21]] · [[Heme-Onc/Lecture/H22 Myeloproliferative Neoplasms - Detailed Notes|H22]] · [[Heme-Onc/Lecture/H23 Introduction to Transfusion Medicine - Detailed Notes|H23]] · [[Heme-Onc/Lecture/H24 Inherited Cancer Predisposition Syndromes - Detailed Notes|H24]] · [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes|H25]] · [[Heme-Onc/Lecture/H26 Hematology and Oncology NBME Review and Neoplasia TBL - Detailed Notes|H26]]
+
+## High-Yield Lecture Visual Atlas
+
+Representative lecture slide micrographs, imaging, clinical photos, and mechanism figures reused directly from `Heme-Onc/Other/Media/`.
+
+| ![[Heme-Onc/Other/Media/H10/PATHOPHYSIOLOGY OF A BLOOD CLOT - EM (p4).webp\|340]] | ![[Heme-Onc/Other/Media/H11/11 Hematology_Review_-_updated_3-2-2026 - EM (p22).webp\|340]] |
+|---|---|
+| *H10 · PATHOPHYSIOLOGY OF A BLOOD CLOT, p. 4* | *H11 · 11 Hematology_Review_-_updated_3-2-2026, p. 22* |
+
+| ![[Heme-Onc/Other/Media/H12/V. Antiplatelet Drugs Aspirin (acetylsalicylic acid) - Diagram (p27).webp\|340]] | ![[Heme-Onc/Other/Media/H13/Dysplasia of the Uterine Cervix - Histology (p41).webp\|340]] |
+|---|---|
+| *H12 · V. Antiplatelet Drugs Aspirin (acetylsalicylic acid) - nonselective cyclooxygenase (COX), p. 27* | *H13 · Dysplasia of the Uterine Cervix, p. 41* |
+
+| ![[Heme-Onc/Other/Media/H14/Histologic Differences between Follicular Hyperplasia and - Histology (p42).webp\|340]] | ![[Heme-Onc/Other/Media/H16/16 - Histology (p98).webp\|340]] |
+|---|---|
+| *H14 · Histologic Differences between Follicular Hyperplasia and Follicular Lymphoma, p. 42* | *H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 98* |
+
+| ![[Heme-Onc/Other/Media/H17/Leiomyoma vs. Leiomyosarcoma - Histology (p9).webp\|340]] | ![[Heme-Onc/Other/Media/H18/18 Oncology_examples_for_medical_students_2026 - Histology (p10).webp\|340]] |
+|---|---|
+| *H17 · Leiomyoma vs. Leiomyosarcoma, p. 9* | *H18 · 18 Oncology_examples_for_medical_students_2026, p. 10* |
+
+| ![[Heme-Onc/Other/Media/H19/External Beam - Histology (p17).webp\|340]] | ![[Heme-Onc/Other/Media/H20/Pathology Starry Sky - Histology (p25).webp\|340]] |
+|---|---|
+| *H19 · External Beam, p. 17* | *H20 · Pathology Starry Sky, p. 25* |
+
+| ![[Heme-Onc/Other/Media/H21/Amyloid (Protein Aggregation in Organs) - EM (p31).webp\|340]] | ![[Heme-Onc/Other/Media/H22/Polycythemia Vera (PV) - Diagram (p17).webp\|340]] |
+|---|---|
+| *H21 · Amyloid (Protein Aggregation in Organs), p. 31* | *H22 · Polycythemia Vera (PV), p. 17* |
+
+| ![[Heme-Onc/Other/Media/H23/Approximate Risks of Transfusion Transmitted Infections (per unit) - Diagram (p28).webp\|340]] | ![[Heme-Onc/Other/Media/H24/MEN2B (5% MEN2) - Histology (p35).webp\|340]] |
+|---|---|
+| *H23 · Approximate Risks of Transfusion Transmitted Infections (per unit), p. 28* | *H24 · MEN2B (5% MEN2), p. 35* |
+
+| ![[Heme-Onc/Other/Media/H25/The Cell Cycle (Information relevant to mode of action and - Diagram (p9).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p15).webp\|340]] |
+|---|---|
+| *H25 · The Cell Cycle (Information relevant to mode of action and scheduling of combinational, p. 9* | *H3 · !3:4 Anemia I:II, p. 15* |
+
+| ![[Heme-Onc/Other/Media/H4/!3 4 Anemia I II - EM (p15).webp\|340]] | ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p4).webp\|340]] |
+|---|---|
+| *H4 · !3:4 Anemia I:II, p. 15* | *H5 · !5 Anemia III, p. 4* |
+
+| ![[Heme-Onc/Other/Media/H6/Diamond-Blackfan anemia - Diagram (p14).webp\|340]] | ![[Heme-Onc/Other/Media/H8/!8 RS_Primary_Hemostasis_Disorders.V1 - Diagram (p23).webp\|340]] |
+|---|---|
+| *H6 · Diamond-Blackfan anemia, p. 14* | *H8 · !8 RS_Primary_Hemostasis_Disorders.V1, p. 23* |
+
+![[Heme-Onc/Other/Media/H9/!9 RS_Secondary_Hemostasis_Disorders_2026 - EM (p9).webp|480]]
+*H9 · !9 RS_Secondary_Hemostasis_Disorders_2026, p. 9*

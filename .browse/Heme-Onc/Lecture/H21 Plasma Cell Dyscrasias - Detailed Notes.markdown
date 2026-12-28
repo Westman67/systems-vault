@@ -108,6 +108,39 @@
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H21/Plasma%20Cells%20-%20Diagram%20%28p6%29.webp" width="340" alt="Plasma Cells - Diagram (p6)"> | <img src="../../../Heme-Onc/Other/Media/H21/Serum%20Protein%20Electrophoresis%20%28SPEP%29%20-%20EM%20%28p8%29.webp" width="340" alt="Serum Protein Electrophoresis (SPEP) - EM (p8)"> |
+|---|---|
+| *Lecture Slides, H21 · Plasma Cells, p. 6* | *Lecture Slides, H21 · Serum Protein Electrophoresis (SPEP), p. 8* |
+
+| <img src="../../../Heme-Onc/Other/Media/H21/Immunoglobulins%20-%20Diagram%20%28p12%29.webp" width="340" alt="Immunoglobulins - Diagram (p12)"> | <img src="../../../Heme-Onc/Other/Media/H21/Immunofixation%20-%20EM%20%28p13%29.webp" width="340" alt="Immunofixation - EM (p13)"> |
+|---|---|
+| *Lecture Slides, H21 · Immunoglobulins, p. 12* | *Lecture Slides, H21 · Immunofixation, p. 13* |
+
+| <img src="../../../Heme-Onc/Other/Media/H21/Proteinuria%20-%20Diagram%20%28p15%29.webp" width="340" alt="Proteinuria - Diagram (p15)"> | <img src="../../../Heme-Onc/Other/Media/H21/Free%20Light%20Chains%20-%20EM%20%28p16%29.webp" width="340" alt="Free Light Chains - EM (p16)"> |
+|---|---|
+| *Lecture Slides, H21 · Proteinuria, p. 15* | *Lecture Slides, H21 · Free Light Chains, p. 16* |
+
+| <img src="../../../Heme-Onc/Other/Media/H21/Multiple%20Myeloma%20Definition%20-%20Histology%20%28p22%29.webp" width="340" alt="Multiple Myeloma Definition - Histology (p22)"> | <img src="../../../Heme-Onc/Other/Media/H21/Epidemiology%20-%20EM%20%28p23%29.webp" width="340" alt="Epidemiology - EM (p23)"> |
+|---|---|
+| *Lecture Slides, H21 · Multiple Myeloma Definition, p. 22* | *Lecture Slides, H21 · Epidemiology, p. 23* |
+
+| <img src="../../../Heme-Onc/Other/Media/H21/Treatment%20Overview%20-%20Diagram%20%28p25%29.webp" width="340" alt="Treatment Overview - Diagram (p25)"> | <img src="../../../Heme-Onc/Other/Media/H21/Autologous%20Stem%20Cell%20%28Bone%20Marrow%29%20Transplant%20in%20Multiple%20Myeloma%20-%20Diagram%20%28p26%29.webp" width="340" alt="Autologous Stem Cell (Bone Marrow) Transplant in Multiple Myeloma - Diagram (p26)"> |
+|---|---|
+| *Lecture Slides, H21 · Treatment Overview, p. 25* | *Lecture Slides, H21 · Autologous Stem Cell (Bone Marrow) Transplant in Multiple Myeloma, p. 26* |
+
+| <img src="../../../Heme-Onc/Other/Media/H21/Bispecific%20Antibodies%20-%20Diagram%20%28p29%29.webp" width="340" alt="Bispecific Antibodies - Diagram (p29)"> | <img src="../../../Heme-Onc/Other/Media/H21/Amyloid%20%28Protein%20Aggregation%20in%20Organs%29%20-%20EM%20%28p31%29.webp" width="340" alt="Amyloid (Protein Aggregation in Organs) - EM (p31)"> |
+|---|---|
+| *Lecture Slides, H21 · Bispecific Antibodies, p. 29* | *Lecture Slides, H21 · Amyloid (Protein Aggregation in Organs), p. 31* |
+
+| <img src="../../../Heme-Onc/Other/Media/H21/Diagnose%20Amyloid%20-%20Diagram%20%28p33%29.webp" width="340" alt="Diagnose Amyloid - Diagram (p33)"> | <img src="../../../Heme-Onc/Other/Media/H21/Organ%20Involvement%20-%20EM%20%28p34%29.webp" width="340" alt="Organ Involvement - EM (p34)"> |
+|---|---|
+| *Lecture Slides, H21 · Diagnose Amyloid, p. 33* | *Lecture Slides, H21 · Organ Involvement, p. 34* |
+
+| <img src="../../../Heme-Onc/Other/Media/H21/Hyperviscosity%20-%20Diagram%20%28p41%29.webp" width="340" alt="Hyperviscosity - Diagram (p41)"> | <img src="../../../Heme-Onc/Other/Media/H21/21%20PlasmaCell2026%20-%20Diagram%20%28p42%29.webp" width="340" alt="21 PlasmaCell2026 - Diagram (p42)"> |
+|---|---|
+| *Lecture Slides, H21 · Hyperviscosity, p. 41* | *Lecture Slides, H21 · 21 PlasmaCell2026, p. 42* |
 
 ## Mnemonics
 

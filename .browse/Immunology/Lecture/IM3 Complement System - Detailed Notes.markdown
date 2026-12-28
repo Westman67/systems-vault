@@ -74,6 +74,27 @@ Complement requires tight positive (Factor B, Factor D, Properdin on the alterna
 
 - Clinical Case — Terminal MAC Defect (C8 Deficiency): A **19-year-old male** presents to the ER with severe headache, confusion, stiff neck, fever, hypotension, tachycardia, and a **rash**, with a prior episode of **meningitis** in high school. Workup reveals **C8 deficiency** — a **Late-stage** complement defect preventing **MAC (C5b-9)** assembly and predisposing to recurrent ***Neisseria meningitidis*** bacteremia/meningitis.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p3%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p3)"> | <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p4%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p4)"> |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 3* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 4* |
+
+| <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p6)"> | <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p6%29%20%282%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p6) (2)"> |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 6* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 6* |
+
+| <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p7)"> | <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p7%29%20%282%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p7) (2)"> |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 7* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 7* |
+
+| <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p8)"> | <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 8* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 9* |
+
+| <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p11%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p11)"> | <img src="../../../Immunology/Other/Media/IM3/ID%26HD%204%20-%20Complement%20-%20Diagram%20%28p13%29.webp" width="340" alt="ID&HD 4 - Complement - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 11* | *Lecture Slides, IM3 · ID&HD 4 - Complement, p. 13* |
 
 ## Mnemonics
 

@@ -108,6 +108,28 @@ FDA-approved in late 2024, **xanomeline + trospium** targets muscarinic acetylch
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20Diagram%20%28p4%29.webp" width="340" alt="LBB22 Antipsychotic Medications - Diagram (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20Diagram%20%28p5%29.webp" width="340" alt="LBB22 Antipsychotic Medications - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 4* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 5* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB22 Antipsychotic Medications - Diagram (p6)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20EM%20%28p9%29.webp" width="340" alt="LBB22 Antipsychotic Medications - EM (p9)"> |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 6* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 9* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB22 Antipsychotic Medications - Diagram (p10)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB22 Antipsychotic Medications - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 10* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20EM%20%28p15%29.webp" width="340" alt="LBB22 Antipsychotic Medications - EM (p15)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20Diagram%20%28p16%29.webp" width="340" alt="LBB22 Antipsychotic Medications - Diagram (p16)"> |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 15* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 16* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20Diagram%20%28p20%29.webp" width="340" alt="LBB22 Antipsychotic Medications - Diagram (p20)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.22/LBB22%20Antipsychotic%20Medications%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB22 Antipsychotic Medications - Diagram (p21)"> |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 20* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 21* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

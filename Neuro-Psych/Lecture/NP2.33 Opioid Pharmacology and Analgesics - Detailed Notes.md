@@ -75,6 +75,28 @@ Morphine simultaneously suppresses sensory pain localization and limbic sufferin
 - Acute opioid overdose triad & reversal: **Coma + pinpoint pupils (miosis) + depressed/absent respiration** (distinguished from cholinergic/organophosphate miosis by absence of profuse bronchorrhea/salivation). Secure the airway immediately and give titrated **naloxone** (IV/IM/IN; avoid huge IV boluses in dependent patients to prevent violent precipitated withdrawal, and **repeat q1–2 h** because naloxone outlasts neither morphine nor fentanyl/methadone).
 - Novel non-opioid analgesic (**Suzetrigine**, FDA-approved late 2024): Selectively blocks peripheral **NaV1** voltage-gated $\text{Na}^+$ channels on nociceptive **dorsal root ganglion (DRG)** endings (upregulated after injury/surgery), delivering surgical/postoperative analgesia (often paired with acetaminophen) **without respiratory depression, tolerance, or opioid abuse liability**.
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.33 · LBB33 Opioids, p. 2* | *Lecture Slides, NP2.33 · LBB33 Opioids, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p13).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.33 · LBB33 Opioids, p. 13* | *Lecture Slides, NP2.33 · LBB33 Opioids, p. 14* |
+
+| ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p17).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.33 · LBB33 Opioids, p. 17* | *Lecture Slides, NP2.33 · LBB33 Opioids, p. 19* |
+
+| ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p24).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.33 · LBB33 Opioids, p. 24* | *Lecture Slides, NP2.33 · LBB33 Opioids, p. 26* |
+
+| ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p27).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.33/LBB33 Opioids - Diagram (p29).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.33 · LBB33 Opioids, p. 27* | *Lecture Slides, NP2.33 · LBB33 Opioids, p. 29* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

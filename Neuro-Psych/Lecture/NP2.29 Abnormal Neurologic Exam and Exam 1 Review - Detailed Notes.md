@@ -89,6 +89,28 @@ All seven integrated review cases synthesize acute management, neuroanatomy, and
 
 *Major cerebral arteries and cortical territories supporting rapid localization of ACA, MCA, PCA (macular sparing, alexia without agraphia), and anterior choroidal (LGN sectoranopia) stroke syndromes.*
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p3).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 3* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 4* |
+
+| ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p4) (2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 4* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 8* |
+
+| ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p9).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 9* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 15* |
+
+| ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p16).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 16* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 19* |
+
+| ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p21).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.29/LBB29 Exam 1 Review ANE - EM (p23).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 21* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 23* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

@@ -84,6 +84,20 @@ Illicit (heroin, **fentanyl**—now the leading cause of accidental overdose dea
 >
 > - **Alcohol withdrawal time course:** autonomic hyperactivity (tachycardia, hypertension, sweating, tremor, agitation) begins 4-10 hours after cessation. Hallucinations (typically visual) and seizures occur at 1-3 days. Delirium tremens (disorientation, hypertension, tachycardia, fever, hallucinations, seizures) emerges at 2-4 days. *(FA Cases Pharm p.10)*
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p8).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p8) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 8* | *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 8* |
+
+| ![[Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p12).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p12) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 12* | *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p16).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.2/LBB2 Substance Use Disorders - Diagram (p16) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 16* | *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 16* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

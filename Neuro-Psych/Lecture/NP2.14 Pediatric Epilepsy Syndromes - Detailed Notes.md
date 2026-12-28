@@ -85,6 +85,28 @@ Early onset **before age 5** carries a **40.9% rate of IQ <80** (vs. 14.7% at ag
 - Rescue medications (mandatory school action plan): **Valtoco** (intranasal diazepam, ≥3 yr), **Nayzilam** (intranasal midazolam, ≥12 yr), and Diastat (rectal diazepam).
 - SUDEP & safety counseling: SUDEP (~1.16/1,000/yr) correlates strongly with **≥3 generalized tonic-clonic seizures/year**, 1–5 yr non-remission, failure to escalate therapy, and males in their 30s with refractory epilepsy/intellectual disability. Prevention relies on strict adherence, treatment escalation, and nocturnal supervision (cameras, seizure watches, not sleeping alone). Daily safety requires **showers only (no baths)**, stove pot handles turned inward, and helmets for biking/skiing.
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - EM (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 2* | *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 14* |
+
+| ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - EM (p15).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - EM (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 15* | *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 21* |
+
+| ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p23).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 23* | *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 24* |
+
+| ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - EM (p26).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p27).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 26* | *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 27* |
+
+| ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p33).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.14/LBB14 Pediatric Epilepsy - Diagram (p33) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 33* | *Lecture Slides, NP2.14 · LBB14 Pediatric Epilepsy, p. 33* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

@@ -115,6 +115,28 @@ ADHD (~6% worldwide, ~10–11% US children, ~3–3.5% adults) carries 3–5× fa
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB14%20Adolescent%20Development%20and%20Interview%20Notes%20%28No%20LO%29%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p3)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB14%20Adolescent%20Development%20and%20Interview%20Notes%20%28No%20LO%29%20-%20Diagram%20%28p9%29.webp" width="340" alt="LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB14 Adolescent Development and Interview Notes (No LO), p. 3* | *Lecture Slides, NP1.9 · LBB14 Adolescent Development and Interview Notes (No LO), p. 9* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB14%20Adolescent%20Development%20and%20Interview%20Notes%20%28No%20LO%29%20-%20Diagram%20%28p26%29.webp" width="340" alt="LBB14 Adolescent Development and Interview Notes (No LO) - Diagram (p26)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB19%20Behavioral%20and%20Developmental%20Theories%20Notes%20-%20Diagram%20%28p22%29.webp" width="340" alt="LBB19 Behavioral and Developmental Theories Notes - Diagram (p22)"> |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB14 Adolescent Development and Interview Notes (No LO), p. 26* | *Lecture Slides, NP1.9 · LBB19 Behavioral and Developmental Theories Notes, p. 22* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB19%20Behavioral%20and%20Developmental%20Theories%20Notes%20-%20Diagram%20%28p24%29.webp" width="340" alt="LBB19 Behavioral and Developmental Theories Notes - Diagram (p24)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB19%20Behavioral%20and%20Developmental%20Theories%20Notes%20-%20Diagram%20%28p27%29.webp" width="340" alt="LBB19 Behavioral and Developmental Theories Notes - Diagram (p27)"> |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB19 Behavioral and Developmental Theories Notes, p. 24* | *Lecture Slides, NP1.9 · LBB19 Behavioral and Developmental Theories Notes, p. 27* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB19%20Behavioral%20and%20Developmental%20Theories%20Notes%20-%20Diagram%20%28p38%29.webp" width="340" alt="LBB19 Behavioral and Developmental Theories Notes - Diagram (p38)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB22%20ADHD%20-%20Diagram%20%28p19%29.webp" width="340" alt="LBB22 ADHD - Diagram (p19)"> |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB19 Behavioral and Developmental Theories Notes, p. 38* | *Lecture Slides, NP1.9 · LBB22 ADHD, p. 19* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB22%20ADHD%20-%20Diagram%20%28p45%29.webp" width="340" alt="LBB22 ADHD - Diagram (p45)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.9/LBB22%20ADHD%20-%20Diagram%20%28p47%29.webp" width="340" alt="LBB22 ADHD - Diagram (p47)"> |
+|---|---|
+| *Lecture Slides, NP1.9 · LBB22 ADHD, p. 45* | *Lecture Slides, NP1.9 · LBB22 ADHD, p. 47* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

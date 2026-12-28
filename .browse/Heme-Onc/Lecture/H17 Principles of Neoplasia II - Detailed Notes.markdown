@@ -130,6 +130,40 @@ Local symptoms reflect anatomy (central airway mass causing dyspnea/wheezing, or
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H17/Distinctive%20features%20of%20Adenocarcinoma%20-%20Histology%20%28p4%29.webp" width="340" alt="Distinctive features of Adenocarcinoma - Histology (p4)"> | <img src="../../../Heme-Onc/Other/Media/H17/Distinctive%20features%20of%20Adenocarcinoma%20-%20Histology%20%28p4%29%20%282%29.webp" width="340" alt="Distinctive features of Adenocarcinoma - Histology (p4) (2)"> |
+|---|---|
+| *Lecture Slides, H17 · Distinctive features of Adenocarcinoma, p. 4* | *Lecture Slides, H17 · Distinctive features of Adenocarcinoma, p. 4* |
+
+| <img src="../../../Heme-Onc/Other/Media/H17/Normal%20Colon%20-%20Histology%20%28p5%29.webp" width="340" alt="Normal Colon - Histology (p5)"> | <img src="../../../Heme-Onc/Other/Media/H17/Growth%20characteristics%20seen%20grossly%20Exophytic%20vs.%20Endophytic%20-%20Diagram%20%28p6%29.webp" width="340" alt="Growth characteristics seen grossly Exophytic vs. Endophytic - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, H17 · Normal Colon, p. 5* | *Lecture Slides, H17 · Growth characteristics seen grossly: Exophytic vs. Endophytic, p. 6* |
+
+| <img src="../../../Heme-Onc/Other/Media/H17/Distinctive%20features%20of%20Squamous%20Cell%20Carcinoma%20-%20Histology%20%28p7%29.webp" width="340" alt="Distinctive features of Squamous Cell Carcinoma - Histology (p7)"> | <img src="../../../Heme-Onc/Other/Media/H17/Distinctive%20features%20of%20Squamous%20Cell%20Carcinoma%20-%20Histology%20%28p7%29%20%282%29.webp" width="340" alt="Distinctive features of Squamous Cell Carcinoma - Histology (p7) (2)"> |
+|---|---|
+| *Lecture Slides, H17 · Distinctive features of Squamous Cell Carcinoma, p. 7* | *Lecture Slides, H17 · Distinctive features of Squamous Cell Carcinoma, p. 7* |
+
+| <img src="../../../Heme-Onc/Other/Media/H17/Osteosarcoma%20-%20Histology%20%28p8%29.webp" width="340" alt="Osteosarcoma - Histology (p8)"> | <img src="../../../Heme-Onc/Other/Media/H17/Leiomyoma%20vs.%20Leiomyosarcoma%20-%20Histology%20%28p9%29.webp" width="340" alt="Leiomyoma vs. Leiomyosarcoma - Histology (p9)"> |
+|---|---|
+| *Lecture Slides, H17 · Osteosarcoma, p. 8* | *Lecture Slides, H17 · Leiomyoma vs. Leiomyosarcoma, p. 9* |
+
+| <img src="../../../Heme-Onc/Other/Media/H17/Leiomyoma%20vs.%20Leiomyosarcoma%20-%20Gross%20%28p9%29.webp" width="340" alt="Leiomyoma vs. Leiomyosarcoma - Gross (p9)"> | <img src="../../../Heme-Onc/Other/Media/H17/Mechanisms%20of%20activation%20of%20oncogenes%20-%20EM%20%28p30%29.webp" width="340" alt="Mechanisms of activation of oncogenes - EM (p30)"> |
+|---|---|
+| *Lecture Slides, H17 · Leiomyoma vs. Leiomyosarcoma, p. 9* | *Lecture Slides, H17 · Mechanisms of activation of oncogenes, p. 30* |
+
+| <img src="../../../Heme-Onc/Other/Media/H17/Colonic%20Polyps%20%28aka%20Colonic%20Adenomas%29%20-%20Gross%20%28p41%29.webp" width="340" alt="Colonic Polyps (aka Colonic Adenomas) - Gross (p41)"> | <img src="../../../Heme-Onc/Other/Media/H17/Desmoplastic%20Reaction%20-%20Histology%20%28p48%29.webp" width="340" alt="Desmoplastic Reaction - Histology (p48)"> |
+|---|---|
+| *Lecture Slides, H17 · Colonic Polyps (aka Colonic Adenomas), p. 41* | *Lecture Slides, H17 · Desmoplastic Reaction, p. 48* |
+
+| <img src="../../../Heme-Onc/Other/Media/H17/Clinical%20Manifestations%20-%20Diagram%20%28p49%29.webp" width="340" alt="Clinical Manifestations - Diagram (p49)"> | <img src="../../../Heme-Onc/Other/Media/H17/Limitations%20of%20Histopathology%20-%20Histology%20%28p58%29.webp" width="340" alt="Limitations of Histopathology - Histology (p58)"> |
+|---|---|
+| *Lecture Slides, H17 · Clinical Manifestations, p. 49* | *Lecture Slides, H17 · Limitations of Histopathology, p. 58* |
+
+| <img src="../../../Heme-Onc/Other/Media/H17/Limitations%20of%20Histopathology%20-%20Histology%20%28p58%29%20%282%29.webp" width="340" alt="Limitations of Histopathology - Histology (p58) (2)"> | <img src="../../../Heme-Onc/Other/Media/H17/Targeted%20Therapy%20in%20Breast%20Cancer%20-%20Histology%20%28p66%29.webp" width="340" alt="Targeted Therapy in Breast Cancer - Histology (p66)"> |
+|---|---|
+| *Lecture Slides, H17 · Limitations of Histopathology, p. 58* | *Lecture Slides, H17 · Targeted Therapy in Breast Cancer, p. 66* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

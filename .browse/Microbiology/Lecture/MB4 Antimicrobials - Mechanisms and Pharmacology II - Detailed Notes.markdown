@@ -68,6 +68,40 @@ Protein synthesis inhibitors exploit prokaryotic 70S ribosomes (`30S` + `50S`) o
 - Folate selectivity: Sulfamethoxazole, sulfadiazine, dapsone, and trimethoprim spare host cells because bacteria must synthesize **folate** de novo, whereas humans absorb dietary folate from leafy vegetables and enriched wheat/bread.
 - CYP450 interaction summary: Among agents covered in `MB4`, **ciprofloxacin** and **macrolides** inhibit CYP450 (raising levels of co-administered drugs); **azoles** also inhibit CYP450, whereas **rifampin** (`MB11`) induces CYP450.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p2%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p2)"> | <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p3%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p3)"> |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 2* | *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 3* |
+
+| <img src="../../../Microbiology/Other/Media/MB4/Penicillin%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="Penicillin - Slide Figure (p7)"> | <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p8)"> |
+|---|---|
+| *Lecture Slides, MB4 · Penicillin, p. 7* | *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 8* |
+
+| <img src="../../../Microbiology/Other/Media/MB4/These%20are%20now%20too%20-%20Slide%20Figure%20%28p13%29.webp" width="340" alt="These are now too - Slide Figure (p13)"> | <img src="../../../Microbiology/Other/Media/MB4/Type%20I%20treatment%20%3D%20Epinephrine%20and%20Benadryl%20-%20Slide%20Figure%20%28p14%29.webp" width="340" alt="Type I treatment = Epinephrine and Benadryl - Slide Figure (p14)"> |
+|---|---|
+| *Lecture Slides, MB4 · These are now too, p. 13* | *Lecture Slides, MB4 · Type I treatment = Epinephrine and Benadryl, p. 14* |
+
+| <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p17%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p17)"> | <img src="../../../Microbiology/Other/Media/MB4/For%20ESBL%20organisms%20-%20Slide%20Figure%20%28p19%29.webp" width="340" alt="For ESBL organisms - Slide Figure (p19)"> |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 17* | *Lecture Slides, MB4 · For ESBL organisms, p. 19* |
+
+| <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p21%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p21)"> | <img src="../../../Microbiology/Other/Media/MB4/All%20beta-lactams%20are%20bactericidal%20-%20Slide%20Figure%20%28p26%29.webp" width="340" alt="All beta-lactams are bactericidal - Slide Figure (p26)"> |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 21* | *Lecture Slides, MB4 · All beta-lactams are bactericidal, p. 26* |
+
+| <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p36%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p36)"> | <img src="../../../Microbiology/Other/Media/MB4/Rickettsia%20-%20Slide%20Figure%20%28p42%29.webp" width="340" alt="Rickettsia - Slide Figure (p42)"> |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 36* | *Lecture Slides, MB4 · Rickettsia, p. 42* |
+
+| <img src="../../../Microbiology/Other/Media/MB4/Intracellular%20pathogens%20-%20Slide%20Figure%20%28p43%29.webp" width="340" alt="Intracellular pathogens - Slide Figure (p43)"> | <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p53%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p53)"> |
+|---|---|
+| *Lecture Slides, MB4 · Intracellular pathogens, p. 43* | *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 53* |
+
+| <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p56%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p56)"> | <img src="../../../Microbiology/Other/Media/MB4/ID%26HD%2045%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20II%20-%20Slide%20Figure%20%28p57%29.webp" width="340" alt="ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II - Slide Figure (p57)"> |
+|---|---|
+| *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 56* | *Lecture Slides, MB4 · ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II, p. 57* |
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

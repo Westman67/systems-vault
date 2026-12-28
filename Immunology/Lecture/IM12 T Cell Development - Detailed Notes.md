@@ -129,6 +129,27 @@ Central tolerance is incomplete because tissue-restricted self-proteins may be a
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p2).webp\|340]] | ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 2* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 3* |
+
+| ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p4).webp\|340]] | ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p4) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 4* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 4* |
+
+| ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p5).webp\|340]] | ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 5* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 6* |
+
+| ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p8).webp\|340]] | ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p8) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 8* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 8* |
+
+| ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p12).webp\|340]] | ![[Immunology/Other/Media/IM12/ID&HD 15 - T Cell Development - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 12* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 13* |
 
 ## Mnemonics
 

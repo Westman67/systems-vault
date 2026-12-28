@@ -183,6 +183,28 @@ Whole-body acute exposure unfolds across four clinical phases: prodromal → lat
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM9/T HERMAL I NJURY - Diagram (p10).webp\|340]] | ![[Immunology/Other/Media/IM9/T HERMAL I NJURY - Gross (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM9 · T HERMAL I NJURY, p. 10* | *Lecture Slides, IM9 · T HERMAL I NJURY, p. 11* |
+
+| ![[Immunology/Other/Media/IM9/E LECTRICAL I NJURY - Diagram (p12).webp\|340]] | ![[Immunology/Other/Media/IM9/B AROTRAUMA (D YSBARISM ) - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM9 · E LECTRICAL I NJURY, p. 12* | *Lecture Slides, IM9 · B AROTRAUMA (D YSBARISM ), p. 14* |
+
+| ![[Immunology/Other/Media/IM9/ID&HD 11 - Physical Injury - Histology and (p15).webp\|340]] | ![[Immunology/Other/Media/IM9/E FFECTS OF N ON -I ONIZING R ADIATION - Diagram (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM9 · ID&HD 11 - Physical Injury, p. 15* | *Lecture Slides, IM9 · E FFECTS OF N ON -I ONIZING R ADIATION, p. 4* |
+
+| ![[Immunology/Other/Media/IM9/R ADIATION D OSE - Diagram (p6).webp\|340]] | ![[Immunology/Other/Media/IM9/E FFECTS OF I ONIZING R ADIATION - EM (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM9 · R ADIATION D OSE, p. 6* | *Lecture Slides, IM9 · E FFECTS OF I ONIZING R ADIATION, p. 8* |
+
+| ![[Immunology/Other/Media/IM9/E FFECTS OF I ONIZING R ADIATION - Histology (p10).webp\|340]] | ![[Immunology/Other/Media/IM9/E FFECTS OF I ONIZING R ADIATION - Histology and (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM9 · E FFECTS OF I ONIZING R ADIATION, p. 10* | *Lecture Slides, IM9 · E FFECTS OF I ONIZING R ADIATION, p. 10* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

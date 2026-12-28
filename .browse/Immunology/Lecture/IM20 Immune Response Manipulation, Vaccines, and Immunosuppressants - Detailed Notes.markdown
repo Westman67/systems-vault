@@ -99,6 +99,40 @@ In older DTP formulations, killed whole *Bordetella pertussis* naturally functio
 - **Passive RSV mAb vs. Maternal Vaccine:** Nirsevimab (Beyfortus) is a long-acting monoclonal antibody (~80% reduction in infant RSV hospitalizations) supplying immediate passive immunity, not active vaccination; Abrysvo immunizes pregnant mothers so transplacental IgG protects newborns.
 - **Special populations:** Egg allergy is no longer a contraindication to egg-grown influenza vaccines. Immunocompromised patients (prednisone ≥ 20 mg/day, alkylators, antimetabolites, TNF blockers, transplant recipients, DiGeorge/WAS, advanced HIV) required a 3rd primary mRNA COVID-19 dose and must avoid live attenuated vaccines. Under the CDC January 5, 2026 childhood framework, vaccines stratify into 10 universal consensus vaccines (plus varicella), high-risk indications, and shared clinical decision-making (including a 1-dose HPV option).
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM20/Deleting%20this%20slide%20as%20he%20said%20to%20ignore%20it%20-%20Slide%20Figure%20%28p3%29.webp" width="340" alt="Deleting this slide as he said to ignore it - Slide Figure (p3)"> | <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p5%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p5)"> |
+|---|---|
+| *Lecture Slides, IM20 · Deleting this slide as he said to ignore it, p. 3* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 5* |
+
+| <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p7)"> | <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p9%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p9)"> |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 7* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 9* |
+
+| <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p10%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p10)"> | <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p11%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p11)"> |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 10* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 11* |
+
+| <img src="../../../Immunology/Other/Media/IM20/Attenuated%20vaccines%20usually%20last%20longer%20-%20Slide%20Figure%20%28p12%29.webp" width="340" alt="Attenuated vaccines usually last longer - Slide Figure (p12)"> | <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p13%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p13)"> |
+|---|---|
+| *Lecture Slides, IM20 · Attenuated vaccines usually last longer, p. 12* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 13* |
+
+| <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p14%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p14)"> | <img src="../../../Immunology/Other/Media/IM20/Not%20actually%20a%20vaccine%20-%20Slide%20Figure%20%28p15%29.webp" width="340" alt="Not actually a vaccine - Slide Figure (p15)"> |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 14* | *Lecture Slides, IM20 · Not actually a vaccine, p. 15* |
+
+| <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p16%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p16)"> | <img src="../../../Immunology/Other/Media/IM20/For%20carbohydrates%20-%20Slide%20Figure%20%28p18%29.webp" width="340" alt="For carbohydrates - Slide Figure (p18)"> |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 16* | *Lecture Slides, IM20 · For carbohydrates, p. 18* |
+
+| <img src="../../../Immunology/Other/Media/IM20/then%20boosts%20the%20adaptive%20-%20Slide%20Figure%20%28p19%29.webp" width="340" alt="then boosts the adaptive - Slide Figure (p19)"> | <img src="../../../Immunology/Other/Media/IM20/Not%20a%20TLR%20but%20a%20-%20Slide%20Figure%20%28p20%29.webp" width="340" alt="Not a TLR but a - Slide Figure (p20)"> |
+|---|---|
+| *Lecture Slides, IM20 · then boosts the adaptive, p. 19* | *Lecture Slides, IM20 · Not a TLR but a, p. 20* |
+
+| <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p21%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p21)"> | <img src="../../../Immunology/Other/Media/IM20/ID%26HD%2024%20-%20Immune%20Response%20Manipulation%20-%20Slide%20Figure%20%28p22%29.webp" width="340" alt="ID&HD 24 - Immune Response Manipulation - Slide Figure (p22)"> |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 21* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 22* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown) and [Microbiology — Mnemonics](../../Microbiology/Study%20Material/Mnemonics.markdown).

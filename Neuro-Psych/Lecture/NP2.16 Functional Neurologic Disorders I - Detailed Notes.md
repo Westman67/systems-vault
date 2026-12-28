@@ -101,6 +101,28 @@ Evidence across inpatient and outpatient cohorts shows multidisciplinary care (*
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p3).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - EM (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 3* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 4* |
+
+| ![[Neuro-Psych/Other/Media/NP2.16/Negative neuroplasticity is when everything the patient has been - Diagram (p5).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.16 · Negative neuroplasticity is when everything the patient has been throu, p. 5* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 7* |
+
+| ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p10).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 10* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p18).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 18* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 19* |
+
+| ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p21).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.16/LBB16 Functional Neurologic Disorders - Diagram (p23).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 21* | *Lecture Slides, NP2.16 · LBB16 Functional Neurologic Disorders, p. 23* |
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

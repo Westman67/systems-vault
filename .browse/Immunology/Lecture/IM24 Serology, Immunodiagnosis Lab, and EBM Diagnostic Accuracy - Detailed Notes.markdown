@@ -106,6 +106,36 @@ An **ROC curve** plots Sensitivity (TPR) vs 1 − Specificity (FPR) across every
 | **Initial Diagnosis** | Undifferentiated symptomatic | Balanced Sensitivity/Specificity, high AUC |
 | **Monitoring** | Confirmed diagnosis | High reliability (ICC/κ) and responsiveness to change |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM24/Reliability%20and%20Precision%20Precision%20and%20reliability%20are%20closely%20-%20Diagram%20%28p11%29.webp" width="340" alt="Reliability and Precision Precision and reliability are closely - Diagram (p11)"> | <img src="../../../Immunology/Other/Media/IM24/Reliability%20and%20Precision%20Precision%20and%20reliability%20are%20closely%20-%20Diagram%20%28p11%29%20%282%29.webp" width="340" alt="Reliability and Precision Precision and reliability are closely - Diagram (p11) (2)"> |
+|---|---|
+| *Lecture Slides, IM24 · Reliability and Precision Precision and reliability are closely related because both describe, p. 11* | *Lecture Slides, IM24 · Reliability and Precision Precision and reliability are closely related because both describe, p. 11* |
+
+| <img src="../../../Immunology/Other/Media/IM24/Rule-In%20%E2%80%93%20Can%20I%20confidently%20confirm%20the%20disease%20For%20ruling%20in%20-%20Diagram%20%28p21%29.webp" width="340" alt="Rule-In – Can I confidently confirm the disease For ruling in - Diagram (p21)"> | <img src="../../../Immunology/Other/Media/IM24/Enjoy%20the%20lab%21%20-%20Diagram%20%28p11%29.webp" width="340" alt="Enjoy the lab! - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, IM24 · Rule-In – Can I confidently confirm the disease For ruling in disease, the focus is on, p. 21* | *Lecture Slides, IM24 · Enjoy the lab!, p. 11* |
+
+| <img src="../../../Immunology/Other/Media/IM24/EXERCISE%201%20-%20Histology%20%28p12%29.webp" width="340" alt="EXERCISE 1 - Histology (p12)"> | <img src="../../../Immunology/Other/Media/IM24/EXERCISE%201%20-%20Diagram%20%28p12%29.webp" width="340" alt="EXERCISE 1 - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, IM24 · EXERCISE 1, p. 12* | *Lecture Slides, IM24 · EXERCISE 1, p. 12* |
+
+| <img src="../../../Immunology/Other/Media/IM24/ID%26HD%2039%20-%20Laboratory%201%20-%20Serology%20%26%20Immunodiagnosis%20-%20Diagram%20%28p21%29.webp" width="340" alt="ID&HD 39 - Laboratory 1 - Serology & Immunodiagnosis - Diagram (p21)"> | <img src="../../../Immunology/Other/Media/IM24/ID%26HD%2039%20-%20Laboratory%201%20-%20Serology%20%26%20Immunodiagnosis%20-%20Diagram%20%28p21%29%20%282%29.webp" width="340" alt="ID&HD 39 - Laboratory 1 - Serology & Immunodiagnosis - Diagram (p21) (2)"> |
+|---|---|
+| *Lecture Slides, IM24 · ID&HD 39 - Laboratory #1 - Serology & Immunodiagnosis, p. 21* | *Lecture Slides, IM24 · ID&HD 39 - Laboratory #1 - Serology & Immunodiagnosis, p. 21* |
+
+| <img src="../../../Immunology/Other/Media/IM24/Exercise%203%20Testing%20for%20Rubella%20infection%20-%20Gross%20%28p29%29.webp" width="340" alt="Exercise 3 Testing for Rubella infection - Gross (p29)"> | <img src="../../../Immunology/Other/Media/IM24/Exercise%203%20Testing%20for%20Rubella%20infection%20-%20Diagram%20%28p29%29.webp" width="340" alt="Exercise 3 Testing for Rubella infection - Diagram (p29)"> |
+|---|---|
+| *Lecture Slides, IM24 · Exercise 3 Testing for Rubella infection, p. 29* | *Lecture Slides, IM24 · Exercise 3 Testing for Rubella infection, p. 29* |
+
+| <img src="../../../Immunology/Other/Media/IM24/Exercise%203%20Rubella%20ELISA%20results%20IgG%20plate%201%202%203%204%20-%20Histology%20%28p31%29.webp" width="340" alt="Exercise 3 Rubella ELISA results IgG plate 1 2 3 4 - Histology (p31)"> | <img src="../../../Immunology/Other/Media/IM24/Exercise%203%20Rubella%20ELISA%20results%20IgG%20plate%201%202%203%204%20-%20Diagram%20%28p31%29.webp" width="340" alt="Exercise 3 Rubella ELISA results IgG plate 1 2 3 4 - Diagram (p31)"> |
+|---|---|
+| *Lecture Slides, IM24 · Exercise 3 Rubella ELISA results IgG plate 1 2 3 4, p. 31* | *Lecture Slides, IM24 · Exercise 3 Rubella ELISA results IgG plate 1 2 3 4, p. 31* |
+
+| <img src="../../../Immunology/Other/Media/IM24/Exercise%204%20Serodiagnosis%20of%20Lyme%20disease%20-%20Histology%20%28p35%29.webp" width="340" alt="Exercise 4 Serodiagnosis of Lyme disease - Histology (p35)"> | <img src="../../../Immunology/Other/Media/IM24/Lyme%20disease%20IgM%20line%20immunoblot%20results%20-%20EM%20%28p40%29.webp" width="340" alt="Lyme disease IgM line immunoblot results - EM (p40)"> |
+|---|---|
+| *Lecture Slides, IM24 · Exercise 4 Serodiagnosis of Lyme disease, p. 35* | *Lecture Slides, IM24 · Lyme disease IgM line immunoblot results, p. 40* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

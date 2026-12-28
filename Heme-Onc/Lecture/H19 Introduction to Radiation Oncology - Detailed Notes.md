@@ -103,6 +103,40 @@ The oncology triad — Medical Oncologist (6 yr: 3 IM + 3 Heme/Onc), Surgical On
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H19/When people hear the word “radiation” they often think… - Diagram (p15).webp\|340]] | ![[Heme-Onc/Other/Media/H19/When people hear the word “radiation” they often think… - Diagram (p15) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H19 · When people hear the word “radiation” they often think…, p. 15* | *Lecture Slides, H19 · When people hear the word “radiation” they often think…, p. 15* |
+
+| ![[Heme-Onc/Other/Media/H19/External Beam - Histology (p17).webp\|340]] | ![[Heme-Onc/Other/Media/H19/The “Evolution” of Radiation Therapy - Gross (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, H19 · External Beam, p. 17* | *Lecture Slides, H19 · The “Evolution” of Radiation Therapy, p. 20* |
+
+| ![[Heme-Onc/Other/Media/H19/Multileaf Collimation - Histology (p21).webp\|340]] | ![[Heme-Onc/Other/Media/H19/Multileaf Collimation - Gross (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, H19 · Multileaf Collimation, p. 21* | *Lecture Slides, H19 · Multileaf Collimation, p. 21* |
+
+| ![[Heme-Onc/Other/Media/H19/Simulation - Gross (p24).webp\|340]] | ![[Heme-Onc/Other/Media/H19/Sometimes a More Complex Intensity-Modulated Radiation Therapy - Gross (p29).webp\|340]] |
+|---|---|
+| *Lecture Slides, H19 · Simulation, p. 24* | *Lecture Slides, H19 · Sometimes a More Complex Intensity-Modulated Radiation Therapy (IMRT) Plan is Necessary, p. 29* |
+
+| ![[Heme-Onc/Other/Media/H19/Image-Guided Treatment Delivery - EM (p31).webp\|340]] | ![[Heme-Onc/Other/Media/H19/Proton Beam Therapy - Histology (p40).webp\|340]] |
+|---|---|
+| *Lecture Slides, H19 · Image-Guided Treatment Delivery, p. 31* | *Lecture Slides, H19 · Proton Beam Therapy, p. 40* |
+
+| ![[Heme-Onc/Other/Media/H19/What is Brachytherapy “Short distance” therapy using radioactive - Histology (p42).webp\|340]] | ![[Heme-Onc/Other/Media/H19/Interstitial Brachytherapy - Histology (p45).webp\|340]] |
+|---|---|
+| *Lecture Slides, H19 · What is Brachytherapy “Short distance” therapy using radioactive implant, p. 42* | *Lecture Slides, H19 · Interstitial Brachytherapy, p. 45* |
+
+| ![[Heme-Onc/Other/Media/H19/Example of a Prostate Seed Implant - EM (p46).webp\|340]] | ![[Heme-Onc/Other/Media/H19/Example of a Prostate Seed Implant - EM (p46) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H19 · Example of a Prostate Seed Implant, p. 46* | *Lecture Slides, H19 · Example of a Prostate Seed Implant, p. 46* |
+
+| ![[Heme-Onc/Other/Media/H19/Examples of Intracavitary Brachytherapy - EM (p47).webp\|340]] | ![[Heme-Onc/Other/Media/H19/Surgery The “Historical Standard” - Gross (p52).webp\|340]] |
+|---|---|
+| *Lecture Slides, H19 · Examples of Intracavitary Brachytherapy, p. 47* | *Lecture Slides, H19 · Surgery The “Historical Standard”, p. 52* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]

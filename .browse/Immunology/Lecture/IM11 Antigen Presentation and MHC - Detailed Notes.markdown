@@ -94,6 +94,40 @@ Adaptive immunity separates humoral and cellular effectors by pathogen compartme
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM11/ID%26HD%2013%20-%20Antigen%20Presentation%20%26%20MHC%20-%20Slide%20Figure%20%28p2%29.webp" width="340" alt="ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p2)"> | <img src="../../../Immunology/Other/Media/IM11/ID%26HD%2013%20-%20Antigen%20Presentation%20%26%20MHC%20-%20Slide%20Figure%20%28p3%29.webp" width="340" alt="ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p3)"> |
+|---|---|
+| *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 2* | *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 3* |
+
+| <img src="../../../Immunology/Other/Media/IM11/Processing%20to%20presentation%20-%20Slide%20Figure%20%28p5%29.webp" width="340" alt="Processing to presentation - Slide Figure (p5)"> | <img src="../../../Immunology/Other/Media/IM11/Only%20cell%20in%20body%20that%20can%27t%20be%20affected%20by%20-%20Slide%20Figure%20%28p6%29.webp" width="340" alt="Only cell in body that can't be affected by - Slide Figure (p6)"> |
+|---|---|
+| *Lecture Slides, IM11 · Processing to presentation, p. 5* | *Lecture Slides, IM11 · Only cell in body that can't be affected by, p. 6* |
+
+| <img src="../../../Immunology/Other/Media/IM11/HLA%20codominant%20from%20chromosome%206%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="HLA codominant from chromosome 6 - Slide Figure (p7)"> | <img src="../../../Immunology/Other/Media/IM11/ID%26HD%2013%20-%20Antigen%20Presentation%20%26%20MHC%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p8)"> |
+|---|---|
+| *Lecture Slides, IM11 · HLA codominant from chromosome 6, p. 7* | *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM11/T%20cell%20only%20sees%20top%20of%20-%20Slide%20Figure%20%28p9%29.webp" width="340" alt="T cell only sees top of - Slide Figure (p9)"> | <img src="../../../Immunology/Other/Media/IM11/2%20%3D%20two%20-%20Slide%20Figure%20%28p10%29.webp" width="340" alt="2 = two - Slide Figure (p10)"> |
+|---|---|
+| *Lecture Slides, IM11 · T cell only sees top of, p. 9* | *Lecture Slides, IM11 · 2 = two, p. 10* |
+
+| <img src="../../../Immunology/Other/Media/IM11/T%20cell%20has%20to%20be%20opposite%20of%20-%20Slide%20Figure%20%28p11%29.webp" width="340" alt="T cell has to be opposite of - Slide Figure (p11)"> | <img src="../../../Immunology/Other/Media/IM11/6%20molecules%20-%20Slide%20Figure%20%28p13%29.webp" width="340" alt="6 molecules - Slide Figure (p13)"> |
+|---|---|
+| *Lecture Slides, IM11 · T cell has to be opposite of, p. 11* | *Lecture Slides, IM11 · 6 molecules, p. 13* |
+
+| <img src="../../../Immunology/Other/Media/IM11/Side%20chains%20that%20point%20down%20-%20Slide%20Figure%20%28p14%29.webp" width="340" alt="Side chains that point down - Slide Figure (p14)"> | <img src="../../../Immunology/Other/Media/IM11/ID%26HD%2013%20-%20Antigen%20Presentation%20%26%20MHC%20-%20Slide%20Figure%20%28p17%29.webp" width="340" alt="ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p17)"> |
+|---|---|
+| *Lecture Slides, IM11 · Side chains that point down, p. 14* | *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 17* |
+
+| <img src="../../../Immunology/Other/Media/IM11/Only%20need%20to%20know%20MHC%2C%20B2M%2C%20Calnexin%2C%20and%20TAP%20%28chaperone%29%20-%20Slide%20Figure%20%28p19%29.webp" width="340" alt="Only need to know MHC, B2M, Calnexin, and TAP (chaperone) - Slide Figure (p19)"> | <img src="../../../Immunology/Other/Media/IM11/Viruses%20keep%20MHC%20levels%20low%20but%20if%20none%20low%20enough%20amounts%20are%20-%20Slide%20Figure%20%28p20%29.webp" width="340" alt="Viruses keep MHC levels low but if none low enough amounts are - Slide Figure (p20)"> |
+|---|---|
+| *Lecture Slides, IM11 · Only need to know MHC, B2M, Calnexin, and TAP (chaperone), p. 19* | *Lecture Slides, IM11 · Viruses keep MHC levels low but if none/low enough amounts are present, p. 20* |
+
+| <img src="../../../Immunology/Other/Media/IM11/Two%20separate%20pathways%20-%20Slide%20Figure%20%28p23%29.webp" width="340" alt="Two separate pathways - Slide Figure (p23)"> | <img src="../../../Immunology/Other/Media/IM11/ID%26HD%2013%20-%20Antigen%20Presentation%20%26%20MHC%20-%20Slide%20Figure%20%28p26%29.webp" width="340" alt="ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p26)"> |
+|---|---|
+| *Lecture Slides, IM11 · Two separate pathways, p. 23* | *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 26* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

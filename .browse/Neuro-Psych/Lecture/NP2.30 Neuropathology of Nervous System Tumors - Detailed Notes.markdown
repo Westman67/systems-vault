@@ -77,6 +77,40 @@ Primary CNS tumors divide by origin into neural tube (gliomas, glioneuronal, neu
 >
 > - **Metastases and NF2 cues:** hematogenous brain metastases most often arise from lung, breast, melanoma, renal cell carcinoma, and GI primaries and typically localize supratentorially. NF2 results from mutation of the merlin gene on chromosome 22 (cytoskeletal contact inhibition). *(FA Cases Neuro p.57, p.73)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20I%20-%20Gross%20%28p40%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors I - Gross (p40)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20I%20-%20Histology%20%28p42%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors I - Histology (p42)"> |
+|---|---|
+| *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors I, p. 40* | *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors I, p. 42* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20I%20-%20Histology%20%28p47%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors I - Histology (p47)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20I%20-%20Histology%20%28p48%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors I - Histology (p48)"> |
+|---|---|
+| *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors I, p. 47* | *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors I, p. 48* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20I%20-%20Histology%20%28p54%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors I - Histology (p54)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20I%20-%20Histology%20%28p222%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors I - Histology (p222)"> |
+|---|---|
+| *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors I, p. 54* | *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors I, p. 222* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Gross%20%28p13%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Gross (p13)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Histology%20%28p21%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Histology (p21)"> |
+|---|---|
+| *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 13* | *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 21* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Histology%20%28p22%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Histology (p22)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Histology%20%28p32%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Histology (p32)"> |
+|---|---|
+| *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 22* | *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 32* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Histology%20%28p33%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Histology (p33)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Histology%20%28p34%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Histology (p34)"> |
+|---|---|
+| *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 33* | *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 34* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Histology%20%28p55%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Histology (p55)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.30/%E2%80%A2%20Histologically%2C%20the%20tumor%20cells%20resemble%20lymphoma%20elsewhere%20in%20-%20Histology%20%28p62%29.webp" width="340" alt="• Histologically, the tumor cells resemble lymphoma elsewhere in - Histology (p62)"> |
+|---|---|
+| *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 55* | *Lecture Slides, NP2.30 · • Histologically, the tumor cells resemble lymphoma elsewhere in the b, p. 62* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Histology%20%28p66%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Histology (p66)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.30/LBB30%20Neuropathology%20of%20NS%20Tumors%20II%20-%20Histology%20%28p74%29.webp" width="340" alt="LBB30 Neuropathology of NS Tumors II - Histology (p74)"> |
+|---|---|
+| *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 66* | *Lecture Slides, NP2.30 · LBB30 Neuropathology of NS Tumors II, p. 74* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

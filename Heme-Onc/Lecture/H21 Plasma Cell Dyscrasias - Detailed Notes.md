@@ -115,6 +115,39 @@ cssclasses:
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H21/Plasma Cells - Diagram (p6).webp\|340]] | ![[Heme-Onc/Other/Media/H21/Serum Protein Electrophoresis (SPEP) - EM (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, H21 · Plasma Cells, p. 6* | *Lecture Slides, H21 · Serum Protein Electrophoresis (SPEP), p. 8* |
+
+| ![[Heme-Onc/Other/Media/H21/Immunoglobulins - Diagram (p12).webp\|340]] | ![[Heme-Onc/Other/Media/H21/Immunofixation - EM (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, H21 · Immunoglobulins, p. 12* | *Lecture Slides, H21 · Immunofixation, p. 13* |
+
+| ![[Heme-Onc/Other/Media/H21/Proteinuria - Diagram (p15).webp\|340]] | ![[Heme-Onc/Other/Media/H21/Free Light Chains - EM (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, H21 · Proteinuria, p. 15* | *Lecture Slides, H21 · Free Light Chains, p. 16* |
+
+| ![[Heme-Onc/Other/Media/H21/Multiple Myeloma Definition - Histology (p22).webp\|340]] | ![[Heme-Onc/Other/Media/H21/Epidemiology - EM (p23).webp\|340]] |
+|---|---|
+| *Lecture Slides, H21 · Multiple Myeloma Definition, p. 22* | *Lecture Slides, H21 · Epidemiology, p. 23* |
+
+| ![[Heme-Onc/Other/Media/H21/Treatment Overview - Diagram (p25).webp\|340]] | ![[Heme-Onc/Other/Media/H21/Autologous Stem Cell (Bone Marrow) Transplant in Multiple Myeloma - Diagram (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, H21 · Treatment Overview, p. 25* | *Lecture Slides, H21 · Autologous Stem Cell (Bone Marrow) Transplant in Multiple Myeloma, p. 26* |
+
+| ![[Heme-Onc/Other/Media/H21/Bispecific Antibodies - Diagram (p29).webp\|340]] | ![[Heme-Onc/Other/Media/H21/Amyloid (Protein Aggregation in Organs) - EM (p31).webp\|340]] |
+|---|---|
+| *Lecture Slides, H21 · Bispecific Antibodies, p. 29* | *Lecture Slides, H21 · Amyloid (Protein Aggregation in Organs), p. 31* |
+
+| ![[Heme-Onc/Other/Media/H21/Diagnose Amyloid - Diagram (p33).webp\|340]] | ![[Heme-Onc/Other/Media/H21/Organ Involvement - EM (p34).webp\|340]] |
+|---|---|
+| *Lecture Slides, H21 · Diagnose Amyloid, p. 33* | *Lecture Slides, H21 · Organ Involvement, p. 34* |
+
+| ![[Heme-Onc/Other/Media/H21/Hyperviscosity - Diagram (p41).webp\|340]] | ![[Heme-Onc/Other/Media/H21/21 PlasmaCell2026 - Diagram (p42).webp\|340]] |
+|---|---|
+| *Lecture Slides, H21 · Hyperviscosity, p. 41* | *Lecture Slides, H21 · 21 PlasmaCell2026, p. 42* |
 
 ## Mnemonics
 

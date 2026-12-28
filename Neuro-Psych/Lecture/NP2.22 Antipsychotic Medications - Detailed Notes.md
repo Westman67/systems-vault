@@ -113,6 +113,28 @@ FDA-approved in late 2024, **xanomeline + trospium** targets muscarinic acetylch
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p4).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 4* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 5* |
+
+| ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p6).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - EM (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 6* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 9* |
+
+| ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p10).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 10* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - EM (p15).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 15* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 16* |
+
+| ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p20).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.22/LBB22 Antipsychotic Medications - Diagram (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 20* | *Lecture Slides, NP2.22 · LBB22 Antipsychotic Medications, p. 21* |
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

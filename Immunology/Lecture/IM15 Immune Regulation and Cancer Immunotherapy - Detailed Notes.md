@@ -124,6 +124,40 @@ T-cell activation requires MHC–TCR + CD28–B7, but tumors prematurely upregul
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM15/Most important regulator of immune - Slide Figure (p2).webp\|340]] | ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM15 · Most important regulator of immune, p. 2* | *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 3* |
+
+| ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p4).webp\|340]] | ![[Immunology/Other/Media/IM15/Lifespan of memory B cell is - Slide Figure (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 4* | *Lecture Slides, IM15 · Lifespan of memory B cell is, p. 5* |
+
+| ![[Immunology/Other/Media/IM15/Cancer antigens are aberrant self - Slide Figure (p6).webp\|340]] | ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM15 · Cancer antigens are aberrant self, p. 6* | *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 7* |
+
+| ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p8).webp\|340]] | ![[Immunology/Other/Media/IM15/Tumor produces a tumor suppressing - Slide Figure (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 8* | *Lecture Slides, IM15 · Tumor produces a tumor suppressing, p. 9* |
+
+| ![[Immunology/Other/Media/IM15/Cancer - Slide Figure (p10).webp\|340]] | ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM15 · Cancer, p. 10* | *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 11* |
+
+| ![[Immunology/Other/Media/IM15/Inhibitors prevent T cell activation, need to inhibit - Slide Figure (p12).webp\|340]] | ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM15 · Inhibitors prevent T cell activation, need to inhibit, p. 12* | *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 13* |
+
+| ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p15).webp\|340]] | ![[Immunology/Other/Media/IM15/T cells CANNOT be transferred but B cells can - Slide Figure (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 15* | *Lecture Slides, IM15 · T cells CANNOT be transferred but B cells can, p. 16* |
+
+| ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p21).webp\|340]] | ![[Immunology/Other/Media/IM15/ID&HD 19 - Regulation of the Immune Response and Cancer - Slide Figure (p28).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 21* | *Lecture Slides, IM15 · ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy, p. 28* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

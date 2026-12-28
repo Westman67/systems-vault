@@ -90,6 +90,28 @@ Spread via **respiratory droplets** and saliva, *N. meningitidis* asymptomatical
 >
 > - **Disseminated gonococcal infection (DGI) triad:** tenosynovitis (tendon insertion pain), pustular or necrotic dermatitis, and migratory polyarthralgias in a sexually active patient distinguish DGI from isolated gonococcal monoarticular septic arthritis and Fitz-Hugh-Curtis perihepatitis. *(FA CPR MB p.48, p.53)*
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p2).webp\|340]] | ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 2* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 3* |
+
+| ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p8).webp\|340]] | ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p8) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 8* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 8* |
+
+| ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p9).webp\|340]] | ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - EM (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 9* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 10* |
+
+| ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p15).webp\|340]] | ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - EM (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 15* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 16* |
+
+| ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p16).webp\|340]] | ![[Microbiology/Other/Media/MB12/ID&HD 58 - Neisseria - Diagram (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 16* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 18* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

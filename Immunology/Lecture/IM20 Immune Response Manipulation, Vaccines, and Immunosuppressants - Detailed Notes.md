@@ -103,6 +103,40 @@ In older DTP formulations, killed whole *Bordetella pertussis* naturally functio
 - **Passive RSV mAb vs. Maternal Vaccine:** Nirsevimab (Beyfortus) is a long-acting monoclonal antibody (~80% reduction in infant RSV hospitalizations) supplying immediate passive immunity, not active vaccination; Abrysvo immunizes pregnant mothers so transplacental IgG protects newborns.
 - **Special populations:** Egg allergy is no longer a contraindication to egg-grown influenza vaccines. Immunocompromised patients (prednisone ≥ 20 mg/day, alkylators, antimetabolites, TNF blockers, transplant recipients, DiGeorge/WAS, advanced HIV) required a 3rd primary mRNA COVID-19 dose and must avoid live attenuated vaccines. Under the CDC January 5, 2026 childhood framework, vaccines stratify into 10 universal consensus vaccines (plus varicella), high-risk indications, and shared clinical decision-making (including a 1-dose HPV option).
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM20/Deleting this slide as he said to ignore it - Slide Figure (p3).webp\|340]] | ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM20 · Deleting this slide as he said to ignore it, p. 3* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 5* |
+
+| ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p7).webp\|340]] | ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 7* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 9* |
+
+| ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p10).webp\|340]] | ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 10* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 11* |
+
+| ![[Immunology/Other/Media/IM20/Attenuated vaccines usually last longer - Slide Figure (p12).webp\|340]] | ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM20 · Attenuated vaccines usually last longer, p. 12* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 13* |
+
+| ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p14).webp\|340]] | ![[Immunology/Other/Media/IM20/Not actually a vaccine - Slide Figure (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 14* | *Lecture Slides, IM20 · Not actually a vaccine, p. 15* |
+
+| ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p16).webp\|340]] | ![[Immunology/Other/Media/IM20/For carbohydrates - Slide Figure (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 16* | *Lecture Slides, IM20 · For carbohydrates, p. 18* |
+
+| ![[Immunology/Other/Media/IM20/then boosts the adaptive - Slide Figure (p19).webp\|340]] | ![[Immunology/Other/Media/IM20/Not a TLR but a - Slide Figure (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM20 · then boosts the adaptive, p. 19* | *Lecture Slides, IM20 · Not a TLR but a, p. 20* |
+
+| ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p21).webp\|340]] | ![[Immunology/Other/Media/IM20/ID&HD 24 - Immune Response Manipulation - Slide Figure (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 21* | *Lecture Slides, IM20 · ID&HD 24 - Immune Response Manipulation, p. 22* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology/Study Material/Mnemonics|Mnemonics]] and [[Microbiology/Study Material/Mnemonics|Microbiology — Mnemonics]].

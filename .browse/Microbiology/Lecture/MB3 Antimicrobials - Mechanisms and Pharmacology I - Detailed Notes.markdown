@@ -79,6 +79,28 @@ Cephalosporins replace the 5-membered penicillin ring with a **6-membered sulfur
 - Meningococcal meningitis capstone case: A 19-year-old college student with fever (102 °F), tachycardia (112 bpm), hypotension (90/70 mmHg), headache, 1-day diarrhea, acute facial/limb rash over 4 h, and CSF PMNs filled with Gram-negative diplococci has *Neisseria meningitidis* meningitis (rising where vaccination drops). Selection requires a bactericidal, GNC-active agent crossing the BBB: piperacillin-tazobactam fails CNS entry, whereas IV **ceftriaxone** wins through superior **CSF penetration**, bactericidal activity, and longer half-life enabling twice-daily dosing.
 - Bridge to `MB4` cell-wall and membrane agents: When MRSA mutates PBP2a, **vancomycin** binds D-Ala-D-Ala directly (IV for MRSA; unabsorbed PO for *C. difficile*; risks nephrotoxicity, mast-cell infusion reaction, and VRE D-Ala-D-Lac escape), while **daptomycin** depolarizes Gram-positive membranes (MRSA/VRE) but is inactivated by **pulmonary surfactant** and contraindicated in pneumonia.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p7)"> | <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20EM%20%28p11%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - EM (p11)"> |
+|---|---|
+| *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 7* | *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 11* |
+
+| <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20EM%20%28p12%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - EM (p12)"> | <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p14%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 12* | *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 14* |
+
+| <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p14%29%20%282%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p14) (2)"> | <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p18%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 14* | *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 18* |
+
+| <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p23%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p23)"> | <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p27%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p27)"> |
+|---|---|
+| *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 23* | *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 27* |
+
+| <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p28%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p28)"> | <img src="../../../Microbiology/Other/Media/MB3/ID%26HD%2044%20-%20Antimicrobials%20-%20Mechanisms%20%26%20Pharmacology%20I%20Part%202%20Cut%20-%20Diagram%20%28p28%29%20%282%29.webp" width="340" alt="ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut - Diagram (p28) (2)"> |
+|---|---|
+| *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 28* | *Lecture Slides, MB3 · ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut, p. 28* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).

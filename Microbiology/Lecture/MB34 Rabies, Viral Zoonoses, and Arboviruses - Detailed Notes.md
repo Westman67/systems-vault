@@ -153,6 +153,40 @@ Arboviruses are maintained by **biological transfer** via hematophagous arthropo
 >
 > - **Rabies CNS pattern:** after retrograde axonal transport via nicotinic ACh receptors, rabies infects CNS neurons including Ammon horn of the hippocampus, producing painful pharyngeal spasms (hydrophobia) and autonomic hypersalivation. *(FA Cases Micro p.118)*
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - Gross (p3).webp\|340]] | ![[Microbiology/Other/Media/MB34/Glycoprotein is the major immunogenic antigen which is present on - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB34 · ID&HD 89 - Rabies and Viral Zoonotic Infections I, p. 3* | *Lecture Slides, MB34 · Glycoprotein is the major immunogenic antigen which is present on the, p. 6* |
+
+| ![[Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - Diagram (p17).webp\|340]] | ![[Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - EM (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB34 · ID&HD 89 - Rabies and Viral Zoonotic Infections I, p. 17* | *Lecture Slides, MB34 · ID&HD 89 - Rabies and Viral Zoonotic Infections I, p. 20* |
+
+| ![[Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - Diagram (p29).webp\|340]] | ![[Microbiology/Other/Media/MB34/ID&HD 89 - Rabies and Viral Zoonotic Infections I - Diagram (p44).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB34 · ID&HD 89 - Rabies and Viral Zoonotic Infections I, p. 29* | *Lecture Slides, MB34 · ID&HD 89 - Rabies and Viral Zoonotic Infections I, p. 44* |
+
+| ![[Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p3).webp\|340]] | ![[Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 3* | *Lecture Slides, MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 5* |
+
+| ![[Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p6).webp\|340]] | ![[Microbiology/Other/Media/MB34/+ sense genome is directly recognized by our translational - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 6* | *Lecture Slides, MB34 · + sense genome is directly recognized by our translational machinery,, p. 10* |
+
+| ![[Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p12).webp\|340]] | ![[Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 12* | *Lecture Slides, MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 15* |
+
+| ![[Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p19).webp\|340]] | ![[Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 19* | *Lecture Slides, MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 21* |
+
+| ![[Microbiology/Other/Media/MB34/ID&HD 90 - Rabies and Viral Zoonotic Infections II - Diagram (p24).webp\|340]] | ![[Microbiology/Other/Media/MB34/Lots of cross-reactivity with Dengue, so a primary dengue - Diagram (p33).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB34 · ID&HD 90 - Rabies and Viral Zoonotic Infections II, p. 24* | *Lecture Slides, MB34 · Lots of cross-reactivity with Dengue, so a primary dengue infection, a, p. 33* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology/Study Material/Mnemonics|Mnemonics]].

@@ -82,6 +82,27 @@
 > 3. 41-year-old woman with paresthesias, clumsiness, Hb 6.8, **MCV 99**, low B12 (42), ↑MMA, low ferritin -> **Combined Vitamin B12 deficiency and iron deficiency anemia** (consider chronic antacid/PPI use).
 > 4. RA patient on methotrexate developing macrocytic anemia -> **Impaired DNA synthesis**.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p3%29.webp" width="340" alt="!5 Anemia III - Diagram (p3)"> | <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p3%29%20%282%29.webp" width="340" alt="!5 Anemia III - Diagram (p3) (2)"> |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 3* | *Lecture Slides, H5 · !5 Anemia III, p. 3* |
+
+| <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p4%29.webp" width="340" alt="!5 Anemia III - Diagram (p4)"> | <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p4%29%20%282%29.webp" width="340" alt="!5 Anemia III - Diagram (p4) (2)"> |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 4* | *Lecture Slides, H5 · !5 Anemia III, p. 4* |
+
+| <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p5%29.webp" width="340" alt="!5 Anemia III - Diagram (p5)"> | <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p5%29%20%282%29.webp" width="340" alt="!5 Anemia III - Diagram (p5) (2)"> |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 5* | *Lecture Slides, H5 · !5 Anemia III, p. 5* |
+
+| <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p6%29.webp" width="340" alt="!5 Anemia III - Diagram (p6)"> | <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p6%29%20%282%29.webp" width="340" alt="!5 Anemia III - Diagram (p6) (2)"> |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 6* | *Lecture Slides, H5 · !5 Anemia III, p. 6* |
+
+| <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p11%29.webp" width="340" alt="!5 Anemia III - Diagram (p11)"> | <img src="../../../Heme-Onc/Other/Media/H5/%215%20Anemia%20III%20-%20Diagram%20%28p11%29%20%282%29.webp" width="340" alt="!5 Anemia III - Diagram (p11) (2)"> |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 11* | *Lecture Slides, H5 · !5 Anemia III, p. 11* |
 
 ## Mnemonics
 

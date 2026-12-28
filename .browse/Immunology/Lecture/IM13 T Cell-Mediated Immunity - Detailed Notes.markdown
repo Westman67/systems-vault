@@ -112,6 +112,28 @@ Polarizing cytokines from innate APCs induce lineage-defining transcription fact
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p4%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p4)"> | <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p4%29%20%282%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p4) (2)"> |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 4* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 4* |
+
+| <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p5%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p5)"> | <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p5%29%20%282%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p5) (2)"> |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 5* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 5* |
+
+| <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p6)"> | <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p6%29%20%282%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p6) (2)"> |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 6* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 6* |
+
+| <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p8)"> | <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 8* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 9* |
+
+| <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p10)"> | <img src="../../../Immunology/Other/Media/IM13/ID%26HD%2017%20-%20T%20Cell-Mediated%20Immunity%20-%20Diagram%20%28p14%29.webp" width="340" alt="ID&HD 17 - T Cell-Mediated Immunity - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 10* | *Lecture Slides, IM13 · ID&HD 17 - T Cell-Mediated Immunity, p. 14* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

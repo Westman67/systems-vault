@@ -115,6 +115,27 @@ Chronic exposure to **procainamide** (highest risk), **hydralazine**, isoniazid,
 
 *Arachidonic acid metabolism: COX-1 blockade by aspirin and non-selective NSAIDs shunts substrate toward 5-LOX cysteinyl leukotrienes (LTC4, LTD4, LTE4), driving bronchospasm and nasal polyposis in AERD.*
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM19/ID&HD 23 - Drug Allergy - EM (p5).webp\|340]] | ![[Immunology/Other/Media/IM19/ID&HD 23 - Drug Allergy - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM19 · ID&HD 23 - Drug Allergy, p. 5* | *Lecture Slides, IM19 · ID&HD 23 - Drug Allergy, p. 5* |
+
+| ![[Immunology/Other/Media/IM19/Or, most often, Th1 cells - Diagram (p6).webp\|340]] | ![[Immunology/Other/Media/IM19/Type I due to rapid onset, all 4 are possible with penicillin - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM19 · Or, most often, Th1 cells, p. 6* | *Lecture Slides, IM19 · Type I due to rapid onset, all 4 are possible with penicillin though, p. 8* |
+
+| ![[Immunology/Other/Media/IM19/Type I due to rapid onset, all 4 are possible with penicillin - Diagram (p8) (2).webp\|340]] | ![[Immunology/Other/Media/IM19/Bind to RBC and - EM (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM19 · Type I due to rapid onset, all 4 are possible with penicillin though, p. 8* | *Lecture Slides, IM19 · Bind to RBC and, p. 9* |
+
+| ![[Immunology/Other/Media/IM19/ID&HD 23 - Drug Allergy - EM (p10).webp\|340]] | ![[Immunology/Other/Media/IM19/ID&HD 23 - Drug Allergy - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM19 · ID&HD 23 - Drug Allergy, p. 10* | *Lecture Slides, IM19 · ID&HD 23 - Drug Allergy, p. 10* |
+
+| ![[Immunology/Other/Media/IM19/SLE (Systemic Lupus - Diagram (p11).webp\|340]] | ![[Immunology/Other/Media/IM19/SLE (Systemic Lupus - Diagram (p11) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM19 · SLE (Systemic Lupus, p. 11* | *Lecture Slides, IM19 · SLE (Systemic Lupus, p. 11* |
 
 ## Mnemonics
 

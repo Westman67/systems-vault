@@ -117,6 +117,28 @@
 >
 > - **PV microvascular vignette cues:** erythromelalgia (intermittent red, warm, puffy, intensely burning extremities) and splanchnic thrombosis (such as splenic vein thrombosis) are classic board triggers for polycythemia vera. *(FA CPR HO p.48)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H22/4%20NYU%20Long%20Island%20School%20of%20Medicine%20-%20Diagram%20%28p4%29.webp" width="340" alt="4 NYU Long Island School of Medicine - Diagram (p4)"> | <img src="../../../Heme-Onc/Other/Media/H22/Definition%20MPNS%20-%20Diagram%20%28p5%29.webp" width="340" alt="Definition MPNS - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, H22 · 4 NYU Long Island School of Medicine, p. 4* | *Lecture Slides, H22 · Definition MPNS, p. 5* |
+
+| <img src="../../../Heme-Onc/Other/Media/H22/Mutation%20Frequency%20-%20Diagram%20%28p7%29.webp" width="340" alt="Mutation Frequency - Diagram (p7)"> | <img src="../../../Heme-Onc/Other/Media/H22/22%20MPN2026%20-%20Diagram%20%28p9%29.webp" width="340" alt="22 MPN2026 - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, H22 · Mutation Frequency, p. 7* | *Lecture Slides, H22 · 22 MPN2026, p. 9* |
+
+| <img src="../../../Heme-Onc/Other/Media/H22/JAK2%20V617F%20Mutation%20Mechanism%20in%20Polycythemia%20Vera%20-%20Diagram%20%28p10%29.webp" width="340" alt="JAK2 V617F Mutation Mechanism in Polycythemia Vera - Diagram (p10)"> | <img src="../../../Heme-Onc/Other/Media/H22/22%20MPN2026%20-%20Diagram%20%28p11%29.webp" width="340" alt="22 MPN2026 - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, H22 · JAK2 V617F Mutation Mechanism in Polycythemia Vera, p. 10* | *Lecture Slides, H22 · 22 MPN2026, p. 11* |
+
+| <img src="../../../Heme-Onc/Other/Media/H22/Polycythemia%20Vera%20%28PV%29%20-%20Diagram%20%28p17%29.webp" width="340" alt="Polycythemia Vera (PV) - Diagram (p17)"> | <img src="../../../Heme-Onc/Other/Media/H22/Primary%20Myelofibrosis%20%28PMF%29%20-%20EM%20%28p22%29.webp" width="340" alt="Primary Myelofibrosis (PMF) - EM (p22)"> |
+|---|---|
+| *Lecture Slides, H22 · Polycythemia Vera (PV), p. 17* | *Lecture Slides, H22 · Primary Myelofibrosis (PMF), p. 22* |
+
+| <img src="../../../Heme-Onc/Other/Media/H22/Primary%20Myelofibrosis%20%28PMF%29%20-%20Diagram%20%28p22%29.webp" width="340" alt="Primary Myelofibrosis (PMF) - Diagram (p22)"> | <img src="../../../Heme-Onc/Other/Media/H22/Extramedullary%20Hematopoiesis%20-%20EM%20%28p23%29.webp" width="340" alt="Extramedullary Hematopoiesis - EM (p23)"> |
+|---|---|
+| *Lecture Slides, H22 · Primary Myelofibrosis (PMF), p. 22* | *Lecture Slides, H22 · Extramedullary Hematopoiesis, p. 23* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).

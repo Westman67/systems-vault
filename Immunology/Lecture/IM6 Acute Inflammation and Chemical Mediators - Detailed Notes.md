@@ -115,6 +115,28 @@ By Starling equilibrium, normal vessels balance hydrostatic and oncotic pressure
 11. Earliest vascular change in acute inflammation: **Arteriolar vasodilation** (preceding increased permeability).
 12. **Anti-inflammatory mediator:** **Lipoxin** (unlike pro-inflammatory TNF, bradykinin, LTB4, PGE2).
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM6/Retraction of endothelial cells - Slide Figure (p5).webp\|340]] | ![[Immunology/Other/Media/IM6/Neutrophils can stay longer with - Slide Figure (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM6 · Retraction of endothelial cells, p. 5* | *Lecture Slides, IM6 · Neutrophils can stay longer with, p. 7* |
+
+| ![[Immunology/Other/Media/IM6/Neutrophil suicide to spiderman web shit - Slide Figure (p8).webp\|340]] | ![[Immunology/Other/Media/IM6/TNF, IL-1, IL-6 often - Slide Figure (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM6 · Neutrophil suicide to spiderman web shit, p. 8* | *Lecture Slides, IM6 · TNF, IL-1, IL-6 often, p. 11* |
+
+| ![[Immunology/Other/Media/IM6/ID&HD 7 - Inflammation & Repair 1 - Slide Figure (p12).webp\|340]] | ![[Immunology/Other/Media/IM6/Ignore for now - Slide Figure (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM6 · ID&HD 7 - Inflammation & Repair 1, p. 12* | *Lecture Slides, IM6 · Ignore for now, p. 13* |
+
+| ![[Immunology/Other/Media/IM6/Can be trauma based as well - Slide Figure (p14).webp\|340]] | ![[Immunology/Other/Media/IM6/Fibrin is very eosinophilic - Slide Figure (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM6 · Can be trauma based as well, p. 14* | *Lecture Slides, IM6 · Fibrin is very eosinophilic, p. 15* |
+
+| ![[Immunology/Other/Media/IM6/Gap - Slide Figure (p16).webp\|340]] | ![[Immunology/Other/Media/IM6/ID&HD 7 - Inflammation & Repair 1 - Slide Figure (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM6 · Gap, p. 16* | *Lecture Slides, IM6 · ID&HD 7 - Inflammation & Repair 1, p. 17* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

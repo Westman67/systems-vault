@@ -124,6 +124,27 @@ Central tolerance is incomplete because tissue-restricted self-proteins may be a
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p2%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p2)"> | <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p3%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p3)"> |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 2* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 3* |
+
+| <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p4%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p4)"> | <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p4%29%20%282%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p4) (2)"> |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 4* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 4* |
+
+| <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p5%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p5)"> | <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 5* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 6* |
+
+| <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p8)"> | <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p8%29%20%282%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p8) (2)"> |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 8* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p12)"> | <img src="../../../Immunology/Other/Media/IM12/ID%26HD%2015%20-%20T%20Cell%20Development%20-%20Diagram%20%28p13%29.webp" width="340" alt="ID&HD 15 - T Cell Development - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 12* | *Lecture Slides, IM12 · ID&HD 15 - T Cell Development, p. 13* |
 
 ## Mnemonics
 

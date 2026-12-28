@@ -112,6 +112,40 @@ cssclasses:
 > - **Bedside cues:** pagophagia (craving and chewing ice), koilonychia (spoon nails), cheilosis, and esophageal webs (Plummer-Vinson syndrome) point to iron deficiency anemia. *(FA CPR HO p.6, FA Cases HO p.16)*
 > - **Workup rule:** newly diagnosed iron deficiency anemia in men or postmenopausal women requires evaluating for occult GI blood loss (especially colon cancer) unless another cause is obvious. Hookworm is the leading cause worldwide. *(FA Cases HO p.17)*
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p2).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 2* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 3* |
+
+| ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p7).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 7* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 9* |
+
+| ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p9) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 9* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 10* |
+
+| ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p15).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 15* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 17* |
+
+| ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p19).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 19* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 19* |
+
+| ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p27).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p27).webp\|340]] |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 27* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 27* |
+
+| ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p29).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p32).webp\|340]] |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 29* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 32* |
+
+| ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - Diagram (p32).webp\|340]] | ![[Heme-Onc/Other/Media/H3/!3 4 Anemia I II - EM (p34).webp\|340]] |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 32* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 34* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc/Study Material/Mnemonics|Mnemonics]].

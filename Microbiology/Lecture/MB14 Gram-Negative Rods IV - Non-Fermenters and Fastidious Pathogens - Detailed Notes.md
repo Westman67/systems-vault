@@ -77,6 +77,27 @@ Short, plump, environmental non-fermenter and occasional colonizer; forms the "A
 - Molecular pathogenesis: Colonizes ciliated tracheal/upper-airway epithelium using filamentous hemagglutinin (FHA, binds galactose in membrane **sulfatides**), **pertactin**, and **pili**, impairing ciliary clearance. Pertussis toxin (`AB` exotoxin) binds **lactosylceramide** on ciliated cells (`S2` B-subunit) and ADP-ribosylates `Gi` (A-subunit), elevating intracellular cAMP to drive ion/fluid loss, **thick mucus**, and lymphocytosis.
 - Vaccine evolution & waning immunity: Legacy **whole-cell pertussis** (inactivated bacteria carrying innate **LPS** and **peptidoglycan** adjuvants that strongly stimulate initial immunity) cut US incidence **`>99%`** (`>200,000` → `~1,000/yr`) at the price of severe reactogenicity. Modern acellular vaccines (**`DTaP`**, **`Tdap`** booster; `3` early formulations) combine **pertussis toxoid** + FHA ± pertactin/pili with a milder adjuvant; alongside vaccine hesitancy, **rapidly waning immunity** (resurgence in `13–14`-year-olds despite an `11–12` yr booster, briefly interrupted by COVID-19 masking) sustains periodic outbreaks.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p4).webp\|340]] | ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p4) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 4* | *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 4* |
+
+| ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - Diagram (p5).webp\|340]] | ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 5* | *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 6* |
+
+| ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p6) (2).webp\|340]] | ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - Diagram (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 6* | *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 7* |
+
+| ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - Diagram (p8).webp\|340]] | ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 8* | *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 9* |
+
+| ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - Diagram (p14).webp\|340]] | ![[Microbiology/Other/Media/MB14/ID&HD 63 - Gram Negative Rods IV - EM (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 14* | *Lecture Slides, MB14 · ID&HD 63 - Gram Negative Rods IV, p. 19* |
 
 ## Mnemonics
 

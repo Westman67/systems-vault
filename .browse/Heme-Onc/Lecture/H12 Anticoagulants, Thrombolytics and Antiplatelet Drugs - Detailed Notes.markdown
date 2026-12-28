@@ -93,6 +93,27 @@
 - **Dipyridamole:** Inhibits cAMP phosphodiesterase + adenosine reuptake $\rightarrow$ vasodilation + antiplatelet effect; combined with aspirin for **secondary stroke/TIA prevention**.
 - **Cilostazol:** **PDE-3 inhibitor** raising cAMP $\rightarrow$ vasodilation + platelet inhibition; used for **intermittent claudication**.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H12/Dr.%20Powers%20-%20Anticoagulant%2C%20Antiplatelet%20and%20Thrombolytic%20Drugs%20-%20Diagram%20%28p4%29.webp" width="340" alt="Dr. Powers - Anticoagulant, Antiplatelet and Thrombolytic Drugs - Diagram (p4)"> | <img src="../../../Heme-Onc/Other/Media/H12/Warfarin%20pharmacokinetics%20100%25%20bioavailability%2C%2036-40%20half-life%20-%20Diagram%20%28p11%29.webp" width="340" alt="Warfarin pharmacokinetics 100% bioavailability, 36-40 half-life - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, H12 · Dr. Powers - Anticoagulant, Antiplatelet and Thrombolytic Drugs. I. Hemostasis (cessation of, p. 4* | *Lecture Slides, H12 · Warfarin pharmacokinetics 100% bioavailability, 36-40 half-life, 99% plasma protein binding ,, p. 11* |
+
+| <img src="../../../Heme-Onc/Other/Media/H12/Direct%20Factor%20FXa%20inhibitors%20%E2%80%93%20Rivaroxaban%2C%20Apixaban%2C%20Edoxaban%20-%20Diagram%20%28p16%29.webp" width="340" alt="Direct Factor FXa inhibitors – Rivaroxaban, Apixaban, Edoxaban - Diagram (p16)"> | <img src="../../../Heme-Onc/Other/Media/H12/4.%20Apixaban%20%E2%80%93%20direct%20Factor%20Xa%20inhibitor.%20Twice%20a%20day%20oral%20-%20Diagram%20%28p17%29.webp" width="340" alt="4. Apixaban – direct Factor Xa inhibitor. Twice a day oral - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, H12 · Direct Factor FXa inhibitors – Rivaroxaban, Apixaban, Edoxaban, p. 16* | *Lecture Slides, H12 · 4. Apixaban – direct Factor Xa inhibitor. Twice a day oral dosing. Pharmacokinetics orally, p. 17* |
+
+| <img src="../../../Heme-Onc/Other/Media/H12/4.%20Apixaban%20%E2%80%93%20direct%20Factor%20Xa%20inhibitor.%20Twice%20a%20day%20oral%20-%20Diagram%20%28p17%29%20%282%29.webp" width="340" alt="4. Apixaban – direct Factor Xa inhibitor. Twice a day oral - Diagram (p17) (2)"> | <img src="../../../Heme-Onc/Other/Media/H12/V.%20Antiplatelet%20Drugs%20Aspirin%20%28acetylsalicylic%20acid%29%20-%20Diagram%20%28p27%29.webp" width="340" alt="V. Antiplatelet Drugs Aspirin (acetylsalicylic acid) - Diagram (p27)"> |
+|---|---|
+| *Lecture Slides, H12 · 4. Apixaban – direct Factor Xa inhibitor. Twice a day oral dosing. Pharmacokinetics orally, p. 17* | *Lecture Slides, H12 · V. Antiplatelet Drugs Aspirin (acetylsalicylic acid) - nonselective cyclooxygenase (COX), p. 27* |
+
+| <img src="../../../Heme-Onc/Other/Media/H12/C.%20Platelet%20GPIIb%20IIIa%20receptor%20antagonists%20%28all%20administered%20-%20Diagram%20%28p31%29.webp" width="340" alt="C. Platelet GPIIb IIIa receptor antagonists (all administered - Diagram (p31)"> | <img src="../../../Heme-Onc/Other/Media/H12/12%20Anticoagulants_Thrombolytics_2026_w_PE_Qs%20-%20EM%20%28p33%29.webp" width="340" alt="12 Anticoagulants_Thrombolytics_2026_w_PE_Qs - EM (p33)"> |
+|---|---|
+| *Lecture Slides, H12 · C. Platelet GPIIb IIIa receptor antagonists (all administered i.v. ), p. 31* | *Lecture Slides, H12 · 12 Anticoagulants_Thrombolytics_2026_w_PE_Qs, p. 33* |
+
+| <img src="../../../Heme-Onc/Other/Media/H12/D.%20Dipyridamole%20multiple%20actions%20%28vasodilation%2C%20platelet%20-%20Diagram%20%28p34%29.webp" width="340" alt="D. Dipyridamole multiple actions (vasodilation, platelet - Diagram (p34)"> | <img src="../../../Heme-Onc/Other/Media/H12/12%20Anticoagulants_Thrombolytics_2026_w_PE_Qs%20-%20EM%20%28p35%29.webp" width="340" alt="12 Anticoagulants_Thrombolytics_2026_w_PE_Qs - EM (p35)"> |
+|---|---|
+| *Lecture Slides, H12 · D. Dipyridamole multiple actions (vasodilation, platelet inhibition) used in combo with, p. 34* | *Lecture Slides, H12 · 12 Anticoagulants_Thrombolytics_2026_w_PE_Qs, p. 35* |
 
 ## Mnemonics
 

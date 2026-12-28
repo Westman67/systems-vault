@@ -162,6 +162,28 @@ Lipophilic IV agents enter the brain in seconds; single-bolus recovery stems fro
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p2%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p2)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p5%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 2* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 5* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p6)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p13%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 6* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 13* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p15%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p15)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p16%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p16)"> |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 15* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 16* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p22%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p22)"> |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 21* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 22* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p26%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p26)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.4/LBB17%20Reticular%20Formation%20Notes%20-%20Diagram%20%28p27%29.webp" width="340" alt="LBB17 Reticular Formation Notes - Diagram (p27)"> |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 26* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 27* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

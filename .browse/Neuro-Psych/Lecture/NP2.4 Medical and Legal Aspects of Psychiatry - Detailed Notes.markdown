@@ -98,6 +98,28 @@ A physician-patient relationship begins upon examination and treatment—and **c
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p4%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p5%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 4* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 5* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p7%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p7)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p10)"> |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 7* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 10* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p12)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p13%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 12* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 13* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p35%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p35)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p39%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p39)"> |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 35* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 39* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p43%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p43)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.4/LBB4%20Medical%20and%20Legal%20Aspects%20in%20Psychiatry%20-%20Diagram%20%28p49%29.webp" width="340" alt="LBB4 Medical and Legal Aspects in Psychiatry - Diagram (p49)"> |
+|---|---|
+| *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 43* | *Lecture Slides, NP2.4 · LBB4 Medical and Legal Aspects in Psychiatry, p. 49* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

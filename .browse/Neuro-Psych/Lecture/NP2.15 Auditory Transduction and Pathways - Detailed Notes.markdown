@@ -85,6 +85,27 @@ The receptor potential is a nonlinear (sigmoidal) function of bundle displacemen
 - Intensity (loudness) coding: Each IHC synapses with ~10 spiral ganglion afferents spanning different activation thresholds. Soft sounds recruit only low-threshold fibers; louder sounds release more glutamate to recruit higher-threshold fibers and raise firing rates.
 - Hair cell loss & clinical correlation: Human cochlear hair cells lack meaningful regenerative capacity, so damage from **noise ≥120 dB**, aging (**presbycusis**—basal high-frequency loss first), **ototoxic drugs** (aminoglycosides, cisplatin—often injuring OHCs first), or labyrinthine infections causes permanent **sensorineural hearing loss (SNHL)**. Hearing aids amplify sound for residual hair cells, whereas **cochlear implants** bypass destroyed hair cells entirely to stimulate auditory nerve fibers directly. At the bedside, conductive loss (e.g., cerumen, otosclerosis) lateralizes Weber to the affected ear with BC > AC on Rinne, whereas SNHL lateralizes to the intact ear with AC > BC; above the cochlear nuclei, bilateral brainstem projections ensure a unilateral central lesion never causes unilateral deafness.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - Diagram (p6)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p8%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - Diagram (p8)"> |
+|---|---|
+| *Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 6* | *Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 8* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - Diagram (p10)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p11%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 10* | *Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 11* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - Diagram (p12)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20EM%20%28p19%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - EM (p19)"> |
+|---|---|
+| *Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 12* | *Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 19* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - Diagram (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p22%29.webp" width="340" alt="LBB15 Auditory Transduction & Pathways - Diagram (p22)"> |
+|---|---|
+| *Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 21* | *Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 22* |
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.15/LBB15%20Auditory%20Transduction%20%26%20Pathways%20-%20Diagram%20%28p27%29.webp" width="480" alt="LBB15 Auditory Transduction & Pathways - Diagram (p27)">
+*Lecture Slides, NP2.15 · LBB15 Auditory Transduction & Pathways, p. 27*
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

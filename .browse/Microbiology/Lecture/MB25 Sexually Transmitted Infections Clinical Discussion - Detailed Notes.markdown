@@ -85,6 +85,38 @@ Classify every genital sore by **number, pain, purulence, edge quality, and lymp
   - Pregnancy rule: Hospitalize and desensitize to penicillin if allergic—doxycycline is contraindicated and penicillin is mandatory to prevent congenital syphilis.
 - Long-term STI risk reduction: Offer **HIV PrEP**, condoms/barrier education, and preventive vaccines: **Hepatitis B** (birth series), **HPV**, **meningococcal** (recommended for sexually active individuals, especially MSM), and **mpox**.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p10)"> | <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p13%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 10* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 13* |
+
+| <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p14%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p14)"> | <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p17%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 14* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 17* |
+
+| <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p21%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p21)"> | <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p22%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p22)"> |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 21* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 22* |
+
+| <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p23%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p23)"> | <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p24%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p24)"> |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 23* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 24* |
+
+| <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p25%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p25)"> | <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p26%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p26)"> |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 25* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 26* |
+
+| <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p33%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p33)"> | <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p36%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p36)"> |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 33* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 36* |
+
+| <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p37%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p37)"> | <img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p38%29.webp" width="340" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p38)"> |
+|---|---|
+| *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 37* | *Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 38* |
+
+<img src="../../../Microbiology/Other/Media/MB25/ID%26HD%2076%20-%20Sexually%20Transmitted%20Infections%20-%20Clinical%20Discussion%20-%20Diagram%20%28p40%29.webp" width="480" alt="ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion - Diagram (p40)">
+*Lecture Slides, MB25 · ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion, p. 40*
 
 ## Mnemonics
 

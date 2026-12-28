@@ -143,6 +143,31 @@ Early stigma focused on gay men, Haitians, heroin users, and people with hemophi
 >
 > - **HIV CD4 prophylaxis thresholds:** start TMP-SMX at CD4 <200 cells/mm3 for *Pneumocystis jirovecii*, continue TMP-SMX at CD4 <100 for *Toxoplasma gondii*, and use azithromycin at CD4 <50 for *Mycobacterium avium-intracellulare* (MAC). *(FA Cases Immuno p.24)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20Diagram%20%28p7%29.webp" width="340" alt="ID&HD 93 - Retroviruses Lecture - Diagram (p7)"> | <img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 93 - Retroviruses Lecture - Diagram (p8)"> |
+|---|---|
+| *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 7* | *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 8* |
+
+| <img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20Diagram%20%28p12%29.webp" width="340" alt="ID&HD 93 - Retroviruses Lecture - Diagram (p12)"> | <img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20EM%20%28p14%29.webp" width="340" alt="ID&HD 93 - Retroviruses Lecture - EM (p14)"> |
+|---|---|
+| *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 12* | *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 14* |
+
+| <img src="../../../Microbiology/Other/Media/MB36/HIV%20infection%20begins%20with%20a%20mixed%20population%20of%20viruses%E2%80%94both%20-%20Diagram%20%28p16%29.webp" width="340" alt="HIV infection begins with a mixed population of viruses—both - Diagram (p16)"> | <img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20Diagram%20%28p17%29.webp" width="340" alt="ID&HD 93 - Retroviruses Lecture - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, MB36 · HIV infection begins with a mixed population of viruses—both T-tropic, p. 16* | *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 17* |
+
+| <img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20Diagram%20%28p18%29.webp" width="340" alt="ID&HD 93 - Retroviruses Lecture - Diagram (p18)"> | <img src="../../../Microbiology/Other/Media/MB36/%E2%80%A2%20HIV%20primarily%20targets%20CD4%E2%81%BA%20T%20helper%20cells%2C%20but%20its%20effects%20-%20Diagram%20%28p22%29.webp" width="340" alt="• HIV primarily targets CD4⁺ T helper cells, but its effects - Diagram (p22)"> |
+|---|---|
+| *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 18* | *Lecture Slides, MB36 · • HIV primarily targets CD4⁺ T helper cells, but its effects extend to, p. 22* |
+
+| <img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20Diagram%20%28p27%29.webp" width="340" alt="ID&HD 93 - Retroviruses Lecture - Diagram (p27)"> | <img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20Diagram%20%28p28%29.webp" width="340" alt="ID&HD 93 - Retroviruses Lecture - Diagram (p28)"> |
+|---|---|
+| *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 27* | *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 28* |
+
+<img src="../../../Microbiology/Other/Media/MB36/ID%26HD%2093%20-%20Retroviruses%20Lecture%20-%20Diagram%20%28p29%29.webp" width="480" alt="ID&HD 93 - Retroviruses Lecture - Diagram (p29)">
+*Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 29*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

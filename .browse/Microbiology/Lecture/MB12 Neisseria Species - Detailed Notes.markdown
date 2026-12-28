@@ -87,6 +87,28 @@ Spread via **respiratory droplets** and saliva, *N. meningitidis* asymptomatical
 >
 > - **Disseminated gonococcal infection (DGI) triad:** tenosynovitis (tendon insertion pain), pustular or necrotic dermatitis, and migratory polyarthralgias in a sexually active patient distinguish DGI from isolated gonococcal monoarticular septic arthritis and Fitz-Hugh-Curtis perihepatitis. *(FA CPR MB p.48, p.53)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20Diagram%20%28p2%29.webp" width="340" alt="ID&HD 58 - Neisseria - Diagram (p2)"> | <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20Diagram%20%28p3%29.webp" width="340" alt="ID&HD 58 - Neisseria - Diagram (p3)"> |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 2* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 3* |
+
+| <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 58 - Neisseria - Diagram (p8)"> | <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20Diagram%20%28p8%29%20%282%29.webp" width="340" alt="ID&HD 58 - Neisseria - Diagram (p8) (2)"> |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 8* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 8* |
+
+| <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20Diagram%20%28p9%29.webp" width="340" alt="ID&HD 58 - Neisseria - Diagram (p9)"> | <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20EM%20%28p10%29.webp" width="340" alt="ID&HD 58 - Neisseria - EM (p10)"> |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 9* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 10* |
+
+| <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20Diagram%20%28p15%29.webp" width="340" alt="ID&HD 58 - Neisseria - Diagram (p15)"> | <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20EM%20%28p16%29.webp" width="340" alt="ID&HD 58 - Neisseria - EM (p16)"> |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 15* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 16* |
+
+| <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20Diagram%20%28p16%29.webp" width="340" alt="ID&HD 58 - Neisseria - Diagram (p16)"> | <img src="../../../Microbiology/Other/Media/MB12/ID%26HD%2058%20-%20Neisseria%20-%20Diagram%20%28p18%29.webp" width="340" alt="ID&HD 58 - Neisseria - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 16* | *Lecture Slides, MB12 · ID&HD 58 - Neisseria, p. 18* |
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

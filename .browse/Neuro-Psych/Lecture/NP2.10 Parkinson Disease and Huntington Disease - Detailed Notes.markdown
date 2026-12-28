@@ -93,6 +93,11 @@ Because HD involves excessive striatal dopaminergic signaling, chorea treatment 
 | Psychiatric & psychosis profile | ~40% mood; visual hallucinations; **ONLY quetiapine/clozapine/pimavanserin safe** | 30–70% mood (HIGH SUICIDE RISK); auditory/paranoid psychosis; **standard antipsychotics safe** |
 | Motor pharmacotherapy | Increase DA (carbidopa-levodopa, DA agonists) | Decrease DA (**VMAT2 inhibitors**, D2 blockers) |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.10/LBB10%20Parkinson%27s%20Huntington%27s%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB10 Parkinson's Huntington's - Diagram (p3)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.10/LBB10%20Parkinson%27s%20Huntington%27s%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB10 Parkinson's Huntington's - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, NP2.10 · LBB10 Parkinson's : Huntington's, p. 3* | *Lecture Slides, NP2.10 · LBB10 Parkinson's : Huntington's, p. 6* |
 
 ## Mnemonics
 

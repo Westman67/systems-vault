@@ -105,6 +105,40 @@ cssclasses:
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H16/16 - Gross (p61).webp\|340]] | ![[Heme-Onc/Other/Media/H16/16 - Gross (p62).webp\|340]] |
+|---|---|
+| *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 61* | *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 62* |
+
+| ![[Heme-Onc/Other/Media/H16/And what’s the difference between carcinoma and sarcoma - Diagram (p65).webp\|340]] | ![[Heme-Onc/Other/Media/H16/And what’s the difference between carcinoma and sarcoma - Diagram (p65) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H16 · And what’s the difference between carcinoma and sarcoma, p. 65* | *Lecture Slides, H16 · And what’s the difference between carcinoma and sarcoma, p. 65* |
+
+| ![[Heme-Onc/Other/Media/H16/16 - Gross (p97).webp\|340]] | ![[Heme-Onc/Other/Media/H16/16 - Histology (p98).webp\|340]] |
+|---|---|
+| *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 97* | *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 98* |
+
+| ![[Heme-Onc/Other/Media/H16/16 - Histology (p100).webp\|340]] | ![[Heme-Onc/Other/Media/H16/So why can hormones cause cancer - Histology (p177).webp\|340]] |
+|---|---|
+| *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 100* | *Lecture Slides, H16 · So why can hormones cause cancer, p. 177* |
+
+| ![[Heme-Onc/Other/Media/H16/The example of breast cancer - Histology (p180).webp\|340]] | ![[Heme-Onc/Other/Media/H16/Early age of menarche – late age of Risk factors for adult female - Diagram (p181).webp\|340]] |
+|---|---|
+| *Lecture Slides, H16 · The example of breast cancer, p. 180* | *Lecture Slides, H16 · Early age of menarche – late age of Risk factors for adult female breast menopause, p. 181* |
+
+| ![[Heme-Onc/Other/Media/H16/Now we need to put a - Diagram (p189).webp\|340]] | ![[Heme-Onc/Other/Media/H16/16 - Histology (p212).webp\|340]] |
+|---|---|
+| *Lecture Slides, H16 · Now we need to put a, p. 189* | *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 212* |
+
+| ![[Heme-Onc/Other/Media/H16/16 - EM (p212).webp\|340]] | ![[Heme-Onc/Other/Media/H16/16 - Histology (p224).webp\|340]] |
+|---|---|
+| *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 212* | *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 224* |
+
+| ![[Heme-Onc/Other/Media/H16/There are two basic findings in diagnostic imaging - Diagram (p294).webp\|340]] | ![[Heme-Onc/Other/Media/H16/There are two basic findings in diagnostic imaging - Diagram (p294) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H16 · There are two basic findings in diagnostic imaging, p. 294* | *Lecture Slides, H16 · There are two basic findings in diagnostic imaging, p. 294* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]

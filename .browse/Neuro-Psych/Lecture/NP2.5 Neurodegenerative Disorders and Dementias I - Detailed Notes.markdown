@@ -104,6 +104,26 @@ Across dementia progression, anxiety and depression predominate in early stages,
 
 Emerging tools include blood-based tau biomarker assays, APOE4 testing, and investigational ECT for refractory dementia agitation (not yet standard care).
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.5/LBB5%20Neurodegenerative%20Disorders%20-%20EM%20%28p7%29.webp" width="340" alt="LBB5 Neurodegenerative Disorders - EM (p7)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.5/LBB5%20Neurodegenerative%20Disorders%20-%20EM%20%28p13%29.webp" width="340" alt="LBB5 Neurodegenerative Disorders - EM (p13)"> |
+|---|---|
+| *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 7* | *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 13* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.5/LBB5%20Neurodegenerative%20Disorders%20-%20EM%20%28p17%29.webp" width="340" alt="LBB5 Neurodegenerative Disorders - EM (p17)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.5/LBB5%20Neurodegenerative%20Disorders%20-%20EM%20%28p23%29.webp" width="340" alt="LBB5 Neurodegenerative Disorders - EM (p23)"> |
+|---|---|
+| *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 17* | *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 23* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.5/LBB5%20Neurodegenerative%20Disorders%20-%20EM%20%28p27%29.webp" width="340" alt="LBB5 Neurodegenerative Disorders - EM (p27)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.5/LBB5%20Neurodegenerative%20Disorders%20-%20EM%20%28p29%29.webp" width="340" alt="LBB5 Neurodegenerative Disorders - EM (p29)"> |
+|---|---|
+| *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 27* | *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 29* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.5/LBB5%20Neurodegenerative%20Disorders%20-%20Diagram%20%28p32%29.webp" width="340" alt="LBB5 Neurodegenerative Disorders - Diagram (p32)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.5/LBB5%20Neurodegenerative%20Disorders%20-%20Diagram%20%28p33%29.webp" width="340" alt="LBB5 Neurodegenerative Disorders - Diagram (p33)"> |
+|---|---|
+| *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 32* | *Lecture Slides, NP2.5 · LBB5 Neurodegenerative Disorders, p. 33* |
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.5/Here%27s%20the%20next%2020%20slides%20he%20raced%20though%20condensed%20-%20Diagram%20%28p34%29.webp" width="480" alt="Here's the next 20 slides he raced though condensed - Diagram (p34)">
+*Lecture Slides, NP2.5 · Here's the next 20 slides he raced though condensed, p. 34*
 
 ## Mnemonics
 

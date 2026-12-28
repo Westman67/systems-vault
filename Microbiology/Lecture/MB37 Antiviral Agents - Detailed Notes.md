@@ -114,6 +114,23 @@ Tenofovir plus emtricitabine is also common pre-exposure prophylaxis. In adheren
 
 Additional awareness-only agents included injectable six-monthly **lenacapavir**, a capsid inhibitor, and investigational **islatravir**, a nucleoside translocation inhibitor.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p6).webp\|340]] | ![[Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p6) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 6* | *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 6* |
+
+| ![[Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p14).webp\|340]] | ![[Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 14* | *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 17* |
+
+| ![[Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p18).webp\|340]] | ![[Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p18) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 18* | *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 18* |
+
+| ![[Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p22).webp\|340]] | ![[Microbiology/Other/Media/MB37/ID&HD 94 - Antivirals - Diagram (p22) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 22* | *Lecture Slides, MB37 · ID&HD 94 - Antivirals, p. 22* |
 
 ## Mnemonics
 

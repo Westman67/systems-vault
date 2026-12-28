@@ -84,6 +84,28 @@ Global **seroepidemiology** cohorts therefore identified a putative protective a
 
 - Regulatory & trial design rationale: Even after non-pregnant Phase 1/2 testing, Pfizer ran a dedicated Phase 2 study in pregnant women because pregnancy alters immune responses, maternal **fever** poses obstetric risk, and **placental transfer** (which varies with maternal infection or placental health) required direct verification via the **maternal–fetal ratio**. Using the **surrogate endpoint** for accelerated **licensure** allows subsequent **real-world evidence** and population-based confirmatory studies to prove clinical protection once deployed, rather than delaying availability for years to enroll `100,000–260,000` mothers and infants. (In the Minervax Phase 2 report, overall adverse events—any symptom reported during trial follow-up—were higher across all arms including placebo, while none of the rare infant deaths were vaccine-related.)
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20Diagram%20%28p2%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p2)"> | <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20Diagram%20%28p3%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p3)"> |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 2* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 3* |
+
+| <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20Diagram%20%28p4%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p4)"> | <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20Diagram%20%28p5%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 4* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 5* |
+
+| <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p6)"> | <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20EM%20%28p7%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - EM (p7)"> |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 6* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 7* |
+
+| <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20Diagram%20%28p8%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p8)"> | <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20EM%20%28p9%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - EM (p9)"> |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 8* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 9* |
+
+| <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p10)"> | <img src="../../../Microbiology/Other/Media/MB8/ID%26HD%2052%20-%20Development%20of%20a%20Group%20B%20Strep%20Vaccine%20-%20Clinical%20-%20Diagram%20%28p11%29.webp" width="340" alt="ID&HD 52 - Development of a Group B Strep Vaccine - Clinical - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 10* | *Lecture Slides, MB8 · ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion, p. 11* |
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

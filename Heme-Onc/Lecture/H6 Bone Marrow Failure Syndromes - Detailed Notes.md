@@ -86,6 +86,38 @@ First described by **Paul Ehrlich (1885)** in benzene-exposed workers, aplastic 
 > 3. 25-year-old with 4 months of pancytopenia, macrocytosis, low retics, and negative PNH + negative inherited BMF workup -> **Autoimmune acquired aplastic anemia**.
 > 4. Absent **CD55 and CD59** on flow cytometry reflects a ***PIGA*** mutation (PNH).
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H6/Direct Marrow Damage - Gross (p6).webp\|340]] | ![[Heme-Onc/Other/Media/H6/Genetic Predisposition - Diagram (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, H6 · Direct Marrow Damage, p. 6* | *Lecture Slides, H6 · Genetic Predisposition, p. 7* |
+
+| ![[Heme-Onc/Other/Media/H6/Genetic Predisposition - Diagram (p7) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H6/Diamond-Blackfan anemia - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, H6 · Genetic Predisposition, p. 7* | *Lecture Slides, H6 · Diamond-Blackfan anemia, p. 14* |
+
+| ![[Heme-Onc/Other/Media/H6/Dyskeratosis Congenita - Histology (p17).webp\|340]] | ![[Heme-Onc/Other/Media/H6/Genetic Predisposition - Diagram (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, H6 · Dyskeratosis Congenita, p. 17* | *Lecture Slides, H6 · Genetic Predisposition, p. 18* |
+
+| ![[Heme-Onc/Other/Media/H6/Pathophysiology of acquired AA - Gross (p21).webp\|340]] | ![[Heme-Onc/Other/Media/H6/Pathophysiology of acquired AA - Diagram (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, H6 · Pathophysiology of acquired AA, p. 21* | *Lecture Slides, H6 · Pathophysiology of acquired AA, p. 21* |
+
+| ![[Heme-Onc/Other/Media/H6/Epidemiology - EM (p22).webp\|340]] | ![[Heme-Onc/Other/Media/H6/Case Presentation - Diagram (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, H6 · Epidemiology, p. 22* | *Lecture Slides, H6 · Case Presentation, p. 24* |
+
+| ![[Heme-Onc/Other/Media/H6/Bone Marrow (BM) - Diagram (p30).webp\|340]] | ![[Heme-Onc/Other/Media/H6/Role out congenital BMF syndrome - Diagram (p32).webp\|340]] |
+|---|---|
+| *Lecture Slides, H6 · Bone Marrow (BM), p. 30* | *Lecture Slides, H6 · Role out congenital BMF syndrome, p. 32* |
+
+| ![[Heme-Onc/Other/Media/H6/Eltrombopag - Diagram (p37).webp\|340]] | ![[Heme-Onc/Other/Media/H6/!6 BMF_hematology_module - EM (p43).webp\|340]] |
+|---|---|
+| *Lecture Slides, H6 · Eltrombopag, p. 37* | *Lecture Slides, H6 · !6 BMF_hematology_module, p. 43* |
+
+![[Heme-Onc/Other/Media/H6/!6 BMF_hematology_module - Diagram (p45).webp|480]]
+*Lecture Slides, H6 · !6 BMF_hematology_module, p. 45*
 
 ## Mnemonics
 

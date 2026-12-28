@@ -93,6 +93,40 @@ cssclasses: [study-guide]
 | **HEVs (cuboidal endothelium)** | **Yes** (in paracortex) | **No** (unnecessary due to open circulation) |
 | **Circulation type** | Closed | **Open** (+ closed) via **discontinuous barrel-stave sinusoids** |
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM4/Spleen - Slide Figure (p3).webp\|340]] | ![[Immunology/Other/Media/IM4/Bone marrow - Slide Figure (p4).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM4 · Spleen, p. 3* | *Lecture Slides, IM4 · Bone marrow, p. 4* |
+
+| ![[Immunology/Other/Media/IM4/E = Exit - Slide Figure (p8).webp\|340]] | ![[Immunology/Other/Media/IM4/Cortical and medullary sinuses - Slide Figure (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM4 · E = Exit, p. 8* | *Lecture Slides, IM4 · Cortical and medullary sinuses, p. 10* |
+
+| ![[Immunology/Other/Media/IM4/rich region - Slide Figure (p11).webp\|340]] | ![[Immunology/Other/Media/IM4/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM4 · rich region, p. 11* | *Lecture Slides, IM4 · ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen, p. 12* |
+
+| ![[Immunology/Other/Media/IM4/Immunohistochemistry - Slide Figure (p13).webp\|340]] | ![[Immunology/Other/Media/IM4/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM4 · Immunohistochemistry, p. 13* | *Lecture Slides, IM4 · ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen, p. 16* |
+
+| ![[Immunology/Other/Media/IM4/Name linked to where problem occurs - Slide Figure (p17).webp\|340]] | ![[Immunology/Other/Media/IM4/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen - Slide Figure (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM4 · Name linked to where problem occurs, p. 17* | *Lecture Slides, IM4 · ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen, p. 18* |
+
+| ![[Immunology/Other/Media/IM4/Lymph is initially - Slide Figure (p19).webp\|340]] | ![[Immunology/Other/Media/IM4/Red pulp = high RBCs - Slide Figure (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM4 · Lymph is initially, p. 19* | *Lecture Slides, IM4 · Red pulp = high RBCs, p. 20* |
+
+| ![[Immunology/Other/Media/IM4/Trabecula is dense irregular - Slide Figure (p21).webp\|340]] | ![[Immunology/Other/Media/IM4/RBCs - Slide Figure (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM4 · Trabecula is dense irregular, p. 21* | *Lecture Slides, IM4 · RBCs, p. 22* |
+
+| ![[Immunology/Other/Media/IM4/T-cells - Slide Figure (p23).webp\|340]] | ![[Immunology/Other/Media/IM4/Artery just ends and blood spurts - Slide Figure (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM4 · T-cells, p. 23* | *Lecture Slides, IM4 · Artery just ends and blood spurts, p. 24* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

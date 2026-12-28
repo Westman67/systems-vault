@@ -113,6 +113,27 @@ Bacteria cluster pathway genes into polycistronic **operons** (absent in eukaryo
   - Depleted glucose + present lactose: Rising **cAMP** binds **CAP** to activate the promoter, and **allolactose** displaces the repressor from the operator, enabling RNA polymerase transcription.
 - Enzyme repression (`trp` operon — negative control): Transcribed continuously when **tryptophan** is absent. When exogenous tryptophan accumulates, tryptophan binds and activates the repressor protein, which binds the **trpL** operator/attenuator sequence to block RNA polymerase and halt synthesis.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB1/Colonization%20requires%20adhesion%20to%20host%20cells%20-%20Histology%20%28p6%29.webp" width="340" alt="Colonization requires adhesion to host cells - Histology (p6)"> | <img src="../../../Microbiology/Other/Media/MB1/Invasion%20of%20epithelial%20barriers%20-%20EM%20%28p7%29.webp" width="340" alt="Invasion of epithelial barriers - EM (p7)"> |
+|---|---|
+| *Lecture Slides, MB1 · Colonization requires adhesion to host cells, p. 6* | *Lecture Slides, MB1 · Invasion of epithelial barriers, p. 7* |
+
+| <img src="../../../Microbiology/Other/Media/MB1/The%20bacterial%20capsule%20A%20capsule%20is%20a%20polysaccharide%20or%20protein%20-%20Histology%20%28p9%29.webp" width="340" alt="The bacterial capsule A capsule is a polysaccharide or protein - Histology (p9)"> | <img src="../../../Microbiology/Other/Media/MB1/The%20bacterial%20capsule%20A%20capsule%20is%20a%20polysaccharide%20or%20protein%20-%20Diagram%20%28p9%29.webp" width="340" alt="The bacterial capsule A capsule is a polysaccharide or protein - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, MB1 · The bacterial capsule A capsule is a polysaccharide or protein layer that is, p. 9* | *Lecture Slides, MB1 · The bacterial capsule A capsule is a polysaccharide or protein layer that is, p. 9* |
+
+| <img src="../../../Microbiology/Other/Media/MB1/Avoid%20the%20host%20defenses%21%20Strategies%20for%20immune%20evasion%20and%20-%20EM%20%28p11%29.webp" width="340" alt="Avoid the host defenses! Strategies for immune evasion and - EM (p11)"> | <img src="../../../Microbiology/Other/Media/MB1/Intracellular%20pathogens%20-%20Diagram%20%28p12%29.webp" width="340" alt="Intracellular pathogens - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, MB1 · Avoid the host defenses! Strategies for immune evasion and intracellular survival, p. 11* | *Lecture Slides, MB1 · Intracellular pathogens, p. 12* |
+
+| <img src="../../../Microbiology/Other/Media/MB1/Many%20exotoxins%20are%20encoded%20by%20mobile%20genetic%20elements%20-%20Diagram%20%28p16%29.webp" width="340" alt="Many exotoxins are encoded by mobile genetic elements - Diagram (p16)"> | <img src="../../../Microbiology/Other/Media/MB1/Bacterial%20cytolysins%20%28%20a%20class%20of%20exotoxins%29%20-%20Diagram%20%28p17%29.webp" width="340" alt="Bacterial cytolysins ( a class of exotoxins) - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, MB1 · Many exotoxins are encoded by mobile genetic elements, p. 16* | *Lecture Slides, MB1 · Bacterial cytolysins ( a class of exotoxins), p. 17* |
+
+<img src="../../../Microbiology/Other/Media/MB1/Biofilms%20a%20hazard%20of%20indwelling%20catheters%20and%20artificial%20valves%20-%20Histology%20%28p19%29.webp" width="480" alt="Biofilms a hazard of indwelling catheters and artificial valves - Histology (p19)">
+*Lecture Slides, MB1 · Biofilms a hazard of indwelling catheters and artificial valves, p. 19*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

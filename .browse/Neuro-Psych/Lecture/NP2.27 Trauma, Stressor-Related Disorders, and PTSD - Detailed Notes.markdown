@@ -72,6 +72,28 @@ Chronic severe trauma reshapes the trauma brain triad: the **amygdala** becomes 
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p7%29.webp" width="340" alt="LBB27 Trauma - Diagram (p7)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p8%29.webp" width="340" alt="LBB27 Trauma - Diagram (p8)"> |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 7* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 8* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p11%29.webp" width="340" alt="LBB27 Trauma - Diagram (p11)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20EM%20%28p12%29.webp" width="340" alt="LBB27 Trauma - EM (p12)"> |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 11* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB27 Trauma - Diagram (p12)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p17%29.webp" width="340" alt="LBB27 Trauma - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 12* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 17* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p18%29.webp" width="340" alt="LBB27 Trauma - Diagram (p18)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p20%29.webp" width="340" alt="LBB27 Trauma - Diagram (p20)"> |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 18* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 20* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p20%29%20%282%29.webp" width="340" alt="LBB27 Trauma - Diagram (p20) (2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.27/LBB27%20Trauma%20-%20Diagram%20%28p25%29.webp" width="340" alt="LBB27 Trauma - Diagram (p25)"> |
+|---|---|
+| *Lecture Slides, NP2.27 · LBB27 Trauma, p. 20* | *Lecture Slides, NP2.27 · LBB27 Trauma, p. 25* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

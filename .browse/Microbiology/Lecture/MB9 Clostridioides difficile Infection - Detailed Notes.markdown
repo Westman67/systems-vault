@@ -84,6 +84,28 @@ First, **discontinue inciting antibiotics** whenever clinically safe (sufficient
 
 - Infection control & stewardship: Standard housekeeping leaves spores on bedrails, call buttons, toilets, and bedside tables; **gloves and gowns** prevent staff self-contamination (e.g., grabbing cell phones) and room-to-room spread. Critically, *C. diff* **spores resist alcohol** sanitizers—mandate **soap and water** handwashing after diarrheal care, reinforced by daily **antibiotic stewardship** ("what are we treating, and for how long?").
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB9/Not%20normally%20in%20GI%20-%20EM%20%28p2%29.webp" width="340" alt="Not normally in GI - EM (p2)"> | <img src="../../../Microbiology/Other/Media/MB9/Percocet%20slows%20down%20your%20GI%20tract%20and%20that%20can%20predisposes%20you%20-%20EM%20%28p3%29.webp" width="340" alt="Percocet slows down your GI tract and that can predisposes you - EM (p3)"> |
+|---|---|
+| *Lecture Slides, MB9 · Not normally in GI, p. 2* | *Lecture Slides, MB9 · Percocet slows down your GI tract and that can predisposes you, p. 3* |
+
+| <img src="../../../Microbiology/Other/Media/MB9/Percocet%20slows%20down%20your%20GI%20tract%20and%20that%20can%20predisposes%20you%20-%20EM%20%28p3%29%20%282%29.webp" width="340" alt="Percocet slows down your GI tract and that can predisposes you - EM (p3) (2)"> | <img src="../../../Microbiology/Other/Media/MB9/Toxic%20megacolon%20-%20EM%20%28p4%29.webp" width="340" alt="Toxic megacolon - EM (p4)"> |
+|---|---|
+| *Lecture Slides, MB9 · Percocet slows down your GI tract and that can predisposes you, p. 3* | *Lecture Slides, MB9 · Toxic megacolon, p. 4* |
+
+| <img src="../../../Microbiology/Other/Media/MB9/Like%20cholera%2C%20produces%20a%20lot%20of%20liquid%20in%20the%20intestines%20-%20EM%20%28p5%29.webp" width="340" alt="Like cholera, produces a lot of liquid in the intestines - EM (p5)"> | <img src="../../../Microbiology/Other/Media/MB9/Vegetative%20bacteria%20fucked%20-%20Histology%20%28p6%29.webp" width="340" alt="Vegetative bacteria fucked - Histology (p6)"> |
+|---|---|
+| *Lecture Slides, MB9 · Like cholera, produces a lot of liquid in the intestines, p. 5* | *Lecture Slides, MB9 · Vegetative bacteria fucked, p. 6* |
+
+| <img src="../../../Microbiology/Other/Media/MB9/Really%20disseminated%20in%20environments%20-%20EM%20%28p8%29.webp" width="340" alt="Really disseminated in environments - EM (p8)"> | <img src="../../../Microbiology/Other/Media/MB9/Associated%20with%20more%20severe%20disease%20-%20EM%20%28p9%29.webp" width="340" alt="Associated with more severe disease - EM (p9)"> |
+|---|---|
+| *Lecture Slides, MB9 · Really disseminated in environments, p. 8* | *Lecture Slides, MB9 · Associated with more severe disease, p. 9* |
+
+| <img src="../../../Microbiology/Other/Media/MB9/So%20you%20don%E2%80%99t%20contaminate%20yourself%20-%20EM%20%28p10%29.webp" width="340" alt="So you don’t contaminate yourself - EM (p10)"> | <img src="../../../Microbiology/Other/Media/MB9/Works%20super%20well%20for%20relapses%20-%20EM%20%28p15%29.webp" width="340" alt="Works super well for relapses - EM (p15)"> |
+|---|---|
+| *Lecture Slides, MB9 · So you don’t contaminate yourself, p. 10* | *Lecture Slides, MB9 · Works super well for relapses, p. 15* |
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

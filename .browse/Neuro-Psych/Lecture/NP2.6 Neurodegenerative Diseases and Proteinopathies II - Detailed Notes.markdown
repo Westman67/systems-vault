@@ -89,6 +89,30 @@ Normal membrane prion protein (PrP) can misfold into a self-propagating, neuroto
 
 Before diagnosing neurodegenerative dementia, systematically exclude reversible mimics using the **VITAMINS** framework: **V**ascular (multi-infarct, strategic infarct, AVM), **I**nfection (neurosyphilis, Whipple, Lyme, HIV, HSV, fungal), **T**oxic-metabolic (Wernicke encephalopathy, osmotic demyelination, hepatic encephalopathy, porphyria), **A**utoimmune (autoimmune/paraneoplastic encephalitis, ADEM, lupus cerebritis), **M**alignancy (CNS lymphoma, gliomatosis cerebri, metastases), **I**atrogenic (anticholinergics, psychotropics, polypharmacy), **N**eurodegenerative (AD, DLB, FTLD, CJD, PSP, CBD), and **S**ystemic/Seizure/Structural (sarcoid, **nonconvulsive status epilepticus**, NPH, intracranial hypotension).
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.6/LBB6%20Neurodegenerative%20Diseases%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB6 Neurodegenerative Diseases - Diagram (p12)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.6/LBB6%20Neurodegenerative%20Diseases%20-%20Diagram%20%28p13%29.webp" width="340" alt="LBB6 Neurodegenerative Diseases - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, NP2.6 · LBB6 Neurodegenerative Diseases, p. 12* | *Lecture Slides, NP2.6 · LBB6 Neurodegenerative Diseases, p. 13* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.6/Hyperphosphorylated%20tau%20starts%20affecting%20cells%20in%20the%20pole%20of%20the%20-%20Diagram%20%28p17%29.webp" width="340" alt="Hyperphosphorylated tau starts affecting cells in the pole of the - Diagram (p17)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.6/%E2%80%A2%20-%20Diagram%20%28p18%29.webp" width="340" alt="• - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, NP2.6 · Hyperphosphorylated tau starts affecting cells in the pole of the temp, p. 17* | *Lecture Slides, NP2.6 · •, p. 18* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.6/LBB6%20Neurodegenerative%20Diseases%20-%20Diagram%20%28p22%29.webp" width="340" alt="LBB6 Neurodegenerative Diseases - Diagram (p22)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.6/LBB6%20Neurodegenerative%20Diseases%20-%20Diagram%20%28p26%29.webp" width="340" alt="LBB6 Neurodegenerative Diseases - Diagram (p26)"> |
+|---|---|
+| *Lecture Slides, NP2.6 · LBB6 Neurodegenerative Diseases, p. 22* | *Lecture Slides, NP2.6 · LBB6 Neurodegenerative Diseases, p. 26* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.6/LBB6%20Neurodegenerative%20Diseases%20-%20Diagram%20%28p29%29.webp" width="340" alt="LBB6 Neurodegenerative Diseases - Diagram (p29)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.6/LBB6%20Neurodegenerative%20Diseases%20-%20Diagram%20%28p31%29.webp" width="340" alt="LBB6 Neurodegenerative Diseases - Diagram (p31)"> |
+|---|---|
+| *Lecture Slides, NP2.6 · LBB6 Neurodegenerative Diseases, p. 29* | *Lecture Slides, NP2.6 · LBB6 Neurodegenerative Diseases, p. 31* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.6/In%20the%20brain%2C%20tau%20deposits%20in%20frontotemporal%20degeneration%20do%20NOT%20-%20Diagram%20%28p34%29.webp" width="340" alt="In the brain, tau deposits in frontotemporal degeneration do NOT - Diagram (p34)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.6/LBB6%20Neurodegenerative%20Diseases%20-%20Diagram%20%28p37%29.webp" width="340" alt="LBB6 Neurodegenerative Diseases - Diagram (p37)"> |
+|---|---|
+| *Lecture Slides, NP2.6 · In the brain, tau deposits in frontotemporal degeneration do NOT form, p. 34* | *Lecture Slides, NP2.6 · LBB6 Neurodegenerative Diseases, p. 37* |
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.6/LBB6%20Neurodegenerative%20Diseases%20-%20Diagram%20%28p42%29.webp" width="480" alt="LBB6 Neurodegenerative Diseases - Diagram (p42)">
+*Lecture Slides, NP2.6 · LBB6 Neurodegenerative Diseases, p. 42*
 
 ## Mnemonics
 

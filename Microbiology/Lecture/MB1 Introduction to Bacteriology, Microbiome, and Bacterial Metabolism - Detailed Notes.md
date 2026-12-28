@@ -117,6 +117,27 @@ Bacteria cluster pathway genes into polycistronic **operons** (absent in eukaryo
   - Depleted glucose + present lactose: Rising **cAMP** binds **CAP** to activate the promoter, and **allolactose** displaces the repressor from the operator, enabling RNA polymerase transcription.
 - Enzyme repression (`trp` operon — negative control): Transcribed continuously when **tryptophan** is absent. When exogenous tryptophan accumulates, tryptophan binds and activates the repressor protein, which binds the **trpL** operator/attenuator sequence to block RNA polymerase and halt synthesis.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB1/Colonization requires adhesion to host cells - Histology (p6).webp\|340]] | ![[Microbiology/Other/Media/MB1/Invasion of epithelial barriers - EM (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB1 · Colonization requires adhesion to host cells, p. 6* | *Lecture Slides, MB1 · Invasion of epithelial barriers, p. 7* |
+
+| ![[Microbiology/Other/Media/MB1/The bacterial capsule A capsule is a polysaccharide or protein - Histology (p9).webp\|340]] | ![[Microbiology/Other/Media/MB1/The bacterial capsule A capsule is a polysaccharide or protein - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB1 · The bacterial capsule A capsule is a polysaccharide or protein layer that is, p. 9* | *Lecture Slides, MB1 · The bacterial capsule A capsule is a polysaccharide or protein layer that is, p. 9* |
+
+| ![[Microbiology/Other/Media/MB1/Avoid the host defenses! Strategies for immune evasion and - EM (p11).webp\|340]] | ![[Microbiology/Other/Media/MB1/Intracellular pathogens - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB1 · Avoid the host defenses! Strategies for immune evasion and intracellular survival, p. 11* | *Lecture Slides, MB1 · Intracellular pathogens, p. 12* |
+
+| ![[Microbiology/Other/Media/MB1/Many exotoxins are encoded by mobile genetic elements - Diagram (p16).webp\|340]] | ![[Microbiology/Other/Media/MB1/Bacterial cytolysins ( a class of exotoxins) - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB1 · Many exotoxins are encoded by mobile genetic elements, p. 16* | *Lecture Slides, MB1 · Bacterial cytolysins ( a class of exotoxins), p. 17* |
+
+![[Microbiology/Other/Media/MB1/Biofilms a hazard of indwelling catheters and artificial valves - Histology (p19).webp|480]]
+*Lecture Slides, MB1 · Biofilms a hazard of indwelling catheters and artificial valves, p. 19*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

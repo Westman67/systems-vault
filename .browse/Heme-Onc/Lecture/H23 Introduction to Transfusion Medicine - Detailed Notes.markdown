@@ -82,6 +82,28 @@
 | ABO HTR (AHTR) | 1 in 70,000 | 7% (#6) | **Preventable mistransfusion**; massive acute hemolysis & renal shutdown |
 | FNHTR / PTP | 1% FNHTR; 1:50k–100k PTP | Rare (*1% other*) | Fever/chills (FNHTR reduced by leukoreduction); post-transfusion purpura (PTP) |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H23/Blood%20Transfusion%20Chain%20-%20Diagram%20%28p7%29.webp" width="340" alt="Blood Transfusion Chain - Diagram (p7)"> | <img src="../../../Heme-Onc/Other/Media/H23/Preparation%20of%20Blood%20Components%20from%20Donated%20Whole%20Blood%20-%20Diagram%20%28p11%29.webp" width="340" alt="Preparation of Blood Components from Donated Whole Blood - Diagram (p11)"> |
+|---|---|
+| *Lecture Slides, H23 · Blood Transfusion Chain, p. 7* | *Lecture Slides, H23 · Preparation of Blood Components from Donated Whole Blood, p. 11* |
+
+| <img src="../../../Heme-Onc/Other/Media/H23/Preparation%20of%20Blood%20Components%20from%20Apheresis%20Donation%20-%20Diagram%20%28p12%29.webp" width="340" alt="Preparation of Blood Components from Apheresis Donation - Diagram (p12)"> | <img src="../../../Heme-Onc/Other/Media/H23/Availability%20of%20RBC%20Units%20for%20Transfusion%20-%20Diagram%20%28p18%29.webp" width="340" alt="Availability of RBC Units for Transfusion - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, H23 · Preparation of Blood Components from Apheresis Donation, p. 12* | *Lecture Slides, H23 · Availability of RBC Units for Transfusion, p. 18* |
+
+| <img src="../../../Heme-Onc/Other/Media/H23/Availability%20of%20RBC%20Units%20for%20Transfusion%20-%20Diagram%20%28p18%29%20%282%29.webp" width="340" alt="Availability of RBC Units for Transfusion - Diagram (p18) (2)"> | <img src="../../../Heme-Onc/Other/Media/H23/Red%20Blood%20Cells%20-%20Diagram%20%28p22%29.webp" width="340" alt="Red Blood Cells - Diagram (p22)"> |
+|---|---|
+| *Lecture Slides, H23 · Availability of RBC Units for Transfusion, p. 18* | *Lecture Slides, H23 · Red Blood Cells, p. 22* |
+
+| <img src="../../../Heme-Onc/Other/Media/H23/Plasma%20-%20Diagram%20%28p24%29.webp" width="340" alt="Plasma - Diagram (p24)"> | <img src="../../../Heme-Onc/Other/Media/H23/Cryoprecipitate%20-%20Diagram%20%28p25%29.webp" width="340" alt="Cryoprecipitate - Diagram (p25)"> |
+|---|---|
+| *Lecture Slides, H23 · Plasma, p. 24* | *Lecture Slides, H23 · Cryoprecipitate, p. 25* |
+
+| <img src="../../../Heme-Onc/Other/Media/H23/Approximate%20Risks%20of%20Transfusion%20Transmitted%20Infections%20%28per%20unit%29%20-%20Diagram%20%28p28%29.webp" width="340" alt="Approximate Risks of Transfusion Transmitted Infections (per unit) - Diagram (p28)"> | <img src="../../../Heme-Onc/Other/Media/H23/23%20Introduction_to_Transfusion_Medicine_3-12-2026%20-%20Diagram%20%28p31%29.webp" width="340" alt="23 Introduction_to_Transfusion_Medicine_3-12-2026 - Diagram (p31)"> |
+|---|---|
+| *Lecture Slides, H23 · Approximate Risks of Transfusion Transmitted Infections (per unit), p. 28* | *Lecture Slides, H23 · 23 Introduction_to_Transfusion_Medicine_3-12-2026, p. 31* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

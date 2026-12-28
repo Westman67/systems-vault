@@ -71,6 +71,28 @@ Every comprehensive evaluation integrates Katz's **5-Domain Interview**: (1) **P
 - Time-dependent vs. symptom-dependent dosing: **Time-dependent (scheduled)** dosing maintains a steady analgesic baseline (e.g., pain hovering near 4–5/10, peaking mildly to 7/10 for rescue), whereas **symptom-dependent (PRN)** dosing lets pain spike to 8–9/10 before treatment—harder to break and driving crisis over-medication. Start low, go slow, address addiction fears non-judgmentally, and keep **consistent interdisciplinary messaging** centered on the patient.
 - Palliative goal-setting: Because chronic pain management is **palliative, not curative**, aiming for complete pain eradication breeds helplessness, non-adherence, and doctor-hopping; collaborative goals target **optimal function**, active living, endorphin restoration, and realistic symptom control.
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Diagram%20%28p2%29.webp" width="340" alt="LBB25 Pain in Context - Diagram (p2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Diagram%20%28p5%29.webp" width="340" alt="LBB25 Pain in Context - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 2* | *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 5* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB25 Pain in Context - Diagram (p6)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Histology%20%28p13%29.webp" width="340" alt="LBB25 Pain in Context - Histology (p13)"> |
+|---|---|
+| *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 6* | *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 13* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Diagram%20%28p17%29.webp" width="340" alt="LBB25 Pain in Context - Diagram (p17)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Gross%20%28p20%29.webp" width="340" alt="LBB25 Pain in Context - Gross (p20)"> |
+|---|---|
+| *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 17* | *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 20* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB25 Pain in Context - Diagram (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Diagram%20%28p23%29.webp" width="340" alt="LBB25 Pain in Context - Diagram (p23)"> |
+|---|---|
+| *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 21* | *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 23* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20Diagram%20%28p29%29.webp" width="340" alt="LBB25 Pain in Context - Diagram (p29)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.25/LBB25%20Pain%20in%20Context%20-%20EM%20%28p33%29.webp" width="340" alt="LBB25 Pain in Context - EM (p33)"> |
+|---|---|
+| *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 29* | *Lecture Slides, NP2.25 · LBB25 Pain in Context, p. 33* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

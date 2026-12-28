@@ -113,6 +113,27 @@ Chronic exposure to **procainamide** (highest risk), **hydralazine**, isoniazid,
 
 *Arachidonic acid metabolism: COX-1 blockade by aspirin and non-selective NSAIDs shunts substrate toward 5-LOX cysteinyl leukotrienes (LTC4, LTD4, LTE4), driving bronchospasm and nasal polyposis in AERD.*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM19/ID%26HD%2023%20-%20Drug%20Allergy%20-%20EM%20%28p5%29.webp" width="340" alt="ID&HD 23 - Drug Allergy - EM (p5)"> | <img src="../../../Immunology/Other/Media/IM19/ID%26HD%2023%20-%20Drug%20Allergy%20-%20Diagram%20%28p5%29.webp" width="340" alt="ID&HD 23 - Drug Allergy - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, IM19 · ID&HD 23 - Drug Allergy, p. 5* | *Lecture Slides, IM19 · ID&HD 23 - Drug Allergy, p. 5* |
+
+| <img src="../../../Immunology/Other/Media/IM19/Or%2C%20most%20often%2C%20Th1%20cells%20-%20Diagram%20%28p6%29.webp" width="340" alt="Or, most often, Th1 cells - Diagram (p6)"> | <img src="../../../Immunology/Other/Media/IM19/Type%20I%20due%20to%20rapid%20onset%2C%20all%204%20are%20possible%20with%20penicillin%20-%20Diagram%20%28p8%29.webp" width="340" alt="Type I due to rapid onset, all 4 are possible with penicillin - Diagram (p8)"> |
+|---|---|
+| *Lecture Slides, IM19 · Or, most often, Th1 cells, p. 6* | *Lecture Slides, IM19 · Type I due to rapid onset, all 4 are possible with penicillin though, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM19/Type%20I%20due%20to%20rapid%20onset%2C%20all%204%20are%20possible%20with%20penicillin%20-%20Diagram%20%28p8%29%20%282%29.webp" width="340" alt="Type I due to rapid onset, all 4 are possible with penicillin - Diagram (p8) (2)"> | <img src="../../../Immunology/Other/Media/IM19/Bind%20to%20RBC%20and%20-%20EM%20%28p9%29.webp" width="340" alt="Bind to RBC and - EM (p9)"> |
+|---|---|
+| *Lecture Slides, IM19 · Type I due to rapid onset, all 4 are possible with penicillin though, p. 8* | *Lecture Slides, IM19 · Bind to RBC and, p. 9* |
+
+| <img src="../../../Immunology/Other/Media/IM19/ID%26HD%2023%20-%20Drug%20Allergy%20-%20EM%20%28p10%29.webp" width="340" alt="ID&HD 23 - Drug Allergy - EM (p10)"> | <img src="../../../Immunology/Other/Media/IM19/ID%26HD%2023%20-%20Drug%20Allergy%20-%20Diagram%20%28p10%29.webp" width="340" alt="ID&HD 23 - Drug Allergy - Diagram (p10)"> |
+|---|---|
+| *Lecture Slides, IM19 · ID&HD 23 - Drug Allergy, p. 10* | *Lecture Slides, IM19 · ID&HD 23 - Drug Allergy, p. 10* |
+
+| <img src="../../../Immunology/Other/Media/IM19/SLE%20%28Systemic%20Lupus%20-%20Diagram%20%28p11%29.webp" width="340" alt="SLE (Systemic Lupus - Diagram (p11)"> | <img src="../../../Immunology/Other/Media/IM19/SLE%20%28Systemic%20Lupus%20-%20Diagram%20%28p11%29%20%282%29.webp" width="340" alt="SLE (Systemic Lupus - Diagram (p11) (2)"> |
+|---|---|
+| *Lecture Slides, IM19 · SLE (Systemic Lupus, p. 11* | *Lecture Slides, IM19 · SLE (Systemic Lupus, p. 11* |
 
 ## Mnemonics
 

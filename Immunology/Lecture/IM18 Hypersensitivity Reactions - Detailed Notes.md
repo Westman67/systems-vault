@@ -137,6 +137,24 @@ Rising allergy prevalence in developed nations reflects two complementary evolut
 > - **PPD induration clinical cutoffs (read at 48-72 h):** **>=5 mm** (HIV/AIDS, transplant/immunosuppressed, close TB contact), **>=10 mm** (healthcare workers, endemic-region immigrants, IVDU), and **>=15 mm** (general population with no risk factors). IGRA is unaffected by prior BCG vaccination and requires no return visit. *(FA CPR IM p.29, p.31)*
 > - **Type I anaphylactic transfusion pattern:** pruritus, generalized urticaria, wheezing, and hypotension within ~15 minutes of transfusion onset with normal CBC/UA (classic in selective IgA deficiency) requires stopping the transfusion immediately and administering **epinephrine**. *(FA CPR IM p.33)*
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p2).webp\|340]] | ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p2) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 2* | *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 2* |
+
+| ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p7).webp\|340]] | ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 7* | *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 8* |
+
+| ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p9).webp\|340]] | ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 9* | *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 10* |
+
+| ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p11).webp\|340]] | ![[Immunology/Other/Media/IM18/ID&HD 22 - Hypersensitivity - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 11* | *Lecture Slides, IM18 · ID&HD 22 - Hypersensitivity, p. 12* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology/Study Material/Mnemonics|Mnemonics]].

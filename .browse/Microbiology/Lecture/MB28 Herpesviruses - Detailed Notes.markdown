@@ -135,6 +135,31 @@ Unlike all other herpesviruses, **HHV-8 is NOT ubiquitous** (`1–5%` US seropre
 
 <img src="../../../Microbiology/Other/Media/Sketchy-HHV-8-Kaposi-Sarcoma.webp" alt="Sketchy-HHV-8-Kaposi-Sarcoma">
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20EM%20%28p5%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - EM (p5)"> | <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p16%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p16)"> |
+|---|---|
+| *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 5* | *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 16* |
+
+| <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p17%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p17)"> | <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p18%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 17* | *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 18* |
+
+| <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p20%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p20)"> | <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p24%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p24)"> |
+|---|---|
+| *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 20* | *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 24* |
+
+| <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p27%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p27)"> | <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p29%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p29)"> |
+|---|---|
+| *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 27* | *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 29* |
+
+| <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p40%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p40)"> | <img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p42%29.webp" width="340" alt="ID&HD 82 - Herpesviruses - Diagram (p42)"> |
+|---|---|
+| *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 40* | *Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 42* |
+
+<img src="../../../Microbiology/Other/Media/MB28/ID%26HD%2082%20-%20Herpesviruses%20-%20Diagram%20%28p55%29.webp" width="480" alt="ID&HD 82 - Herpesviruses - Diagram (p55)">
+*Lecture Slides, MB28 · ID&HD 82 - Herpesviruses, p. 55*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

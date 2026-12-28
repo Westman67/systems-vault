@@ -138,6 +138,39 @@ Visible light (300–800 nm) traverses cornea -> iris/pupil -> lens -> vitreous 
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p2%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p2)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p2%29%20%282%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p2) (2)"> |
+|---|---|
+| *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 2* | *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 2* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p4%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p5%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p5)"> |
+|---|---|
+| *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 4* | *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 5* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p8%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p8)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p10%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p10)"> |
+|---|---|
+| *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 8* | *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 10* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p13%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p13)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p13%29%20%282%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p13) (2)"> |
+|---|---|
+| *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 13* | *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 13* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p15%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p15)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p17%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p17)"> |
+|---|---|
+| *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 15* | *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 17* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p18%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p18)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p18%29%20%282%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p18) (2)"> |
+|---|---|
+| *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 18* | *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 18* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p19%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p19)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p25%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p25)"> |
+|---|---|
+| *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 19* | *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 25* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p26%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p26)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.5/LBB30%20Brain%20Stem%20Syndromes%20-%20EM%20%28p27%29.webp" width="340" alt="LBB30 Brain Stem Syndromes - EM (p27)"> |
+|---|---|
+| *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 26* | *Lecture Slides, NP1.5 · LBB30 Brain Stem Syndromes, p. 27* |
 
 ## Mnemonics
 

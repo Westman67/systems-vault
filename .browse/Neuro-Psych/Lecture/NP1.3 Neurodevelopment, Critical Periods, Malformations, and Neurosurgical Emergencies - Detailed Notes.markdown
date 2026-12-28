@@ -150,6 +150,28 @@ Spine instability causes **mechanical pain worse upright/loaded and improved sup
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.3/LBB11%20Critical%20Periods%20in%20Development%20and%20Plasticity%20Notes%20-%20EM%20%28p26%29.webp" width="340" alt="LBB11 Critical Periods in Development and Plasticity Notes - EM (p26)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.3/LBB13%20Neurosurgical%20Emergencies%20Notes%20-%20Diagram%20%28p2%29.webp" width="340" alt="LBB13 Neurosurgical Emergencies Notes - Diagram (p2)"> |
+|---|---|
+| *Lecture Slides, NP1.3 · LBB11 Critical Periods in Development and Plasticity Notes, p. 26* | *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 2* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.3/Epidural%20hematoma%20%28EDH%29%20-%20Histology%20%28p8%29.webp" width="340" alt="Epidural hematoma (EDH) - Histology (p8)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.3/LBB13%20Neurosurgical%20Emergencies%20Notes%20-%20Diagram%20%28p10%29.webp" width="340" alt="LBB13 Neurosurgical Emergencies Notes - Diagram (p10)"> |
+|---|---|
+| *Lecture Slides, NP1.3 · Epidural hematoma (EDH), p. 8* | *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 10* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.3/LBB13%20Neurosurgical%20Emergencies%20Notes%20-%20Diagram%20%28p17%29.webp" width="340" alt="LBB13 Neurosurgical Emergencies Notes - Diagram (p17)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.3/LBB13%20Neurosurgical%20Emergencies%20Notes%20-%20Diagram%20%28p18%29.webp" width="340" alt="LBB13 Neurosurgical Emergencies Notes - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 17* | *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 18* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.3/LBB13%20Neurosurgical%20Emergencies%20Notes%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB13 Neurosurgical Emergencies Notes - Diagram (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.3/Remove%20and%20replace%20infected%20shunt%20-%20Diagram%20%28p32%29.webp" width="340" alt="Remove and replace infected shunt - Diagram (p32)"> |
+|---|---|
+| *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 21* | *Lecture Slides, NP1.3 · Remove and replace infected shunt, p. 32* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.3/LBB13%20Neurosurgical%20Emergencies%20Notes%20-%20Diagram%20%28p36%29.webp" width="340" alt="LBB13 Neurosurgical Emergencies Notes - Diagram (p36)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.3/LBB13%20Neurosurgical%20Emergencies%20Notes%20-%20Diagram%20%28p48%29.webp" width="340" alt="LBB13 Neurosurgical Emergencies Notes - Diagram (p48)"> |
+|---|---|
+| *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 36* | *Lecture Slides, NP1.3 · LBB13 Neurosurgical Emergencies Notes, p. 48* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

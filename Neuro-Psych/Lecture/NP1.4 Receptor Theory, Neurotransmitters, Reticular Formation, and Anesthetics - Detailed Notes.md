@@ -167,6 +167,28 @@ Lipophilic IV agents enter the brain in seconds; single-bolus recovery stems fro
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 2* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 5* |
+
+| ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p6).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 6* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 13* |
+
+| ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p15).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 15* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 16* |
+
+| ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p21).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 21* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 22* |
+
+| ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p26).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.4/LBB17 Reticular Formation Notes - Diagram (p27).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 26* | *Lecture Slides, NP1.4 · LBB17 Reticular Formation Notes, p. 27* |
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

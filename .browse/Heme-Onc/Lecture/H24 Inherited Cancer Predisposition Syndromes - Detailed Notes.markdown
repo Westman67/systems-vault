@@ -91,6 +91,28 @@ Accounts for 10–15% of breast/ovarian cancers (85–90% are sporadic). Both **
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H24/Hereditary%20Breast%20and%20Ovarian%20Cancer%20Syndrome%20-%20Diagram%20%28p12%29.webp" width="340" alt="Hereditary Breast and Ovarian Cancer Syndrome - Diagram (p12)"> | <img src="../../../Heme-Onc/Other/Media/H24/BRCA1%202%20Tumor%20Suppressor%20-%20Diagram%20%28p13%29.webp" width="340" alt="BRCA1 2 Tumor Suppressor - Diagram (p13)"> |
+|---|---|
+| *Lecture Slides, H24 · Hereditary Breast and Ovarian Cancer Syndrome, p. 12* | *Lecture Slides, H24 · BRCA1 2 Tumor Suppressor, p. 13* |
+
+| <img src="../../../Heme-Onc/Other/Media/H24/Hereditary%20Colorectal%20Cancer%20Syndromes%20-%20Diagram%20%28p17%29.webp" width="340" alt="Hereditary Colorectal Cancer Syndromes - Diagram (p17)"> | <img src="../../../Heme-Onc/Other/Media/H24/Lynch%20Syndrome%20%28Hereditary%20Non-Polyposis%20Colorectal%20Cancer%29%20-%20EM%20%28p18%29.webp" width="340" alt="Lynch Syndrome (Hereditary Non-Polyposis Colorectal Cancer) - EM (p18)"> |
+|---|---|
+| *Lecture Slides, H24 · Hereditary Colorectal Cancer Syndromes, p. 17* | *Lecture Slides, H24 · Lynch Syndrome (Hereditary Non-Polyposis Colorectal Cancer), p. 18* |
+
+| <img src="../../../Heme-Onc/Other/Media/H24/Peutz-Jeghers%20Syndrome%20-%20Gross%20%28p23%29.webp" width="340" alt="Peutz-Jeghers Syndrome - Gross (p23)"> | <img src="../../../Heme-Onc/Other/Media/H24/Cowden%20Syndrome%20%28multiple%20hamartoma%20syndrome%29%20-%20Gross%20%28p25%29.webp" width="340" alt="Cowden Syndrome (multiple hamartoma syndrome) - Gross (p25)"> |
+|---|---|
+| *Lecture Slides, H24 · Peutz-Jeghers Syndrome, p. 23* | *Lecture Slides, H24 · Cowden Syndrome (multiple hamartoma syndrome), p. 25* |
+
+| <img src="../../../Heme-Onc/Other/Media/H24/MEN1%20-%20Diagram%20%28p31%29.webp" width="340" alt="MEN1 - Diagram (p31)"> | <img src="../../../Heme-Onc/Other/Media/H24/MEN2B%20%285%25%20MEN2%29%20-%20Histology%20%28p35%29.webp" width="340" alt="MEN2B (5% MEN2) - Histology (p35)"> |
+|---|---|
+| *Lecture Slides, H24 · MEN1, p. 31* | *Lecture Slides, H24 · MEN2B (5% MEN2), p. 35* |
+
+| <img src="../../../Heme-Onc/Other/Media/H24/Neurofibromatosis%20Type%20I%20-%20Diagram%20%28p36%29.webp" width="340" alt="Neurofibromatosis Type I - Diagram (p36)"> | <img src="../../../Heme-Onc/Other/Media/H24/Neurofibromatosis%20Type%20I%20-%20Diagram%20%28p36%29%20%282%29.webp" width="340" alt="Neurofibromatosis Type I - Diagram (p36) (2)"> |
+|---|---|
+| *Lecture Slides, H24 · Neurofibromatosis Type I, p. 36* | *Lecture Slides, H24 · Neurofibromatosis Type I, p. 36* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

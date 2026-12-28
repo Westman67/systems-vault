@@ -82,6 +82,35 @@ The **thymus** is a bilobed **primary lymphoid organ** whose sole purpose is edu
 | **Cortex & medulla** | **Yes** | **No** (Red & White pulp) | **No** | **Yes** |
 | **Unique diagnostic ID** | Subcapsular sinus + cortex/medulla | **PALS**, red/white pulp, cords of Billroth | Dome epithelium (no goblet cells), M cells, crypts | **Hassall's corpuscles** (keratinized medulla) |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM5/ID%26HD%2014-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Thymus%20%26%20Mucosal%20-%20Slide%20Figure%20%28p2%29.webp" width="340" alt="ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p2)"> | <img src="../../../Immunology/Other/Media/IM5/ID%26HD%2014-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Thymus%20%26%20Mucosal%20-%20Slide%20Figure%20%28p3%29.webp" width="340" alt="ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p3)"> |
+|---|---|
+| *Lecture Slides, IM5 · ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue, p. 2* | *Lecture Slides, IM5 · ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue, p. 3* |
+
+| <img src="../../../Immunology/Other/Media/IM5/ID%26HD%2014-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Thymus%20%26%20Mucosal%20-%20Slide%20Figure%20%28p4%29.webp" width="340" alt="ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p4)"> | <img src="../../../Immunology/Other/Media/IM5/ID%26HD%2014-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Thymus%20%26%20Mucosal%20-%20Slide%20Figure%20%28p5%29.webp" width="340" alt="ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p5)"> |
+|---|---|
+| *Lecture Slides, IM5 · ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue, p. 4* | *Lecture Slides, IM5 · ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue, p. 5* |
+
+| <img src="../../../Immunology/Other/Media/IM5/M%20cells%20have%20microfolds%20-%20Slide%20Figure%20%28p6%29.webp" width="340" alt="M cells have microfolds - Slide Figure (p6)"> | <img src="../../../Immunology/Other/Media/IM5/Peyer%27s%20patches%20I%20think%20-%20Slide%20Figure%20%28p7%29.webp" width="340" alt="Peyer's patches I think - Slide Figure (p7)"> |
+|---|---|
+| *Lecture Slides, IM5 · M cells have microfolds, p. 6* | *Lecture Slides, IM5 · Peyer's patches I think, p. 7* |
+
+| <img src="../../../Immunology/Other/Media/IM5/Around%20lymph%20node%20you%20would%20have%20dense%20irregular%20connective%20-%20Slide%20Figure%20%28p8%29.webp" width="340" alt="Around lymph node you would have dense irregular connective - Slide Figure (p8)"> | <img src="../../../Immunology/Other/Media/IM5/p%20-%20Slide%20Figure%20%28p9%29.webp" width="340" alt="p - Slide Figure (p9)"> |
+|---|---|
+| *Lecture Slides, IM5 · Around lymph node you would have dense irregular connective tissue and, p. 8* | *Lecture Slides, IM5 · p, p. 9* |
+
+| <img src="../../../Immunology/Other/Media/IM5/You%20can%20get%20material%20and%20pathogens%20-%20Slide%20Figure%20%28p10%29.webp" width="340" alt="You can get material and pathogens - Slide Figure (p10)"> | <img src="../../../Immunology/Other/Media/IM5/ID%26HD%2014-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Thymus%20%26%20Mucosal%20-%20Slide%20Figure%20%28p11%29.webp" width="340" alt="ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p11)"> |
+|---|---|
+| *Lecture Slides, IM5 · You can get material and pathogens, p. 10* | *Lecture Slides, IM5 · ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue, p. 11* |
+
+| <img src="../../../Immunology/Other/Media/IM5/ID%26HD%2014-%20Histology%20of%20the%20Lymphoid%20Tissue%20-%20Thymus%20%26%20Mucosal%20-%20Slide%20Figure%20%28p12%29.webp" width="340" alt="ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal - Slide Figure (p12)"> | <img src="../../../Immunology/Other/Media/IM5/Dense%20irregular%20tissue%20-%20Slide%20Figure%20%28p13%29.webp" width="340" alt="Dense irregular tissue - Slide Figure (p13)"> |
+|---|---|
+| *Lecture Slides, IM5 · ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue, p. 12* | *Lecture Slides, IM5 · Dense irregular tissue, p. 13* |
+
+| <img src="../../../Immunology/Other/Media/IM5/istry%20-%20Slide%20Figure%20%28p15%29.webp" width="340" alt="istry - Slide Figure (p15)"> | <img src="../../../Immunology/Other/Media/IM5/C%20stands%20for%20corticothymic%20epithelial%20cells%20-%20Slide%20Figure%20%28p16%29.webp" width="340" alt="C stands for corticothymic epithelial cells - Slide Figure (p16)"> |
+|---|---|
+| *Lecture Slides, IM5 · istry, p. 15* | *Lecture Slides, IM5 · C stands for corticothymic epithelial cells, p. 16* |
 
 ## Mnemonics
 

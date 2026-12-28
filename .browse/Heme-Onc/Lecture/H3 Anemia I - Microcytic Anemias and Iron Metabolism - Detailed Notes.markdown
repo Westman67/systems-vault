@@ -109,6 +109,40 @@
 > - **Bedside cues:** pagophagia (craving and chewing ice), koilonychia (spoon nails), cheilosis, and esophageal webs (Plummer-Vinson syndrome) point to iron deficiency anemia. *(FA CPR HO p.6, FA Cases HO p.16)*
 > - **Workup rule:** newly diagnosed iron deficiency anemia in men or postmenopausal women requires evaluating for occult GI blood loss (especially colon cancer) unless another cause is obvious. Hookworm is the leading cause worldwide. *(FA Cases HO p.17)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p2%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p2)"> | <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p3%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p3)"> |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 2* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 3* |
+
+| <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p7%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p7)"> | <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p9%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p9)"> |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 7* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 9* |
+
+| <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p9%29%20%282%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p9) (2)"> | <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p10%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p10)"> |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 9* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 10* |
+
+| <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20EM%20%28p15%29.webp" width="340" alt="!3 4 Anemia I II - EM (p15)"> | <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p17%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p17)"> |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 15* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 17* |
+
+| <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20EM%20%28p19%29.webp" width="340" alt="!3 4 Anemia I II - EM (p19)"> | <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p19%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p19)"> |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 19* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 19* |
+
+| <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20EM%20%28p27%29.webp" width="340" alt="!3 4 Anemia I II - EM (p27)"> | <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p27%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p27)"> |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 27* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 27* |
+
+| <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p29%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p29)"> | <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20EM%20%28p32%29.webp" width="340" alt="!3 4 Anemia I II - EM (p32)"> |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 29* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 32* |
+
+| <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20Diagram%20%28p32%29.webp" width="340" alt="!3 4 Anemia I II - Diagram (p32)"> | <img src="../../../Heme-Onc/Other/Media/H3/%213%204%20Anemia%20I%20II%20-%20EM%20%28p34%29.webp" width="340" alt="!3 4 Anemia I II - EM (p34)"> |
+|---|---|
+| *Lecture Slides, H3 · !3:4 Anemia I:II, p. 32* | *Lecture Slides, H3 · !3:4 Anemia I:II, p. 34* |
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Mnemonics](../Study%20Material/Mnemonics.markdown).

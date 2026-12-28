@@ -145,6 +145,31 @@ Early stigma focused on gay men, Haitians, heroin users, and people with hemophi
 >
 > - **HIV CD4 prophylaxis thresholds:** start TMP-SMX at CD4 <200 cells/mm3 for *Pneumocystis jirovecii*, continue TMP-SMX at CD4 <100 for *Toxoplasma gondii*, and use azithromycin at CD4 <50 for *Mycobacterium avium-intracellulare* (MAC). *(FA Cases Immuno p.24)*
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p7).webp\|340]] | ![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 7* | *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 8* |
+
+| ![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p12).webp\|340]] | ![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - EM (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 12* | *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 14* |
+
+| ![[Microbiology/Other/Media/MB36/HIV infection begins with a mixed population of viruses—both - Diagram (p16).webp\|340]] | ![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB36 · HIV infection begins with a mixed population of viruses—both T-tropic, p. 16* | *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 17* |
+
+| ![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p18).webp\|340]] | ![[Microbiology/Other/Media/MB36/• HIV primarily targets CD4⁺ T helper cells, but its effects - Diagram (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 18* | *Lecture Slides, MB36 · • HIV primarily targets CD4⁺ T helper cells, but its effects extend to, p. 22* |
+
+| ![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p27).webp\|340]] | ![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p28).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 27* | *Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 28* |
+
+![[Microbiology/Other/Media/MB36/ID&HD 93 - Retroviruses Lecture - Diagram (p29).webp|480]]
+*Lecture Slides, MB36 · ID&HD 93 - Retroviruses Lecture, p. 29*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

@@ -93,6 +93,40 @@ Conserve mental energy on exams by reading the stem lead-in and answer choices f
 | 10–20× NO oil (Helminths) | *Trichuris trichiura* / Hookworm / *Ascaris* | *Trichuris* = barrel egg w/ **2 polar plugs**; *Necator/Ancylostoma* = **thin colorless shell** w/ larvae; *Ascaris* = thick knobby **bile-stained** wall |
 | 10–20× NO oil (Tissue/Trematodes) | *Echinococcus* / *Fasciola* / *Schistosoma* | *Echinococcus* **hydatid cyst** (20-yr persistence; host + parasite capsule, germinal layer, daughter cysts); *Fasciola* = **operculated** egg; *Schistosoma* spine (**lateral** *S. mansoni*, **terminal** *S. haematobium* [urine], **tiny lateral** *S. japonicum*) |
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB19/Exercise 21 Anaerobic bacteria Oxygen is removed from chamber by - Diagram (p3).webp\|340]] | ![[Microbiology/Other/Media/MB19/Exercise 21 Anaerobic bacteria – Clostridioides difficile - Gross (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB19 · Exercise 21 Anaerobic bacteria Oxygen is removed from chamber by combining, p. 3* | *Lecture Slides, MB19 · Exercise 21 Anaerobic bacteria – Clostridioides difficile, p. 5* |
+
+| ![[Microbiology/Other/Media/MB19/MYCOBACTERIA Healthcare workers are at significant risk of - Gross (p6).webp\|340]] | ![[Microbiology/Other/Media/MB19/Exercise 24 The bacterial capsule stain - Histology (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB19 · MYCOBACTERIA Healthcare workers are at significant risk of becoming infected with M, p. 6* | *Lecture Slides, MB19 · Exercise 24 The bacterial capsule stain, p. 9* |
+
+| ![[Microbiology/Other/Media/MB19/Exercise 24 The bacterial capsule stain - EM (p9).webp\|340]] | ![[Microbiology/Other/Media/MB19/Hematoflagelates -Kinetoplasts 100X oil - Histology (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB19 · Exercise 24 The bacterial capsule stain, p. 9* | *Lecture Slides, MB19 · Hematoflagelates -Kinetoplasts 100X oil, p. 13* |
+
+| ![[Microbiology/Other/Media/MB19/Entamoeba histolytica - EM (p15).webp\|340]] | ![[Microbiology/Other/Media/MB19/Entamoeba histolytica - Diagram (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB19 · Entamoeba histolytica, p. 15* | *Lecture Slides, MB19 · Entamoeba histolytica, p. 15* |
+
+| ![[Microbiology/Other/Media/MB19/Helminths eggs 10-20X (NO oil) - Histology (p16).webp\|340]] | ![[Microbiology/Other/Media/MB19/Helminths eggs 10-20X (NO oil) - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB19 · Helminths eggs 10-20X (NO oil), p. 16* | *Lecture Slides, MB19 · Helminths eggs 10-20X (NO oil), p. 16* |
+
+| ![[Microbiology/Other/Media/MB19/Echinococcus hydatic cyst - histopathology 10-20X (NO oil) - Histology (p17).webp\|340]] | ![[Microbiology/Other/Media/MB19/Echinococcus hydatic cyst - histopathology 10-20X (NO oil) - Histology (p17) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB19 · Echinococcus hydatic cyst - histopathology 10-20X (NO oil), p. 17* | *Lecture Slides, MB19 · Echinococcus hydatic cyst - histopathology 10-20X (NO oil), p. 17* |
+
+| ![[Microbiology/Other/Media/MB19/Bacterial conjugation High-frequency recombination (Hfr) F plasmid - Diagram (p4).webp\|340]] | ![[Microbiology/Other/Media/MB19/ID&HD Other 5 final bacteriology review Lecture - EM (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB19 · Bacterial conjugation High-frequency recombination (Hfr) F plasmid, p. 4* | *Lecture Slides, MB19 · ID&HD Other 5 final bacteriology review Lecture, p. 6* |
+
+| ![[Microbiology/Other/Media/MB19/Typhoid fever pathogenesis Stage 2 - Diagram (p19).webp\|340]] | ![[Microbiology/Other/Media/MB19/13) Each of the following statements concerning Treponema is - Diagram (p36).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB19 · Typhoid fever pathogenesis Stage 2, p. 19* | *Lecture Slides, MB19 · 13) Each of the following statements concerning Treponema is correct EXCEPT A) T. pallidum, p. 36* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

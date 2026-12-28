@@ -178,6 +178,28 @@ Whole-body acute exposure unfolds across four clinical phases: prodromal → lat
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Immunology/Other/Media/IM9/T%20HERMAL%20I%20NJURY%20-%20Diagram%20%28p10%29.webp" width="340" alt="T HERMAL I NJURY - Diagram (p10)"> | <img src="../../../Immunology/Other/Media/IM9/T%20HERMAL%20I%20NJURY%20-%20Gross%20%28p11%29.webp" width="340" alt="T HERMAL I NJURY - Gross (p11)"> |
+|---|---|
+| *Lecture Slides, IM9 · T HERMAL I NJURY, p. 10* | *Lecture Slides, IM9 · T HERMAL I NJURY, p. 11* |
+
+| <img src="../../../Immunology/Other/Media/IM9/E%20LECTRICAL%20I%20NJURY%20-%20Diagram%20%28p12%29.webp" width="340" alt="E LECTRICAL I NJURY - Diagram (p12)"> | <img src="../../../Immunology/Other/Media/IM9/B%20AROTRAUMA%20%28D%20YSBARISM%20%29%20-%20Diagram%20%28p14%29.webp" width="340" alt="B AROTRAUMA (D YSBARISM ) - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, IM9 · E LECTRICAL I NJURY, p. 12* | *Lecture Slides, IM9 · B AROTRAUMA (D YSBARISM ), p. 14* |
+
+| <img src="../../../Immunology/Other/Media/IM9/ID%26HD%2011%20-%20Physical%20Injury%20-%20Histology%20and%20%28p15%29.webp" width="340" alt="ID&HD 11 - Physical Injury - Histology and (p15)"> | <img src="../../../Immunology/Other/Media/IM9/E%20FFECTS%20OF%20N%20ON%20-I%20ONIZING%20R%20ADIATION%20-%20Diagram%20%28p4%29.webp" width="340" alt="E FFECTS OF N ON -I ONIZING R ADIATION - Diagram (p4)"> |
+|---|---|
+| *Lecture Slides, IM9 · ID&HD 11 - Physical Injury, p. 15* | *Lecture Slides, IM9 · E FFECTS OF N ON -I ONIZING R ADIATION, p. 4* |
+
+| <img src="../../../Immunology/Other/Media/IM9/R%20ADIATION%20D%20OSE%20-%20Diagram%20%28p6%29.webp" width="340" alt="R ADIATION D OSE - Diagram (p6)"> | <img src="../../../Immunology/Other/Media/IM9/E%20FFECTS%20OF%20I%20ONIZING%20R%20ADIATION%20-%20EM%20%28p8%29.webp" width="340" alt="E FFECTS OF I ONIZING R ADIATION - EM (p8)"> |
+|---|---|
+| *Lecture Slides, IM9 · R ADIATION D OSE, p. 6* | *Lecture Slides, IM9 · E FFECTS OF I ONIZING R ADIATION, p. 8* |
+
+| <img src="../../../Immunology/Other/Media/IM9/E%20FFECTS%20OF%20I%20ONIZING%20R%20ADIATION%20-%20Histology%20%28p10%29.webp" width="340" alt="E FFECTS OF I ONIZING R ADIATION - Histology (p10)"> | <img src="../../../Immunology/Other/Media/IM9/E%20FFECTS%20OF%20I%20ONIZING%20R%20ADIATION%20-%20Histology%20and%20%28p10%29.webp" width="340" alt="E FFECTS OF I ONIZING R ADIATION - Histology and (p10)"> |
+|---|---|
+| *Lecture Slides, IM9 · E FFECTS OF I ONIZING R ADIATION, p. 10* | *Lecture Slides, IM9 · E FFECTS OF I ONIZING R ADIATION, p. 10* |
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

@@ -80,6 +80,28 @@ In HD (CAG repeat on chr 4, 100% penetrance, anticipation, caudate atrophy), uno
 | Huntington chorea + psychosis/mood | **Tetrabenazine / Deutetrabenazine** OR **Aripiprazole / Risperidone** | Screen for suicidality (worsened by VMAT2 blockers); **no ChEIs** |
 | Alzheimer cognition vs. AD agitation | Cognition: Donepezil/Rivastigmine/Galantamine + Memantine ± Lecanemab/Donanemab · Agitation: **Brexpiprazole**, SSRI | Avoid anticholinergics & benzodiazepines; MRI check for **ARIA**; black-box warning |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.11/LBB11%20Parkinson%27s%20and%20Neurodegenerative%20Pharmacology%20-%20Diagram%20%28p4%29.webp" width="340" alt="LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.11/LBB11%20Parkinson%27s%20and%20Neurodegenerative%20Pharmacology%20-%20Diagram%20%28p5%29.webp" width="340" alt="LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p5)"> |
+|---|---|
+| *Lecture Slides, NP2.11 · LBB11 Parkinson's and Neurodegenerative Pharmacology, p. 4* | *Lecture Slides, NP2.11 · LBB11 Parkinson's and Neurodegenerative Pharmacology, p. 5* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.11/LBB11%20Parkinson%27s%20and%20Neurodegenerative%20Pharmacology%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p6)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.11/LBB11%20Parkinson%27s%20and%20Neurodegenerative%20Pharmacology%20-%20Diagram%20%28p16%29.webp" width="340" alt="LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p16)"> |
+|---|---|
+| *Lecture Slides, NP2.11 · LBB11 Parkinson's and Neurodegenerative Pharmacology, p. 6* | *Lecture Slides, NP2.11 · LBB11 Parkinson's and Neurodegenerative Pharmacology, p. 16* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.11/LBB11%20Parkinson%27s%20and%20Neurodegenerative%20Pharmacology%20-%20Diagram%20%28p17%29.webp" width="340" alt="LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p17)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.11/The%20other%20approach%20is%20to%20use%20direct%20dopamine%20receptor%20agonists%20-%20Diagram%20%28p18%29.webp" width="340" alt="The other approach is to use direct dopamine receptor agonists - Diagram (p18)"> |
+|---|---|
+| *Lecture Slides, NP2.11 · LBB11 Parkinson's and Neurodegenerative Pharmacology, p. 17* | *Lecture Slides, NP2.11 · The other approach is to use direct dopamine receptor agonists, p. 18* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.11/Adjunct%20therapies%20are%20also%20important%20for%20Parkinson%E2%80%99s%20disease%20as%20-%20Histology%20%28p21%29.webp" width="340" alt="Adjunct therapies are also important for Parkinson’s disease as - Histology (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.11/%E2%80%A2%20-%20Diagram%20%28p22%29.webp" width="340" alt="• - Diagram (p22)"> |
+|---|---|
+| *Lecture Slides, NP2.11 · Adjunct therapies are also important for Parkinson’s disease as L-DOPA, p. 21* | *Lecture Slides, NP2.11 · •, p. 22* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.11/3-O-Methyldopa%20%283-OMD%29%20is%20a%20major%2C%20long-lived%20metabolite%20of%20-%20Diagram%20%28p23%29.webp" width="340" alt="3-O-Methyldopa (3-OMD) is a major, long-lived metabolite of - Diagram (p23)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.11/LBB11%20Parkinson%27s%20and%20Neurodegenerative%20Pharmacology%20-%20Diagram%20%28p29%29.webp" width="340" alt="LBB11 Parkinson's and Neurodegenerative Pharmacology - Diagram (p29)"> |
+|---|---|
+| *Lecture Slides, NP2.11 · 3-O-Methyldopa (3-OMD) is a major, long-lived metabolite of L-DOPA for, p. 23* | *Lecture Slides, NP2.11 · LBB11 Parkinson's and Neurodegenerative Pharmacology, p. 29* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

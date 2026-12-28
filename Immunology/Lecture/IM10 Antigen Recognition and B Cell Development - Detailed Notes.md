@@ -134,6 +134,28 @@ In the heavy-chain constant locus 3′ to VDJ, **Cμ and Cδ** lie closest and a
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p3).webp\|340]] | ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p3) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 3* | *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 3* |
+
+| ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p5).webp\|340]] | ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 5* | *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 6* |
+
+| ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p6) (2).webp\|340]] | ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 6* | *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 7* |
+
+| ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p11).webp\|340]] | ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 11* | *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 12* |
+
+| ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p14).webp\|340]] | ![[Immunology/Other/Media/IM10/ID&HD 6 - Antigen Recognition & B Cell Development - Diagram (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 14* | *Lecture Slides, IM10 · ID&HD 6 - Antigen Recognition & B Cell Development, p. 15* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

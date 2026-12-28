@@ -131,6 +131,39 @@ The **motor unit** comprises one anterior horn alpha motor neuron plus all skele
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p2).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 2* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 3* |
+
+| ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p4).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 4* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 6* |
+
+| ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p8).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 8* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 9* |
+
+| ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p10).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 10* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p14).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 14* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 16* |
+
+| ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p18).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 18* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 20* |
+
+| ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p21).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - EM (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 21* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 24* |
+
+| ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p25).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.2/LBB8 Spinal Cord Syndromes Notes - Diagram (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 25* | *Lecture Slides, NP1.2 · LBB8 Spinal Cord Syndromes Notes, p. 26* |
 
 ## Mnemonics
 

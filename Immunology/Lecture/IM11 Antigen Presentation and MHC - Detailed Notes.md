@@ -99,6 +99,40 @@ Adaptive immunity separates humoral and cellular effectors by pathogen compartme
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p2).webp\|340]] | ![[Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 2* | *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 3* |
+
+| ![[Immunology/Other/Media/IM11/Processing to presentation - Slide Figure (p5).webp\|340]] | ![[Immunology/Other/Media/IM11/Only cell in body that can't be affected by - Slide Figure (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM11 · Processing to presentation, p. 5* | *Lecture Slides, IM11 · Only cell in body that can't be affected by, p. 6* |
+
+| ![[Immunology/Other/Media/IM11/HLA codominant from chromosome 6 - Slide Figure (p7).webp\|340]] | ![[Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM11 · HLA codominant from chromosome 6, p. 7* | *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 8* |
+
+| ![[Immunology/Other/Media/IM11/T cell only sees top of - Slide Figure (p9).webp\|340]] | ![[Immunology/Other/Media/IM11/2 = two - Slide Figure (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM11 · T cell only sees top of, p. 9* | *Lecture Slides, IM11 · 2 = two, p. 10* |
+
+| ![[Immunology/Other/Media/IM11/T cell has to be opposite of - Slide Figure (p11).webp\|340]] | ![[Immunology/Other/Media/IM11/6 molecules - Slide Figure (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM11 · T cell has to be opposite of, p. 11* | *Lecture Slides, IM11 · 6 molecules, p. 13* |
+
+| ![[Immunology/Other/Media/IM11/Side chains that point down - Slide Figure (p14).webp\|340]] | ![[Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM11 · Side chains that point down, p. 14* | *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 17* |
+
+| ![[Immunology/Other/Media/IM11/Only need to know MHC, B2M, Calnexin, and TAP (chaperone) - Slide Figure (p19).webp\|340]] | ![[Immunology/Other/Media/IM11/Viruses keep MHC levels low but if none low enough amounts are - Slide Figure (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM11 · Only need to know MHC, B2M, Calnexin, and TAP (chaperone), p. 19* | *Lecture Slides, IM11 · Viruses keep MHC levels low but if none/low enough amounts are present, p. 20* |
+
+| ![[Immunology/Other/Media/IM11/Two separate pathways - Slide Figure (p23).webp\|340]] | ![[Immunology/Other/Media/IM11/ID&HD 13 - Antigen Presentation & MHC - Slide Figure (p26).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM11 · Two separate pathways, p. 23* | *Lecture Slides, IM11 · ID&HD 13 - Antigen Presentation & MHC, p. 26* |
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

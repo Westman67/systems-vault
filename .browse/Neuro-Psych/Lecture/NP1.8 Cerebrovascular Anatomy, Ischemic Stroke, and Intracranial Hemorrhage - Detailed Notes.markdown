@@ -92,6 +92,40 @@ Under Monro-Kellie, fixed skull volume forces expanding masses to compress CSF a
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB39%20Cerebrovascular%20Anatomy%20Pathology%20-%20EM%20%28p9%29.webp" width="340" alt="LBB39 Cerebrovascular Anatomy Pathology - EM (p9)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB39%20Cerebrovascular%20Anatomy%20Pathology%20-%20EM%20%28p30%29.webp" width="340" alt="LBB39 Cerebrovascular Anatomy Pathology - EM (p30)"> |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB39 Cerebrovascular Anatomy : Pathology, p. 9* | *Lecture Slides, NP1.8 · LBB39 Cerebrovascular Anatomy : Pathology, p. 30* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB39%20Cerebrovascular%20Anatomy%20Pathology%20-%20EM%20%28p34%29.webp" width="340" alt="LBB39 Cerebrovascular Anatomy Pathology - EM (p34)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB39%20Cerebrovascular%20Anatomy%20Pathology%20-%20EM%20%28p35%29.webp" width="340" alt="LBB39 Cerebrovascular Anatomy Pathology - EM (p35)"> |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB39 Cerebrovascular Anatomy : Pathology, p. 34* | *Lecture Slides, NP1.8 · LBB39 Cerebrovascular Anatomy : Pathology, p. 35* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB40%20Ischemic%20Stoke%20-%20EM%20%28p9%29.webp" width="340" alt="LBB40 Ischemic Stoke - EM (p9)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB40%20Ischemic%20Stoke%20-%20EM%20%28p12%29.webp" width="340" alt="LBB40 Ischemic Stoke - EM (p12)"> |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 9* | *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB40%20Ischemic%20Stoke%20-%20EM%20%28p20%29.webp" width="340" alt="LBB40 Ischemic Stoke - EM (p20)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB40%20Ischemic%20Stoke%20-%20Histology%20%28p22%29.webp" width="340" alt="LBB40 Ischemic Stoke - Histology (p22)"> |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 20* | *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 22* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB40%20Ischemic%20Stoke%20-%20EM%20%28p29%29.webp" width="340" alt="LBB40 Ischemic Stoke - EM (p29)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB40%20Ischemic%20Stoke%20-%20Histology%20%28p32%29.webp" width="340" alt="LBB40 Ischemic Stoke - Histology (p32)"> |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 29* | *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 32* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB41%20Intracranial%20Hemorrhage%20-%20EM%20%28p4%29.webp" width="340" alt="LBB41 Intracranial Hemorrhage - EM (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB41%20Intracranial%20Hemorrhage%20-%20Histology%20%28p12%29.webp" width="340" alt="LBB41 Intracranial Hemorrhage - Histology (p12)"> |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 4* | *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB41%20Intracranial%20Hemorrhage%20-%20Histology%20%28p14%29.webp" width="340" alt="LBB41 Intracranial Hemorrhage - Histology (p14)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB41%20Intracranial%20Hemorrhage%20-%20Histology%20%28p17%29.webp" width="340" alt="LBB41 Intracranial Hemorrhage - Histology (p17)"> |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 14* | *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 17* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB41%20Intracranial%20Hemorrhage%20-%20EM%20%28p18%29.webp" width="340" alt="LBB41 Intracranial Hemorrhage - EM (p18)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.8/LBB41%20Intracranial%20Hemorrhage%20-%20EM%20%28p24%29.webp" width="340" alt="LBB41 Intracranial Hemorrhage - EM (p24)"> |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 18* | *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 24* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

@@ -137,6 +137,40 @@ Local symptoms reflect anatomy (central airway mass causing dyspnea/wheezing, or
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H17/Distinctive features of Adenocarcinoma - Histology (p4).webp\|340]] | ![[Heme-Onc/Other/Media/H17/Distinctive features of Adenocarcinoma - Histology (p4) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H17 · Distinctive features of Adenocarcinoma, p. 4* | *Lecture Slides, H17 · Distinctive features of Adenocarcinoma, p. 4* |
+
+| ![[Heme-Onc/Other/Media/H17/Normal Colon - Histology (p5).webp\|340]] | ![[Heme-Onc/Other/Media/H17/Growth characteristics seen grossly Exophytic vs. Endophytic - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, H17 · Normal Colon, p. 5* | *Lecture Slides, H17 · Growth characteristics seen grossly: Exophytic vs. Endophytic, p. 6* |
+
+| ![[Heme-Onc/Other/Media/H17/Distinctive features of Squamous Cell Carcinoma - Histology (p7).webp\|340]] | ![[Heme-Onc/Other/Media/H17/Distinctive features of Squamous Cell Carcinoma - Histology (p7) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H17 · Distinctive features of Squamous Cell Carcinoma, p. 7* | *Lecture Slides, H17 · Distinctive features of Squamous Cell Carcinoma, p. 7* |
+
+| ![[Heme-Onc/Other/Media/H17/Osteosarcoma - Histology (p8).webp\|340]] | ![[Heme-Onc/Other/Media/H17/Leiomyoma vs. Leiomyosarcoma - Histology (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, H17 · Osteosarcoma, p. 8* | *Lecture Slides, H17 · Leiomyoma vs. Leiomyosarcoma, p. 9* |
+
+| ![[Heme-Onc/Other/Media/H17/Leiomyoma vs. Leiomyosarcoma - Gross (p9).webp\|340]] | ![[Heme-Onc/Other/Media/H17/Mechanisms of activation of oncogenes - EM (p30).webp\|340]] |
+|---|---|
+| *Lecture Slides, H17 · Leiomyoma vs. Leiomyosarcoma, p. 9* | *Lecture Slides, H17 · Mechanisms of activation of oncogenes, p. 30* |
+
+| ![[Heme-Onc/Other/Media/H17/Colonic Polyps (aka Colonic Adenomas) - Gross (p41).webp\|340]] | ![[Heme-Onc/Other/Media/H17/Desmoplastic Reaction - Histology (p48).webp\|340]] |
+|---|---|
+| *Lecture Slides, H17 · Colonic Polyps (aka Colonic Adenomas), p. 41* | *Lecture Slides, H17 · Desmoplastic Reaction, p. 48* |
+
+| ![[Heme-Onc/Other/Media/H17/Clinical Manifestations - Diagram (p49).webp\|340]] | ![[Heme-Onc/Other/Media/H17/Limitations of Histopathology - Histology (p58).webp\|340]] |
+|---|---|
+| *Lecture Slides, H17 · Clinical Manifestations, p. 49* | *Lecture Slides, H17 · Limitations of Histopathology, p. 58* |
+
+| ![[Heme-Onc/Other/Media/H17/Limitations of Histopathology - Histology (p58) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H17/Targeted Therapy in Breast Cancer - Histology (p66).webp\|340]] |
+|---|---|
+| *Lecture Slides, H17 · Limitations of Histopathology, p. 58* | *Lecture Slides, H17 · Targeted Therapy in Breast Cancer, p. 66* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]

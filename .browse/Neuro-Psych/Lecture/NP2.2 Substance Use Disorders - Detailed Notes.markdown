@@ -79,6 +79,20 @@ Illicit (heroin, **fentanyl**—now the leading cause of accidental overdose dea
 >
 > - **Alcohol withdrawal time course:** autonomic hyperactivity (tachycardia, hypertension, sweating, tremor, agitation) begins 4-10 hours after cessation. Hallucinations (typically visual) and seizures occur at 1-3 days. Delirium tremens (disorientation, hypertension, tachycardia, fever, hallucinations, seizures) emerges at 2-4 days. *(FA Cases Pharm p.10)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.2/LBB2%20Substance%20Use%20Disorders%20-%20Diagram%20%28p8%29.webp" width="340" alt="LBB2 Substance Use Disorders - Diagram (p8)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.2/LBB2%20Substance%20Use%20Disorders%20-%20Diagram%20%28p8%29%20%282%29.webp" width="340" alt="LBB2 Substance Use Disorders - Diagram (p8) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 8* | *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 8* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.2/LBB2%20Substance%20Use%20Disorders%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB2 Substance Use Disorders - Diagram (p12)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.2/LBB2%20Substance%20Use%20Disorders%20-%20Diagram%20%28p12%29%20%282%29.webp" width="340" alt="LBB2 Substance Use Disorders - Diagram (p12) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 12* | *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.2/LBB2%20Substance%20Use%20Disorders%20-%20Diagram%20%28p16%29.webp" width="340" alt="LBB2 Substance Use Disorders - Diagram (p16)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.2/LBB2%20Substance%20Use%20Disorders%20-%20Diagram%20%28p16%29%20%282%29.webp" width="340" alt="LBB2 Substance Use Disorders - Diagram (p16) (2)"> |
+|---|---|
+| *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 16* | *Lecture Slides, NP2.2 · LBB2 Substance Use Disorders, p. 16* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

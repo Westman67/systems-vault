@@ -7,7 +7,7 @@
   <img alt="lectures" src="https://img.shields.io/badge/lectures-339-6366f1?style=for-the-badge">
   <img alt="systems" src="https://img.shields.io/badge/systems-9-0ea5e9?style=for-the-badge">
   <img alt="notes" src="https://img.shields.io/badge/study%20notes-1,350-14b8a6?style=for-the-badge">
-  <img alt="figures" src="https://img.shields.io/badge/figures-4,586-f59e0b?style=for-the-badge">
+  <img alt="figures" src="https://img.shields.io/badge/figures-6,001-f59e0b?style=for-the-badge">
   <img alt="Obsidian" src="https://img.shields.io/badge/made%20with-Obsidian-7c3aed?style=for-the-badge&logo=obsidian&logoColor=white">
 </p>
 

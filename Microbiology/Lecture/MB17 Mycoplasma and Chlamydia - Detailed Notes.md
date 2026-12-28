@@ -71,6 +71,27 @@ cssclasses: [study-guide]
 | *C. pneumoniae* | Human-to-human respiratory droplets; multiple cytoplasmic inclusions | Sinusitis, pharyngitis, bronchitis, **single-lobe atypical walking pneumonia** (indistinguishable from *Mycoplasma* and *Legionella*) | **Microimmunofluorescence (MIF)**: IgM `>1:16` or rising IgG; Rx: macrolides, **doxycycline**, levofloxacin |
 | *C. psittaci* (Psittacosis) | **ONLY zoonotic *Chlamydia***: inhaled dried feces/urine/secretions of **parrots & birds** (bird handlers, smuggled birds lacking tetracycline feed); **cell lysis** | 25–100 US cases/yr; mild flu-like OR biphasic severe pneumonia: blood → liver/spleen RES (focal necrosis) → lungs (alveolar thickening, hemorrhage, mucus plugs → cyanosis), CNS coma; **5% mortality**, 2-mo recovery | Bird exposure history + **MIF** (IgM `>1:16` or rising IgG); Rx: **doxycycline** / macrolides (treat birds; no contact prophylaxis) |
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p4).webp\|340]] | ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - EM (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 4* | *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 5* |
+
+| ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p5).webp\|340]] | ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - EM (p9).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 5* | *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 9* |
+
+| ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p10).webp\|340]] | ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Histology (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 10* | *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 12* |
+
+| ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - EM (p13).webp\|340]] | ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 13* | *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 13* |
+
+| ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - EM (p15).webp\|340]] | ![[Microbiology/Other/Media/MB17/ID&HD 68 - Mycoplasma & Chlamydia - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 15* | *Lecture Slides, MB17 · ID&HD 68 - Mycoplasma & Chlamydia, p. 16* |
 
 ## Mnemonics
 

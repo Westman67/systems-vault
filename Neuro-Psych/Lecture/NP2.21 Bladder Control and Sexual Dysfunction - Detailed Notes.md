@@ -70,6 +70,20 @@ Because patients rarely volunteer sexual complaints despite major quality-of-lif
 | O / T / E *(Occlusive, Trauma, Endur.)* | Atherosclerosis, veno-occlusive dysfunction; **SCI**, pelvic fracture; systemic illness | Sexual pain & coital incontinence | UTIs, vaginitis, ovarian cysts, fibroids; stress, urge, or coital leakage |
 | N / C / E *(Neuro, Chem., Endo.)* | TLE, HD, MS, dementia, DM neuropathy; alcohol/drugs; pituitary/testicular tumor | Structural, muscular & screening traps | **Vaginismus**, pelvic prolapse, **genital mutilation** (actively screen!) |
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p12).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p13).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 12* | *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 13* |
+
+| ![[Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p26).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p30).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 26* | *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 30* |
+
+| ![[Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p36).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.21/LBB21 Bladder Control and Sexual Dysfunction - Diagram (p37).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 36* | *Lecture Slides, NP2.21 · LBB21 Bladder Control and Sexual Dysfunction, p. 37* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

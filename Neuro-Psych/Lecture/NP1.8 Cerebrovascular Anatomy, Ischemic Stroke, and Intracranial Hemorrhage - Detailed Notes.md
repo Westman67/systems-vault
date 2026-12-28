@@ -97,6 +97,40 @@ Under Monro-Kellie, fixed skull volume forces expanding masses to compress CSF a
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP1.8/LBB39 Cerebrovascular Anatomy Pathology - EM (p9).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.8/LBB39 Cerebrovascular Anatomy Pathology - EM (p30).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB39 Cerebrovascular Anatomy : Pathology, p. 9* | *Lecture Slides, NP1.8 · LBB39 Cerebrovascular Anatomy : Pathology, p. 30* |
+
+| ![[Neuro-Psych/Other/Media/NP1.8/LBB39 Cerebrovascular Anatomy Pathology - EM (p34).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.8/LBB39 Cerebrovascular Anatomy Pathology - EM (p35).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB39 Cerebrovascular Anatomy : Pathology, p. 34* | *Lecture Slides, NP1.8 · LBB39 Cerebrovascular Anatomy : Pathology, p. 35* |
+
+| ![[Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - EM (p9).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - EM (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 9* | *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - EM (p20).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - Histology (p22).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 20* | *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 22* |
+
+| ![[Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - EM (p29).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.8/LBB40 Ischemic Stoke - Histology (p32).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 29* | *Lecture Slides, NP1.8 · LBB40 Ischemic Stoke, p. 32* |
+
+| ![[Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - EM (p4).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - Histology (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 4* | *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 12* |
+
+| ![[Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - Histology (p14).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - Histology (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 14* | *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 17* |
+
+| ![[Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - EM (p18).webp\|340]] | ![[Neuro-Psych/Other/Media/NP1.8/LBB41 Intracranial Hemorrhage - EM (p24).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 18* | *Lecture Slides, NP1.8 · LBB41 Intracranial Hemorrhage, p. 24* |
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Lecture Index|Lecture Index]]

@@ -60,6 +60,40 @@ Dr. Halperin emphasizes that all adult medicine blends cure (strep pharyngitis, 
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Histology%20%28p10%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Histology (p10)"> | <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Diagram%20%28p12%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 10* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 12* |
+
+| <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Histology%20%28p14%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Histology (p14)"> | <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Diagram%20%28p16%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Diagram (p16)"> |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 14* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 16* |
+
+| <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Histology%20%28p19%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Histology (p19)"> | <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Histology%20%28p19%29%20%282%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Histology (p19) (2)"> |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 19* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 19* |
+
+| <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20EM%20%28p20%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - EM (p20)"> | <img src="../../../Heme-Onc/Other/Media/H18/Why%20did%20this%20-%20Diagram%20%28p26%29.webp" width="340" alt="Why did this - Diagram (p26)"> |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 20* | *Lecture Slides, H18 · Why did this, p. 26* |
+
+| <img src="../../../Heme-Onc/Other/Media/H18/Why%20did%20this%20-%20Diagram%20%28p26%29%20%282%29.webp" width="340" alt="Why did this - Diagram (p26) (2)"> | <img src="../../../Heme-Onc/Other/Media/H18/Why%20did%20this%20-%20Diagram%20%28p27%29.webp" width="340" alt="Why did this - Diagram (p27)"> |
+|---|---|
+| *Lecture Slides, H18 · Why did this, p. 26* | *Lecture Slides, H18 · Why did this, p. 27* |
+
+| <img src="../../../Heme-Onc/Other/Media/H18/Why%20did%20this%20-%20Diagram%20%28p27%29%20%282%29.webp" width="340" alt="Why did this - Diagram (p27) (2)"> | <img src="../../../Heme-Onc/Other/Media/H18/What%20Causes%20Cancer%20-%20Diagram%20%28p28%29.webp" width="340" alt="What Causes Cancer - Diagram (p28)"> |
+|---|---|
+| *Lecture Slides, H18 · Why did this, p. 27* | *Lecture Slides, H18 · What Causes Cancer?, p. 28* |
+
+| <img src="../../../Heme-Onc/Other/Media/H18/Classical%20carcinogenesis%20theory%20-%20Diagram%20%28p29%29.webp" width="340" alt="Classical carcinogenesis theory - Diagram (p29)"> | <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Diagram%20%28p32%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Diagram (p32)"> |
+|---|---|
+| *Lecture Slides, H18 · Classical carcinogenesis theory, p. 29* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 32* |
+
+| <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Diagram%20%28p35%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Diagram (p35)"> | <img src="../../../Heme-Onc/Other/Media/H18/18%20Oncology_examples_for_medical_students_2026%20-%20Histology%20%28p43%29.webp" width="340" alt="18 Oncology_examples_for_medical_students_2026 - Histology (p43)"> |
+|---|---|
+| *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 35* | *Lecture Slides, H18 · 18 Oncology_examples_for_medical_students_2026, p. 43* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

@@ -123,6 +123,27 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p4%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p4)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p8%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p8)"> |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 4* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 8* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p9%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p9)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p10%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p10)"> |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 9* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 10* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p11%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p11)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p14%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p14)"> |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 11* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 14* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p15%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p15)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p16%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p16)"> |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 15* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 16* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p16%29%20%282%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p16) (2)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.10/LBB23%2024%20Personality%20Disorders%20-%20EM%20%28p17%29.webp" width="340" alt="LBB23 24 Personality Disorders - EM (p17)"> |
+|---|---|
+| *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 16* | *Lecture Slides, NP1.10 · LBB23:24 Personality Disorders, p. 17* |
 
 ## Mnemonics
 

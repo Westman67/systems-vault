@@ -108,6 +108,20 @@ Status epilepticus (SE) carries 50,000–100,000 US episodes/year (6× higher in
 - Stepwise management & refractory variants: Perform ABC stabilization first. Give benzodiazepines at t1 (5 min), followed if refractory by second-line IV **fosphenytoin/phenytoin, levetiracetam, or valproate**. Refractory SE (>30 min despite therapy) requires IV anesthetics; **super-refractory SE (>24 h)** requires general anesthesia, with **ketamine** (NMDA antagonist) effective in **>70%** unless immune markers are elevated. **NORSE** (New-Onset Refractory SE in a previously healthy person) is **20–33% lethal**, frequently non-convulsive, and often immune-mediated.
 - **SUDEP (Sudden Unexpected Death in Epilepsy):** Sudden, nontraumatic, non-drowning death in epilepsy without toxicologic/anatomic cause at autopsy, excluding documented SE. Risk is **24× higher** than the general population (3.7/1,000/yr overall; 2–18% of all epilepsy deaths). The leading hypothesis links seizure-triggered **brainstem $\text{K}^+$ release** to **spreading depolarization** that shuts down cardiorespiratory centers, potentially facilitated by **RyR2** gain-of-function mutations releasing intracellular $\text{Ca}^{2+}$.
 
+## Lecture Slide Visuals
+
+| ![[Neuro-Psych/Other/Media/NP2.12/In panel C, a zinc-stained section from the human dentate gyrus - Diagram (p14).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.12/The neurobiological basis of focal seizures is abnormal - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.12 · In panel C, a zinc-stained section from the human dentate gyrus of the, p. 14* | *Lecture Slides, NP2.12 · The neurobiological basis of focal seizures is abnormal, synchronized, p. 16* |
+
+| ![[Neuro-Psych/Other/Media/NP2.12/LBB12 Epilepsy and EEG - Diagram (p27).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.12/LBB12 Epilepsy and EEG - Diagram (p28).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.12 · LBB12 Epilepsy and EEG, p. 27* | *Lecture Slides, NP2.12 · LBB12 Epilepsy and EEG, p. 28* |
+
+| ![[Neuro-Psych/Other/Media/NP2.12/LBB12 Epilepsy and EEG - Diagram (p36).webp\|340]] | ![[Neuro-Psych/Other/Media/NP2.12/LBB12 Epilepsy and EEG - Diagram (p43).webp\|340]] |
+|---|---|
+| *Lecture Slides, NP2.12 · LBB12 Epilepsy and EEG, p. 36* | *Lecture Slides, NP2.12 · LBB12 Epilepsy and EEG, p. 43* |
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

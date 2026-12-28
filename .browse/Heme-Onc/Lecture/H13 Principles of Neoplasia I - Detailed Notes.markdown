@@ -156,6 +156,40 @@ Neoplasms are named by parenchymal cell/tissue of origin plus lineage behavior:
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H13/Characteristics%20of%20Malignant%20Neoplasms%20-%20Histology%20%28p24%29.webp" width="340" alt="Characteristics of Malignant Neoplasms - Histology (p24)"> | <img src="../../../Heme-Onc/Other/Media/H13/13%20-%20Histology%20%28p31%29.webp" width="340" alt="13 - Histology (p31)"> |
+|---|---|
+| *Lecture Slides, H13 · Characteristics of Malignant Neoplasms, p. 24* | *Lecture Slides, H13 · 13 ._Neoplasia_Overview_M1_Dr._Lento_Lecture_1_Student_version_2026, p. 31* |
+
+| <img src="../../../Heme-Onc/Other/Media/H13/Loss%20of%20Polarity%20-%20Histology%20%28p32%29.webp" width="340" alt="Loss of Polarity - Histology (p32)"> | <img src="../../../Heme-Onc/Other/Media/H13/Prostate%20Cancer%20Grade%20%28Gleason%20Score%29%20-%20Histology%20%28p35%29.webp" width="340" alt="Prostate Cancer Grade (Gleason Score) - Histology (p35)"> |
+|---|---|
+| *Lecture Slides, H13 · Loss of Polarity, p. 32* | *Lecture Slides, H13 · Prostate Cancer Grade (Gleason Score), p. 35* |
+
+| <img src="../../../Heme-Onc/Other/Media/H13/Prostate%20Cancer%20Grade%20%28Gleason%20Score%29%20-%20Histology%20%28p35%29%20%282%29.webp" width="340" alt="Prostate Cancer Grade (Gleason Score) - Histology (p35) (2)"> | <img src="../../../Heme-Onc/Other/Media/H13/More%20differentiated%20neoplasm%20-%20Histology%20%28p36%29.webp" width="340" alt="More differentiated neoplasm - Histology (p36)"> |
+|---|---|
+| *Lecture Slides, H13 · Prostate Cancer Grade (Gleason Score), p. 35* | *Lecture Slides, H13 · More differentiated neoplasm, p. 36* |
+
+| <img src="../../../Heme-Onc/Other/Media/H13/More%20differentiated%20neoplasm%20-%20Histology%20%28p36%29%20%282%29.webp" width="340" alt="More differentiated neoplasm - Histology (p36) (2)"> | <img src="../../../Heme-Onc/Other/Media/H13/More%20differentiated%20neoplasm%20-%20Histology%20%28p37%29.webp" width="340" alt="More differentiated neoplasm - Histology (p37)"> |
+|---|---|
+| *Lecture Slides, H13 · More differentiated neoplasm, p. 36* | *Lecture Slides, H13 · More differentiated neoplasm, p. 37* |
+
+| <img src="../../../Heme-Onc/Other/Media/H13/Dysplasia%20of%20the%20Uterine%20Cervix%20-%20Histology%20%28p41%29.webp" width="340" alt="Dysplasia of the Uterine Cervix - Histology (p41)"> | <img src="../../../Heme-Onc/Other/Media/H13/Benign%20Neoplasm%20of%20Uterine%20Wall%20Leiomyoma%20-%20Histology%20%28p46%29.webp" width="340" alt="Benign Neoplasm of Uterine Wall Leiomyoma - Histology (p46)"> |
+|---|---|
+| *Lecture Slides, H13 · Dysplasia of the Uterine Cervix, p. 41* | *Lecture Slides, H13 · Benign Neoplasm of Uterine Wall Leiomyoma, p. 46* |
+
+| <img src="../../../Heme-Onc/Other/Media/H13/Benign%20Neoplasm%20of%20Uterine%20Wall%20Leiomyoma%20-%20Gross%20%28p46%29.webp" width="340" alt="Benign Neoplasm of Uterine Wall Leiomyoma - Gross (p46)"> | <img src="../../../Heme-Onc/Other/Media/H13/Benign%20neoplasms%20of%20surface%20epithelia%20often%20show%20-%20Gross%20%28p49%29.webp" width="340" alt="Benign neoplasms of surface epithelia often show - Gross (p49)"> |
+|---|---|
+| *Lecture Slides, H13 · Benign Neoplasm of Uterine Wall Leiomyoma, p. 46* | *Lecture Slides, H13 · Benign neoplasms of surface epithelia often show, p. 49* |
+
+| <img src="../../../Heme-Onc/Other/Media/H13/Distinctive%20features%20of%20Adenocarcinoma%20-%20Histology%20%28p54%29.webp" width="340" alt="Distinctive features of Adenocarcinoma - Histology (p54)"> | <img src="../../../Heme-Onc/Other/Media/H13/Normal%20Colon%20-%20Histology%20%28p55%29.webp" width="340" alt="Normal Colon - Histology (p55)"> |
+|---|---|
+| *Lecture Slides, H13 · Distinctive features of Adenocarcinoma, p. 54* | *Lecture Slides, H13 · Normal Colon, p. 55* |
+
+| <img src="../../../Heme-Onc/Other/Media/H13/Osteosarcoma%20-%20Histology%20%28p58%29.webp" width="340" alt="Osteosarcoma - Histology (p58)"> | <img src="../../../Heme-Onc/Other/Media/H13/Leiomyoma%20vs.%20Leiomyosarcoma%20-%20Histology%20%28p59%29.webp" width="340" alt="Leiomyoma vs. Leiomyosarcoma - Histology (p59)"> |
+|---|---|
+| *Lecture Slides, H13 · Osteosarcoma, p. 58* | *Lecture Slides, H13 · Leiomyoma vs. Leiomyosarcoma, p. 59* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

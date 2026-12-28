@@ -159,6 +159,40 @@ Neoplasms are named by parenchymal cell/tissue of origin plus lineage behavior:
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H13/Characteristics of Malignant Neoplasms - Histology (p24).webp\|340]] | ![[Heme-Onc/Other/Media/H13/13 - Histology (p31).webp\|340]] |
+|---|---|
+| *Lecture Slides, H13 · Characteristics of Malignant Neoplasms, p. 24* | *Lecture Slides, H13 · 13 ._Neoplasia_Overview_M1_Dr._Lento_Lecture_1_Student_version_2026, p. 31* |
+
+| ![[Heme-Onc/Other/Media/H13/Loss of Polarity - Histology (p32).webp\|340]] | ![[Heme-Onc/Other/Media/H13/Prostate Cancer Grade (Gleason Score) - Histology (p35).webp\|340]] |
+|---|---|
+| *Lecture Slides, H13 · Loss of Polarity, p. 32* | *Lecture Slides, H13 · Prostate Cancer Grade (Gleason Score), p. 35* |
+
+| ![[Heme-Onc/Other/Media/H13/Prostate Cancer Grade (Gleason Score) - Histology (p35) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H13/More differentiated neoplasm - Histology (p36).webp\|340]] |
+|---|---|
+| *Lecture Slides, H13 · Prostate Cancer Grade (Gleason Score), p. 35* | *Lecture Slides, H13 · More differentiated neoplasm, p. 36* |
+
+| ![[Heme-Onc/Other/Media/H13/More differentiated neoplasm - Histology (p36) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H13/More differentiated neoplasm - Histology (p37).webp\|340]] |
+|---|---|
+| *Lecture Slides, H13 · More differentiated neoplasm, p. 36* | *Lecture Slides, H13 · More differentiated neoplasm, p. 37* |
+
+| ![[Heme-Onc/Other/Media/H13/Dysplasia of the Uterine Cervix - Histology (p41).webp\|340]] | ![[Heme-Onc/Other/Media/H13/Benign Neoplasm of Uterine Wall Leiomyoma - Histology (p46).webp\|340]] |
+|---|---|
+| *Lecture Slides, H13 · Dysplasia of the Uterine Cervix, p. 41* | *Lecture Slides, H13 · Benign Neoplasm of Uterine Wall Leiomyoma, p. 46* |
+
+| ![[Heme-Onc/Other/Media/H13/Benign Neoplasm of Uterine Wall Leiomyoma - Gross (p46).webp\|340]] | ![[Heme-Onc/Other/Media/H13/Benign neoplasms of surface epithelia often show - Gross (p49).webp\|340]] |
+|---|---|
+| *Lecture Slides, H13 · Benign Neoplasm of Uterine Wall Leiomyoma, p. 46* | *Lecture Slides, H13 · Benign neoplasms of surface epithelia often show, p. 49* |
+
+| ![[Heme-Onc/Other/Media/H13/Distinctive features of Adenocarcinoma - Histology (p54).webp\|340]] | ![[Heme-Onc/Other/Media/H13/Normal Colon - Histology (p55).webp\|340]] |
+|---|---|
+| *Lecture Slides, H13 · Distinctive features of Adenocarcinoma, p. 54* | *Lecture Slides, H13 · Normal Colon, p. 55* |
+
+| ![[Heme-Onc/Other/Media/H13/Osteosarcoma - Histology (p58).webp\|340]] | ![[Heme-Onc/Other/Media/H13/Leiomyoma vs. Leiomyosarcoma - Histology (p59).webp\|340]] |
+|---|---|
+| *Lecture Slides, H13 · Osteosarcoma, p. 58* | *Lecture Slides, H13 · Leiomyoma vs. Leiomyosarcoma, p. 59* |
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Lecture/Lecture Index|Lecture Index]]

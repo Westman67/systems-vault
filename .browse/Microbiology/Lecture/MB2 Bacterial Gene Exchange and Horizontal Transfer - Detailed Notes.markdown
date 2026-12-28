@@ -107,6 +107,23 @@ Called **jumping genes**, transposable elements relocate within DNA using **tran
 | DHPS (**folP**, folate pathway) | **Sulfonamides** |
 | Cell-wall precursor / transporter genes | **Fosfomycin** |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20Diagram%20%28p2%29.webp" width="340" alt="ID&HD 42 - Bacterial Gene Exchange - Diagram (p2)"> | <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20EM%20%28p3%29.webp" width="340" alt="ID&HD 42 - Bacterial Gene Exchange - EM (p3)"> |
+|---|---|
+| *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 2* | *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 3* |
+
+| <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20Diagram%20%28p3%29.webp" width="340" alt="ID&HD 42 - Bacterial Gene Exchange - Diagram (p3)"> | <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20EM%20%28p5%29.webp" width="340" alt="ID&HD 42 - Bacterial Gene Exchange - EM (p5)"> |
+|---|---|
+| *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 3* | *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 5* |
+
+| <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20Diagram%20%28p5%29.webp" width="340" alt="ID&HD 42 - Bacterial Gene Exchange - Diagram (p5)"> | <img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20Diagram%20%28p6%29.webp" width="340" alt="ID&HD 42 - Bacterial Gene Exchange - Diagram (p6)"> |
+|---|---|
+| *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 5* | *Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 6* |
+
+<img src="../../../Microbiology/Other/Media/MB2/ID%26HD%2042%20-%20Bacterial%20Gene%20Exchange%20-%20Diagram%20%28p10%29.webp" width="480" alt="ID&HD 42 - Bacterial Gene Exchange - Diagram (p10)">
+*Lecture Slides, MB2 · ID&HD 42 - Bacterial Gene Exchange, p. 10*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

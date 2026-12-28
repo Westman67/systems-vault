@@ -87,6 +87,27 @@ cssclasses:
 > 3. 41-year-old woman with paresthesias, clumsiness, Hb 6.8, **MCV 99**, low B12 (42), ↑MMA, low ferritin -> **Combined Vitamin B12 deficiency and iron deficiency anemia** (consider chronic antacid/PPI use).
 > 4. RA patient on methotrexate developing macrocytic anemia -> **Impaired DNA synthesis**.
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p3).webp\|340]] | ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p3) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 3* | *Lecture Slides, H5 · !5 Anemia III, p. 3* |
+
+| ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p4).webp\|340]] | ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p4) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 4* | *Lecture Slides, H5 · !5 Anemia III, p. 4* |
+
+| ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p5).webp\|340]] | ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p5) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 5* | *Lecture Slides, H5 · !5 Anemia III, p. 5* |
+
+| ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p6).webp\|340]] | ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p6) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 6* | *Lecture Slides, H5 · !5 Anemia III, p. 6* |
+
+| ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p11).webp\|340]] | ![[Heme-Onc/Other/Media/H5/!5 Anemia III - Diagram (p11) (2).webp\|340]] |
+|---|---|
+| *Lecture Slides, H5 · !5 Anemia III, p. 11* | *Lecture Slides, H5 · !5 Anemia III, p. 11* |
 
 ## Mnemonics
 

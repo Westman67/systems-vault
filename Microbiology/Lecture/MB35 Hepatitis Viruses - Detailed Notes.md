@@ -135,6 +135,39 @@ WHO's goal is to eliminate hepatitis as a public health threat by **2030**: the 
 | Fulminant risk in certain groups | E |
 | Treatment | A supportive; B entecavir/tenofovir (peg-interferon rarely); C direct-acting antivirals; D peg-interferon (bulevirtide coming); E ribavirin may help |
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p2).webp\|340]] | ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 2* | *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 3* |
+
+| ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p5).webp\|340]] | ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p6).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 5* | *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 6* |
+
+| ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p7).webp\|340]] | ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 7* | *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 8* |
+
+| ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p9).webp\|340]] | ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 9* | *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 10* |
+
+| ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p11).webp\|340]] | ![[Microbiology/Other/Media/MB35/Patients with basal core promoter or precore mutations can be - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 11* | *Lecture Slides, MB35 · Patients with basal core promoter or precore mutations can be HBeAg-ne, p. 12* |
+
+| ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p13).webp\|340]] | ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 13* | *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 14* |
+
+| ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p15).webp\|340]] | ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 15* | *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 16* |
+
+| ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p18).webp\|340]] | ![[Microbiology/Other/Media/MB35/ID&HD 92 - Edited Gmail Hepatitis Viruses - Diagram (p19).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 18* | *Lecture Slides, MB35 · ID&HD 92 - Edited Gmail Hepatitis Viruses, p. 19* |
 
 ## Mnemonics
 

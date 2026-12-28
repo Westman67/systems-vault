@@ -139,6 +139,39 @@ cssclasses:
 
 ---
 
+## Lecture Slide Visuals
+
+| ![[Heme-Onc/Other/Media/H20/20 Leukemia26 - Diagram (p13).webp\|340]] | ![[Heme-Onc/Other/Media/H20/Skin and Mucosal Involvement - Diagram (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, H20 · 20 Leukemia26, p. 13* | *Lecture Slides, H20 · Skin and Mucosal Involvement, p. 15* |
+
+| ![[Heme-Onc/Other/Media/H20/Skin and Mucosal Involvement - Diagram (p15) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H20/Auer rods in Acute Promyelocytic Leukemia - Diagram (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, H20 · Skin and Mucosal Involvement, p. 15* | *Lecture Slides, H20 · Auer rods in Acute Promyelocytic Leukemia, p. 21* |
+
+| ![[Heme-Onc/Other/Media/H20/Auer rods in Acute Promyelocytic Leukemia - Diagram (p21) (2).webp\|340]] | ![[Heme-Onc/Other/Media/H20/CML - Diagram (p35).webp\|340]] |
+|---|---|
+| *Lecture Slides, H20 · Auer rods in Acute Promyelocytic Leukemia, p. 21* | *Lecture Slides, H20 · CML, p. 35* |
+
+| ![[Heme-Onc/Other/Media/H20/Targeted therapy for CML - Diagram (p38).webp\|340]] | ![[Heme-Onc/Other/Media/H20/Chronic Lymphocytic Leukemia (CLL) - Histology (p41).webp\|340]] |
+|---|---|
+| *Lecture Slides, H20 · Targeted therapy for CML, p. 38* | *Lecture Slides, H20 · Chronic Lymphocytic Leukemia (CLL), p. 41* |
+
+| ![[Heme-Onc/Other/Media/H20/BTK Inhibitors - Diagram (p47).webp\|340]] | ![[Heme-Onc/Other/Media/H20/Hairy Cell Leukemia - Diagram (p49).webp\|340]] |
+|---|---|
+| *Lecture Slides, H20 · BTK Inhibitors, p. 47* | *Lecture Slides, H20 · Hairy Cell Leukemia, p. 49* |
+
+| ![[Heme-Onc/Other/Media/H20/Clinical Features of Hairy Cell Leukemia - Histology (p50).webp\|340]] | ![[Heme-Onc/Other/Media/H20/Hodgkin - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, H20 · Clinical Features of Hairy Cell Leukemia, p. 50* | *Lecture Slides, H20 · Hodgkin, p. 5* |
+
+| ![[Heme-Onc/Other/Media/H20/Pathology - Histology (p7).webp\|340]] | ![[Heme-Onc/Other/Media/H20/Follicular - Diagram (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, H20 · Pathology, p. 7* | *Lecture Slides, H20 · Follicular, p. 18* |
+
+| ![[Heme-Onc/Other/Media/H20/Burkitt - Diagram (p22).webp\|340]] | ![[Heme-Onc/Other/Media/H20/Pathology Starry Sky - Histology (p25).webp\|340]] |
+|---|---|
+| *Lecture Slides, H20 · Burkitt, p. 22* | *Lecture Slides, H20 · Pathology Starry Sky, p. 25* |
 
 ## Mnemonics
 

@@ -96,6 +96,23 @@ In the **Morris water maze**, wild-type mice rapidly learn a submerged platform'
 | Epilepsy & Stroke | Interneuron loss → hippocampal sclerosis; **massive ischemic glutamate → $\text{Ca}^{2+}$ excitotoxicity** | GABAergic interneuron protection (epilepsy); NMDA blockade strategies (stroke) |
 | Blast TBI | Disrupts LTP machinery similarly to Aβ | Environmental insult impairing synaptic plasticity |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.8/LBB8%20Plasticity%20Learning%20and%20Memory%20-%20Diagram%20%28p18%29.webp" width="340" alt="LBB8 Plasticity Learning and Memory - Diagram (p18)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.8/Allocortex%20means%20old%20cortex%2C%20such%20as%20the%20hippocampus%2C%20and%20it%20has%20-%20Diagram%20%28p20%29.webp" width="340" alt="Allocortex means old cortex, such as the hippocampus, and it has - Diagram (p20)"> |
+|---|---|
+| *Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 18* | *Lecture Slides, NP2.8 · Allocortex means old cortex, such as the hippocampus, and it has fewer, p. 20* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.8/LBB8%20Plasticity%20Learning%20and%20Memory%20-%20Diagram%20%28p22%29.webp" width="340" alt="LBB8 Plasticity Learning and Memory - Diagram (p22)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.8/LBB8%20Plasticity%20Learning%20and%20Memory%20-%20Diagram%20%28p24%29.webp" width="340" alt="LBB8 Plasticity Learning and Memory - Diagram (p24)"> |
+|---|---|
+| *Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 22* | *Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 24* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.8/Over%20your%20entire%20time%20in%20med%20school%2C%20the%20mean%20synaptic%20strength%20-%20Diagram%20%28p28%29.webp" width="340" alt="Over your entire time in med school, the mean synaptic strength - Diagram (p28)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.8/LBB8%20Plasticity%20Learning%20and%20Memory%20-%20EM%20%28p30%29.webp" width="340" alt="LBB8 Plasticity Learning and Memory - EM (p30)"> |
+|---|---|
+| *Lecture Slides, NP2.8 · Over your entire time in med school, the mean synaptic strength in you, p. 28* | *Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 30* |
+
+<img src="../../../Neuro-Psych/Other/Media/NP2.8/LBB8%20Plasticity%20Learning%20and%20Memory%20-%20Diagram%20%28p34%29.webp" width="480" alt="LBB8 Plasticity Learning and Memory - Diagram (p34)">
+*Lecture Slides, NP2.8 · LBB8 Plasticity Learning and Memory, p. 34*
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

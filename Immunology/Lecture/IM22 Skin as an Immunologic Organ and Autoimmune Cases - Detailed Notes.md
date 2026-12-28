@@ -97,6 +97,39 @@ A **24-year-old woman** was admitted with facial puffiness, bilateral 3+ pitting
 - **Immunologic profile:** ANA 1:320 (homogeneous), markedly elevated anti-dsDNA, positive anticardiolipin antibodies, and depressed serum complement (C3/C4).
 - **Tissue & CNS diagnostics:** Renal biopsy confirmed diffuse proliferative glomerulonephritis (DPGN); skin biopsy showed dermal mucin deposition and a positive Lupus Band test (IgG, IgM, and C3 at the DEJ of uninvolved skin); EEG confirmed seizure activity from CNS lupus vasculitis.
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM22/Majority of cells - Slide Figure (p3).webp\|340]] | ![[Immunology/Other/Media/IM22/Allows skin to return to normal spot - Slide Figure (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM22 · Majority of cells, p. 3* | *Lecture Slides, IM22 · Allows skin to return to normal spot, p. 5* |
+
+| ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p7).webp\|340]] | ![[Immunology/Other/Media/IM22/IL-8 can attract neutrophils as well - Slide Figure (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 7* | *Lecture Slides, IM22 · IL-8 can attract neutrophils as well, p. 8* |
+
+| ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p10).webp\|340]] | ![[Immunology/Other/Media/IM22/Has both - Slide Figure (p11).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 10* | *Lecture Slides, IM22 · Has both, p. 11* |
+
+| ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p13).webp\|340]] | ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p14).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 13* | *Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 14* |
+
+| ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p15).webp\|340]] | ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p16).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 15* | *Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 16* |
+
+| ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p17).webp\|340]] | ![[Immunology/Other/Media/IM22/Rituximab - Slide Figure (p18).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 17* | *Lecture Slides, IM22 · Rituximab, p. 18* |
+
+| ![[Immunology/Other/Media/IM22/Silvery scale - Slide Figure (p19).webp\|340]] | ![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p20).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM22 · Silvery scale, p. 19* | *Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 20* |
+
+![[Immunology/Other/Media/IM22/ID&HD 33 - Discussion - Skin as Immunologic Organ - Slide Figure (p21).webp|480]]
+*Lecture Slides, IM22 · ID&HD 33 - Discussion - Skin as Immunologic Organ, p. 21*
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

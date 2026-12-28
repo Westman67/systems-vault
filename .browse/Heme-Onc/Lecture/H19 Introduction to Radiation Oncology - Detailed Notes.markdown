@@ -96,6 +96,40 @@ The oncology triad — Medical Oncologist (6 yr: 3 IM + 3 Heme/Onc), Surgical On
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H19/When%20people%20hear%20the%20word%20%E2%80%9Cradiation%E2%80%9D%20they%20often%20think%E2%80%A6%20-%20Diagram%20%28p15%29.webp" width="340" alt="When people hear the word “radiation” they often think… - Diagram (p15)"> | <img src="../../../Heme-Onc/Other/Media/H19/When%20people%20hear%20the%20word%20%E2%80%9Cradiation%E2%80%9D%20they%20often%20think%E2%80%A6%20-%20Diagram%20%28p15%29%20%282%29.webp" width="340" alt="When people hear the word “radiation” they often think… - Diagram (p15) (2)"> |
+|---|---|
+| *Lecture Slides, H19 · When people hear the word “radiation” they often think…, p. 15* | *Lecture Slides, H19 · When people hear the word “radiation” they often think…, p. 15* |
+
+| <img src="../../../Heme-Onc/Other/Media/H19/External%20Beam%20-%20Histology%20%28p17%29.webp" width="340" alt="External Beam - Histology (p17)"> | <img src="../../../Heme-Onc/Other/Media/H19/The%20%E2%80%9CEvolution%E2%80%9D%20of%20Radiation%20Therapy%20-%20Gross%20%28p20%29.webp" width="340" alt="The “Evolution” of Radiation Therapy - Gross (p20)"> |
+|---|---|
+| *Lecture Slides, H19 · External Beam, p. 17* | *Lecture Slides, H19 · The “Evolution” of Radiation Therapy, p. 20* |
+
+| <img src="../../../Heme-Onc/Other/Media/H19/Multileaf%20Collimation%20-%20Histology%20%28p21%29.webp" width="340" alt="Multileaf Collimation - Histology (p21)"> | <img src="../../../Heme-Onc/Other/Media/H19/Multileaf%20Collimation%20-%20Gross%20%28p21%29.webp" width="340" alt="Multileaf Collimation - Gross (p21)"> |
+|---|---|
+| *Lecture Slides, H19 · Multileaf Collimation, p. 21* | *Lecture Slides, H19 · Multileaf Collimation, p. 21* |
+
+| <img src="../../../Heme-Onc/Other/Media/H19/Simulation%20-%20Gross%20%28p24%29.webp" width="340" alt="Simulation - Gross (p24)"> | <img src="../../../Heme-Onc/Other/Media/H19/Sometimes%20a%20More%20Complex%20Intensity-Modulated%20Radiation%20Therapy%20-%20Gross%20%28p29%29.webp" width="340" alt="Sometimes a More Complex Intensity-Modulated Radiation Therapy - Gross (p29)"> |
+|---|---|
+| *Lecture Slides, H19 · Simulation, p. 24* | *Lecture Slides, H19 · Sometimes a More Complex Intensity-Modulated Radiation Therapy (IMRT) Plan is Necessary, p. 29* |
+
+| <img src="../../../Heme-Onc/Other/Media/H19/Image-Guided%20Treatment%20Delivery%20-%20EM%20%28p31%29.webp" width="340" alt="Image-Guided Treatment Delivery - EM (p31)"> | <img src="../../../Heme-Onc/Other/Media/H19/Proton%20Beam%20Therapy%20-%20Histology%20%28p40%29.webp" width="340" alt="Proton Beam Therapy - Histology (p40)"> |
+|---|---|
+| *Lecture Slides, H19 · Image-Guided Treatment Delivery, p. 31* | *Lecture Slides, H19 · Proton Beam Therapy, p. 40* |
+
+| <img src="../../../Heme-Onc/Other/Media/H19/What%20is%20Brachytherapy%20%E2%80%9CShort%20distance%E2%80%9D%20therapy%20using%20radioactive%20-%20Histology%20%28p42%29.webp" width="340" alt="What is Brachytherapy “Short distance” therapy using radioactive - Histology (p42)"> | <img src="../../../Heme-Onc/Other/Media/H19/Interstitial%20Brachytherapy%20-%20Histology%20%28p45%29.webp" width="340" alt="Interstitial Brachytherapy - Histology (p45)"> |
+|---|---|
+| *Lecture Slides, H19 · What is Brachytherapy “Short distance” therapy using radioactive implant, p. 42* | *Lecture Slides, H19 · Interstitial Brachytherapy, p. 45* |
+
+| <img src="../../../Heme-Onc/Other/Media/H19/Example%20of%20a%20Prostate%20Seed%20Implant%20-%20EM%20%28p46%29.webp" width="340" alt="Example of a Prostate Seed Implant - EM (p46)"> | <img src="../../../Heme-Onc/Other/Media/H19/Example%20of%20a%20Prostate%20Seed%20Implant%20-%20EM%20%28p46%29%20%282%29.webp" width="340" alt="Example of a Prostate Seed Implant - EM (p46) (2)"> |
+|---|---|
+| *Lecture Slides, H19 · Example of a Prostate Seed Implant, p. 46* | *Lecture Slides, H19 · Example of a Prostate Seed Implant, p. 46* |
+
+| <img src="../../../Heme-Onc/Other/Media/H19/Examples%20of%20Intracavitary%20Brachytherapy%20-%20EM%20%28p47%29.webp" width="340" alt="Examples of Intracavitary Brachytherapy - EM (p47)"> | <img src="../../../Heme-Onc/Other/Media/H19/Surgery%20The%20%E2%80%9CHistorical%20Standard%E2%80%9D%20-%20Gross%20%28p52%29.webp" width="340" alt="Surgery The “Historical Standard” - Gross (p52)"> |
+|---|---|
+| *Lecture Slides, H19 · Examples of Intracavitary Brachytherapy, p. 47* | *Lecture Slides, H19 · Surgery The “Historical Standard”, p. 52* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

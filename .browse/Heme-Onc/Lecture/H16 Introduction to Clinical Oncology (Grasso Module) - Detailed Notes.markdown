@@ -98,6 +98,40 @@
 
 ---
 
+## Lecture Slide Visuals
+
+| <img src="../../../Heme-Onc/Other/Media/H16/16%20-%20Gross%20%28p61%29.webp" width="340" alt="16 - Gross (p61)"> | <img src="../../../Heme-Onc/Other/Media/H16/16%20-%20Gross%20%28p62%29.webp" width="340" alt="16 - Gross (p62)"> |
+|---|---|
+| *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 61* | *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 62* |
+
+| <img src="../../../Heme-Onc/Other/Media/H16/And%20what%E2%80%99s%20the%20difference%20between%20carcinoma%20and%20sarcoma%20-%20Diagram%20%28p65%29.webp" width="340" alt="And what’s the difference between carcinoma and sarcoma - Diagram (p65)"> | <img src="../../../Heme-Onc/Other/Media/H16/And%20what%E2%80%99s%20the%20difference%20between%20carcinoma%20and%20sarcoma%20-%20Diagram%20%28p65%29%20%282%29.webp" width="340" alt="And what’s the difference between carcinoma and sarcoma - Diagram (p65) (2)"> |
+|---|---|
+| *Lecture Slides, H16 · And what’s the difference between carcinoma and sarcoma, p. 65* | *Lecture Slides, H16 · And what’s the difference between carcinoma and sarcoma, p. 65* |
+
+| <img src="../../../Heme-Onc/Other/Media/H16/16%20-%20Gross%20%28p97%29.webp" width="340" alt="16 - Gross (p97)"> | <img src="../../../Heme-Onc/Other/Media/H16/16%20-%20Histology%20%28p98%29.webp" width="340" alt="16 - Histology (p98)"> |
+|---|---|
+| *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 97* | *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 98* |
+
+| <img src="../../../Heme-Onc/Other/Media/H16/16%20-%20Histology%20%28p100%29.webp" width="340" alt="16 - Histology (p100)"> | <img src="../../../Heme-Onc/Other/Media/H16/So%20why%20can%20hormones%20cause%20cancer%20-%20Histology%20%28p177%29.webp" width="340" alt="So why can hormones cause cancer - Histology (p177)"> |
+|---|---|
+| *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 100* | *Lecture Slides, H16 · So why can hormones cause cancer, p. 177* |
+
+| <img src="../../../Heme-Onc/Other/Media/H16/The%20example%20of%20breast%20cancer%20-%20Histology%20%28p180%29.webp" width="340" alt="The example of breast cancer - Histology (p180)"> | <img src="../../../Heme-Onc/Other/Media/H16/Early%20age%20of%20menarche%20%E2%80%93%20late%20age%20of%20Risk%20factors%20for%20adult%20female%20-%20Diagram%20%28p181%29.webp" width="340" alt="Early age of menarche – late age of Risk factors for adult female - Diagram (p181)"> |
+|---|---|
+| *Lecture Slides, H16 · The example of breast cancer, p. 180* | *Lecture Slides, H16 · Early age of menarche – late age of Risk factors for adult female breast menopause, p. 181* |
+
+| <img src="../../../Heme-Onc/Other/Media/H16/Now%20we%20need%20to%20put%20a%20-%20Diagram%20%28p189%29.webp" width="340" alt="Now we need to put a - Diagram (p189)"> | <img src="../../../Heme-Onc/Other/Media/H16/16%20-%20Histology%20%28p212%29.webp" width="340" alt="16 - Histology (p212)"> |
+|---|---|
+| *Lecture Slides, H16 · Now we need to put a, p. 189* | *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 212* |
+
+| <img src="../../../Heme-Onc/Other/Media/H16/16%20-%20EM%20%28p212%29.webp" width="340" alt="16 - EM (p212)"> | <img src="../../../Heme-Onc/Other/Media/H16/16%20-%20Histology%20%28p224%29.webp" width="340" alt="16 - Histology (p224)"> |
+|---|---|
+| *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 212* | *Lecture Slides, H16 · 16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine, p. 224* |
+
+| <img src="../../../Heme-Onc/Other/Media/H16/There%20are%20two%20basic%20findings%20in%20diagnostic%20imaging%20-%20Diagram%20%28p294%29.webp" width="340" alt="There are two basic findings in diagnostic imaging - Diagram (p294)"> | <img src="../../../Heme-Onc/Other/Media/H16/There%20are%20two%20basic%20findings%20in%20diagnostic%20imaging%20-%20Diagram%20%28p294%29%20%282%29.webp" width="340" alt="There are two basic findings in diagnostic imaging - Diagram (p294) (2)"> |
+|---|---|
+| *Lecture Slides, H16 · There are two basic findings in diagnostic imaging, p. 294* | *Lecture Slides, H16 · There are two basic findings in diagnostic imaging, p. 294* |
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)

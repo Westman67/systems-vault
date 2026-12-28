@@ -118,6 +118,39 @@ The innate immune system pre-exists at entry portals to eradicate or contain ~90
 - NK cell activation balance: NK cells integrate **activating stress receptors** against inhibitory receptors recognizing self MHC class I (downregulated on virus-infected or stressed cells).
 - **DC–NK gating checkpoint:** Why do tissue DCs not needlessly trigger adaptive immunity during trivial infections? Strongly activated NK cells kill virus-infected DCs locally to keep responses contained; only when antigen-loaded DCs outnumber local NK killing capacity do they migrate via lymphatics to lymph nodes to prime T cells.
 
+## Lecture Slide Visuals
+
+| ![[Immunology/Other/Media/IM2/DC = dendritic cells - Slide Figure (p2).webp\|340]] | ![[Immunology/Other/Media/IM2/downregulate - Slide Figure (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM2 · DC = dendritic cells, p. 2* | *Lecture Slides, IM2 · downregulate, p. 3* |
+
+| ![[Immunology/Other/Media/IM2/responses - Slide Figure (p7).webp\|340]] | ![[Immunology/Other/Media/IM2/Will kill bacteria - Slide Figure (p8).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM2 · responses, p. 7* | *Lecture Slides, IM2 · Will kill bacteria, p. 8* |
+
+| ![[Immunology/Other/Media/IM2/Cell walls is a big one - Slide Figure (p10).webp\|340]] | ![[Immunology/Other/Media/IM2/Here TLR4 is causing a - Slide Figure (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM2 · Cell walls is a big one, p. 10* | *Lecture Slides, IM2 · Here TLR4 is causing a, p. 12* |
+
+| ![[Immunology/Other/Media/IM2/IL-1B induces - Slide Figure (p14).webp\|340]] | ![[Immunology/Other/Media/IM2/ATP should never be outside cell so it’s a DAMP which - Slide Figure (p15).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM2 · IL-1B induces, p. 14* | *Lecture Slides, IM2 · ATP should never be outside cell so it’s a DAMP which, p. 15* |
+
+| ![[Immunology/Other/Media/IM2/Can short circuit certain - Slide Figure (p16).webp\|340]] | ![[Immunology/Other/Media/IM2/Leukocytes only adhere to surface of veins, they do not crawl out - Slide Figure (p17).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM2 · Can short circuit certain, p. 16* | *Lecture Slides, IM2 · Leukocytes only adhere to surface of veins, they do not crawl out of a, p. 17* |
+
+| ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - Slide Figure (p19).webp\|340]] | ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - Slide Figure (p21).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM2 · ID&HD 3 - Innate Immunity, p. 19* | *Lecture Slides, IM2 · ID&HD 3 - Innate Immunity, p. 21* |
+
+| ![[Immunology/Other/Media/IM2/Don’t memorize chart - Slide Figure (p22).webp\|340]] | ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - Slide Figure (p23).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM2 · Don’t memorize chart, p. 22* | *Lecture Slides, IM2 · ID&HD 3 - Innate Immunity, p. 23* |
+
+| ![[Immunology/Other/Media/IM2/MHC complexes are inhibitory - Slide Figure (p24).webp\|340]] | ![[Immunology/Other/Media/IM2/ID&HD 3 - Innate Immunity - Slide Figure (p25).webp\|340]] |
+|---|---|
+| *Lecture Slides, IM2 · MHC complexes are inhibitory, p. 24* | *Lecture Slides, IM2 · ID&HD 3 - Innate Immunity, p. 25* |
 
 ## Mnemonics
 

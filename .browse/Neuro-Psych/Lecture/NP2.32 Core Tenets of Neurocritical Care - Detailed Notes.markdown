@@ -72,6 +72,16 @@ Applied to an acutely herniating patient (e.g., blown pupil + coma): secure ABCs
 | Second-line *(bridge only)* | Transient mild hyperventilation targeting **PaCO2 30–35 mmHg** | Respiratory alkalosis → cerebral vasoconstriction → ↓ CBV; **bridge to OR ONLY**—**PaCO2 <30 mmHg** causes cerebral ischemia |
 | Definitive surgical | **Decompressive hemicraniectomy** or lesion evacuation | Removes bone flap so swollen brain expands outward rather than herniating; **first-line for EDH/SDH** (selective for intraparenchymal hemorrhage/tumor) |
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.32/LBB32%20Core%20Tenants%20of%20Neurocritical%20Care%20-%20EM%20%28p18%29.webp" width="340" alt="LBB32 Core Tenants of Neurocritical Care - EM (p18)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.32/LBB32%20Core%20Tenants%20of%20Neurocritical%20Care%20-%20Diagram%20%28p45%29.webp" width="340" alt="LBB32 Core Tenants of Neurocritical Care - Diagram (p45)"> |
+|---|---|
+| *Lecture Slides, NP2.32 · LBB32 Core Tenants of Neurocritical Care, p. 18* | *Lecture Slides, NP2.32 · LBB32 Core Tenants of Neurocritical Care, p. 45* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.32/LBB32%20Core%20Tenants%20of%20Neurocritical%20Care%20-%20Diagram%20%28p59%29.webp" width="340" alt="LBB32 Core Tenants of Neurocritical Care - Diagram (p59)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.32/Intro_to_NCC_-_Bauerschmidt_.V1.pdf%20-%20Diagram%20%28p65%29.webp" width="340" alt="Intro_to_NCC_-_Bauerschmidt_.V1.pdf - Diagram (p65)"> |
+|---|---|
+| *Lecture Slides, NP2.32 · LBB32 Core Tenants of Neurocritical Care, p. 59* | *Lecture Slides, NP2.32 · <<Intro_to_NCC_-_Bauerschmidt_.V1.pdf>>, p. 65* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

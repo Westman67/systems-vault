@@ -82,6 +82,28 @@ All seven integrated review cases synthesize acute management, neuroanatomy, and
 
 *Major cerebral arteries and cortical territories supporting rapid localization of ACA, MCA, PCA (macular sparing, alexia without agraphia), and anterior choroidal (LGN sectoranopia) stroke syndromes.*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p3%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p3)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p4%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p4)"> |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 3* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 4* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p4%29%20%282%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p4) (2)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p8%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p8)"> |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 4* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 8* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p9%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p9)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p15%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p15)"> |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 9* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 15* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p16%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p16)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p19%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p19)"> |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 16* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 19* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p21%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP2.29/LBB29%20Exam%201%20Review%20ANE%20-%20EM%20%28p23%29.webp" width="340" alt="LBB29 Exam 1 Review ANE - EM (p23)"> |
+|---|---|
+| *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 21* | *Lecture Slides, NP2.29 · LBB29 Exam 1 "Review" ANE, p. 23* |
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

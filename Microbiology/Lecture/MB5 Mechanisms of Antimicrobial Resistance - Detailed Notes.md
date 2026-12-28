@@ -79,6 +79,28 @@ cssclasses: [study-guide]
   - **Swarming:** High-density collective migration across semi-solid media outnumbers the effective local antibiotic dose (whereas isolated swimming bacteria with flagella remain susceptible).
 - Multi-mechanism pathogens and combination therapy: *Mycobacterium tuberculosis* illustrates stacked resistance—combining a waxy **mycolic acid** wall, anaerobic dormancy, **`katG`** mutations, low pH, **efflux pumps**, and DNA repair mutations. Using **3–4 drugs simultaneously** prevents outgrowth because one bacterium rarely acquires resistance to multiple independent targets concurrently.
 
+## Lecture Slide Visuals
+
+| ![[Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p2).webp\|340]] | ![[Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p3).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB5 · ID&HD 48 - Mechanisms of Antimicrobial Resistance, p. 2* | *Lecture Slides, MB5 · ID&HD 48 - Mechanisms of Antimicrobial Resistance, p. 3* |
+
+| ![[Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p4).webp\|340]] | ![[Microbiology/Other/Media/MB5/Without antibiotic selective pressure, resistant strain might be - Diagram (p5).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB5 · ID&HD 48 - Mechanisms of Antimicrobial Resistance, p. 4* | *Lecture Slides, MB5 · Without antibiotic selective pressure, resistant strain might be worse, p. 5* |
+
+| ![[Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p6).webp\|340]] | ![[Microbiology/Other/Media/MB5/Because antibiotics came from natural sources like fungi - Diagram (p7).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB5 · ID&HD 48 - Mechanisms of Antimicrobial Resistance, p. 6* | *Lecture Slides, MB5 · Because antibiotics came from natural sources like fungi, p. 7* |
+
+| ![[Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p9).webp\|340]] | ![[Microbiology/Other/Media/MB5/ID&HD 48 - Mechanisms of Antimicrobial Resistance - Diagram (p10).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB5 · ID&HD 48 - Mechanisms of Antimicrobial Resistance, p. 9* | *Lecture Slides, MB5 · ID&HD 48 - Mechanisms of Antimicrobial Resistance, p. 10* |
+
+| ![[Microbiology/Other/Media/MB5/Don’t have to memorize family names - Diagram (p11).webp\|340]] | ![[Microbiology/Other/Media/MB5/Antimicrobial resistance due to changes in way organism grows - Diagram (p12).webp\|340]] |
+|---|---|
+| *Lecture Slides, MB5 · Don’t have to memorize family names, p. 11* | *Lecture Slides, MB5 · Antimicrobial resistance due to changes in way organism grows, rather, p. 12* |
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

@@ -107,6 +107,40 @@ Autoimmune encephalitis (13.7/100,000) rivals infectious encephalitis (11.6/100,
 > - **MS visual and heat cues:** optic neuritis classically presents with pain on extraocular movement, red color desaturation, a relative afferent pupillary defect, and symptom worsening with heat exposure (Uhthoff phenomenon). *(FA CPR Neuro p.59)*
 > - **MS epidemiology and CSF specificity:** risk rises in higher latitudes (lower sunlight and vitamin D exposure). Oligoclonal bands are sensitive (85-95%) but not specific, as they can also appear in Lyme disease and SLE. *(FA Cases Neuro p.63-64)*
 
+## Lecture Slide Visuals
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB36%20CNS%20Infections%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB36 CNS Infections - Diagram (p12)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB36%20CNS%20Infections%20-%20Diagram%20%28p14%29.webp" width="340" alt="LBB36 CNS Infections - Diagram (p14)"> |
+|---|---|
+| *Lecture Slides, NP1.7 · LBB36 CNS Infections, p. 12* | *Lecture Slides, NP1.7 · LBB36 CNS Infections, p. 14* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB36%20CNS%20Infections%20-%20Diagram%20%28p21%29.webp" width="340" alt="LBB36 CNS Infections - Diagram (p21)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB36%20CNS%20Infections%20-%20Diagram%20%28p30%29.webp" width="340" alt="LBB36 CNS Infections - Diagram (p30)"> |
+|---|---|
+| *Lecture Slides, NP1.7 · LBB36 CNS Infections, p. 21* | *Lecture Slides, NP1.7 · LBB36 CNS Infections, p. 30* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB36%20CNS%20Infections%20-%20Diagram%20%28p31%29.webp" width="340" alt="LBB36 CNS Infections - Diagram (p31)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB36%20CNS%20Infections%20-%20Diagram%20%28p43%29.webp" width="340" alt="LBB36 CNS Infections - Diagram (p43)"> |
+|---|---|
+| *Lecture Slides, NP1.7 · LBB36 CNS Infections, p. 31* | *Lecture Slides, NP1.7 · LBB36 CNS Infections, p. 43* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB36%20CNS%20Infections%20-%20Diagram%20%28p64%29.webp" width="340" alt="LBB36 CNS Infections - Diagram (p64)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB37%20Autoimmune%201%20-%20Demyelination%20-%20Diagram%20%28p19%29.webp" width="340" alt="LBB37 Autoimmune 1 - Demyelination - Diagram (p19)"> |
+|---|---|
+| *Lecture Slides, NP1.7 · LBB36 CNS Infections, p. 64* | *Lecture Slides, NP1.7 · LBB37 Autoimmune 1 - Demyelination, p. 19* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB37%20Autoimmune%201%20-%20Demyelination%20-%20Diagram%20%28p19%29%20%282%29.webp" width="340" alt="LBB37 Autoimmune 1 - Demyelination - Diagram (p19) (2)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB38%20Autoimmune%202%20-%20Encephalitis%20-%20Diagram%20%28p3%29.webp" width="340" alt="LBB38 Autoimmune 2 - Encephalitis - Diagram (p3)"> |
+|---|---|
+| *Lecture Slides, NP1.7 · LBB37 Autoimmune 1 - Demyelination, p. 19* | *Lecture Slides, NP1.7 · LBB38 Autoimmune 2 - Encephalitis, p. 3* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB38%20Autoimmune%202%20-%20Encephalitis%20-%20Diagram%20%28p6%29.webp" width="340" alt="LBB38 Autoimmune 2 - Encephalitis - Diagram (p6)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB38%20Autoimmune%202%20-%20Encephalitis%20-%20Diagram%20%28p12%29.webp" width="340" alt="LBB38 Autoimmune 2 - Encephalitis - Diagram (p12)"> |
+|---|---|
+| *Lecture Slides, NP1.7 · LBB38 Autoimmune 2 - Encephalitis, p. 6* | *Lecture Slides, NP1.7 · LBB38 Autoimmune 2 - Encephalitis, p. 12* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB38%20Autoimmune%202%20-%20Encephalitis%20-%20Diagram%20%28p28%29.webp" width="340" alt="LBB38 Autoimmune 2 - Encephalitis - Diagram (p28)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB38%20Autoimmune%202%20-%20Encephalitis%20-%20Diagram%20%28p34%29.webp" width="340" alt="LBB38 Autoimmune 2 - Encephalitis - Diagram (p34)"> |
+|---|---|
+| *Lecture Slides, NP1.7 · LBB38 Autoimmune 2 - Encephalitis, p. 28* | *Lecture Slides, NP1.7 · LBB38 Autoimmune 2 - Encephalitis, p. 34* |
+
+| <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB38%20Autoimmune%202%20-%20Encephalitis%20-%20Diagram%20%28p38%29.webp" width="340" alt="LBB38 Autoimmune 2 - Encephalitis - Diagram (p38)"> | <img src="../../../Neuro-Psych/Other/Media/NP1.7/LBB38%20Autoimmune%202%20-%20Encephalitis%20-%20Diagram%20%28p45%29.webp" width="340" alt="LBB38 Autoimmune 2 - Encephalitis - Diagram (p45)"> |
+|---|---|
+| *Lecture Slides, NP1.7 · LBB38 Autoimmune 2 - Encephalitis, p. 38* | *Lecture Slides, NP1.7 · LBB38 Autoimmune 2 - Encephalitis, p. 45* |
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Lecture Index](Lecture%20Index.markdown)
